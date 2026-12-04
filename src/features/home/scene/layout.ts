@@ -128,9 +128,16 @@ export function treeSpots(): Spot[] {
   return spots
 }
 
-/** 森が1段階 育つのに必要な漢字の数。収録している漢字を全部おぼえると、ちょうど森が育ちきる。 */
-export function kanjiPerGrowth(totalKanji: number): number {
-  return Math.max(1, Math.ceil(totalKanji / (MAX_TREES * TREE_STAGES)))
+/**
+ * 木が ぜんぶ 育ちきる字数。1字 おぼえるたびに、森が 1段階 育つ。
+ * 収録する字が ふえても、この数は かえない(かえると、今までに 育てた森が 小さく なって しまう)。
+ * 育ちきった あとは、1字ごとに 木に 実が なり、花が さく(bloom)。
+ */
+export const FOREST_FULL = MAX_TREES * TREE_STAGES
+
+/** 育ちきった森に、あと いくつ 実・花が ついたか(= 育ちきった あとに おぼえた字の数)。 */
+export function forestBloom(learnedCount: number): number {
+  return Math.max(learnedCount - FOREST_FULL, 0)
 }
 
 /**
@@ -148,15 +155,20 @@ export type TreePlan = Spot & {
   readonly stage: number
   /** 木の種類(0〜TREE_KINDS-1) */
   readonly kind: number
+  /** 育ちきった あとの かざり の段(0 = なし)。1つ ふえるごとに 実が なり、つぎに 根もとに 花が さき、さいごに 実が 金色に なる */
+  readonly bloom: number
 }
 
 /** 覚えた漢字の数から、いま しまに生えている木を決める。 */
-export function forestPlan(learnedCount: number, totalKanji: number): TreePlan[] {
+export function forestPlan(learnedCount: number): TreePlan[] {
   const spots = treeSpots()
-  const steps = Math.floor(Math.max(learnedCount, 0) / kanjiPerGrowth(totalKanji))
+  const steps = Math.max(Math.floor(learnedCount), 0)
   const stages = new Map<number, number>()
   for (const tree of growthOrder(spots.length).slice(0, steps)) stages.set(tree, (stages.get(tree) ?? 0) + 1)
-  return [...stages.entries()].map(([tree, stage]) => ({ ...spots[tree], stage, kind: tree % TREE_KINDS }))
+  // 育ちきった あとの分は、木を じゅんばんに 1本ずつ かざっていく(どの木も 同じくらい に なる)
+  const extra = Math.max(steps - spots.length * TREE_STAGES, 0)
+  const bloomOf = (tree: number) => Math.floor(extra / spots.length) + (tree < extra % spots.length ? 1 : 0)
+  return [...stages.entries()].map(([tree, stage]) => ({ ...spots[tree], stage, kind: tree % TREE_KINDS, bloom: bloomOf(tree) }))
 }
 
 /** そら(shop の bg の名前)ごとの、光と空の色 */

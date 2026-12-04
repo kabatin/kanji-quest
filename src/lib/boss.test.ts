@@ -10,7 +10,8 @@ import {
   groundHeight,
   ISLAND_RADIUS,
   isMovableDeco,
-  kanjiPerGrowth,
+  FOREST_FULL,
+  forestBloom,
   MAX_TREES,
   POND,
   settleDeco,
@@ -20,8 +21,9 @@ import {
   treeSpots,
   yieldToDecos,
 } from '../features/home/scene/layout'
-import { AREA_BOSS_PLAN, areaBoss, bossName, buildBoss, buildParts, buildWrite, canRevive, EXAM_PLAN, cheerLine, REVIVE_MAX_MISSES, examBoss, leafParts, missNotice, PARTS_CHOICE_COUNT, pickForBoss, reviveLeft } from './boss'
+import { AREA_BOSS_PLAN, areaBoss, bossName, buildBoss, buildParts, buildSelect, buildWrite, canRevive, EXAM_PLAN, cheerLine, REVIVE_MAX_MISSES, examBoss, leafParts, missNotice, PARTS_CHOICE_COUNT, pickForBoss, reviveLeft } from './boss'
 import { SHOP_ITEMS, itemName } from './shop'
+import { buildReviewQuestion } from './review'
 import { buildWeakQuestions, weakChars, weakOutcome } from './weak'
 import { playVoice, stopVoice, VOICE_FADE_MS, voiceId } from './voice'
 
@@ -156,6 +158,18 @@ describe('ボスの問題', () => {
     expect(buildBoss(single, KANJI, { select: 8, model: 0, blind: 0 }, seededRng()).every((q) => q.type === 'erabi')).toBe(true)
   })
 
+  it('ボス・ふくしゅう の 漢字を えらぶ問題でも、正解と 同じ読みの字(日 と 火)は はずれに しない', () => {
+    const fire = getKanji('火')
+    for (let seed = 1; seed <= 20; seed += 1) {
+      for (const type of ['picture', 'story'] as const) {
+        const question = buildSelect(getKanji('日'), type, KANJI, seededRng(seed))
+        expect(question.type === 'erabi' && question.choices).not.toContain(fire.char)
+      }
+      const review = buildReviewQuestion(getKanji('日'), { due: '2026-01-01', step: 0 }, KANJI, seededRng(seed))
+      if (review.type === 'erabi') expect(review.choices).not.toContain(fire.char)
+    }
+  })
+
   it('そつぎょうしけん: 学年の字から 20問。字がなければ問題もない', () => {
     const exam = examBoss(1, KANJI)
     expect(exam).toMatchObject({ id: 'exam-g1', kind: 'exam', plan: EXAM_PLAN })
@@ -193,22 +207,37 @@ describe('ホームの しま', () => {
   })
 
   it('1字おぼえるたびに森が1段階 育ち、全部おぼえると育ちきる', () => {
-    expect(kanjiPerGrowth(240)).toBe(1)
-    expect(kanjiPerGrowth(1026)).toBe(5)
-    expect(forestPlan(0, 240)).toEqual([])
-    expect(forestPlan(1, 240)).toMatchObject([{ stage: 1 }])
-    const growth = (count: number) => forestPlan(count, 240).reduce((sum, tree) => sum + tree.stage, 0)
+    expect(FOREST_FULL).toBe(240)
+    expect(forestPlan(0)).toEqual([])
+    expect(forestPlan(1)).toMatchObject([{ stage: 1, bloom: 0 }])
+    const growth = (count: number) => forestPlan(count).reduce((sum, tree) => sum + tree.stage, 0)
     expect([1, 2, 10, 100, 240].map(growth)).toEqual([1, 2, 10, 100, 240])
-    const full = forestPlan(240, 240)
+    const full = forestPlan(240)
     expect(full).toHaveLength(MAX_TREES)
-    expect(full.every((tree) => tree.stage === TREE_STAGES)).toBe(true)
-    // 6年生ぶん(1026字)でも、育ちきるのは全部おぼえたとき
-    expect(forestPlan(1000, 1026).some((tree) => tree.stage < TREE_STAGES)).toBe(true)
-    expect(forestPlan(9999, 240)).toHaveLength(MAX_TREES)
+    expect(full.every((tree) => tree.stage === TREE_STAGES && tree.bloom === 0)).toBe(true)
+    expect(forestPlan(9999)).toHaveLength(MAX_TREES)
+  })
+
+  it('育ちきった あとは、1字ごとに 実・花が ふえる。字が ふえても、育てた森は 小さく ならない', () => {
+    const growth = (count: number) => forestPlan(count).reduce((sum, tree) => sum + tree.stage, 0)
+    const blooms = (count: number) => forestPlan(count).reduce((sum, tree) => sum + tree.bloom, 0)
+    expect([240, 241, 250, 300, 440, 1026].map(blooms)).toEqual([0, 1, 10, 60, 200, 786])
+    expect([0, 240, 241, 440].map(forestBloom)).toEqual([0, 0, 1, 200])
+    // どの木も 同じくらい に かざられる(1本だけ 先に すすまない)
+    const levels = forestPlan(250).map((tree) => tree.bloom)
+    expect(Math.max(...levels) - Math.min(...levels)).toBeLessThanOrEqual(1)
+    expect(forestPlan(300).every((tree) => tree.bloom === 1)).toBe(true)
+    // おぼえた字が 同じなら、森は いつも 同じ(収録する字の数に よらない)。おぼえた字が ふえて、育ちぐあい が 下がることは ない
+    for (let count = 1; count <= 500; count += 1) {
+      const before = forestPlan(count - 1)
+      const after = forestPlan(count)
+      expect(growth(count) + blooms(count)).toBe(count)
+      expect(after.length).toBeGreaterThanOrEqual(before.length)
+    }
   })
 
   it('はじめのうちから、新しい木が植わるのと 前の木が育つのが まざる', () => {
-    const plan = forestPlan(12, 240)
+    const plan = forestPlan(12)
     expect(plan.length).toBeGreaterThan(3)
     expect(Math.max(...plan.map((tree) => tree.stage))).toBeGreaterThan(1)
   })

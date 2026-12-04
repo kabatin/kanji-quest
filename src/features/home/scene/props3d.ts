@@ -217,12 +217,50 @@ function pineTree(stage: number): THREE.Object3D[] {
   return parts
 }
 
-/** 木1本。育ちぐあい(stage)で、なえ から 花や実のついた たいぼく まで変わる。 */
+/** かざり の段 1つで ふえる 実・花の数 */
+const BLOOM_STEP = 2
+/** 実が なる段の数(1〜4)。そのあと 同じ数だけ、根もとに 花が さく(5〜8)。それより上は、実が 金色に なる */
+const BLOOM_TIER = 4
+const FRUIT_COLOR = '#ff8a3d'
+const FLOWER_COLORS = ['#ff9ec4', '#ffffff', '#ffd95a', '#c08bff'] as const
+
+/** 実を つける 場所(木の種類ごと)。まるい木は しげみ の まわり、もみの木は かさね の ふち */
+function fruitSpot(kind: number, i: number): [number, number, number] {
+  const angle = i * 2.4
+  if (kind === 1) {
+    const y = 1.3 + (i % 4) * 0.34
+    const r = 0.86 - (i % 4) * 0.15
+    return [Math.cos(angle) * r, y, Math.sin(angle) * r]
+  }
+  const lift = -0.25 + (i % 3) * 0.3
+  const r = 1.05 * Math.cos(lift)
+  return [Math.cos(angle) * r, 2.25 + Math.sin(lift) * 1.05, Math.sin(angle) * r]
+}
+
+/**
+ * 育ちきった木の かざり(bloom)。森が 育ちきった あとも、字を おぼえるたびに 目に見えて ふえる。
+ * 段 1〜4: 実が 2こずつ ふえる / 5〜8: 根もとに 花が 2りんずつ さく / 9〜: 実が 金色に ひかる
+ */
+function bloomParts(kind: number, bloom: number): THREE.Object3D[] {
+  if (bloom <= 0) return []
+  const golden = bloom > BLOOM_TIER * 2
+  const fruitMaterial = golden ? new THREE.MeshStandardMaterial({ color: '#ffc233', emissive: '#ffc233', emissiveIntensity: 0.55 }) : flat(FRUIT_COLOR)
+  const fruits = Array.from({ length: Math.min(bloom, BLOOM_TIER) * BLOOM_STEP }, (_, i) => mesh(new THREE.SphereGeometry(0.15, 7, 6), fruitMaterial, fruitSpot(kind, i)))
+  const flowerCount = Math.min(Math.max(bloom - BLOOM_TIER, 0), BLOOM_TIER) * BLOOM_STEP
+  const flowers = Array.from({ length: flowerCount }, (_, i) => {
+    const angle = i * 2.4 + 0.6
+    const r = 0.55 + (i % 3) * 0.16
+    return mesh(new THREE.SphereGeometry(0.1, 6, 5), flat(FLOWER_COLORS[i % FLOWER_COLORS.length]), [Math.cos(angle) * r, 0.1, Math.sin(angle) * r], false)
+  })
+  return [...fruits, ...flowers]
+}
+
+/** 木1本。育ちぐあい(stage)で、なえ から 花や実のついた たいぼく まで変わる。育ちきった あとは、実・花が ふえる(bloom)。 */
 export function buildTree(plan: TreePlan, index: number): THREE.Group {
   const tree = new THREE.Group()
   const random = seeded(index * 31 + 5)
   const parts = plan.kind === 1 ? pineTree(plan.stage) : roundTree(plan.kind, plan.stage, random)
-  tree.add(...parts)
+  tree.add(...parts, ...bloomParts(plan.kind, plan.bloom))
   tree.position.set(plan.x, groundHeight(plan.x, plan.z) - 0.04, plan.z)
   tree.rotation.y = random() * Math.PI * 2
   tree.scale.setScalar(0.8 + random() * 0.25)

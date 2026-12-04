@@ -275,21 +275,23 @@ export function createIslandScene(canvas: HTMLCanvasElement, initial: IslandStat
   world.add(sparkles)
   let popAt = -10
 
-  const applyTrees = (learnedCount: number, totalKanji: number) => {
+  const applyTrees = (learnedCount: number) => {
     const next = new THREE.Group()
     // 前に見たときから育った木(新しく植わった木・大きくなった木)を しらべる
-    const before = new Map((lastSeenLearned !== undefined && lastSeenLearned < learnedCount ? forestPlan(lastSeenLearned, totalKanji) : []).map((p) => [`${p.x},${p.z}`, p.stage]))
+    // 育ちぐあい と かざり の段を まとめて くらべる(実・花が ふえた木も、ぽんと 目立たせる)
+    const growthKey = (p: { readonly stage: number; readonly bloom: number }) => `${p.stage}:${p.bloom}`
+    const before = new Map((lastSeenLearned !== undefined && lastSeenLearned < learnedCount ? forestPlan(lastSeenLearned) : []).map((p) => [`${p.x},${p.z}`, growthKey(p)]))
     const compare = lastSeenLearned !== undefined && lastSeenLearned < learnedCount
     const grown: THREE.Vector3[] = []
     const decoSpots = movableSpots()
-    forestPlan(learnedCount, totalKanji).forEach((plan, i) => {
+    forestPlan(learnedCount).forEach((plan, i) => {
       const tree = buildTree(plan, i)
       // 木が かざり と重なるときは、木のほうが少し よける
       tree.userData.home = { x: plan.x, z: plan.z }
       const spot = yieldToDecos(plan, decoSpots)
       tree.position.set(spot.x, tree.position.y, spot.z)
       tree.userData.baseScale = tree.scale.x
-      if (compare && before.get(`${plan.x},${plan.z}`) !== plan.stage) {
+      if (compare && before.get(`${plan.x},${plan.z}`) !== growthKey(plan)) {
         tree.userData.pop = true
         grown.push(new THREE.Vector3(plan.x, tree.position.y + 0.6 + plan.stage * 0.5, plan.z))
       }
@@ -461,9 +463,9 @@ export function createIslandScene(canvas: HTMLCanvasElement, initial: IslandStat
       next.decos.join() !== state?.decos.join() ||
       JSON.stringify(next.decoSpots) !== JSON.stringify(state?.decoSpots) ||
       JSON.stringify(next.decoTurns) !== JSON.stringify(state?.decoTurns)
-    const treesChanged = next.learnedCount !== state?.learnedCount || next.totalKanji !== state?.totalKanji
+    const treesChanged = next.learnedCount !== state?.learnedCount
     if (decosChanged) applyDecos(next.decos, next.decoSpots, next.decoTurns)
-    if (treesChanged || decosChanged) applyTrees(next.learnedCount, next.totalKanji)
+    if (treesChanged || decosChanged) applyTrees(next.learnedCount)
     state = next
     if (reducedMotion) render()
   }

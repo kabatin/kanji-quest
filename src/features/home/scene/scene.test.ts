@@ -64,7 +64,7 @@ describe('3D の しま', () => {
   it('木は、育つほど大きくなる(3種類とも)', () => {
     for (let kind = 0; kind < TREE_KINDS; kind += 1) {
       const heights = Array.from({ length: TREE_STAGES }, (_, i) => {
-        const tree = buildTree({ x: 0, z: 0, stage: i + 1, kind }, 3)
+        const tree = buildTree({ x: 0, z: 0, stage: i + 1, kind, bloom: 0 }, 3)
         tree.scale.setScalar(1)
         return heightOf(tree)
       })
@@ -74,11 +74,21 @@ describe('3D の しま', () => {
   })
 
   it('木は しまの地面の高さに立ち、同じ番号なら いつも同じ形になる', () => {
-    const [plan] = forestPlan(1, 240)
+    const [plan] = forestPlan(1)
     const tree = buildTree(plan, 0)
     expect(tree.position.y).toBeCloseTo(groundHeight(plan.x, plan.z) - 0.04)
     expect(buildTree(plan, 0).rotation.y).toBe(tree.rotation.y)
     expect(seeded(5)()).toBe(seeded(5)())
+  })
+
+  it('育ちきった木は、かざり の段が 上がるほど 実・花が ふえる(木の種類が ちがっても)', () => {
+    for (let kind = 0; kind < TREE_KINDS; kind += 1) {
+      const counts = [0, 1, 4, 5, 8, 9].map((bloom) => meshCount(buildTree({ x: 5, z: 0, stage: TREE_STAGES, kind, bloom }, kind)))
+      // 段 1〜4 で 実、5〜8 で 花が ふえる。9 より上は 数は そのままで、実が 金色に なる
+      expect(counts.slice(0, 5)).toEqual([...counts.slice(0, 5)].sort((a, b) => a - b))
+      expect(new Set(counts.slice(0, 5)).size).toBe(5)
+      expect(counts[5]).toBe(counts[4])
+    }
   })
 
   it('きせかえ の かざり は、ぜんぶ 3D の形がある', () => {

@@ -1,11 +1,10 @@
 import { KText } from '../../components/KText'
 import { Mascot } from '../../components/Mascot'
 import { MiniIcon } from '../../components/MiniIcon'
-import { KANJI } from '../../data/kanji'
 import { levelInfo, MASCOT_FORMS, mascotGrowth, mascotStage, nextMascotLevel } from '../../lib/level'
 import { itemName } from '../../lib/shop'
 import { useProgress } from '../../store/progress'
-import { forestPlan, kanjiPerGrowth, MAX_TREES, TREE_STAGES } from './scene/layout'
+import { FOREST_FULL, forestBloom, forestPlan } from './scene/layout'
 
 /**
  * すみまると森の「そだちぐあい」。
@@ -19,11 +18,11 @@ export function GrowPanel() {
   const stage = mascotStage(level)
   const nextLevel = nextMascotLevel(level)
   const growth = mascotGrowth(level)
-  const trees = forestPlan(learnedCount, KANJI.length)
-  const perGrowth = kanjiPerGrowth(KANJI.length)
+  const trees = forestPlan(learnedCount)
   const forestSteps = trees.reduce((sum, tree) => sum + tree.stage, 0)
-  const forestFull = forestSteps >= MAX_TREES * TREE_STAGES
-  const toGrowth = perGrowth - (learnedCount % perGrowth)
+  const forestFull = forestSteps >= FOREST_FULL
+  // 育ちきった あとは、1字ごとに 実・花が ふえる
+  const bloom = forestBloom(learnedCount)
 
   return (
     <section className="grow" aria-label="すみまるの せいちょう">
@@ -64,10 +63,12 @@ export function GrowPanel() {
           <KText text="{森|もり}の {木|き}" />
           <strong>{trees.length}</strong>ほん
         </p>
-        <div className="grow__bar grow__bar--forest" role="progressbar" aria-label="もりの そだちぐあい" aria-valuemin={0} aria-valuemax={MAX_TREES * TREE_STAGES} aria-valuenow={forestSteps}>
-          <span style={{ width: `${(forestSteps / (MAX_TREES * TREE_STAGES)) * 100}%` }} />
+        <div className="grow__bar grow__bar--forest" role="progressbar" aria-label="もりの そだちぐあい" aria-valuemin={0} aria-valuemax={FOREST_FULL} aria-valuenow={forestSteps}>
+          <span style={{ width: `${(forestSteps / FOREST_FULL) * 100}%` }} />
         </div>
-        <p className="grow__hint">{forestFull ? <KText text="{森|もり}が そだちきった！" /> : <KText text={`あと ${toGrowth}{字|じ}で {森|もり}が そだつ`} />}</p>
+        <p className="grow__hint">
+          {!forestFull ? <KText text="あと 1{字|じ}で {森|もり}が そだつ" /> : bloom === 0 ? <KText text="{森|もり}が そだちきった！" /> : <KText text={`{森|もり}に {実|み}と {花|はな}が ${bloom}こ`} />}
+        </p>
       </div>
     </section>
   )
