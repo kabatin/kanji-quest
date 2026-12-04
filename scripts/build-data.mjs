@@ -8,7 +8,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { strokeData } from './build-strokes.mjs'
-import { ALL, GRADE1 } from './kanji-list.mjs'
+import { ALL, GRADE1, GRADE2 } from './kanji-list.mjs'
 import { COMPOUNDS, KANJI_ROWS, NARRATION_OVERRIDES, PART_ROWS, PICTURE_FIXES } from './kanji-source.mjs'
 import { loadKanjiVG } from './kvg-structure.mjs'
 
@@ -209,7 +209,7 @@ function main() {
     const steps = compounds.get(char) ?? []
     const own = partById.has(char) ? [char] : []
     const parts = [...new Set([...steps.flatMap((s) => [s.fixed, s.answer, ...(s.makes ? [s.makes] : [])]), ...own])]
-    return { char, grade: GRADE1.includes(char) ? 1 : 2, yomi: row.yomi, icon: row.icon, pattern: patternOf(steps), parts, steps }
+    return { char, grade: GRADE1.includes(char) ? 1 : GRADE2.includes(char) ? 2 : 3, yomi: row.yomi, icon: row.icon, pattern: patternOf(steps), parts, steps }
   })
   const stories = loadStories()
   const markups = loadStories('stories-markup')

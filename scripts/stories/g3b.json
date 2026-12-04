@@ -1,0 +1,462 @@
+{
+ "館": {
+  "kind": "naritachi",
+  "caption": "たびびとが ごはんを たべて とまる。カンの おと。",
+  "speech": "たびびとが、ごはんを たべて、ひとばん とまる。かんの おとが つくよ。かん。",
+  "actors": [
+   {
+    "part": "飠",
+    "picture": "🍚",
+    "motion": "still"
+   },
+   {
+    "part": "官",
+    "picture": "♪",
+    "motion": "enter"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/館",
+  "note": "形声文字。食(飠)が意味、官が音(カン)。旅人に食事を出して泊める宿舎(やかた)の意味。もとは「宛」を音符とした字で、のちに音符が「官」に変わった(Wiktionary)。"
+ },
+ "岸": {
+  "kind": "naritachi",
+  "caption": "ふねが つく みずべに、やまの がけ。",
+  "speech": "ふねが、みずべに つく。めのまえは、やまの けわしい がけ。きし。",
+  "actors": [
+   {
+    "part": "山",
+    "picture": "⛰️",
+    "motion": "still"
+   },
+   {
+    "part": "厈",
+    "picture": "🪨",
+    "motion": "grow"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/岸",
+  "note": "学習辞典に多い「屵(山のがけ)が意味、干が音(カン→ガン)」の説にもとづき、水べりの切り立ったがけとした。Wiktionaryは屵・干の両方を音符とする形声文字とする。アプリでは上の山と、下の厂+干(厈=がけ)の2つに分けた。"
+ },
+ "起": {
+  "kind": "naritachi",
+  "caption": "ねていた こが ぱっと おきて はしりだす。",
+  "speech": "ねていた こが、ぱっと からだを おこして、はしりだす。きの おとが つくよ。おきる。",
+  "actors": [
+   {
+    "part": "走",
+    "picture": "🏃",
+    "motion": "rise"
+   },
+   {
+    "part": "己",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/起",
+  "note": "形声文字。走(立ち上がって動く)が意味、己が音(キ)。古い形では音符は「巳」で、のちに「己」の形になった。"
+ },
+ "期": {
+  "kind": "naritachi",
+  "caption": "つきが まるく なる ひを まつ。キの おと。",
+  "speech": "こどもが、まいばん つきを みあげて、まんまるの ひを まつ。きの おとが つくよ。き。",
+  "actors": [
+   {
+    "part": "月",
+    "picture": "🌕",
+    "motion": "rise"
+   },
+   {
+    "part": "其",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/期",
+  "note": "形声文字。月が意味、其が音(キ)。月のみちかけでひとめぐりの時をはかることから、決まった時・期間の意味。"
+ },
+ "客": {
+  "kind": "naritachi",
+  "caption": "いえに おきゃくさんが やって くる。",
+  "speech": "とおくから、おきゃくさんが、いえに やって くる。かくの おとが つくよ。きゃく。",
+  "actors": [
+   {
+    "part": "宀",
+    "picture": "🏠",
+    "motion": "still"
+   },
+   {
+    "part": "各",
+    "picture": "♪",
+    "motion": "enter"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/客",
+  "note": "形声文字。宀(家)が意味、各が音(カク→キャク)。各を「足がやって来る」と読む会意形声の説もあるが、Wiktionaryは誤りとする。"
+ },
+ "究": {
+  "kind": "naritachi",
+  "caption": "あなの いちばん おくまで しらべる。",
+  "speech": "たんけんたいが、あなの いちばん おくまで すすんで しらべる。きゅうの おとが つくよ。きゅう。",
+  "actors": [
+   {
+    "part": "穴",
+    "picture": "🕳️",
+    "motion": "still"
+   },
+   {
+    "part": "九",
+    "picture": "♪",
+    "motion": "enter"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/究",
+  "note": "形声文字。穴が意味、九が音(キュウ)。学習辞典では九に「行きづまる・きわまる」の意味もあるとして、穴の奥までつきつめる(きわめる)と説明することが多い。"
+ },
+ "急": {
+  "kind": "naritachi",
+  "caption": "ともだちに おいつこうと こころが どきどき。",
+  "speech": "まえの ともだちに、おいつきたくて、こころが どきどき。きゅうの おとが つくよ。いそぐ。",
+  "actors": [
+   {
+    "part": "心",
+    "picture": "💓",
+    "motion": "shake"
+   },
+   {
+    "part": "刍",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/急",
+  "note": "形声文字。心が意味、上の部分(刍の形)は「及」が変化したもので音(キュウ)(Wiktionary)。及に「追いつく」の意味があることから、追いつこうと心がせくと説明する会意形声の説が学習辞典に多い。"
+ },
+ "級": {
+  "kind": "naritachi",
+  "caption": "いとを じょうぶな じゅんに ならべる。キュウの おと。",
+  "speech": "いとやさんが、いとを、じょうぶな じゅんに ならべるよ。きゅうの おとが つく。きゅう。",
+  "actors": [
+   {
+    "part": "糸",
+    "picture": "🧵",
+    "motion": "sway"
+   },
+   {
+    "part": "及",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/級",
+  "note": "形声文字。糸が意味、及が音(キュウ)。説文解字は「糸の順序(等級)」とし、そこから段階・クラスの意味になった。"
+ },
+ "宮": {
+  "kind": "naritachi",
+  "caption": "おおきな やねの したに へやが ずらり。",
+  "speech": "おおきな やねの したに、へやが いくつも ならぶ。かみさまの すむ ところ。みや。",
+  "actors": [
+   {
+    "part": "宀",
+    "picture": "🏯",
+    "motion": "still"
+   },
+   {
+    "part": "呂",
+    "picture": "🚪",
+    "motion": "enter"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/宮",
+  "note": "下の「呂」はもと連なった部屋の象形で、のちに宀(家屋)を加えた(Wiktionary)。御殿・神社(お宮)の意味。"
+ },
+ "球": {
+  "kind": "naritachi",
+  "caption": "まるい たまが ころころ。キュウの おと。",
+  "speech": "こどもが、まるい たまを、ころころ ころがす。きゅうの おとが つくよ。たま。",
+  "actors": [
+   {
+    "part": "王",
+    "picture": "🔮",
+    "motion": "walk"
+   },
+   {
+    "part": "求",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/球",
+  "note": "形声文字。王(たまへん=玉)が意味、求が音(キュウ)。もとは丸い美しい玉の意味。部位の文字は理と同じく「王」を使った(意味は玉)。"
+ },
+ "去": {
+  "kind": "oboekata",
+  "caption": "てを ふって つちの みちを とおくへ さる。",
+  "speech": "たびびとが、てを ふって、つちの みちを とおくへ あるいて いく。さる。",
+  "actors": [
+   {
+    "part": "土",
+    "picture": "🟤",
+    "motion": "still"
+   },
+   {
+    "part": "厶",
+    "picture": "🚶",
+    "motion": "walk"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/去",
+  "note": "Wiktionaryによれば、今の「去」は別の字が同じ形になったもの(大+口で「口を開く」意の字を「さる」に借りたもの/ふたをした器の象形)。土+ム(厶)の形は字源と関係がないので、形からの覚え方にした。この字の厶は音の部位ではない。"
+ },
+ "橋": {
+  "kind": "naritachi",
+  "caption": "きを わたして かわに はしを かける。",
+  "speech": "かわに、ながい きを わたす。こどもが、とことこ わたるよ。きょうの おとが つく。はし。",
+  "actors": [
+   {
+    "part": "木",
+    "picture": "🪵",
+    "motion": "drop"
+   },
+   {
+    "part": "喬",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/橋",
+  "note": "形声文字。木が意味、喬が音(キョウ)。喬に「高くそり上がる」の意味があるとして、高くかけた木の橋と説明する会意形声の説もある。"
+ },
+ "業": {
+  "kind": "naritachi",
+  "caption": "ぎざぎざの だいに たいこを かける。",
+  "speech": "がくたいの ひとが、ぎざぎざの だいに、たいこや かねを かけるよ。ぎょう。",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🥁",
+    "motion": "sway"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/業",
+  "note": "象形文字。楽器(鐘・太鼓など)をかける、ぎざぎざのついた台の形(Wiktionary)。のちに音を借りて「わざ・しごと」の意味に使う。形が複雑で分けても意味がないので、くみあわせにしない。"
+ },
+ "曲": {
+  "kind": "naritachi",
+  "caption": "たけを くにゃっと まげて かごを あむ。",
+  "speech": "おばあさんが、ほそい たけを、くにゃっと まげる。かごを あむよ。まがる。",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🧺",
+    "motion": "grow"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/曲",
+  "note": "象形文字。曲がったものの形(Wiktionary)。具体的には、竹などを曲げて編んだ器(曲げ物)とする説、曲尺(かねじゃく)とする説がある。器の説を絵にした。"
+ },
+ "局": {
+  "kind": "oboekata",
+  "caption": "やねの したの まどぐちで てがみを だす。",
+  "speech": "こどもが、やねの したの まどぐちで、てがみを だす。ゆうびんきょくの、きょく。",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🏤",
+    "motion": "grow"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/局",
+  "note": "Wiktionaryは「尸」+音符「句」の形声文字とする(説文解字は「口が尺の下にある」で区切りの意味とする)。区切られた場所から、役所の部署(郵便局など)の意味になった。尸と句に分けても子どもに伝わりにくいので分けず、屋根のような上の形と中の口(窓口)からの覚え方にした。"
+ },
+ "銀": {
+  "kind": "naritachi",
+  "caption": "しろく ぴかぴか ひかる きんぞく。ギンの おと。",
+  "speech": "こどもが、つちの なかから、しろく ひかる きんぞくを みつけた。ぎんの おとが つくよ。ぎん。",
+  "actors": [
+   {
+    "part": "金",
+    "picture": "🪙",
+    "motion": "shine"
+   },
+   {
+    "part": "艮",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/銀",
+  "note": "形声文字。金(金属)が意味、艮が音(ギン)。白く光る金属。"
+ },
+ "区": {
+  "kind": "oboekata",
+  "caption": "はこの なかを ばってんで しきって わける。",
+  "speech": "こどもが、おもちゃばこの なかを、ばってんの しきりで わけて かたづける。く。",
+  "actors": [
+   {
+    "part": "匸",
+    "picture": "📦",
+    "motion": "still"
+   },
+   {
+    "part": "乂",
+    "picture": "❌",
+    "motion": "drop"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/區",
+  "note": "旧字「區」は、区切られた場所に「品」(たくさんの物)がある形で「しきる・よりわける」の意味(Wiktionary。匸=物入れ・かくし場所とする説なども紹介されている)。新字体では品が乂(×)に略されたので、×のしきりで分けるのは形からの覚え方。"
+ },
+ "苦": {
+  "kind": "naritachi",
+  "caption": "にがい くさを たべて うわっ。クの おと。",
+  "speech": "うさぎが、のはらの くさを ぱくり。うわっ、にがい くさ。くの おとが つくよ。にがい。",
+  "actors": [
+   {
+    "part": "艹",
+    "picture": "🌿",
+    "motion": "shake"
+   },
+   {
+    "part": "古",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/苦",
+  "note": "形声文字。艹(艸)が意味、古が音(コ→ク)。もとは苦菜(にがな)という草と「にがい」の意味(Wiktionary)。この字の古は音の部位なので、parts に「く oto」として足した。"
+ },
+ "具": {
+  "kind": "naritachi",
+  "caption": "りょうてで ごちそうの うつわを はこぶ。",
+  "speech": "こどもが、りょうてで、ごちそうの うつわを はこぶ。どうぐを そろえて、じゅんび。ぐ。",
+  "actors": [
+   {
+    "part": "丌",
+    "picture": "🙌",
+    "motion": "rise"
+   },
+   {
+    "part": "目",
+    "picture": "🍲",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/具",
+  "note": "会意文字。鼎(食器)+両手で、食事を準備するようす(Wiktionary)。そなえる・そろえるの意味から道具の意味に。器の部分がいまの「目」、両手の部分が下の「一+八」(丌)の形になった。上の「目」は目玉ではなく器なので、絵は器にした。"
+ },
+ "君": {
+  "kind": "naritachi",
+  "caption": "くちを あけて ともだちを よぶ。クンの おと。",
+  "speech": "おおきな くちを あけて、ともだちを よぶ。おーい、きみ。くんの おとが つくよ。きみ。",
+  "actors": [
+   {
+    "part": "口",
+    "picture": "👄",
+    "motion": "shake"
+   },
+   {
+    "part": "尹",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/君",
+  "note": "形声文字。口が意味、尹が音(クン)(Wiktionary)。もとは人々をおさめる君主の意味で、口は号令をかけることとされる。日本語では相手を呼ぶ「きみ」にも使うので、口で呼びかける場面にした。尹を「杖を持って治める人」とする会意形声の説もある。"
+ },
+ "係": {
+  "kind": "oboekata",
+  "caption": "ひとと ひとを いとで つなぐ やくめ。",
+  "speech": "ひとが、いとを ぴんと はって、みんなを つなぐ。だいじな やくめ。かかり。",
+  "actors": [
+   {
+    "part": "亻",
+    "picture": "🧍",
+    "motion": "still"
+   },
+   {
+    "part": "系",
+    "picture": "🪢",
+    "motion": "sway"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/係",
+  "note": "Wiktionaryは「上半身をしばられた人」の象形とし、説文解字の「人+音符系」は誤った分析とする。しばられた人の話は子どもに向かないので、今の形(亻+系=つなぐ)から「人と人をつなぐ役目」という覚え方にした。"
+ },
+ "軽": {
+  "kind": "naritachi",
+  "caption": "ちいさな くるまが すいすい すすむ。",
+  "speech": "こどもが、ちいさな くるまを ひくと、すいすい すすむ。けいの おとが つくよ。かるい。",
+  "actors": [
+   {
+    "part": "車",
+    "picture": "🚗",
+    "motion": "walk"
+   },
+   {
+    "part": "圣",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/輕",
+  "note": "形声文字。車が意味、巠(新字体では圣)が音(ケイ)。もとは身軽に走る車の意味から「かるい」。"
+ },
+ "血": {
+  "kind": "oboekata",
+  "caption": "おさらに あかい しずくが ぽとん。",
+  "speech": "おさらの うえに、あかい しずくが ひとつ、ぽとん。からだを めぐる、ち。",
+  "actors": [
+   {
+    "part": "皿",
+    "picture": "🍽️",
+    "motion": "still"
+   },
+   {
+    "part": "丿",
+    "picture": "🩸",
+    "motion": "drop"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/血",
+  "note": "Wiktionaryは「皿」を音符として筆画を加えた形声文字とし、説文解字の「皿の中にいけにえの血がある形」は信頼できないとする。教材で一般的な「皿にしずく」の形を、いけにえの話を抜いて覚え方にした。"
+ },
+ "決": {
+  "kind": "naritachi",
+  "caption": "みずを ながすと きめて せきを きる。",
+  "speech": "たんぼに、みずを いれよう。そう きめて、せきを えいっと きる。けつの おとが つくよ。きめる。",
+  "actors": [
+   {
+    "part": "氵",
+    "picture": "🌊",
+    "motion": "sway"
+   },
+   {
+    "part": "夬",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/決",
+  "note": "形声文字。氵(水)が意味、夬が音(ケツ)。もとは大水が堰(せき)を切ること(Wiktionary)。「きめる」はWiktionaryでは音を借りた使い方とし、学習辞典では堰を切って水の流れを決めることから意味が広がったと説明することが多い。"
+ },
+ "研": {
+  "kind": "naritachi",
+  "caption": "いしで ごしごし ほうちょうを とぐ。",
+  "speech": "おじいさんが、かたい いしで、ほうちょうを ごしごし とぐ。とことん みがきあげる。けん。",
+  "actors": [
+   {
+    "part": "石",
+    "picture": "🪨",
+    "motion": "sway"
+   },
+   {
+    "part": "开",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/研",
+  "note": "形声文字。石が意味、幵(开)が音(ケン)。もとは石で「とぐ」こと(Wiktionary)。とことんみがくことから「研究」の意味に広がった。"
+ }
+}

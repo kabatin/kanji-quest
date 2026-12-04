@@ -108,27 +108,28 @@ describe('パーツ クエスト', () => {
   it('パーツの なかまを全部 覚えると コンプリート', () => {
     const te = getPart('ナ')
     expect(partProgress(te, KANJI, learned('右'))).toMatchObject({ known: 1, found: true, complete: false })
-    expect(partProgress(te, KANJI, learned('右左'))).toMatchObject({ known: 2, complete: true })
+    expect(partProgress(te, KANJI, learned('右左'))).toMatchObject({ known: 2, complete: false })
+    expect(partProgress(te, KANJI, learned('右左有'))).toMatchObject({ known: 3, complete: true })
     expect(partProgress(te, KANJI, learned(''))).toMatchObject({ found: false, complete: false })
   })
 
   it('受け取れる ごほうびは、コンプリートして まだ受け取っていない パーツ', () => {
-    expect(claimableParts(PARTS, KANJI, learned('右左'), []).map((p) => p.id)).toContain('ナ')
-    expect(claimableParts(PARTS, KANJI, learned('右左'), ['ナ']).map((p) => p.id)).not.toContain('ナ')
+    expect(claimableParts(PARTS, KANJI, learned('右左有'), []).map((p) => p.id)).toContain('ナ')
+    expect(claimableParts(PARTS, KANJI, learned('右左有'), ['ナ']).map((p) => p.id)).not.toContain('ナ')
   })
 
   it('クエストは、コンプリートに いちばん近い パーツ。次に学ぶ字も出す', () => {
-    const quest = currentQuest(PARTS, KANJI, learned('右'))
-    expect(quest).toEqual({ part: getPart('ナ'), remaining: 1, nextChar: '左' })
+    const quest = currentQuest(PARTS, KANJI, learned('右左'))
+    expect(quest).toEqual({ part: getPart('ナ'), remaining: 1, nextChar: '有' })
     expect(currentQuest(PARTS, KANJI, learned(''))).toBeNull()
     const everything = new Set(KANJI.map((k) => k.char))
     expect(currentQuest(PARTS, KANJI, everything)).toBeNull()
   })
 
   it('その字を覚えて、新しく コンプリートした パーツが分かる', () => {
-    expect(newlyCompleted('左', PARTS, KANJI, learned('右左')).map((p) => p.id)).toContain('ナ')
-    expect(newlyCompleted('左', PARTS, KANJI, learned('左'))).toEqual([])
-    expect(newlyCompleted('鬱', PARTS, KANJI, learned('左'))).toEqual([])
+    expect(newlyCompleted('有', PARTS, KANJI, learned('右左有')).map((p) => p.id)).toContain('ナ')
+    expect(newlyCompleted('有', PARTS, KANJI, learned('有'))).toEqual([])
+    expect(newlyCompleted('鬱', PARTS, KANJI, learned('有'))).toEqual([])
   })
 })
 
@@ -154,6 +155,7 @@ describe('保護者向けの集計', () => {
     expect(gradeStats(KANJI, ['木', '休', '雲'])).toEqual([
       { grade: 1, learned: 2, total: 80 },
       { grade: 2, learned: 1, total: 160 },
+      { grade: 3, learned: 0, total: 200 },
     ])
     expect(reviewStats({ 木: { due: DAY, step: 5 }, 山: { due: '2026-12-01', step: 1 } }, DAY)).toEqual({ due: 1, mastered: 1, scheduled: 2 })
   })

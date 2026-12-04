@@ -4,10 +4,11 @@ import { getPart, PARTS } from './parts'
 import { fitViewBox, fullGlyph, getStrokes, glyphKey, strokeCount, unionBBox } from './strokes'
 
 describe('漢字データ', () => {
-  it('小1が80字、小2が160字で、重複がない', () => {
+  it('小1が80字、小2が160字、小3が200字で、重複がない', () => {
     expect(kanjiOfGrade(1)).toHaveLength(80)
     expect(kanjiOfGrade(2)).toHaveLength(160)
-    expect(new Set(KANJI.map((k) => k.char)).size).toBe(240)
+    expect(kanjiOfGrade(3)).toHaveLength(200)
+    expect(new Set(KANJI.map((k) => k.char)).size).toBe(440)
   })
 
   it('すべての構造パターンを含む', () => {

@@ -1,0 +1,452 @@
+{
+ "畑": {
+  "kind": "naritachi",
+  "caption": "かれくさを ひで もやして やさいの はたけに する。",
+  "speech": "かれた くさを、ひで もやして、つちを たがやす。やさいが そだつよ。はたけ。",
+  "actors": [
+   {
+    "part": "田",
+    "picture": "🥕",
+    "motion": "grow"
+   },
+   {
+    "part": "火",
+    "picture": "🔥",
+    "motion": "shake"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/畑",
+  "note": "日本で作られた字(国字)。火+田。草木を焼いて耕す焼畑から、水をはらない「はたけ」を表す。"
+ },
+ "発": {
+  "kind": "naritachi",
+  "caption": "あしを ふんばって ゆみを ひき、やを はなつ。",
+  "speech": "りょうあしを ひらいて、ぐっと ふんばる。ゆみを ひいて、やを はなつよ。はつ。",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🏹",
+    "motion": "lean-right"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/發",
+  "note": "旧字「發」は、弓+音符「癹」(上の癶は両足を開いた形)の形声文字。両足をふんばって弓を射る(矢をはなつ)ことから「はなつ・でる」の意とする教材の説明をとった。新字体「発」の下(二+儿の形)は弓と殳が略されたもので、それだけでは意味をなさないため、くみあわせにせず「なりたち」で学ぶ字とした。"
+ },
+ "反": {
+  "kind": "naritachi",
+  "caption": "けわしい がけに てを かけて よじのぼる。",
+  "speech": "けわしい がけに、てを かける。よいしょ、よいしょと よじのぼるよ。はん。",
+  "actors": [
+   {
+    "part": "厂",
+    "picture": "⛰️",
+    "motion": "still"
+   },
+   {
+    "part": "又",
+    "picture": "✋",
+    "motion": "rise"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/反",
+  "note": "会意。厂(がけ)+又(手)で、崖に手をかけてよじ登るさま。もとは「よじのぼる」意の語を表し、音を借りて「かえる・くつがえす・そむく」の意に使われるようになった(仮借)。厂を薄い板とみて、手で板をそらせる形とする説(藤堂明保)もある。"
+ },
+ "坂": {
+  "kind": "naritachi",
+  "caption": "つちの さかみちを よいしょ よいしょと のぼる。",
+  "speech": "つちの みちが、がけみたいに ぐんと のぼって いく。よいしょ、よいしょ。さか。",
+  "actors": [
+   {
+    "part": "土",
+    "picture": "🟫",
+    "motion": "still"
+   },
+   {
+    "part": "反",
+    "picture": "🧗",
+    "motion": "walk"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/坂",
+  "note": "形声。土(意味)+音符「反」(ハン)。反は崖をよじ登る形(反の項)で、土の斜面をのぼる「さか」と結びつけた。反に「かたむく・そる」意を見る説(藤堂明保)もある。"
+ },
+ "板": {
+  "kind": "naritachi",
+  "caption": "きを うすく けずると ぺらんと そる。いた。",
+  "speech": "だいくさんが、きを うすく うすく けずる。ぺらんと そった、いた。",
+  "actors": [
+   {
+    "part": "木",
+    "picture": "🌳",
+    "motion": "still"
+   },
+   {
+    "part": "反",
+    "picture": "🪵",
+    "motion": "lean-right"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/板",
+  "note": "形声。木+音符「反」(ハン)。反に「うすい・そりかえる」意を見る説(藤堂明保)をとり、薄く削って反りかえる木の板とした。"
+ },
+ "皮": {
+  "kind": "oboekata",
+  "caption": "バナナの かわを てで ぺろんと むく。",
+  "speech": "てで バナナの そとがわを、ぺろんと むく。むいた ところが、かわ。",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🍌",
+    "motion": "shake"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/皮",
+  "note": "字源は、手(又)で獣の皮をはぎ取る形とされる。はぎ取る場面はこわいので、手で果物の皮をむく覚え方にした(上がむけた皮、下の又が手)。KanjiVGでも分かれていない字なので、なりたちで学ぶ。"
+ },
+ "悲": {
+  "kind": "naritachi",
+  "caption": "こころが ふたつに さけそう。なみだ ぽろり。",
+  "speech": "だいじな ものを なくした。こころが、ふたつに さけそうだよ。かなしい。",
+  "actors": [
+   {
+    "part": "心",
+    "picture": "💗",
+    "motion": "shake"
+   },
+   {
+    "part": "非",
+    "picture": "💔",
+    "motion": "lean-left"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/悲",
+  "note": "形声。心+音符「非」(ヒ)。非は左右にそむき分かれる形で、胸が裂けるようにつらい意を含むとする説(藤堂明保)をとった。"
+ },
+ "美": {
+  "kind": "naritachi",
+  "caption": "ひつじの つのみたいな かざりの ひとが おどる。",
+  "speech": "おまつりの ひ。ひつじの つのみたいな かざりを つけて、ひとが おどる。うつくしい。",
+  "actors": [
+   {
+    "part": "⺷",
+    "picture": "🐏",
+    "motion": "still"
+   },
+   {
+    "part": "大",
+    "picture": "💃",
+    "motion": "sway"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/美",
+  "note": "甲骨文の形から、頭に羽などの飾りをつけて立つ人の姿(象形)とする説が有力で、のちに上が羊、下が大の形になった。「大きな羊」とする旧説は今は否定的にみられる。上を羊の角のような飾り、下の大を手足を広げた人として、飾りをつけて舞う人の場面にした。"
+ },
+ "鼻": {
+  "kind": "naritachi",
+  "caption": "ぼく？と じぶんの はなを ゆびで さす。",
+  "speech": "ぼく、と いう とき、じぶんの はなを ゆびさすね。うえの じは、はなの かたち。はな。",
+  "actors": [
+   {
+    "part": "自",
+    "picture": "👃",
+    "motion": "still"
+   },
+   {
+    "part": "畀",
+    "picture": "♪",
+    "motion": "enter"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/鼻",
+  "note": "形声。自+音符「畀」(ヒ)。自はもともと鼻の形の象形で、「じぶん」の意に使われるようになったため、音符の畀を加えて鼻を表した。日本では自分を指すとき鼻を指さすしぐさがある。"
+ },
+ "筆": {
+  "kind": "naritachi",
+  "caption": "たけの えが ついた ふでを てに もって かく。",
+  "speech": "てに ふでを もって、さらさら かくよ。もつ ところは、たけで できて いる。ふで。",
+  "actors": [
+   {
+    "part": "竹",
+    "picture": "🎋",
+    "motion": "still"
+   },
+   {
+    "part": "聿",
+    "picture": "🖌️",
+    "motion": "sway"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/筆",
+  "note": "竹+聿(筆を手に持つ形)。もとは聿だけで筆を表し、筆の軸に竹を使ったことから竹が加わった(会意形声)。"
+ },
+ "氷": {
+  "kind": "naritachi",
+  "caption": "みずが ひえて こおりの つぶが ぽつん。",
+  "speech": "さむい あさ。いけの みずが ひえて、こおりの かけらが ぽつん。こおり。",
+  "actors": [
+   {
+    "part": "水",
+    "picture": "💧",
+    "motion": "still"
+   },
+   {
+    "part": "丶",
+    "picture": "🧊",
+    "motion": "drop"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/氷",
+  "note": "もとの字は「冰」で、冫(氷のすじ・割れ目)+水。冫が点一つに略されて「氷」になった。その点を氷のかけらとした。"
+ },
+ "表": {
+  "kind": "naritachi",
+  "caption": "けがわの ふくを いちばん そとがわに きる。",
+  "speech": "さむい ひ。ふわふわの けがわを、いちばん そとに きるよ。みえる ほうが、おもて。",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🧥",
+    "motion": "drop"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/表",
+  "note": "衣+毛。『説文解字』は、昔は毛皮の衣を毛を外側にして着たことから衣服の「おもて」の意とする(会意、漢字源は会意兼形声)。この説をとった。Wiktionaryは衣+音符「毛」の形声とし、会意説を誤りとする。上の部分は毛が衣と組み合わさって形が変わったもので、分けても意味をなさないため、なりたちで学ぶ字とした。"
+ },
+ "秒": {
+  "kind": "naritachi",
+  "caption": "いねの ほの さきの ちいさな ひげ。ほんの すこし。",
+  "speech": "いねの ほの さきに、ちいさな ちいさな ひげが ある。それくらい、すこしの じかん。びょう。",
+  "actors": [
+   {
+    "part": "禾",
+    "picture": "🌾",
+    "motion": "sway"
+   },
+   {
+    "part": "少",
+    "picture": "🤏",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/秒",
+  "note": "形声。禾+音符「少」。少は「小さい・わずか」の意も表し、稲の穂先の細い毛(のぎ)を表した(会意兼形声とする説)。そこから「ごくわずか」の意となり、時間などの小さな単位に使われた。"
+ },
+ "病": {
+  "kind": "naritachi",
+  "caption": "ねつが でて ベッドで ねて いる。びょうき。",
+  "speech": "ねつが でて、ふうふう。ベッドで よこに なって、やすむよ。びょうきの、びょう。",
+  "actors": [
+   {
+    "part": "疒",
+    "picture": "🛌",
+    "motion": "still"
+   },
+   {
+    "part": "丙",
+    "picture": "♪",
+    "motion": "enter"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/病",
+  "note": "形声。疒(やまいだれ。寝台に人が横たわる形で、病気を表す)+音符「丙」(ヘイ)。"
+ },
+ "品": {
+  "kind": "oboekata",
+  "caption": "おみせに はこが 3つ。いろいろな しなもの。",
+  "speech": "おみせの たなに、はこが みっつ つんで ある。いろいろな しなもの。しな。",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "📦",
+    "motion": "drop"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/品",
+  "note": "会意。口を三つ合わせて「多い」ことを表し、そこから「いろいろな物・しなもの」の意。口を器の形とみる説は根拠がないとされるため、三つの口を箱に見立てた覚え方にした。上と下二つに分けても意味をなさないので、なりたちで学ぶ字とした。"
+ },
+ "負": {
+  "kind": "naritachi",
+  "caption": "たからを せおって はしったら ぬかされた。",
+  "speech": "ひとが、おもい たからを せなかに しょった。かけっこで、ぬかされちゃう。まける。",
+  "actors": [
+   {
+    "part": "貝",
+    "picture": "💰",
+    "motion": "still"
+   },
+   {
+    "part": "𠂊",
+    "picture": "🏃",
+    "motion": "walk"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/負",
+  "note": "上は人の変形、下は貝(財貨)。人が財貨を背負う(おう)とする『説文解字』以来の会意の説明をとった。Wiktionaryは貝+音符「伓」(人+不)の形声で、のち「不」が略されたとする。「まける」は「おう」から広がった意味で、重い宝を背負って走ると負けてしまう場面で結びつけた。"
+ },
+ "部": {
+  "kind": "naritachi",
+  "caption": "ちずに せんを ひいて まちを みっつに わける。",
+  "speech": "こどもが ちずに せんを ひいて、まちを みっつに わけた。ひとつずつが、ぶ。",
+  "actors": [
+   {
+    "part": "⻏",
+    "picture": "🏘️",
+    "motion": "still"
+   },
+   {
+    "part": "咅",
+    "picture": "♪",
+    "motion": "enter"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/部",
+  "note": "形声。⻏(おおざと=邑、人の住む村や町)+音符「咅」(ホウ→ブ)。もとは地名とされ、のちに「区分けしたひとまとまり・部分」の意に使われた。町を区分けする場面にした。"
+ },
+ "服": {
+  "kind": "oboekata",
+  "caption": "おつきさまが でたら パジャマに きがえる。",
+  "speech": "よるに なって、おつきさまが でたよ。てで ふくを ぬいで、パジャマに きがえる。ふく。",
+  "actors": [
+   {
+    "part": "月",
+    "picture": "🌙",
+    "motion": "still"
+   },
+   {
+    "part": "𠬝",
+    "picture": "👕",
+    "motion": "enter"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/服",
+  "note": "字源は形声。もとの字「𠬝」は手で人をおさえて従わせる形(したがう)で、のちに音符「凡」(いまの月の形)が加わった。「ころも」の意は仮借。『説文解字』は舟+𠬝とするが誤りとされる。左は月ではなく、従わせる形も子ども向けでないため、月の出る夜に手で服を着がえる覚え方にした。"
+ },
+ "福": {
+  "kind": "naritachi",
+  "caption": "かみさまに いっぱいの つぼを おそなえする。",
+  "speech": "かみさまに、たっぷり はいった つぼを おそなえ。いいこと いっぱい、ふく。",
+  "actors": [
+   {
+    "part": "礻",
+    "picture": "⛩️",
+    "motion": "still"
+   },
+   {
+    "part": "畐",
+    "picture": "🏺",
+    "motion": "drop"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/福",
+  "note": "形声。礻(示、神をまつる台)+音符「畐」(フク)。畐は酒などを満たした腹のふくれた壺の形で、「満ちる・ゆたか」の意も表し、神から授かるゆたかな幸せを表すとする説(会意兼形声)をとった。"
+ },
+ "物": {
+  "kind": "naritachi",
+  "caption": "いろいろな もようの うしが いっぱい いる。",
+  "speech": "まきばに、くろ、しろ、ぶち、いろいろな うしが いる。いろんな ものの、もの。",
+  "actors": [
+   {
+    "part": "牛",
+    "picture": "🐄",
+    "motion": "walk"
+   },
+   {
+    "part": "勿",
+    "picture": "🎨",
+    "motion": "shine"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/物",
+  "note": "形声。牛+音符「勿」(ブツ)。もとは毛色のまじった牛(雑色の牛)を表し、のちに音を借りて「もの」の意に使われた(仮借)。"
+ },
+ "平": {
+  "kind": "oboekata",
+  "caption": "てんびんに おなじ おもりを のせたら まっすぐ。",
+  "speech": "てんびんの りょうがわに、おなじ おもりを のせる。さおが、まっすぐ たいら。",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "⚖️",
+    "motion": "sway"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/平",
+  "note": "字源ははっきりしない(Wiktionary:甲骨文の丂と点からなる形で不詳。打撃を加える杖の形とし、「たいら」の意は仮借とする説もある)。字の形を、上の棒(さお)の下に両側(丷)のおもりが下がる天びんに見立てた覚え方にした。"
+ },
+ "返": {
+  "kind": "naritachi",
+  "caption": "かりた ほんを もって みちを もどって かえす。",
+  "speech": "かりた ほんを もって、きた みちを くるりと ひきかえす。ありがとうと、かえす。",
+  "actors": [
+   {
+    "part": "⻌",
+    "picture": "🛣️",
+    "motion": "still"
+   },
+   {
+    "part": "反",
+    "picture": "↩️",
+    "motion": "walk"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/返",
+  "note": "形声。⻌(道を行く)+音符「反」(ハン→ヘン)。反は「かえる・ひっくりかえる」意も表し、来た道をもどる意とする説(会意兼形声)をとった。"
+ },
+ "勉": {
+  "kind": "naritachi",
+  "caption": "ちからを こめて うーんと がんばる。",
+  "speech": "むずかしい もんだいに、ちからを こめて、うーんと がんばる。べんきょうの、べん。",
+  "actors": [
+   {
+    "part": "力",
+    "picture": "💪",
+    "motion": "shake"
+   },
+   {
+    "part": "免",
+    "picture": "😤",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/勉",
+  "note": "形声。力+音符「免」(ベン)。力をこめてつとめる意。免には狭いところを無理にぬけ出る意があるとする説(藤堂明保)や、出産の形とする説(白川静)がある。"
+ },
+ "放": {
+  "kind": "naritachi",
+  "caption": "ぼうを ふって ひつじを のはらへ はなす。",
+  "speech": "ぼうを ふって、ひつじを、ひろい のはらの ほうへ。いっておいで、と はなす。",
+  "actors": [
+   {
+    "part": "攵",
+    "picture": "🪄",
+    "motion": "sway"
+   },
+   {
+    "part": "方",
+    "picture": "🐑",
+    "motion": "walk"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/放",
+  "note": "形声。攵(手に棒を持って打つ動作)+音符「方」(ホウ)。方は左右・四方にはり出す意も表し、追いやって遠くへはなす意。家畜を野にはなつ(放牧)場面にした。"
+ },
+ "味": {
+  "kind": "oboekata",
+  "caption": "えだの さきの みを ぱくり。どんな あじ？",
+  "speech": "きの えだの さきに、ちいさな み。くちに いれて、もぐもぐ。どんな、あじ。",
+  "actors": [
+   {
+    "part": "口",
+    "picture": "👄",
+    "motion": "still"
+   },
+   {
+    "part": "未",
+    "picture": "🍒",
+    "motion": "drop"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/味",
+  "note": "字源は形声。口+音符「未」(ミ)。未は木の枝先の若く細い部分の形で「かすか」の意を含み、口でかすかな味わいを感じ分ける意とする説(藤堂明保)がある。未は実ではないので、枝先の実を口であじわう場面は覚え方とした。"
+ }
+}

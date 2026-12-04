@@ -1,0 +1,457 @@
+{
+ "真": {
+  "kind": "oboekata",
+  "caption": "あしの ついた カメラで ほんとうの すがたを パチリ。",
+  "speech": "あしの ついた カメラで、パチリ。ほんとうの すがたが うつるよ。しゃしんの、しん。",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "📷",
+    "motion": "shine"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/真",
+  "note": "Wiktionaryでは形声文字で、もとは「珍(めずらしい)」を表す字。「まこと・ほんとう」の意味は音を借りたもの(仮借)。説文解字の仙人説や死体とする説は金文に合わない誤説とされ、匕+鼎の字は「煮」の異体字で別字。字源が子どもに伝わりにくいので、今の形(十・目・一・八)をあしのついたカメラに見立てた覚え方にした。"
+ },
+ "深": {
+  "kind": "naritachi",
+  "caption": "みずに もぐっても そこが みえない。シンの おと。",
+  "speech": "みずの なかへ、どんどん もぐる。そこが みえないよ。みぎは、しんの おと。ふかい。",
+  "actors": [
+   {
+    "part": "氵",
+    "picture": "🌊",
+    "motion": "sway"
+   },
+   {
+    "part": "罙",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/深",
+  "note": "形声文字(Wiktionary)。氵(水)が意味、罙が音(シン)。罙を「穴の奥をさぐる」意味とし会意兼形声とする説明もあるが、音の部位として扱った。"
+ },
+ "進": {
+  "kind": "naritachi",
+  "caption": "ことりは うしろに さがらない。まえへ すすむ。",
+  "speech": "ことりが、みちを ぴょんぴょん。うしろには さがらない。まえへ まえへ。すすむ。",
+  "actors": [
+   {
+    "part": "⻌",
+    "picture": "🛣️",
+    "motion": "still"
+   },
+   {
+    "part": "隹",
+    "picture": "🐦",
+    "motion": "walk"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/進",
+  "note": "会意文字(Wiktionary)。隹(とり)+辵(道を行く)。鳥はいつも前へ進んで後ろへ下がらないことから。隹を音符とする説は、音が合わず誤りとされる。"
+ },
+ "世": {
+  "kind": "oboekata",
+  "caption": "えだから あたらしい はっぱが つぎつぎ でる。",
+  "speech": "きの えだに、あたらしい はっぱが つぎつぎ でる。おやから こへ、つづく よの なか。よ。",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🌿",
+    "motion": "grow"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/世",
+  "note": "Wiktionaryでは、葉のついた木の象形「枼」の下を省いた字で、もとは「葉」を表し、「世代・よ」の意味は音を借りたもの(仮借)とする。説文解字の「十を三つ合わせて三十年」説は字形に合わない誤説とされる。枝に葉が出る形は字源どおりで、「次々に出て続く→世の中」は覚え方として足した。"
+ },
+ "整": {
+  "kind": "naritachi",
+  "caption": "えんぴつを たばねて とんとん。きちんと そろえる。",
+  "speech": "ばらばらの えんぴつを たばねて、とんとん たたく。きちんと ただしく、ととのえる。",
+  "actors": [
+   {
+    "part": "敕",
+    "picture": "🪢",
+    "motion": "shake"
+   },
+   {
+    "part": "正",
+    "picture": "⭕",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/整",
+  "note": "形声文字(Wiktionary)。敕(束=たば+攵=たたく。引きしめる)が意味、正が音(セイ)。正に「まっすぐ・ただしい」の意味も持たせる会意兼形声の説明(学習辞典など)に合わせ、正を「ただしく」とした。"
+ },
+ "昔": {
+  "kind": "oboekata",
+  "caption": "うすく きった にくを おひさまで なんにちも ほす。",
+  "speech": "うすい にくを、おひさまで なんにちも ほす。ひが たって、ずっと まえ。むかし。",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🥓",
+    "motion": "shine"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/昔",
+  "note": "Wiktionaryは形声文字(日+音符の龷)とする。説文解字は「乾し肉(うすく切った肉を日に干す)」とし、学習辞典にもこの説明が多いので、それをもとにした覚え方にした。甲骨文の形から「洪水のあった日々」とする説もある。"
+ },
+ "全": {
+  "kind": "oboekata",
+  "caption": "ひとが りょうてで たからの たまを まるごと まもる。",
+  "speech": "ひとが、りょうてを ひろげて、たからの たまを まるごと かかえる。ぜんぶ まもる。ぜん。",
+  "actors": [
+   {
+    "part": "人",
+    "picture": "🧍",
+    "motion": "grow"
+   },
+   {
+    "part": "王",
+    "picture": "💎",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/全",
+  "note": "字源は不明(Wiktionary)。「入+玉(きずのない玉)」「佩玉の象形」などの説は金文に合わない誤説とされる。上の人と下の王(玉)の形から作った覚え方。この字の王は「おうさま」ではなく玉として扱った。"
+ },
+ "相": {
+  "kind": "oboekata",
+  "caption": "こどもが きを じっと みる。きと めが みつめあう。",
+  "speech": "こどもが、きの まえで、じっと みる。きも、こっちを みてるみたい。みつめあう。あい。",
+  "actors": [
+   {
+    "part": "目",
+    "picture": "👁️",
+    "motion": "still"
+   },
+   {
+    "part": "木",
+    "picture": "🌳",
+    "motion": "sway"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/相",
+  "note": "会意文字(Wiktionary)。木+目で「木をよく見る(観察する)」がもとの意味。「たがいに・あい」の意味は音を借りたもの(仮借)。木と目が見つめ合う、は覚え方として足した。"
+ },
+ "送": {
+  "kind": "naritachi",
+  "caption": "みちを とおって にもつを とどける。ソウの おと。",
+  "speech": "ゆうびんやさんが、みちを とおって、にもつを とどける。うえは、そうの おと。おくる。",
+  "actors": [
+   {
+    "part": "⻌",
+    "picture": "🛣️",
+    "motion": "grow"
+   },
+   {
+    "part": "关",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/送",
+  "note": "形声文字(Wiktionary)。辵(道を行く)が意味、灷(今の形は关)が音(ソウ)。关を「両手で物をささげ持つ形」とする会意兼形声の説明もあるが、音の部位として扱った。"
+ },
+ "想": {
+  "kind": "naritachi",
+  "caption": "めを とじて こころに ともだちの かおを うかべる。",
+  "speech": "めを とじて、こころの なかに、ともだちの かおを うかべる。うえは、そうの おと。そう。",
+  "actors": [
+   {
+    "part": "心",
+    "picture": "❤️",
+    "motion": "grow"
+   },
+   {
+    "part": "相",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/想",
+  "note": "形声文字。心が意味、相が音(ソウ)。相に「向き合う」意味を持たせ、心の中で相手に向き合う=思いうかべる、とする会意兼形声の説明もある。"
+ },
+ "息": {
+  "kind": "naritachi",
+  "caption": "はなから すった くうきが むねまで はいる。",
+  "speech": "うえは、はなの かたち。はなから すった くうきが、むねまで すうっと はいる。いき。",
+  "actors": [
+   {
+    "part": "心",
+    "picture": "❤️",
+    "motion": "grow"
+   },
+   {
+    "part": "自",
+    "picture": "👃",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/息",
+  "note": "Wiktionaryによれば、鼻から空気が出入りする形の象形文字(いき)と、心+音符の自の形声文字が戦国時代にまざって今の「息」になった。自はもと鼻の象形。説文解字以来の「自(はな)+心(むね)」の説明に合わせた。"
+ },
+ "速": {
+  "kind": "naritachi",
+  "caption": "こどもが みちを びゅーんと はしる。ソクの おと。",
+  "speech": "こどもが、みちを びゅーんと かけていく。うえは、そくの おと。はやい。",
+  "actors": [
+   {
+    "part": "⻌",
+    "picture": "🛣️",
+    "motion": "grow"
+   },
+   {
+    "part": "束",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/速",
+  "note": "形声文字。辵(道を行く)が意味、束が音(ソク)。束に「ひきしめる」意味を持たせる説明もあるが、音の部位として扱った。"
+ },
+ "族": {
+  "kind": "naritachi",
+  "caption": "はたの したに やを もった なかまが あつまる。",
+  "speech": "はたが、ひらひら。そのしたに、やを もった なかまが あつまる。おなじ はたの なかま。ぞく。",
+  "actors": [
+   {
+    "part": "㫃",
+    "picture": "🚩",
+    "motion": "sway"
+   },
+   {
+    "part": "矢",
+    "picture": "🏹",
+    "motion": "enter"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/族",
+  "note": "会意文字(Wiktionary)。㫃(はたの形)+矢。旗の下に矢を持った人々が集まる様子から、集まり・一族を表す。KanjiVGは左の「方」と右に分けるが、字源に合わせて、はた(㫃=方+𠂉)と矢に分けた。"
+ },
+ "他": {
+  "kind": "naritachi",
+  "caption": "ひとりで いたら ほかの こが やってきた。",
+  "speech": "ひとりで あそんで いたら、ほかの こが やってきた。みぎは、おとの しるし。ほか。",
+  "actors": [
+   {
+    "part": "亻",
+    "picture": "🧍",
+    "motion": "walk"
+   },
+   {
+    "part": "也",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/他",
+  "note": "形声文字。亻(人)が意味、也(もとは它)が音(タ)。PART_ROWSでは也の音を「ち」としているので、話の中では音の値を言わずに「おとのしるし」とした。"
+ },
+ "打": {
+  "kind": "naritachi",
+  "caption": "てに かなづちを もって くぎを とんとん うつ。",
+  "speech": "てに かなづちを もって、くぎを とんとん。みぎは、くぎの かたち。うつ。",
+  "actors": [
+   {
+    "part": "扌",
+    "picture": "✋",
+    "motion": "shake"
+   },
+   {
+    "part": "丁",
+    "picture": "📌",
+    "motion": "drop"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/打",
+  "note": "形声文字(Wiktionary)。扌(手)が意味、丁が音(テイ→ダ)。丁はもと釘の象形とされるので、くぎを打つ場面にした(会意兼形声とする辞典もある)。"
+ },
+ "対": {
+  "kind": "oboekata",
+  "caption": "ふたりが てがみを てに もって むかいあう。",
+  "speech": "ふたりが、てがみを てに もって、むかいあう。ひだりは ぶん、みぎは て。たい。",
+  "actors": [
+   {
+    "part": "寸",
+    "picture": "✋",
+    "motion": "enter"
+   },
+   {
+    "part": "文",
+    "picture": "📝",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/対",
+  "note": "旧字「對」の略体(Wiktionary)。對の左は器具の形とされ、今の「文」とは関係がない。右の寸はこの字では手を表す(PART_ROWSでは寸は「すん」の音の部位)。今の形(文+寸)から作った覚え方。"
+ },
+ "待": {
+  "kind": "oboekata",
+  "caption": "おてらへ いく みちで ともだちを じっと まつ。",
+  "speech": "おてらへ いく みちで、ともだちが くるのを、じっと たって。まつ。",
+  "actors": [
+   {
+    "part": "彳",
+    "picture": "🚶",
+    "motion": "walk"
+   },
+   {
+    "part": "寺",
+    "picture": "🛕",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/待",
+  "note": "形声文字。彳(道を行く)が意味、寺が音(ジ→タイ)。寺に「じっと止まる」意味を持たせる会意兼形声の説明もある。お寺は字源とは関係がなく、形からの覚え方。"
+ },
+ "代": {
+  "kind": "naritachi",
+  "caption": "リレーで つぎの ひとに かわる。ダイの おと。",
+  "speech": "リレーで、ひとから ひとへ、バトンを わたす。みぎは、だいの おと。かわる。",
+  "actors": [
+   {
+    "part": "亻",
+    "picture": "🏃",
+    "motion": "walk"
+   },
+   {
+    "part": "弋",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/代",
+  "note": "形声文字(Wiktionary)。亻(人)が意味、弋が音(ヨク→タイ)。人が入れかわる意味。弋を「くい」とし、会意兼形声とする説明もある。"
+ },
+ "第": {
+  "kind": "oboekata",
+  "caption": "おとうとが たけの ふしを じゅんばんに かぞえる。",
+  "speech": "おとうとが、たけの ふしを、したから かぞえる。いち、に、さん。じゅんばんの、だい。",
+  "actors": [
+   {
+    "part": "竹",
+    "picture": "🎋",
+    "motion": "grow"
+   },
+   {
+    "part": "弟",
+    "picture": "👦",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/第",
+  "note": "Wiktionaryでは「弟」から分かれた字で、漢代に弟の上部が艸、さらに竹の形に変わったもの(竹は意味を持たない)。「ついで・順番」の意味は音を借りたもの。学習辞典に多い「竹のふだを順にならべる」も字源とは言えないので、竹の節を順に数える覚え方にした。弟には順序の意味があるとされる。"
+ },
+ "題": {
+  "kind": "naritachi",
+  "caption": "こどもが さくぶんの あたまに だいを かく。",
+  "speech": "こどもが、さくぶんの あたまに、おはなしの なまえを かく。みぎは あたま。だい。",
+  "actors": [
+   {
+    "part": "頁",
+    "picture": "👤",
+    "motion": "grow"
+   },
+   {
+    "part": "是",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/題",
+  "note": "形声文字。頁(あたま)が意味、是が音(シ→ダイ)。もとの意味は「ひたい(おでこ)」で、そこから文章の頭に書く題目の意味になった。"
+ },
+ "炭": {
+  "kind": "oboekata",
+  "caption": "やまの かまで きを やいて くろい すみを つくる。",
+  "speech": "やまの かまで、きを じっくり やく。もえきらずに、くろい すみが できる。すみ。",
+  "actors": [
+   {
+    "part": "灰",
+    "picture": "🔥",
+    "motion": "shine"
+   },
+   {
+    "part": "山",
+    "picture": "⛰️",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/炭",
+  "note": "形声文字(Wiktionary)。火が意味、屵(がけ。山+厂)が音。KanjiVGは上の山と下の灰に分けるので、それに合わせて「山の炭焼きがまで木を焼く」覚え方にした。灰は字源上の部位ではない。"
+ },
+ "短": {
+  "kind": "oboekata",
+  "caption": "やと まめを ならべて くらべる。どっちも みじかい。",
+  "speech": "こどもが、やと まめを ならべて くらべる。どっちも ちょっぴり。みじかい。",
+  "actors": [
+   {
+    "part": "矢",
+    "picture": "🏹",
+    "motion": "still"
+   },
+   {
+    "part": "豆",
+    "picture": "🫘",
+    "motion": "drop"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/短",
+  "note": "Wiktionaryは形声文字(「矩(さしがね)」の略体が意味、豆が音)とする。学習辞典に多い「矢(短いもののものさし)+豆(小さい)」の説明をもとにした覚え方。"
+ },
+ "談": {
+  "kind": "oboekata",
+  "caption": "たきびを かこんで みんなで ゆっくり おはなし。",
+  "speech": "たきびを かこんで、みんなで ゆっくり おはなし。そうだんの、だん。",
+  "actors": [
+   {
+    "part": "言",
+    "picture": "💬",
+    "motion": "still"
+   },
+   {
+    "part": "炎",
+    "picture": "🔥",
+    "motion": "shine"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/談",
+  "note": "形声文字。言が意味、炎が音(エン→ダン)。炎を「さかんに燃える→さかんに話す」とする説明もあるが、字源上は音の部位。たき火を囲んで話す、は形からの覚え方。"
+ },
+ "着": {
+  "kind": "oboekata",
+  "caption": "ひつじの けで あんだ セーターを きる。",
+  "speech": "ひつじの けで あんだ、ふわふわの セーター。うえは ひつじ。さあ、きる。",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🐑",
+    "motion": "grow"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/着",
+  "note": "「著」の俗字で、上はもと艹と者の上部が変わった形。羊とは関係がない。今の形の上部が羊に見えることから作った覚え方。分けても意味のある部位にならないので、くみあわせにしなかった。"
+ },
+ "注": {
+  "kind": "naritachi",
+  "caption": "コップに みずを こぼさず そっと そそぐ。",
+  "speech": "こどもが、コップに みずを、こぼさないように そっと。みぎは、ちゅうの おと。そそぐ。",
+  "actors": [
+   {
+    "part": "氵",
+    "picture": "💧",
+    "motion": "drop"
+   },
+   {
+    "part": "主",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/注",
+  "note": "形声文字(Wiktionary)。氵(水)が意味、主が音(シュ→チュウ)。主を「じっと立つ灯火」として一点にそそぐ意味とする会意兼形声の説明もあるが、音の部位として扱った。"
+ }
+}

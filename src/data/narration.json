@@ -4213,5 +4213,3988 @@
     "motion": "sway"
    }
   ]
+ },
+ "悪": {
+  "word": "わるい",
+  "goals": [
+   "わるいを、つくろう。"
+  ],
+  "speech": "おもい いしが、こころの うえに どすん。ぎゅうっと おされて、きもちが わるい。",
+  "caption": "{心|こころ}に {重|おも}い {石|いし}が どすん。{気持|きも}ちが {悪|わる}い。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "心",
+    "picture": "💗",
+    "motion": "shake"
+   },
+   {
+    "part": "亜",
+    "picture": "🪨",
+    "motion": "drop"
+   }
+  ]
+ },
+ "安": {
+  "word": "やすい",
+  "goals": [
+   "やすいを、つくろう。"
+  ],
+  "speech": "やねの したに、おんなの ひとが すわって、ほっと ひといき。こころが やすまるよ。やすい。",
+  "caption": "{屋根|やね}の {下|した}で すわって ほっと {一|ひと}いき。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "宀",
+    "picture": "🏠",
+    "motion": "still"
+   },
+   {
+    "part": "女",
+    "picture": "🧘",
+    "motion": "enter"
+   }
+  ]
+ },
+ "暗": {
+  "word": "くらい",
+  "goals": [
+   "くらいを、つくろう。"
+  ],
+  "speech": "おひさまが、しずんで まっくら。なにも みえない。おとだけ きこえるよ。くらい。",
+  "caption": "お{日|ひ}さまが しずんで まっくら。{音|おと}だけ {聞|き}こえる。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "日",
+    "picture": "🌇",
+    "motion": "drop"
+   },
+   {
+    "part": "音",
+    "picture": "🔔",
+    "motion": "shake"
+   }
+  ]
+ },
+ "医": {
+  "word": "い",
+  "goals": [
+   "いを、つくろう。"
+  ],
+  "speech": "とがった やを、はこに しまう。けがを ふせいで、からだを まもる。いしゃの、い。",
+  "caption": "{矢|や}を {箱|はこ}に しまって けがを ふせぐ。{医者|いしゃ}の {医|い}。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "匸",
+    "picture": "📦",
+    "motion": "still"
+   },
+   {
+    "part": "矢",
+    "picture": "🏹",
+    "motion": "enter"
+   }
+  ]
+ },
+ "委": {
+  "word": "い",
+  "goals": [
+   "いを、つくろう。"
+  ],
+  "speech": "おじいさんが、いねの たばを、おんなの こに わたす。たのんだよ、まかせたよ。いいんの、い。",
+  "caption": "いねかりを {女|おんな}の {子|こ}に まかせる。{委員|いいん}の {委|い}。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "女",
+    "picture": "👧",
+    "motion": "still"
+   },
+   {
+    "part": "禾",
+    "picture": "🌾",
+    "motion": "drop"
+   }
+  ]
+ },
+ "意": {
+  "word": "い",
+  "goals": [
+   "いを、つくろう。"
+  ],
+  "speech": "こころの なかで、おとが ひびく。その こえを、ことばに して いう。いけんの、い。",
+  "caption": "{心|こころ}の {声|こえ}を {言葉|ことば}に する。{意見|いけん}の {意|い}。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "心",
+    "picture": "💗",
+    "motion": "shine"
+   },
+   {
+    "part": "音",
+    "picture": "🎵",
+    "motion": "rise"
+   }
+  ]
+ },
+ "育": {
+  "word": "そだつ",
+  "goals": [
+   "そだつを、つくろう。"
+  ],
+  "speech": "あかちゃんが、くるりと うまれて きた。ミルクを のんで、からだが すくすく。そだつ。",
+  "caption": "{生|う}まれた あかちゃん。{体|からだ}が すくすく {育|そだ}つ。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "月",
+    "picture": "💪",
+    "motion": "grow"
+   },
+   {
+    "part": "𠫓",
+    "picture": "👶",
+    "motion": "drop"
+   }
+  ]
+ },
+ "員": {
+  "word": "いん",
+  "goals": [
+   "いんを、つくろう。"
+  ],
+  "speech": "いち、に、さん。くちで かぞえながら、ひとりに ひとつ、かいを くばる。ぜんいんの、いん。",
+  "caption": "{口|くち}で {数|かぞ}えて {貝|かい}を くばる。{全員|ぜんいん}の {員|いん}。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "口",
+    "picture": "👄",
+    "motion": "shake"
+   },
+   {
+    "part": "貝",
+    "picture": "🐚",
+    "motion": "drop"
+   }
+  ]
+ },
+ "院": {
+  "word": "いん",
+  "goals": [
+   "いんを、つくろう。"
+  ],
+  "speech": "おかの うえに、ぐるりと かべで かこんだ、おおきな たてもの。びょういんの、いん。",
+  "caption": "おかの {上|うえ}に {立|た}つ、かべで かこんだ たてもの。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "⻖",
+    "picture": "⛰️",
+    "motion": "still"
+   },
+   {
+    "part": "完",
+    "picture": "🏥",
+    "motion": "rise"
+   }
+  ]
+ },
+ "飲": {
+  "word": "のむ",
+  "goals": [
+   "のむを、つくろう。"
+  ],
+  "speech": "おわんの スープを、くちを おおきく あけて、ごくごく。のむ。",
+  "caption": "おわんを {持|も}って {口|くち}を あけ、ごくごく {飲|の}む。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "飠",
+    "picture": "🍲",
+    "motion": "still"
+   },
+   {
+    "part": "欠",
+    "picture": "😮",
+    "motion": "lean-left"
+   }
+  ]
+ },
+ "運": {
+  "word": "はこぶ",
+  "goals": [
+   "はこぶを、つくろう。"
+  ],
+  "speech": "にもつに、カバーを かけた くるま。みちを ずんずん すすんで、はこぶ。",
+  "caption": "カバーを かけた {車|くるま}で {道|みち}を {運|はこ}ぶ。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "⻌",
+    "picture": "🛣️",
+    "motion": "grow"
+   },
+   {
+    "part": "軍",
+    "picture": "🚚",
+    "motion": "enter"
+   }
+  ]
+ },
+ "泳": {
+  "word": "およぐ",
+  "goals": [
+   "およぐを、つくろう。"
+  ],
+  "speech": "こどもが、みずの なかで てと あしを のばして、ながく ながく すいすい。およぐ。",
+  "caption": "{水|みず}の {中|なか}を {長|なが}く {長|なが}く すいすい {泳|およ}ぐ。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "氵",
+    "picture": "🌊",
+    "motion": "sway"
+   },
+   {
+    "part": "永",
+    "picture": "🏊",
+    "motion": "walk"
+   }
+  ]
+ },
+ "駅": {
+  "word": "えき",
+  "goals": [
+   "えきを、つくろう。"
+  ],
+  "speech": "たびびとが、うまに のって すすむ。ものさしで はかった ように、きまった ばしょに、えき。",
+  "caption": "ものさしで はかった {場所|ばしょ}に {馬|うま}の {駅|えき}。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "馬",
+    "picture": "🐎",
+    "motion": "walk"
+   },
+   {
+    "part": "尺",
+    "picture": "📏",
+    "motion": "still"
+   }
+  ]
+ },
+ "央": {
+  "word": "おう",
+  "goals": [
+   "おうを、つくろう。"
+  ],
+  "speech": "ひとが、りょうてを ひろげて、わくの ちょうど まんなかに たつ。ちゅうおうの、おう。",
+  "caption": "{門|もん}の わくの ちょうど {真|ま}ん{中|なか}に {人|ひと}が {立|た}つ。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "大",
+    "picture": "🙆",
+    "motion": "enter"
+   },
+   {
+    "part": "冂",
+    "picture": "🖼️",
+    "motion": "still"
+   }
+  ]
+ },
+ "横": {
+  "word": "よこ",
+  "goals": [
+   "よこを、つくろう。"
+  ],
+  "speech": "もんを しめる ときは、きの ぼうを、よこに わたすよ。おうの おとが つく。よこ。",
+  "caption": "{門|もん}に {木|き}の ぼうを {横|よこ}に わたして しめる。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "木",
+    "picture": "🪵",
+    "motion": "enter"
+   },
+   {
+    "part": "黄",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "屋": {
+  "word": "や",
+  "goals": [
+   "やを、つくろう。"
+  ],
+  "speech": "てくてく あるいて、やねの ある いえに たどりついた。ほんやさんの、や。",
+  "caption": "{屋根|やね}の ある {家|いえ}に たどりつく。{本屋|ほんや}の {屋|や}。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "尸",
+    "picture": "🏠",
+    "motion": "still"
+   },
+   {
+    "part": "至",
+    "picture": "🚶",
+    "motion": "enter"
+   }
+  ]
+ },
+ "温": {
+  "word": "あたたかい",
+  "goals": [
+   "あたたかいを、つくろう。"
+  ],
+  "speech": "おさらに いれた みずに、おひさまが あたる。ぽかぽか して きたよ。あたたかい。",
+  "caption": "お{皿|さら}の {水|みず}に お{日|ひ}さまが さして ぽかぽか。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "氵",
+    "picture": "💧",
+    "motion": "drop"
+   },
+   {
+    "part": "昷",
+    "picture": "☀️",
+    "motion": "shine"
+   }
+  ]
+ },
+ "化": {
+  "word": "ばける",
+  "goals": [
+   "ばけるを、つくろう。"
+  ],
+  "speech": "にんじゃが、くるりと さかさまに なった。どろん、べつの すがたに ばける。",
+  "caption": "にんじゃが くるりと さかさま。べつの すがたに {化|ば}ける。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "亻",
+    "picture": "🥷",
+    "motion": "still"
+   },
+   {
+    "part": "匕",
+    "picture": "🤸",
+    "motion": "sway"
+   }
+  ]
+ },
+ "荷": {
+  "word": "に",
+  "goals": [
+   "にを、つくろう。"
+  ],
+  "speech": "ひとが、くさの たばを せなかに かついで、よいしょ。おもたい にもつの、に。",
+  "caption": "{草|くさ}の たばを かついで {運|はこ}ぶ。{重|おも}い {荷物|にもつ}。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "艹",
+    "picture": "🌿",
+    "motion": "drop"
+   },
+   {
+    "part": "何",
+    "picture": "🚶",
+    "motion": "walk"
+   }
+  ]
+ },
+ "界": {
+  "word": "かい",
+  "goals": [
+   "かいを、つくろう。"
+  ],
+  "speech": "たんぼと、たんぼの あいだに、ひとが たつ。ここから ここまで、と くぎるよ。せかいの、かい。",
+  "caption": "{田|た}んぼの さかいに {人|ひと}が {立|た}って くぎる。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "田",
+    "picture": "🌾",
+    "motion": "still"
+   },
+   {
+    "part": "介",
+    "picture": "🧍",
+    "motion": "enter"
+   }
+  ]
+ },
+ "開": {
+  "word": "あける",
+  "goals": [
+   "あけるを、つくろう。"
+  ],
+  "speech": "もんの かんぬきを、りょうての ちからで よいしょと はずす。ぎいっと、あける。",
+  "caption": "{両手|りょうて}で かんぬきを はずして {門|もん}を {開|あ}ける。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "門",
+    "picture": "🚪",
+    "motion": "still"
+   },
+   {
+    "part": "开",
+    "picture": "🙌",
+    "motion": "rise"
+   }
+  ]
+ },
+ "階": {
+  "word": "かい",
+  "goals": [
+   "かいを、つくろう。"
+  ],
+  "speech": "おかに、つちの だんが、きれいに ならんで いる。とん、とん、のぼる。かいだんの、かい。",
+  "caption": "おかに {土|つち}の だんが ならぶ。{階|かい}だんの {階|かい}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "⻖",
+    "picture": "⛰️",
+    "motion": "still"
+   },
+   {
+    "part": "皆",
+    "picture": "🪜",
+    "motion": "grow"
+   }
+  ]
+ },
+ "寒": {
+  "word": "さむい",
+  "goals": [],
+  "speech": "ひゅうひゅう、かぜが つめたい。いえの なかで、くさを たくさん かぶって、ぶるぶる。さむい。",
+  "caption": "{家|いえ}の {中|なか}で {草|くさ}を かぶって {寒|さむ}さを しのぐ。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🥶",
+    "motion": "shake"
+   }
+  ]
+ },
+ "感": {
+  "word": "かんじる",
+  "goals": [
+   "かんじるを、つくろう。"
+  ],
+  "speech": "はなびが、どーんと あがった。こころに ずしんと ひびいて、きれいだなあ。かんじる。",
+  "caption": "{花火|はなび}が どーん。{心|こころ}が ずしんと ゆれる。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "心",
+    "picture": "💓",
+    "motion": "shake"
+   },
+   {
+    "part": "咸",
+    "picture": "🎆",
+    "motion": "shine"
+   }
+  ]
+ },
+ "漢": {
+  "word": "かん",
+  "goals": [
+   "かんを、つくろう。"
+  ],
+  "speech": "おおきな かわの なまえが、やがて くにの なまえに なった。その くにの もじ、かんじの、かん。",
+  "caption": "{川|かわ}の {名前|なまえ}が {国|くに}の {名前|なまえ}に。{漢字|かんじ}の {漢|かん}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "氵",
+    "picture": "🌊",
+    "motion": "sway"
+   },
+   {
+    "part": "𦰩",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "館": {
+  "word": "かん",
+  "goals": [
+   "かんを、つくろう。"
+  ],
+  "speech": "たびびとが、ごはんを たべて、ひとばん とまる。かんの おとが つくよ。かん。",
+  "caption": "{旅人|たびびと}が ごはんを {食|た}べて とまる。カンの {音|おと}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "飠",
+    "picture": "🍚",
+    "motion": "still"
+   },
+   {
+    "part": "官",
+    "picture": "♪",
+    "motion": "enter"
+   }
+  ]
+ },
+ "岸": {
+  "word": "きし",
+  "goals": [
+   "きしを、つくろう。"
+  ],
+  "speech": "ふねが、みずべに つく。めのまえは、やまの けわしい がけ。きし。",
+  "caption": "{船|ふね}が つく みずべに、{山|やま}の がけ。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "山",
+    "picture": "⛰️",
+    "motion": "still"
+   },
+   {
+    "part": "厈",
+    "picture": "🪨",
+    "motion": "grow"
+   }
+  ]
+ },
+ "起": {
+  "word": "おきる",
+  "goals": [
+   "おきるを、つくろう。"
+  ],
+  "speech": "ねていた こが、ぱっと からだを おこして、はしりだす。きの おとが つくよ。おきる。",
+  "caption": "ねていた {子|こ}が ぱっと {起|お}きて {走|はし}りだす。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "走",
+    "picture": "🏃",
+    "motion": "rise"
+   },
+   {
+    "part": "己",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "期": {
+  "word": "き",
+  "goals": [
+   "きを、つくろう。"
+  ],
+  "speech": "こどもが、まいばん つきを みあげて、まんまるの ひを まつ。きの おとが つくよ。き。",
+  "caption": "{月|つき}が {丸|まる}く なる {日|ひ}を {待|ま}つ。キの {音|おと}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "月",
+    "picture": "🌕",
+    "motion": "rise"
+   },
+   {
+    "part": "其",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "客": {
+  "word": "きゃく",
+  "goals": [
+   "きゃくを、つくろう。"
+  ],
+  "speech": "とおくから、おきゃくさんが、いえに やって くる。かくの おとが つくよ。きゃく。",
+  "caption": "{家|いえ}に お{客|きゃく}さんが やって {来|く}る。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "宀",
+    "picture": "🏠",
+    "motion": "still"
+   },
+   {
+    "part": "各",
+    "picture": "♪",
+    "motion": "enter"
+   }
+  ]
+ },
+ "究": {
+  "word": "きゅう",
+  "goals": [
+   "きゅうを、つくろう。"
+  ],
+  "speech": "たんけんたいが、あなの いちばん おくまで すすんで しらべる。きゅうの おとが つくよ。きゅう。",
+  "caption": "あなの {一番|いちばん} おくまで {調|しら}べる。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "穴",
+    "picture": "🕳️",
+    "motion": "still"
+   },
+   {
+    "part": "九",
+    "picture": "♪",
+    "motion": "enter"
+   }
+  ]
+ },
+ "急": {
+  "word": "いそぐ",
+  "goals": [
+   "いそぐを、つくろう。"
+  ],
+  "speech": "まえの ともだちに、おいつきたくて、こころが どきどき。きゅうの おとが つくよ。いそぐ。",
+  "caption": "{友|とも}だちに {追|お}いつこうと {心|こころ}が どきどき。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "心",
+    "picture": "💓",
+    "motion": "shake"
+   },
+   {
+    "part": "刍",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "級": {
+  "word": "きゅう",
+  "goals": [
+   "きゅうを、つくろう。"
+  ],
+  "speech": "いとやさんが、いとを、じょうぶな じゅんに ならべるよ。きゅうの おとが つく。きゅう。",
+  "caption": "{糸|いと}を じょうぶな じゅんに ならべる。キュウの {音|おと}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "糸",
+    "picture": "🧵",
+    "motion": "sway"
+   },
+   {
+    "part": "及",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "宮": {
+  "word": "みや",
+  "goals": [
+   "みやを、つくろう。"
+  ],
+  "speech": "おおきな やねの したに、へやが いくつも ならぶ。かみさまの すむ ところ。みや。",
+  "caption": "{大|おお}きな {屋根|やね}の {下|した}に {部屋|へや}が ずらり。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "宀",
+    "picture": "🏯",
+    "motion": "still"
+   },
+   {
+    "part": "呂",
+    "picture": "🚪",
+    "motion": "enter"
+   }
+  ]
+ },
+ "球": {
+  "word": "たま",
+  "goals": [
+   "たまを、つくろう。"
+  ],
+  "speech": "こどもが、まるい たまを、ころころ ころがす。きゅうの おとが つくよ。たま。",
+  "caption": "{丸|まる}い {球|たま}が ころころ。キュウの {音|おと}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "王",
+    "picture": "🔮",
+    "motion": "walk"
+   },
+   {
+    "part": "求",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "去": {
+  "word": "さる",
+  "goals": [
+   "さるを、つくろう。"
+  ],
+  "speech": "たびびとが、てを ふって、つちの みちを とおくへ あるいて いく。さる。",
+  "caption": "{手|て}を ふって {土|つち}の {道|みち}を {遠|とお}くへ {去|さ}る。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "土",
+    "picture": "🟤",
+    "motion": "still"
+   },
+   {
+    "part": "厶",
+    "picture": "🚶",
+    "motion": "walk"
+   }
+  ]
+ },
+ "橋": {
+  "word": "はし",
+  "goals": [
+   "はしを、つくろう。"
+  ],
+  "speech": "かわに、ながい きを わたす。こどもが、とことこ わたるよ。きょうの おとが つく。はし。",
+  "caption": "{木|き}を わたして {川|かわ}に {橋|はし}を かける。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "木",
+    "picture": "🪵",
+    "motion": "drop"
+   },
+   {
+    "part": "喬",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "業": {
+  "word": "ぎょう",
+  "goals": [],
+  "speech": "がくたいの ひとが、ぎざぎざの だいに、たいこや かねを かけるよ。ぎょう。",
+  "caption": "ぎざぎざの {台|だい}に たいこを かける。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🥁",
+    "motion": "sway"
+   }
+  ]
+ },
+ "曲": {
+  "word": "まがる",
+  "goals": [],
+  "speech": "おばあさんが、ほそい たけを、くにゃっと まげる。かごを あむよ。まがる。",
+  "caption": "{竹|たけ}を くにゃっと {曲|ま}げて かごを あむ。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🧺",
+    "motion": "grow"
+   }
+  ]
+ },
+ "局": {
+  "word": "きょく",
+  "goals": [],
+  "speech": "こどもが、やねの したの まどぐちで、てがみを だす。ゆうびんきょくの、きょく。",
+  "caption": "{屋根|やね}の {下|した}の まどぐちで {手紙|てがみ}を {出|だ}す。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🏤",
+    "motion": "grow"
+   }
+  ]
+ },
+ "銀": {
+  "word": "ぎん",
+  "goals": [
+   "ぎんを、つくろう。"
+  ],
+  "speech": "こどもが、つちの なかから、しろく ひかる きんぞくを みつけた。ぎんの おとが つくよ。ぎん。",
+  "caption": "{白|しろ}く ぴかぴか {光|ひか}る きんぞく。ギンの {音|おと}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "金",
+    "picture": "🪙",
+    "motion": "shine"
+   },
+   {
+    "part": "艮",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "区": {
+  "word": "く",
+  "goals": [
+   "くを、つくろう。"
+  ],
+  "speech": "こどもが、おもちゃばこの なかを、ばってんの しきりで わけて かたづける。く。",
+  "caption": "{箱|はこ}の {中|なか}を ばってんで しきって {分|わ}ける。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "匸",
+    "picture": "📦",
+    "motion": "still"
+   },
+   {
+    "part": "乂",
+    "picture": "❌",
+    "motion": "drop"
+   }
+  ]
+ },
+ "苦": {
+  "word": "にがい",
+  "goals": [
+   "にがいを、つくろう。"
+  ],
+  "speech": "うさぎが、のはらの くさを ぱくり。うわっ、にがい くさ。くの おとが つくよ。にがい。",
+  "caption": "{苦|にが}い {草|くさ}を {食|た}べて うわっ。クの {音|おと}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "艹",
+    "picture": "🌿",
+    "motion": "shake"
+   },
+   {
+    "part": "古",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "具": {
+  "word": "ぐ",
+  "goals": [
+   "ぐを、つくろう。"
+  ],
+  "speech": "こどもが、りょうてで、ごちそうの うつわを はこぶ。どうぐを そろえて、じゅんび。ぐ。",
+  "caption": "{両手|りょうて}で ごちそうの うつわを {運|はこ}ぶ。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "丌",
+    "picture": "🙌",
+    "motion": "rise"
+   },
+   {
+    "part": "目",
+    "picture": "🍲",
+    "motion": "still"
+   }
+  ]
+ },
+ "君": {
+  "word": "きみ",
+  "goals": [
+   "きみを、つくろう。"
+  ],
+  "speech": "おおきな くちを あけて、ともだちを よぶ。おーい、きみ。くんの おとが つくよ。きみ。",
+  "caption": "{口|くち}を {開|あ}けて {友|とも}だちを よぶ。クンの {音|おと}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "口",
+    "picture": "👄",
+    "motion": "shake"
+   },
+   {
+    "part": "尹",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "係": {
+  "word": "かかり",
+  "goals": [
+   "かかりを、つくろう。"
+  ],
+  "speech": "ひとが、いとを ぴんと はって、みんなを つなぐ。だいじな やくめ。かかり。",
+  "caption": "{人|ひと}と {人|ひと}を {糸|いと}で つなぐ {役目|やくめ}。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "亻",
+    "picture": "🧍",
+    "motion": "still"
+   },
+   {
+    "part": "系",
+    "picture": "🪢",
+    "motion": "sway"
+   }
+  ]
+ },
+ "軽": {
+  "word": "かるい",
+  "goals": [
+   "かるいを、つくろう。"
+  ],
+  "speech": "こどもが、ちいさな くるまを ひくと、すいすい すすむ。けいの おとが つくよ。かるい。",
+  "caption": "{小|ちい}さな {車|くるま}が すいすい {進|すす}む。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "車",
+    "picture": "🚗",
+    "motion": "walk"
+   },
+   {
+    "part": "圣",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "血": {
+  "word": "ち",
+  "goals": [
+   "ちを、つくろう。"
+  ],
+  "speech": "おさらの うえに、あかい しずくが ひとつ、ぽとん。からだを めぐる、ち。",
+  "caption": "お{皿|さら}に {赤|あか}い しずくが ぽとん。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "皿",
+    "picture": "🍽️",
+    "motion": "still"
+   },
+   {
+    "part": "丿",
+    "picture": "🩸",
+    "motion": "drop"
+   }
+  ]
+ },
+ "決": {
+  "word": "きめる",
+  "goals": [
+   "きめるを、つくろう。"
+  ],
+  "speech": "たんぼに、みずを いれよう。そう きめて、せきを えいっと きる。けつの おとが つくよ。きめる。",
+  "caption": "{水|みず}を {流|なが}すと {決|き}めて せきを {切|き}る。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "氵",
+    "picture": "🌊",
+    "motion": "sway"
+   },
+   {
+    "part": "夬",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "研": {
+  "word": "けん",
+  "goals": [
+   "けんを、つくろう。"
+  ],
+  "speech": "おじいさんが、かたい いしで、ほうちょうを ごしごし とぐ。とことん みがきあげる。けん。",
+  "caption": "{石|いし}で ごしごし ほうちょうを {研|と}ぐ。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "石",
+    "picture": "🪨",
+    "motion": "sway"
+   },
+   {
+    "part": "开",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "県": {
+  "word": "けん",
+  "goals": [
+   "けんを、つくろう。"
+  ],
+  "speech": "こどもが、やまのうえから、めでみわたす。ちいさなまちが、いっぱい。ぜんぶあわせて、けん。",
+  "caption": "{山|やま}から みわたすと {小|ちい}さな {町|まち}が いっぱい。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "目",
+    "picture": "👁️",
+    "motion": "sway"
+   },
+   {
+    "part": "小",
+    "picture": "🏘️",
+    "motion": "grow"
+   }
+  ]
+ },
+ "庫": {
+  "word": "こ",
+  "goals": [
+   "こを、つくろう。"
+  ],
+  "speech": "おとうさんが、くるまを、やねのあるこやに、しまう。くるまをしまう、しゃこ。",
+  "caption": "{屋根|やね}の ある {小屋|こや}に {車|くるま}を しまう。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "广",
+    "picture": "🛖",
+    "motion": "still"
+   },
+   {
+    "part": "車",
+    "picture": "🚗",
+    "motion": "enter"
+   }
+  ]
+ },
+ "湖": {
+  "word": "みずうみ",
+  "goals": [
+   "みずうみを、つくろう。"
+  ],
+  "speech": "やまのあいだに、みずが、たっぷり。ボートで、すいすい。みぎは、おとのしるし。みずうみ。",
+  "caption": "{広|ひろ}い {水|みず}に ボートが すいすい。コの {音|おと}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "氵",
+    "picture": "🌊",
+    "motion": "sway"
+   },
+   {
+    "part": "胡",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "向": {
+  "word": "むく",
+  "goals": [
+   "むくを、つくろう。"
+  ],
+  "speech": "いえのなかで、おーいと、よぶこえが、ひびく。こえのほうを、くるっと、むく。",
+  "caption": "{家|いえ}の {中|なか}で よばれて くるっと {向|む}く。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "冂",
+    "picture": "🏠",
+    "motion": "still"
+   },
+   {
+    "part": "口",
+    "picture": "🗣️",
+    "motion": "shake"
+   }
+  ]
+ },
+ "幸": {
+  "word": "しあわせ",
+  "goals": [],
+  "speech": "ここほれ、わんわん。つちをほると、したから、たからが、ざくざく。しあわせ。",
+  "caption": "{犬|いぬ}が ここほれ ワンワン。{土|つち}から たからが {出|で}た。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "💰",
+    "motion": "rise"
+   }
+  ]
+ },
+ "港": {
+  "word": "みなと",
+  "goals": [
+   "みなとを、つくろう。"
+  ],
+  "speech": "ふねが、みずのうえを、すすんで、きしにとまる。みぎは、こうのおと。みなと。",
+  "caption": "{船|ふね}が {水|みず}の {上|うえ}を {進|すす}んで {止|と}まる。コウの {音|おと}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "氵",
+    "picture": "🌊",
+    "motion": "sway"
+   },
+   {
+    "part": "巷",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "号": {
+  "word": "ごう",
+  "goals": [
+   "ごうを、つくろう。"
+  ],
+  "speech": "くちを、おおきくあけて、こえをだす。いちごう、にごうと、よぶよ。ごう。",
+  "caption": "{大|おお}きな {声|こえ}で 1{号|ごう} 2{号|ごう}と よぶ。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "口",
+    "picture": "👄",
+    "motion": "shake"
+   },
+   {
+    "part": "丂",
+    "picture": "♪",
+    "motion": "rise"
+   }
+  ]
+ },
+ "根": {
+  "word": "ね",
+  "goals": [
+   "ねを、つくろう。"
+  ],
+  "speech": "つちのなかで、きのねが、ぐんぐんのびる。みぎは、こんのおと。きのね。",
+  "caption": "{土|つち}の {中|なか}で {木|き}の {根|ね}が のびる。コンの {音|おと}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "木",
+    "picture": "🌳",
+    "motion": "grow"
+   },
+   {
+    "part": "艮",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "祭": {
+  "word": "まつり",
+  "goals": [],
+  "speech": "てで、ごちそうのおにくを、かみさまのだいに、そなえる。みんなで、おいわい。まつり。",
+  "caption": "{手|て}で お{肉|にく}を {神|かみ}さまの {台|だい}に そなえる。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🍖",
+    "motion": "drop"
+   }
+  ]
+ },
+ "皿": {
+  "word": "さら",
+  "goals": [],
+  "speech": "あしのついた、おおきなおさら。ごちそうを、もりつけるよ。さら。",
+  "caption": "{足|あし}の ついた お{皿|さら}を {横|よこ}から {見|み}た {形|かたち}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🥣",
+    "motion": "still"
+   }
+  ]
+ },
+ "仕": {
+  "word": "し",
+  "goals": [
+   "しを、つくろう。"
+  ],
+  "speech": "ひとが、だれかのそばで、いっしょうけんめい、はたらく。みぎは、しのおと。しごとの、し。",
+  "caption": "{人|ひと}が だれかの ために はたらく。シの {音|おと}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "亻",
+    "picture": "🧍",
+    "motion": "walk"
+   },
+   {
+    "part": "士",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "死": {
+  "word": "しぬ",
+  "goals": [
+   "しぬを、つくろう。"
+  ],
+  "speech": "おはかのまえで、しゃがんで、そっとてをあわせる。いのちがおわる、しぬ。",
+  "caption": "おはかの {前|まえ}で しゃがんで {手|て}を {合|あ}わせる。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "歹",
+    "picture": "🪦",
+    "motion": "still"
+   },
+   {
+    "part": "匕",
+    "picture": "🧎",
+    "motion": "lean-left"
+   }
+  ]
+ },
+ "使": {
+  "word": "つかう",
+  "goals": [
+   "つかうを、つくろう。"
+  ],
+  "speech": "おかあさんが、こどもに、おつかいをたのむ。ひとに、しごとをしてもらう。つかう。",
+  "caption": "{子|こ}どもに お{使|つか}いを たのむ。シの {音|おと}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "亻",
+    "picture": "🧍",
+    "motion": "walk"
+   },
+   {
+    "part": "吏",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "始": {
+  "word": "はじめる",
+  "goals": [
+   "はじめるを、つくろう。"
+  ],
+  "speech": "おんなのこが、だいのうえに、ぴょんとのる。さあ、うたを、はじめる。",
+  "caption": "{女|おんな}の {子|こ}が {台|だい}に のって {歌|うた}を {始|はじ}める。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "女",
+    "picture": "👧",
+    "motion": "rise"
+   },
+   {
+    "part": "台",
+    "picture": "🪑",
+    "motion": "still"
+   }
+  ]
+ },
+ "指": {
+  "word": "ゆび",
+  "goals": [
+   "ゆびを、つくろう。"
+  ],
+  "speech": "こどもが、てをのばして、あっちだよと、ゆびでさす。みぎは、しのおと。ゆび。",
+  "caption": "{子|こ}どもが {手|て}を のばして {指|ゆび}で さす。シの {音|おと}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "扌",
+    "picture": "✋",
+    "motion": "grow"
+   },
+   {
+    "part": "旨",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "歯": {
+  "word": "は",
+  "goals": [],
+  "speech": "くちを、いーっとあける。うえにも、したにも、はが、ずらり。うえは、しのおと。は。",
+  "caption": "いーっと すると {歯|は}が ずらりと ならぶ。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🦷",
+    "motion": "shine"
+   }
+  ]
+ },
+ "詩": {
+  "word": "し",
+  "goals": [
+   "しを、つくろう。"
+  ],
+  "speech": "こどもが、きれいなことばを、ならべて、うたうようによむ。みぎは、しのおと。し。",
+  "caption": "{子|こ}どもが きれいな {言葉|ことば}を ならべる。シの {音|おと}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "言",
+    "picture": "💬",
+    "motion": "grow"
+   },
+   {
+    "part": "寺",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "次": {
+  "word": "つぎ",
+  "goals": [
+   "つぎを、つくろう。"
+  ],
+  "speech": "かきごおりのれつに、ならんでまつ。ふわあと、あくび。つぎは、ぼくのばん。つぎ。",
+  "caption": "かき{氷|ごおり}の {列|れつ}で あくび。{次|つぎ}は ぼくの {番|ばん}。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "欠",
+    "picture": "🥱",
+    "motion": "sway"
+   },
+   {
+    "part": "冫",
+    "picture": "🍧",
+    "motion": "drop"
+   }
+  ]
+ },
+ "事": {
+  "word": "こと",
+  "goals": [],
+  "speech": "てに、はたのついたぼうを、しっかりもつ。だいじな、しごとをするよ。こと。",
+  "caption": "{手|て}に はたの ついた ぼうを {持|も}って はたらく。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🚩",
+    "motion": "rise"
+   }
+  ]
+ },
+ "持": {
+  "word": "もつ",
+  "goals": [
+   "もつを、つくろう。"
+  ],
+  "speech": "こどもが、おもいにもつを、てで、ぎゅっとつかむ。みぎは、じのおと。もつ。",
+  "caption": "{子|こ}どもが {手|て}で {荷物|にもつ}を ぎゅっと {持|も}つ。ジの {音|おと}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "扌",
+    "picture": "✋",
+    "motion": "grow"
+   },
+   {
+    "part": "寺",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "式": {
+  "word": "しき",
+  "goals": [
+   "しきを、つくろう。"
+  ],
+  "speech": "だいくさんが、どうぐを、きまったやりかたで、つかう。しきのおとが、つくよ。しき。",
+  "caption": "{大工|だいく}さんが {道具|どうぐ}を {決|き}まった やり{方|かた}で {使|つか}う。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "工",
+    "picture": "🔨",
+    "motion": "shake"
+   },
+   {
+    "part": "弋",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "実": {
+  "word": "み",
+  "goals": [
+   "みを、つくろう。"
+  ],
+  "speech": "りすのいえに、たからものの、きのみが、ぎっしりつまる。なかみがいっぱい、きのみ。",
+  "caption": "りすの {家|いえ}に たからの {木|き}の{実|み}が ぎっしり。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "宀",
+    "picture": "🏠",
+    "motion": "still"
+   },
+   {
+    "part": "𡗗",
+    "picture": "🌰",
+    "motion": "drop"
+   }
+  ]
+ },
+ "写": {
+  "word": "うつす",
+  "goals": [
+   "うつすを、つくろう。"
+  ],
+  "speech": "いえのなかで、おてほんのじを、ノートにうつす。したは、しゃのおと。うつす。",
+  "caption": "{家|いえ}の {中|なか}で お{手本|てほん}の {字|じ}を {写|うつ}す。シャの {音|おと}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "冖",
+    "picture": "🏠",
+    "motion": "still"
+   },
+   {
+    "part": "与",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "者": {
+  "word": "しゃ",
+  "goals": [
+   "しゃを、つくろう。"
+  ],
+  "speech": "おじいさんが、おひさまがのぼると、まいにち、おはなしをかく。かいたひと、さくしゃ。",
+  "caption": "おじいさんが {毎日|まいにち} お{話|はなし}を {書|か}く。{作者|さくしゃ}。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "耂",
+    "picture": "👴",
+    "motion": "still"
+   },
+   {
+    "part": "日",
+    "picture": "☀️",
+    "motion": "rise"
+   }
+  ]
+ },
+ "主": {
+  "word": "ぬし",
+  "goals": [
+   "ぬしを、つくろう。"
+  ],
+  "speech": "だいのうえで、ろうそくのひが、じっともえる。そのひを、まもるひと、いえのぬし。",
+  "caption": "{台|だい}の {上|うえ}で ろうそくの {火|ひ}が じっと もえる。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "王",
+    "picture": "🕯️",
+    "motion": "still"
+   },
+   {
+    "part": "丶",
+    "picture": "🔥",
+    "motion": "rise"
+   }
+  ]
+ },
+ "守": {
+  "word": "まもる",
+  "goals": [
+   "まもるを、つくろう。"
+  ],
+  "speech": "やねの したで、おにいちゃんが、てを ひろげる。いえの みんなを、まもる。",
+  "caption": "{屋根|やね}の {下|した}で {手|て}を {広|ひろ}げて みんなを {守|まも}る。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "宀",
+    "picture": "🏠",
+    "motion": "still"
+   },
+   {
+    "part": "寸",
+    "picture": "✋",
+    "motion": "grow"
+   }
+  ]
+ },
+ "取": {
+  "word": "とる",
+  "goals": [
+   "とるを、つくろう。"
+  ],
+  "speech": "みんみん、せみの こえ。みみを すまして、てを のばし、さっと とる。",
+  "caption": "せみの {声|こえ}を {耳|みみ}で {聞|き}いて {手|て}で さっと {取|と}る。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "又",
+    "picture": "✋",
+    "motion": "enter"
+   },
+   {
+    "part": "耳",
+    "picture": "👂",
+    "motion": "still"
+   }
+  ]
+ },
+ "酒": {
+  "word": "さけ",
+  "goals": [
+   "さけを、つくろう。"
+  ],
+  "speech": "おまつりの ひ。おじいさんが、つぼを かたむける。おさけが、とくとく。さけ。",
+  "caption": "おじいさんが つぼから お{酒|さけ}を とくとく つぐ。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "氵",
+    "picture": "💧",
+    "motion": "drop"
+   },
+   {
+    "part": "酉",
+    "picture": "🏺",
+    "motion": "lean-left"
+   }
+  ]
+ },
+ "受": {
+  "word": "うける",
+  "goals": [
+   "うけるを、つくろう。"
+  ],
+  "speech": "うえの ひとが、おちゃを さしだす。したの ひとが、りょうてで うける。",
+  "caption": "{上|うえ}の {手|て}が お{茶|ちゃ}を わたす。{下|した}の {手|て}で {受|う}ける。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "又",
+    "picture": "🤲",
+    "motion": "rise"
+   },
+   {
+    "part": "⺤",
+    "picture": "🍵",
+    "motion": "drop"
+   }
+  ]
+ },
+ "州": {
+  "word": "しゅう",
+  "goals": [],
+  "speech": "かわの ながれの なかに、すなの しまが できた。かもが、ひとやすみ。しゅう。",
+  "caption": "{川|かわ}の {中|なか}の すなの {島|しま}で かもが {一休|ひとやす}み。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🏝️",
+    "motion": "rise"
+   }
+  ]
+ },
+ "拾": {
+  "word": "ひろう",
+  "goals": [
+   "ひろうを、つくろう。"
+  ],
+  "speech": "こうえんに、どんぐりが いっぱい。てを のばして、あつめて ひろう。",
+  "caption": "{落|お}ちた どんぐりを {手|て}で {集|あつ}めて {拾|ひろ}う。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "扌",
+    "picture": "✋",
+    "motion": "drop"
+   },
+   {
+    "part": "合",
+    "picture": "🌰",
+    "motion": "rise"
+   }
+  ]
+ },
+ "終": {
+  "word": "おわる",
+  "goals": [
+   "おわるを、つくろう。"
+  ],
+  "speech": "さむい ふゆ。おばあちゃんが、マフラーを あみあげた。いとの はしを むすんで、おわる。",
+  "caption": "{冬|ふゆ}に あんだ マフラー。{糸|いと}を むすんで {終|お}わる。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "糸",
+    "picture": "🧶",
+    "motion": "sway"
+   },
+   {
+    "part": "冬",
+    "picture": "⛄",
+    "motion": "still"
+   }
+  ]
+ },
+ "習": {
+  "word": "ならう",
+  "goals": [
+   "ならうを、つくろう。"
+  ],
+  "speech": "しろい ひなどりが、はねを ぱたぱた。なんども、とぶ れんしゅう。ならう。",
+  "caption": "{白|しろ}い ひな{鳥|どり}が {羽|はね}を ぱたぱた {練習|れんしゅう}。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "羽",
+    "picture": "🪶",
+    "motion": "sway"
+   },
+   {
+    "part": "白",
+    "picture": "🐥",
+    "motion": "rise"
+   }
+  ]
+ },
+ "集": {
+  "word": "あつまる",
+  "goals": [
+   "あつまるを、つくろう。"
+  ],
+  "speech": "ちゅんちゅん。とりが、つぎつぎ とんで きて、いっぽんの きに、あつまる。",
+  "caption": "{鳥|とり}が つぎつぎ とんで {来|き}て {木|き}に {集|あつ}まる。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "隹",
+    "picture": "🐦",
+    "motion": "drop"
+   },
+   {
+    "part": "木",
+    "picture": "🌳",
+    "motion": "still"
+   }
+  ]
+ },
+ "住": {
+  "word": "すむ",
+  "goals": [
+   "すむを、つくろう。"
+  ],
+  "speech": "ひとが、あかりの ともる いえに かえる。まいにち、そこで くらす。すむ。",
+  "caption": "{人|ひと}が {明|あ}かりの ともる {家|いえ}で くらす。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "亻",
+    "picture": "🧍",
+    "motion": "walk"
+   },
+   {
+    "part": "主",
+    "picture": "🕯️",
+    "motion": "shine"
+   }
+  ]
+ },
+ "重": {
+  "word": "おもい",
+  "goals": [],
+  "speech": "ひとが、おおきな にもつを、せなかに せおう。よいしょ、よいしょ。おもい。",
+  "caption": "{人|ひと}が {大|おお}きな {荷物|にもつ}を せおって よいしょ。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🎒",
+    "motion": "shake"
+   }
+  ]
+ },
+ "宿": {
+  "word": "やど",
+  "goals": [
+   "やどを、つくろう。"
+  ],
+  "speech": "たびを する ひとが、やねの したで、ござを しいて ねむる。とまる ところ。やど。",
+  "caption": "{旅|たび}の {人|ひと}が {屋根|やね}の {下|した}で ござに ねる。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "宀",
+    "picture": "🏠",
+    "motion": "still"
+   },
+   {
+    "part": "佰",
+    "picture": "🛌",
+    "motion": "drop"
+   }
+  ]
+ },
+ "所": {
+  "word": "ところ",
+  "goals": [
+   "ところを、つくろう。"
+  ],
+  "speech": "おじいさんは、いつも、とぐちの まえで、おので まきを わる。きまった ところ。",
+  "caption": "{家|いえ}の {戸口|とぐち}の {所|ところ}で おので まきを わる。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "戸",
+    "picture": "🚪",
+    "motion": "still"
+   },
+   {
+    "part": "斤",
+    "picture": "🪓",
+    "motion": "shake"
+   }
+  ]
+ },
+ "暑": {
+  "word": "あつい",
+  "goals": [
+   "あついを、つくろう。"
+  ],
+  "speech": "おひさまが、ぎらぎら。したで はたらく ひとは、あせが ぽたぽた。あつい。",
+  "caption": "お{日|ひ}さまの {下|した}で はたらく {人|ひと}。あせが ぽたぽた。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "日",
+    "picture": "☀️",
+    "motion": "shine"
+   },
+   {
+    "part": "者",
+    "picture": "🥵",
+    "motion": "shake"
+   }
+  ]
+ },
+ "助": {
+  "word": "たすける",
+  "goals": [
+   "たすけるを、つくろう。"
+  ],
+  "speech": "ころんだ ともだちに、てを のばす。ぐっと ちからを かすよ。たすける。",
+  "caption": "ころんだ {友|とも}だちに {力|ちから}を かして {助|たす}ける。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "力",
+    "picture": "💪",
+    "motion": "rise"
+   },
+   {
+    "part": "且",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "昭": {
+  "word": "しょう",
+  "goals": [
+   "しょうを、つくろう。"
+  ],
+  "speech": "おひさまが、あそぶ こどもたちを、あかるく てらす。しょうの おとが つくよ。しょう。",
+  "caption": "お{日|ひ}さまが {町|まち}を {明|あか}るく てらす。ショウの {音|おと}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "日",
+    "picture": "☀️",
+    "motion": "shine"
+   },
+   {
+    "part": "召",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "消": {
+  "word": "けす",
+  "goals": [
+   "けすを、つくろう。"
+  ],
+  "speech": "たきびに、みずを ざぶん。ひが、だんだん ちいさく なって、きえた。けす。",
+  "caption": "たき{火|び}に {水|みず}を かけると {火|ひ}が {小|ちい}さく {消|き}える。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "氵",
+    "picture": "💧",
+    "motion": "drop"
+   },
+   {
+    "part": "肖",
+    "picture": "🔥",
+    "motion": "shake"
+   }
+  ]
+ },
+ "商": {
+  "word": "しょう",
+  "goals": [
+   "しょうを、つくろう。"
+  ],
+  "speech": "おみせの まどぐちに たって、いらっしゃい、と よぶ。ものを うる しごと。しょう。",
+  "caption": "お{店|みせ}の まど{口|ぐち}に {立|た}って いらっしゃいと よぶ。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "冏",
+    "picture": "🪟",
+    "motion": "still"
+   },
+   {
+    "part": "立",
+    "picture": "🧍",
+    "motion": "enter"
+   }
+  ]
+ },
+ "章": {
+  "word": "しょう",
+  "goals": [
+   "しょうを、つくろう。"
+  ],
+  "speech": "こどもが、うたを うたう。じゅうまで うたったら、ひとくぎり。しょう。",
+  "caption": "{歌|うた}を 10まで {歌|うた}ったら {一区切|ひとくぎ}り。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "音",
+    "picture": "🎵",
+    "motion": "sway"
+   },
+   {
+    "part": "十",
+    "picture": "🔟",
+    "motion": "drop"
+   }
+  ]
+ },
+ "勝": {
+  "word": "かつ",
+  "goals": [
+   "かつを、つくろう。"
+  ],
+  "speech": "ふねを、ちから いっぱい こぐ。ぐんぐん すすんで、いちばんに ゴール。かつ。",
+  "caption": "{船|ふね}を {力|ちから} いっぱい こいで {一番|いちばん}に ゴール。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "劵",
+    "picture": "💪",
+    "motion": "shake"
+   },
+   {
+    "part": "月",
+    "picture": "🚣",
+    "motion": "enter"
+   }
+  ]
+ },
+ "乗": {
+  "word": "のる",
+  "goals": [],
+  "speech": "こどもが、きに よじのぼった。たかい えだの うえに、ちょこんと のる。",
+  "caption": "{子|こ}どもが {木|き}に よじ{登|のぼ}って えだに {乗|の}る。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🧗",
+    "motion": "rise"
+   }
+  ]
+ },
+ "植": {
+  "word": "うえる",
+  "goals": [
+   "うえるを、つくろう。"
+  ],
+  "speech": "こどもが、きの なえを、まっすぐ たてる。つちを かぶせて、うえる。",
+  "caption": "{子|こ}どもが なえを {真|ま}っ{直|す}ぐ {立|た}てて {植|う}える。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "木",
+    "picture": "🌱",
+    "motion": "grow"
+   },
+   {
+    "part": "直",
+    "picture": "📏",
+    "motion": "still"
+   }
+  ]
+ },
+ "申": {
+  "word": "もうす",
+  "goals": [],
+  "speech": "そらに、ぴかっと いなずま。かみさまの しるしだ。おねがいしますと、もうす。",
+  "caption": "{空|そら}に ぴかっと いなずまが {走|はし}る {形|かたち}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "⚡",
+    "motion": "grow"
+   }
+  ]
+ },
+ "身": {
+  "word": "み",
+  "goals": [],
+  "speech": "ごはんを いっぱい たべて、おなかが ぽっこり。そんな ひとの かたち。み。",
+  "caption": "ごはんを {食|た}べて おなかが ぽっこり。{人|ひと}の {形|かたち}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🧍",
+    "motion": "grow"
+   }
+  ]
+ },
+ "神": {
+  "word": "かみ",
+  "goals": [
+   "かみを、つくろう。"
+  ],
+  "speech": "そらに、いなずまが ぴかっ。かみさまの ちからだ。てを あわせて、おいのり。かみ。",
+  "caption": "いなずまが ぴかっ。{神|かみ}さまに {手|て}を {合|あ}わせる。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "礻",
+    "picture": "⛩️",
+    "motion": "still"
+   },
+   {
+    "part": "申",
+    "picture": "⚡",
+    "motion": "shine"
+   }
+  ]
+ },
+ "真": {
+  "word": "しん",
+  "goals": [],
+  "speech": "あしの ついた カメラで、パチリ。ほんとうの すがたが うつるよ。しゃしんの、しん。",
+  "caption": "{足|あし}の ついた カメラで {本当|ほんとう}の すがたを パチリ。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "📷",
+    "motion": "shine"
+   }
+  ]
+ },
+ "深": {
+  "word": "ふかい",
+  "goals": [
+   "ふかいを、つくろう。"
+  ],
+  "speech": "みずの なかへ、どんどん もぐる。そこが みえないよ。みぎは、しんの おと。ふかい。",
+  "caption": "{水|みず}に もぐっても そこが {見|み}えない。シンの {音|おと}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "氵",
+    "picture": "🌊",
+    "motion": "sway"
+   },
+   {
+    "part": "罙",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "進": {
+  "word": "すすむ",
+  "goals": [
+   "すすむを、つくろう。"
+  ],
+  "speech": "ことりが、みちを ぴょんぴょん。うしろには さがらない。まえへ まえへ。すすむ。",
+  "caption": "{小鳥|ことり}は {後|うし}ろに さがらない。{前|まえ}へ {進|すす}む。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "⻌",
+    "picture": "🛣️",
+    "motion": "still"
+   },
+   {
+    "part": "隹",
+    "picture": "🐦",
+    "motion": "walk"
+   }
+  ]
+ },
+ "世": {
+  "word": "よ",
+  "goals": [],
+  "speech": "きの えだに、あたらしい はっぱが つぎつぎ でる。おやから こへ、つづく よの なか。よ。",
+  "caption": "えだから {新|あたら}しい はっぱが つぎつぎ {出|で}る。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🌿",
+    "motion": "grow"
+   }
+  ]
+ },
+ "整": {
+  "word": "ととのえる",
+  "goals": [
+   "ととのえるを、つくろう。"
+  ],
+  "speech": "ばらばらの えんぴつを たばねて、とんとん たたく。きちんと ただしく、ととのえる。",
+  "caption": "えんぴつを たばねて とんとん。きちんと そろえる。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "敕",
+    "picture": "🪢",
+    "motion": "shake"
+   },
+   {
+    "part": "正",
+    "picture": "⭕",
+    "motion": "still"
+   }
+  ]
+ },
+ "昔": {
+  "word": "むかし",
+  "goals": [],
+  "speech": "うすい にくを、おひさまで なんにちも ほす。ひが たって、ずっと まえ。むかし。",
+  "caption": "うすく {切|き}った {肉|にく}を お{日|ひ}さまで {何日|なんにち}も ほす。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🥓",
+    "motion": "shine"
+   }
+  ]
+ },
+ "全": {
+  "word": "ぜん",
+  "goals": [
+   "ぜんを、つくろう。"
+  ],
+  "speech": "ひとが、りょうてを ひろげて、たからの たまを まるごと かかえる。ぜんぶ まもる。ぜん。",
+  "caption": "{人|ひと}が {両手|りょうて}で たからの {玉|たま}を まるごと まもる。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "人",
+    "picture": "🧍",
+    "motion": "grow"
+   },
+   {
+    "part": "王",
+    "picture": "💎",
+    "motion": "still"
+   }
+  ]
+ },
+ "相": {
+  "word": "あい",
+  "goals": [
+   "あいを、つくろう。"
+  ],
+  "speech": "こどもが、きの まえで、じっと みる。きも、こっちを みてるみたい。みつめあう。あい。",
+  "caption": "{子|こ}どもが {木|き}を じっと {見|み}る。{木|き}と {目|め}が {見|み}つめあう。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "目",
+    "picture": "👁️",
+    "motion": "still"
+   },
+   {
+    "part": "木",
+    "picture": "🌳",
+    "motion": "sway"
+   }
+  ]
+ },
+ "送": {
+  "word": "おくる",
+  "goals": [
+   "おくるを、つくろう。"
+  ],
+  "speech": "ゆうびんやさんが、みちを とおって、にもつを とどける。うえは、そうの おと。おくる。",
+  "caption": "{道|みち}を {通|とお}って にもつを とどける。ソウの {音|おと}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "⻌",
+    "picture": "🛣️",
+    "motion": "grow"
+   },
+   {
+    "part": "关",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "想": {
+  "word": "そう",
+  "goals": [
+   "そうを、つくろう。"
+  ],
+  "speech": "めを とじて、こころの なかに、ともだちの かおを うかべる。うえは、そうの おと。そう。",
+  "caption": "{目|め}を とじて {心|こころ}に {友|とも}だちの {顔|かお}を うかべる。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "心",
+    "picture": "❤️",
+    "motion": "grow"
+   },
+   {
+    "part": "相",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "息": {
+  "word": "いき",
+  "goals": [
+   "いきを、つくろう。"
+  ],
+  "speech": "うえは、はなの かたち。はなから すった くうきが、むねまで すうっと はいる。いき。",
+  "caption": "はなから すった {空気|くうき}が むねまで {入|はい}る。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "心",
+    "picture": "❤️",
+    "motion": "grow"
+   },
+   {
+    "part": "自",
+    "picture": "👃",
+    "motion": "still"
+   }
+  ]
+ },
+ "速": {
+  "word": "はやい",
+  "goals": [
+   "はやいを、つくろう。"
+  ],
+  "speech": "こどもが、みちを びゅーんと かけていく。うえは、そくの おと。はやい。",
+  "caption": "{子|こ}どもが {道|みち}を びゅーんと {走|はし}る。ソクの {音|おと}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "⻌",
+    "picture": "🛣️",
+    "motion": "grow"
+   },
+   {
+    "part": "束",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "族": {
+  "word": "ぞく",
+  "goals": [
+   "ぞくを、つくろう。"
+  ],
+  "speech": "はたが、ひらひら。そのしたに、やを もった なかまが あつまる。おなじ はたの なかま。ぞく。",
+  "caption": "はたの {下|した}に {矢|や}を {持|も}った なかまが {集|あつ}まる。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "㫃",
+    "picture": "🚩",
+    "motion": "sway"
+   },
+   {
+    "part": "矢",
+    "picture": "🏹",
+    "motion": "enter"
+   }
+  ]
+ },
+ "他": {
+  "word": "ほか",
+  "goals": [
+   "ほかを、つくろう。"
+  ],
+  "speech": "ひとりで あそんで いたら、ほかの こが やってきた。みぎは、おとの しるし。ほか。",
+  "caption": "{一人|ひとり}で いたら ほかの {子|こ}が やって{来|き}た。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "亻",
+    "picture": "🧍",
+    "motion": "walk"
+   },
+   {
+    "part": "也",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "打": {
+  "word": "うつ",
+  "goals": [
+   "うつを、つくろう。"
+  ],
+  "speech": "てに かなづちを もって、くぎを とんとん。みぎは、くぎの かたち。うつ。",
+  "caption": "{手|て}に かなづちを {持|も}って くぎを とんとん {打|う}つ。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "扌",
+    "picture": "✋",
+    "motion": "shake"
+   },
+   {
+    "part": "丁",
+    "picture": "📌",
+    "motion": "drop"
+   }
+  ]
+ },
+ "対": {
+  "word": "たい",
+  "goals": [
+   "たいを、つくろう。"
+  ],
+  "speech": "ふたりが、てがみを てに もって、むかいあう。ひだりは ぶん、みぎは て。たい。",
+  "caption": "{二人|ふたり}が {手紙|てがみ}を {手|て}に {持|も}って {向|む}かい{合|あ}う。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "寸",
+    "picture": "✋",
+    "motion": "enter"
+   },
+   {
+    "part": "文",
+    "picture": "📝",
+    "motion": "still"
+   }
+  ]
+ },
+ "待": {
+  "word": "まつ",
+  "goals": [
+   "まつを、つくろう。"
+  ],
+  "speech": "おてらへ いく みちで、ともだちが くるのを、じっと たって。まつ。",
+  "caption": "お{寺|てら}へ {行|い}く {道|みち}で {友|とも}だちを じっと {待|ま}つ。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "彳",
+    "picture": "🚶",
+    "motion": "walk"
+   },
+   {
+    "part": "寺",
+    "picture": "🛕",
+    "motion": "still"
+   }
+  ]
+ },
+ "代": {
+  "word": "かわる",
+  "goals": [
+   "かわるを、つくろう。"
+  ],
+  "speech": "リレーで、ひとから ひとへ、バトンを わたす。みぎは、だいの おと。かわる。",
+  "caption": "リレーで つぎの {人|ひと}に {代|か}わる。ダイの {音|おと}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "亻",
+    "picture": "🏃",
+    "motion": "walk"
+   },
+   {
+    "part": "弋",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "第": {
+  "word": "だい",
+  "goals": [
+   "だいを、つくろう。"
+  ],
+  "speech": "おとうとが、たけの ふしを、したから かぞえる。いち、に、さん。じゅんばんの、だい。",
+  "caption": "{弟|おとうと}が {竹|たけ}の ふしを じゅんばんに {数|かぞ}える。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "竹",
+    "picture": "🎋",
+    "motion": "grow"
+   },
+   {
+    "part": "弟",
+    "picture": "👦",
+    "motion": "still"
+   }
+  ]
+ },
+ "題": {
+  "word": "だい",
+  "goals": [
+   "だいを、つくろう。"
+  ],
+  "speech": "こどもが、さくぶんの あたまに、おはなしの なまえを かく。みぎは あたま。だい。",
+  "caption": "{子|こ}どもが {作文|さくぶん}の {頭|あたま}に {題|だい}を {書|か}く。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "頁",
+    "picture": "👤",
+    "motion": "grow"
+   },
+   {
+    "part": "是",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "炭": {
+  "word": "すみ",
+  "goals": [
+   "すみを、つくろう。"
+  ],
+  "speech": "やまの かまで、きを じっくり やく。もえきらずに、くろい すみが できる。すみ。",
+  "caption": "{山|やま}の かまで {木|き}を やいて {黒|くろ}い すみを {作|つく}る。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "灰",
+    "picture": "🔥",
+    "motion": "shine"
+   },
+   {
+    "part": "山",
+    "picture": "⛰️",
+    "motion": "still"
+   }
+  ]
+ },
+ "短": {
+  "word": "みじかい",
+  "goals": [
+   "みじかいを、つくろう。"
+  ],
+  "speech": "こどもが、やと まめを ならべて くらべる。どっちも ちょっぴり。みじかい。",
+  "caption": "{矢|や}と {豆|まめ}を ならべて くらべる。どっちも {短|みじか}い。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "矢",
+    "picture": "🏹",
+    "motion": "still"
+   },
+   {
+    "part": "豆",
+    "picture": "🫘",
+    "motion": "drop"
+   }
+  ]
+ },
+ "談": {
+  "word": "だん",
+  "goals": [
+   "だんを、つくろう。"
+  ],
+  "speech": "たきびを かこんで、みんなで ゆっくり おはなし。そうだんの、だん。",
+  "caption": "たきびを かこんで みんなで ゆっくり お{話|はなし}。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "言",
+    "picture": "💬",
+    "motion": "still"
+   },
+   {
+    "part": "炎",
+    "picture": "🔥",
+    "motion": "shine"
+   }
+  ]
+ },
+ "着": {
+  "word": "きる",
+  "goals": [],
+  "speech": "ひつじの けで あんだ、ふわふわの セーター。うえは ひつじ。さあ、きる。",
+  "caption": "{羊|ひつじ}の {毛|け}で あんだ セーターを {着|き}る。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🐑",
+    "motion": "grow"
+   }
+  ]
+ },
+ "注": {
+  "word": "そそぐ",
+  "goals": [
+   "そそぐを、つくろう。"
+  ],
+  "speech": "こどもが、コップに みずを、こぼさないように そっと。みぎは、ちゅうの おと。そそぐ。",
+  "caption": "コップに {水|みず}を こぼさず そっと {注|そそ}ぐ。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "氵",
+    "picture": "💧",
+    "motion": "drop"
+   },
+   {
+    "part": "主",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "柱": {
+  "word": "はしら",
+  "goals": [
+   "はしらを、つくろう。"
+  ],
+  "speech": "ろうそくの、ほのおの、ように、きが、じっと、まっすぐ、たつ。いえを、ささえる、はしら。",
+  "caption": "ろうそくの ように じっと {立|た}つ {木|き}の {柱|はしら}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "木",
+    "picture": "🪵",
+    "motion": "rise"
+   },
+   {
+    "part": "主",
+    "picture": "🕯️",
+    "motion": "still"
+   }
+  ]
+ },
+ "丁": {
+  "word": "ちょう",
+  "goals": [],
+  "speech": "とんかちで、とんとん、くぎを、うつ。あたまの、ひらたい、くぎの、かたち。ちょう。",
+  "caption": "とんかちで とんとん {打|う}つ、くぎの {形|かたち}。{丁|ちょう}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "📌",
+    "motion": "drop"
+   }
+  ]
+ },
+ "帳": {
+  "word": "ちょう",
+  "goals": [
+   "ちょうを、つくろう。"
+  ],
+  "speech": "ながい、ぬのを、さっと、たらして、へやを、しきる。いまは、ノートの、ことも、ちょう。",
+  "caption": "{長|なが}い ぬのを たらして {部屋|へや}を しきる。{帳|ちょう}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "巾",
+    "picture": "🧣",
+    "motion": "drop"
+   },
+   {
+    "part": "長",
+    "picture": "↔️",
+    "motion": "grow"
+   }
+  ]
+ },
+ "調": {
+  "word": "しらべる",
+  "goals": [
+   "しらべるを、つくろう。"
+  ],
+  "speech": "まわりの、みんなに、ぐるりと、ことばで、きいて、まわる。すみずみまで、しらべる。",
+  "caption": "まわりの みんなに ぐるりと {聞|き}いて {調|しら}べる。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "言",
+    "picture": "💬",
+    "motion": "still"
+   },
+   {
+    "part": "周",
+    "picture": "🔄",
+    "motion": "walk"
+   }
+  ]
+ },
+ "追": {
+  "word": "おう",
+  "goals": [
+   "おうを、つくろう。"
+  ],
+  "speech": "おおぜいの、なかまが、みちを、かけて、いく。まえの、ひとを、おいかけるよ。おう。",
+  "caption": "みんなで {道|みち}を かけて、{前|まえ}の {人|ひと}を {追|お}いかける。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "⻌",
+    "picture": "🛣️",
+    "motion": "grow"
+   },
+   {
+    "part": "𠂤",
+    "picture": "👥",
+    "motion": "walk"
+   }
+  ]
+ },
+ "定": {
+  "word": "てい",
+  "goals": [
+   "ていを、つくろう。"
+  ],
+  "speech": "やねの、したに、あしを、ぴたっと、とめる。ここに、すむと、きめたよ。てい。",
+  "caption": "{屋根|やね}の {下|した}で {足|あし}を {止|と}める。ここに {住|す}むと {決|き}めた。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "宀",
+    "picture": "🏠",
+    "motion": "still"
+   },
+   {
+    "part": "正",
+    "picture": "🦶",
+    "motion": "drop"
+   }
+  ]
+ },
+ "庭": {
+  "word": "にわ",
+  "goals": [
+   "にわを、つくろう。"
+  ],
+  "speech": "やねの、ある、いえの、まえに、たいらな、ひろば。こどもが、かけまわる。にわ。",
+  "caption": "{屋根|やね}の {前|まえ}の {平|たい}らな {広場|ひろば}。{庭|にわ}で {遊|あそ}ぼう。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "广",
+    "picture": "🛖",
+    "motion": "still"
+   },
+   {
+    "part": "廷",
+    "picture": "🧒",
+    "motion": "walk"
+   }
+  ]
+ },
+ "笛": {
+  "word": "ふえ",
+  "goals": [
+   "ふえを、つくろう。"
+  ],
+  "speech": "たけの、つつに、いきを、ふきこむ。なかから、ピーッと、おとが、ぬけでる。ふえ。",
+  "caption": "{竹|たけ}の つつから ピーと {音|おと}が ぬけ{出|で}る。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "竹",
+    "picture": "🎋",
+    "motion": "still"
+   },
+   {
+    "part": "由",
+    "picture": "🎶",
+    "motion": "rise"
+   }
+  ]
+ },
+ "鉄": {
+  "word": "てつ",
+  "goals": [
+   "てつを、つくろう。"
+  ],
+  "speech": "きんいろの、ぴかぴかが、すうっと、きえた。くろくて、かたい、かね。てつ。",
+  "caption": "{金|きん}の ぴかぴかを なくした、{黒|くろ}い かね。{鉄|てつ}。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "金",
+    "picture": "🪙",
+    "motion": "shine"
+   },
+   {
+    "part": "失",
+    "picture": "💨",
+    "motion": "sway"
+   }
+  ]
+ },
+ "転": {
+  "word": "ころがる",
+  "goals": [
+   "ころがるを、つくろう。"
+  ],
+  "speech": "くるまの、わが、くるくる、まわる。さかみちを、ごろごろ、ころがる。",
+  "caption": "{車|くるま}の わが くるくる {回|まわ}って {転|ころ}がる。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "車",
+    "picture": "🚗",
+    "motion": "walk"
+   },
+   {
+    "part": "云",
+    "picture": "🌀",
+    "motion": "sway"
+   }
+  ]
+ },
+ "都": {
+  "word": "みやこ",
+  "goals": [
+   "みやこを、つくろう。"
+  ],
+  "speech": "まちに、おおぜいの、ひとが、あつまって、くる。にぎやかな、おおきな、まち。みやこ。",
+  "caption": "おおぜいの {人|ひと}が {集|あつ}まる、{大|おお}きな {町|まち}。{都|みやこ}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "⻏",
+    "picture": "🏘️",
+    "motion": "still"
+   },
+   {
+    "part": "者",
+    "picture": "👥",
+    "motion": "enter"
+   }
+  ]
+ },
+ "度": {
+  "word": "ど",
+  "goals": [],
+  "speech": "てを、ぱっと、ひろげて、ながさを、はかる。ひとつ、ふたつと、かぞえるよ。ど。",
+  "caption": "{手|て}を {広|ひろ}げて {長|なが}さを はかる。{一|ひと}つ {二|ふた}つ。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "✋",
+    "motion": "walk"
+   }
+  ]
+ },
+ "投": {
+  "word": "なげる",
+  "goals": [
+   "なげるを、つくろう。"
+  ],
+  "speech": "てに、ぼうを、しっかり、もつ。えいっと、うでを、ふって、とおくへ、なげる。",
+  "caption": "{手|て}に {持|も}った ぼうを、えいっと {遠|とお}くへ {投|な}げる。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "扌",
+    "picture": "✋",
+    "motion": "still"
+   },
+   {
+    "part": "殳",
+    "picture": "🪵",
+    "motion": "lean-right"
+   }
+  ]
+ },
+ "豆": {
+  "word": "まめ",
+  "goals": [],
+  "speech": "あしの、ついた、たかい、おさら。おそなえの、まめを、のせるよ。まめ。",
+  "caption": "{足|あし}の ついた {高|たか}い おさら。{豆|まめ}を のせよう。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🥣",
+    "motion": "drop"
+   }
+  ]
+ },
+ "島": {
+  "word": "しま",
+  "goals": [
+   "しまを、つくろう。"
+  ],
+  "speech": "ひろい、うみに、うかぶ、やま。わたりどりが、おりてきて、ひとやすみ。しま。",
+  "caption": "{海|うみ}に うかぶ {山|やま}で、{鳥|とり}が {羽|はね}を {休|やす}める。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "山",
+    "picture": "⛰️",
+    "motion": "rise"
+   },
+   {
+    "part": "鳥",
+    "picture": "🐦",
+    "motion": "drop"
+   }
+  ]
+ },
+ "湯": {
+  "word": "ゆ",
+  "goals": [
+   "ゆを、つくろう。"
+  ],
+  "speech": "みずを、ぐつぐつ、わかす。おひさまが、のぼる、ように、ゆげが、たつ。ゆ。",
+  "caption": "お{日|ひ}さまが のぼる ように、ゆげが {立|た}つ お{湯|ゆ}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "氵",
+    "picture": "💧",
+    "motion": "still"
+   },
+   {
+    "part": "昜",
+    "picture": "☀️",
+    "motion": "rise"
+   }
+  ]
+ },
+ "登": {
+  "word": "のぼる",
+  "goals": [
+   "のぼるを、つくろう。"
+  ],
+  "speech": "りょうあしを、ひらいて、たかい、だいに、ふみだす。よいしょと、うえへ、のぼる。",
+  "caption": "{両足|りょうあし}で ふみ{台|だい}に よいしょと {登|のぼ}る。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "癶",
+    "picture": "👣",
+    "motion": "walk"
+   },
+   {
+    "part": "豆",
+    "picture": "🪜",
+    "motion": "still"
+   }
+  ]
+ },
+ "等": {
+  "word": "とう",
+  "goals": [
+   "とうを、つくろう。"
+  ],
+  "speech": "おてらで、たけの、ふだを、きちんと、そろえる。ならべて、じゅんばんを、つける。とう。",
+  "caption": "お{寺|てら}で {竹|たけ}の ふだを きちんと そろえる。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "竹",
+    "picture": "🎋",
+    "motion": "drop"
+   },
+   {
+    "part": "寺",
+    "picture": "🛕",
+    "motion": "still"
+   }
+  ]
+ },
+ "動": {
+  "word": "うごく",
+  "goals": [
+   "うごくを、つくろう。"
+  ],
+  "speech": "おもい、いしを、うーんと、ちからを、こめて、おす。ずずっと、うごく。",
+  "caption": "{重|おも}い {石|いし}を {力|ちから}を こめて {動|うご}かす。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "力",
+    "picture": "💪",
+    "motion": "shake"
+   },
+   {
+    "part": "重",
+    "picture": "🪨",
+    "motion": "lean-right"
+   }
+  ]
+ },
+ "童": {
+  "word": "わらべ",
+  "goals": [
+   "わらべを、つくろう。"
+  ],
+  "speech": "さとの、はらっぱに、こどもが、たって、いる。みんなで、うたって、あそぶよ。わらべ。",
+  "caption": "{里|さと}の {原|はら}っぱに {立|た}って {遊|あそ}ぶ {子|こ}ども。{童|わらべ}。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "立",
+    "picture": "🧍",
+    "motion": "rise"
+   },
+   {
+    "part": "里",
+    "picture": "🏡",
+    "motion": "still"
+   }
+  ]
+ },
+ "農": {
+  "word": "のう",
+  "goals": [
+   "のうを、つくろう。"
+  ],
+  "speech": "かいがらで、つくった、かまで、くさを、かる。はたけを、たがやす、しごと。のう。",
+  "caption": "{貝|かい}がらの かまで {草|くさ}を かり、{畑|はたけ}を たがやす。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "辰",
+    "picture": "🐚",
+    "motion": "shake"
+   },
+   {
+    "part": "曲",
+    "picture": "🌾",
+    "motion": "sway"
+   }
+  ]
+ },
+ "波": {
+  "word": "なみ",
+  "goals": [
+   "なみを、つくろう。"
+  ],
+  "speech": "うみの、みずの、うすい、かわが、めくれる、ように、もりあがる。ざぶん。なみ。",
+  "caption": "{水|みず}の うすい {皮|かわ}が めくれて、ざぶん。{波|なみ}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "氵",
+    "picture": "💧",
+    "motion": "still"
+   },
+   {
+    "part": "皮",
+    "picture": "🌊",
+    "motion": "rise"
+   }
+  ]
+ },
+ "配": {
+  "word": "くばる",
+  "goals": [
+   "くばるを、つくろう。"
+  ],
+  "speech": "おおきな、つぼの、そばに、ひとが、すわる。みんなに、のみものを、くばる。",
+  "caption": "つぼの そばに すわって、みんなに {飲|の}み{物|もの}を {配|くば}る。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "酉",
+    "picture": "🏺",
+    "motion": "still"
+   },
+   {
+    "part": "己",
+    "picture": "🧎",
+    "motion": "enter"
+   }
+  ]
+ },
+ "倍": {
+  "word": "ばい",
+  "goals": [
+   "ばいを、つくろう。"
+  ],
+  "speech": "ひとが、ふうせんに、いきを、ふきこむ。ぷうっと、ふくらんで、おおきさが、ふたつぶん。ばい。",
+  "caption": "{人|ひと}が {風船|ふうせん}を ぷうっと ふくらませて 2{倍|ばい}。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "亻",
+    "picture": "🧍",
+    "motion": "still"
+   },
+   {
+    "part": "咅",
+    "picture": "🎈",
+    "motion": "grow"
+   }
+  ]
+ },
+ "箱": {
+  "word": "はこ",
+  "goals": [
+   "はこを、つくろう。"
+  ],
+  "speech": "たけを、くんで、あんだ、いれもの。おもちゃを、いれて、ふたを、しめる。はこ。",
+  "caption": "{竹|たけ}を あんだ {箱|はこ}に、おもちゃを しまう。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "竹",
+    "picture": "🎋",
+    "motion": "still"
+   },
+   {
+    "part": "相",
+    "picture": "📦",
+    "motion": "enter"
+   }
+  ]
+ },
+ "畑": {
+  "word": "はたけ",
+  "goals": [
+   "はたけを、つくろう。"
+  ],
+  "speech": "かれた くさを、ひで もやして、つちを たがやす。やさいが そだつよ。はたけ。",
+  "caption": "かれ{草|くさ}を {火|ひ}で もやして やさいの {畑|はたけ}に する。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "田",
+    "picture": "🥕",
+    "motion": "grow"
+   },
+   {
+    "part": "火",
+    "picture": "🔥",
+    "motion": "shake"
+   }
+  ]
+ },
+ "発": {
+  "word": "はつ",
+  "goals": [],
+  "speech": "りょうあしを ひらいて、ぐっと ふんばる。ゆみを ひいて、やを はなつよ。はつ。",
+  "caption": "{足|あし}を ふんばって {弓|ゆみ}を {引|ひ}き、{矢|や}を {放|はな}つ。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🏹",
+    "motion": "lean-right"
+   }
+  ]
+ },
+ "反": {
+  "word": "はん",
+  "goals": [
+   "はんを、つくろう。"
+  ],
+  "speech": "けわしい がけに、てを かける。よいしょ、よいしょと よじのぼるよ。はん。",
+  "caption": "けわしい がけに {手|て}を かけて よじのぼる。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "厂",
+    "picture": "⛰️",
+    "motion": "still"
+   },
+   {
+    "part": "又",
+    "picture": "✋",
+    "motion": "rise"
+   }
+  ]
+ },
+ "坂": {
+  "word": "さか",
+  "goals": [
+   "さかを、つくろう。"
+  ],
+  "speech": "つちの みちが、がけみたいに ぐんと のぼって いく。よいしょ、よいしょ。さか。",
+  "caption": "{土|つち}の {坂道|さかみち}を よいしょ よいしょと のぼる。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "土",
+    "picture": "🟫",
+    "motion": "still"
+   },
+   {
+    "part": "反",
+    "picture": "🧗",
+    "motion": "walk"
+   }
+  ]
+ },
+ "板": {
+  "word": "いた",
+  "goals": [
+   "いたを、つくろう。"
+  ],
+  "speech": "だいくさんが、きを うすく うすく けずる。ぺらんと そった、いた。",
+  "caption": "{木|き}を うすく けずると ぺらんと そる。{板|いた}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "木",
+    "picture": "🌳",
+    "motion": "still"
+   },
+   {
+    "part": "反",
+    "picture": "🪵",
+    "motion": "lean-right"
+   }
+  ]
+ },
+ "皮": {
+  "word": "かわ",
+  "goals": [],
+  "speech": "てで バナナの そとがわを、ぺろんと むく。むいた ところが、かわ。",
+  "caption": "バナナの {皮|かわ}を {手|て}で ぺろんと むく。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🍌",
+    "motion": "shake"
+   }
+  ]
+ },
+ "悲": {
+  "word": "かなしい",
+  "goals": [
+   "かなしいを、つくろう。"
+  ],
+  "speech": "だいじな ものを なくした。こころが、ふたつに さけそうだよ。かなしい。",
+  "caption": "{心|こころ}が ふたつに さけそう。なみだ ぽろり。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "心",
+    "picture": "💗",
+    "motion": "shake"
+   },
+   {
+    "part": "非",
+    "picture": "💔",
+    "motion": "lean-left"
+   }
+  ]
+ },
+ "美": {
+  "word": "うつくしい",
+  "goals": [
+   "うつくしいを、つくろう。"
+  ],
+  "speech": "おまつりの ひ。ひつじの つのみたいな かざりを つけて、ひとが おどる。うつくしい。",
+  "caption": "{羊|ひつじ}の {角|つの}みたいな かざりの {人|ひと}が おどる。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "⺷",
+    "picture": "🐏",
+    "motion": "still"
+   },
+   {
+    "part": "大",
+    "picture": "💃",
+    "motion": "sway"
+   }
+  ]
+ },
+ "鼻": {
+  "word": "はな",
+  "goals": [
+   "はなを、つくろう。"
+  ],
+  "speech": "ぼく、と いう とき、じぶんの はなを ゆびさすね。うえの じは、はなの かたち。はな。",
+  "caption": "ぼく？と {自分|じぶん}の {鼻|はな}を {指|ゆび}で さす。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "自",
+    "picture": "👃",
+    "motion": "still"
+   },
+   {
+    "part": "畀",
+    "picture": "♪",
+    "motion": "enter"
+   }
+  ]
+ },
+ "筆": {
+  "word": "ふで",
+  "goals": [
+   "ふでを、つくろう。"
+  ],
+  "speech": "てに ふでを もって、さらさら かくよ。もつ ところは、たけで できて いる。ふで。",
+  "caption": "{竹|たけ}の えが ついた {筆|ふで}を {手|て}に {持|も}って {書|か}く。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "竹",
+    "picture": "🎋",
+    "motion": "still"
+   },
+   {
+    "part": "聿",
+    "picture": "🖌️",
+    "motion": "sway"
+   }
+  ]
+ },
+ "氷": {
+  "word": "こおり",
+  "goals": [
+   "こおりを、つくろう。"
+  ],
+  "speech": "さむい あさ。いけの みずが ひえて、こおりの かけらが ぽつん。こおり。",
+  "caption": "{水|みず}が ひえて {氷|こおり}の つぶが ぽつん。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "水",
+    "picture": "💧",
+    "motion": "still"
+   },
+   {
+    "part": "丶",
+    "picture": "🧊",
+    "motion": "drop"
+   }
+  ]
+ },
+ "表": {
+  "word": "おもて",
+  "goals": [],
+  "speech": "さむい ひ。ふわふわの けがわを、いちばん そとに きるよ。みえる ほうが、おもて。",
+  "caption": "{毛皮|けがわ}の {服|ふく}を いちばん {外|そと}がわに {着|き}る。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🧥",
+    "motion": "drop"
+   }
+  ]
+ },
+ "秒": {
+  "word": "びょう",
+  "goals": [
+   "びょうを、つくろう。"
+  ],
+  "speech": "いねの ほの さきに、ちいさな ちいさな ひげが ある。それくらい、すこしの じかん。びょう。",
+  "caption": "いねの ほの さきの {小|ちい}さな ひげ。ほんの {少|すこ}し。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "禾",
+    "picture": "🌾",
+    "motion": "sway"
+   },
+   {
+    "part": "少",
+    "picture": "🤏",
+    "motion": "still"
+   }
+  ]
+ },
+ "病": {
+  "word": "びょう",
+  "goals": [
+   "びょうを、つくろう。"
+  ],
+  "speech": "ねつが でて、ふうふう。ベッドで よこに なって、やすむよ。びょうきの、びょう。",
+  "caption": "ねつが {出|で}て ベッドで ねて いる。{病気|びょうき}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "疒",
+    "picture": "🛌",
+    "motion": "still"
+   },
+   {
+    "part": "丙",
+    "picture": "♪",
+    "motion": "enter"
+   }
+  ]
+ },
+ "品": {
+  "word": "しな",
+  "goals": [],
+  "speech": "おみせの たなに、はこが みっつ つんで ある。いろいろな しなもの。しな。",
+  "caption": "お{店|みせ}に {箱|はこ}が 3つ。いろいろな {品物|しなもの}。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "📦",
+    "motion": "drop"
+   }
+  ]
+ },
+ "負": {
+  "word": "まける",
+  "goals": [
+   "まけるを、つくろう。"
+  ],
+  "speech": "ひとが、おもい たからを せなかに しょった。かけっこで、ぬかされちゃう。まける。",
+  "caption": "たからを せおって {走|はし}ったら ぬかされた。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "貝",
+    "picture": "💰",
+    "motion": "still"
+   },
+   {
+    "part": "𠂊",
+    "picture": "🏃",
+    "motion": "walk"
+   }
+  ]
+ },
+ "部": {
+  "word": "ぶ",
+  "goals": [
+   "ぶを、つくろう。"
+  ],
+  "speech": "こどもが ちずに せんを ひいて、まちを みっつに わけた。ひとつずつが、ぶ。",
+  "caption": "ちずに {線|せん}を {引|ひ}いて {町|まち}を みっつに {分|わ}ける。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "⻏",
+    "picture": "🏘️",
+    "motion": "still"
+   },
+   {
+    "part": "咅",
+    "picture": "♪",
+    "motion": "enter"
+   }
+  ]
+ },
+ "服": {
+  "word": "ふく",
+  "goals": [
+   "ふくを、つくろう。"
+  ],
+  "speech": "よるに なって、おつきさまが でたよ。てで ふくを ぬいで、パジャマに きがえる。ふく。",
+  "caption": "お{月|つき}さまが {出|で}たら パジャマに {着|き}がえる。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "月",
+    "picture": "🌙",
+    "motion": "still"
+   },
+   {
+    "part": "𠬝",
+    "picture": "👕",
+    "motion": "enter"
+   }
+  ]
+ },
+ "福": {
+  "word": "ふく",
+  "goals": [
+   "ふくを、つくろう。"
+  ],
+  "speech": "かみさまに、たっぷり はいった つぼを おそなえ。いいこと いっぱい、ふく。",
+  "caption": "{神|かみ}さまに いっぱいの つぼを おそなえする。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "礻",
+    "picture": "⛩️",
+    "motion": "still"
+   },
+   {
+    "part": "畐",
+    "picture": "🏺",
+    "motion": "drop"
+   }
+  ]
+ },
+ "物": {
+  "word": "もの",
+  "goals": [
+   "ものを、つくろう。"
+  ],
+  "speech": "まきばに、くろ、しろ、ぶち、いろいろな うしが いる。いろんな ものの、もの。",
+  "caption": "いろいろな もようの {牛|うし}が いっぱい いる。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "牛",
+    "picture": "🐄",
+    "motion": "walk"
+   },
+   {
+    "part": "勿",
+    "picture": "🎨",
+    "motion": "shine"
+   }
+  ]
+ },
+ "平": {
+  "word": "たいら",
+  "goals": [],
+  "speech": "てんびんの りょうがわに、おなじ おもりを のせる。さおが、まっすぐ たいら。",
+  "caption": "てんびんに {同|おな}じ おもりを のせたら まっすぐ。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "⚖️",
+    "motion": "sway"
+   }
+  ]
+ },
+ "返": {
+  "word": "かえす",
+  "goals": [
+   "かえすを、つくろう。"
+  ],
+  "speech": "かりた ほんを もって、きた みちを くるりと ひきかえす。ありがとうと、かえす。",
+  "caption": "かりた {本|ほん}を {持|も}って {道|みち}を もどって {返|かえ}す。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "⻌",
+    "picture": "🛣️",
+    "motion": "still"
+   },
+   {
+    "part": "反",
+    "picture": "↩️",
+    "motion": "walk"
+   }
+  ]
+ },
+ "勉": {
+  "word": "べん",
+  "goals": [
+   "べんを、つくろう。"
+  ],
+  "speech": "むずかしい もんだいに、ちからを こめて、うーんと がんばる。べんきょうの、べん。",
+  "caption": "{力|ちから}を こめて うーんと がんばる。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "力",
+    "picture": "💪",
+    "motion": "shake"
+   },
+   {
+    "part": "免",
+    "picture": "😤",
+    "motion": "still"
+   }
+  ]
+ },
+ "放": {
+  "word": "はなす",
+  "goals": [
+   "はなすを、つくろう。"
+  ],
+  "speech": "ぼうを ふって、ひつじを、ひろい のはらの ほうへ。いっておいで、と はなす。",
+  "caption": "ぼうを ふって {羊|ひつじ}を {野原|のはら}へ {放|はな}す。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "攵",
+    "picture": "🪄",
+    "motion": "sway"
+   },
+   {
+    "part": "方",
+    "picture": "🐑",
+    "motion": "walk"
+   }
+  ]
+ },
+ "味": {
+  "word": "あじ",
+  "goals": [
+   "あじを、つくろう。"
+  ],
+  "speech": "きの えだの さきに、ちいさな み。くちに いれて、もぐもぐ。どんな、あじ。",
+  "caption": "えだの さきの {実|み}を ぱくり。どんな {味|あじ}？",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "口",
+    "picture": "👄",
+    "motion": "still"
+   },
+   {
+    "part": "未",
+    "picture": "🍒",
+    "motion": "drop"
+   }
+  ]
+ },
+ "命": {
+  "word": "いのち",
+  "goals": [
+   "いのちを、つくろう。"
+  ],
+  "speech": "ひざまずく ひとに、かみさまが、くちで つげる。だいじに いきなさい。いのち。",
+  "caption": "ひざまずく {人|ひと}に {神|かみ}さまが {口|くち}で つげる。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "口",
+    "picture": "👄",
+    "motion": "shake"
+   },
+   {
+    "part": "令",
+    "picture": "🧎",
+    "motion": "still"
+   }
+  ]
+ },
+ "面": {
+  "word": "めん",
+  "goals": [],
+  "speech": "あたまの なかの、かおの ところを、ぐるりと かこんだ しるし。おめんの めん。",
+  "caption": "{顔|かお}の ところを ぐるりと かこんだ しるし。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🙂",
+    "motion": "still"
+   }
+  ]
+ },
+ "問": {
+  "word": "とい",
+  "goals": [
+   "といを、つくろう。"
+  ],
+  "speech": "こどもが、もんの まえで、ごめんください。ききたい ことが あるよ。とい。",
+  "caption": "{門|もん}の {前|まえ}で {声|こえ}を かけて たずねる。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "口",
+    "picture": "👄",
+    "motion": "shake"
+   },
+   {
+    "part": "門",
+    "picture": "🚪",
+    "motion": "still"
+   }
+  ]
+ },
+ "役": {
+  "word": "やく",
+  "goals": [
+   "やくを、つくろう。"
+  ],
+  "speech": "おにいさんが、ぼうを もって、むらの みちを みまわる。みんなを まもる、だいじな やく。",
+  "caption": "ぼうを {持|も}って {道|みち}を {見回|みまわ}る。{大事|だいじ}な {役|やく}。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "彳",
+    "picture": "🚶",
+    "motion": "walk"
+   },
+   {
+    "part": "殳",
+    "picture": "🪵",
+    "motion": "sway"
+   }
+  ]
+ },
+ "薬": {
+  "word": "くすり",
+  "goals": [
+   "くすりを、つくろう。"
+  ],
+  "speech": "かぜを ひいた こに、おばあちゃんが、くさを にて のませる。やくの おとが つくよ。くすり。",
+  "caption": "おばあちゃんが {草|くさ}を にて {飲|の}ませて くれた。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "艹",
+    "picture": "🌿",
+    "motion": "sway"
+   },
+   {
+    "part": "楽",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "由": {
+  "word": "ゆう",
+  "goals": [],
+  "speech": "たんぼの まんなかから、めが ぴょこん。ここから はじまるよ。りゆうの ゆう。",
+  "caption": "{田|た}んぼの {真|ま}ん{中|なか}から めが ぴょこんと {出|で}た。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🌱",
+    "motion": "grow"
+   }
+  ]
+ },
+ "油": {
+  "word": "あぶら",
+  "goals": [
+   "あぶらを、つくろう。"
+  ],
+  "speech": "おかあさんが、フライパンに、とろりと たらす。ゆの おとが つくよ。あぶら。",
+  "caption": "お{母|かあ}さんが フライパンに {油|あぶら}を とろり。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "氵",
+    "picture": "💧",
+    "motion": "drop"
+   },
+   {
+    "part": "由",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "有": {
+  "word": "ある",
+  "goals": [
+   "あるを、つくろう。"
+  ],
+  "speech": "てに、おおきな おにくを、しっかり もって いる。ごちそうが、ある。",
+  "caption": "{手|て}に {大|おお}きな お{肉|にく}を しっかり {持|も}って いる。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "ナ",
+    "picture": "✋",
+    "motion": "enter"
+   },
+   {
+    "part": "月",
+    "picture": "🍖",
+    "motion": "still"
+   }
+  ]
+ },
+ "遊": {
+  "word": "あそぶ",
+  "goals": [
+   "あそぶを、つくろう。"
+  ],
+  "speech": "こどもが、はたを ふりふり、みちを はしる。みんなで、あそぶ。",
+  "caption": "はたを {持|も}った {子|こ}が {道|みち}を {通|とお}って {遊|あそ}びに {行|い}く。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "⻌",
+    "picture": "🛣️",
+    "motion": "still"
+   },
+   {
+    "part": "斿",
+    "picture": "🚩",
+    "motion": "walk"
+   }
+  ]
+ },
+ "予": {
+  "word": "よ",
+  "goals": [],
+  "speech": "あしたの よていを、かみに かく。かべの フックに、かけて おこう。よていの よ。",
+  "caption": "かべの フックに {予定|よてい}の {紙|かみ}を かけて おく。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🗓️",
+    "motion": "sway"
+   }
+  ]
+ },
+ "羊": {
+  "word": "ひつじ",
+  "goals": [],
+  "speech": "まえから みた、ひつじの あたま。くるんと まいた、つのが にほん。ひつじ。",
+  "caption": "くるんと まいた {角|つの}が 2{本|ほん}。{羊|ひつじ}の {頭|あたま}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🐏",
+    "motion": "sway"
+   }
+  ]
+ },
+ "洋": {
+  "word": "よう",
+  "goals": [
+   "ようを、つくろう。"
+  ],
+  "speech": "おおきな ふねで、ひろい うみを、どこまでも すすむ。ようの おとが つくよ。よう。",
+  "caption": "{大|おお}きな {船|ふね}で {広|ひろ}い {海|うみ}を わたる。ヨウの {音|おと}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "氵",
+    "picture": "🌊",
+    "motion": "sway"
+   },
+   {
+    "part": "羊",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "葉": {
+  "word": "は",
+  "goals": [
+   "はを、つくろう。"
+  ],
+  "speech": "おおきな きの えだに、うすい はっぱが いっぱい。かぜで、ひらひら。は。",
+  "caption": "{木|き}の えだに うすい {葉|は}っぱが ひらひら。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "艹",
+    "picture": "🌿",
+    "motion": "sway"
+   },
+   {
+    "part": "枼",
+    "picture": "🌳",
+    "motion": "grow"
+   }
+  ]
+ },
+ "陽": {
+  "word": "よう",
+  "goals": [
+   "ようを、つくろう。"
+  ],
+  "speech": "おかの うえで、こどもが ひなたぼっこ。おひさまが、ぽかぽか。たいようの よう。",
+  "caption": "おかの {上|うえ}で {日向|ひなた}ぼっこ。お{日|ひ}さまが ぽかぽか。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "⻖",
+    "picture": "⛰️",
+    "motion": "still"
+   },
+   {
+    "part": "昜",
+    "picture": "☀️",
+    "motion": "rise"
+   }
+  ]
+ },
+ "様": {
+  "word": "さま",
+  "goals": [
+   "さまを、つくろう。"
+  ],
+  "speech": "おおきな きの したで、ひつじが、みずを ごくごく。のんびり ひつじさま。",
+  "caption": "{木|き}の {下|した}で {羊|ひつじ}{様|さま}が {水|みず}を ごくごく。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "木",
+    "picture": "🌳",
+    "motion": "still"
+   },
+   {
+    "part": "羕",
+    "picture": "🐑",
+    "motion": "walk"
+   }
+  ]
+ },
+ "落": {
+  "word": "おちる",
+  "goals": [
+   "おちるを、つくろう。"
+  ],
+  "speech": "あきかぜが、ひゅう。こどもの あたまに、はっぱが ひらり。らくの おとが つくよ。おちる。",
+  "caption": "{秋風|あきかぜ}で {葉|は}っぱが ひらひら {落|お}ちる。ラクの {音|おと}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "艹",
+    "picture": "🍂",
+    "motion": "drop"
+   },
+   {
+    "part": "洛",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "流": {
+  "word": "ながれる",
+  "goals": [
+   "ながれるを、つくろう。"
+  ],
+  "speech": "こどもが、かわに ささぶねを うかべる。すいすい、どこまでも ながれる。",
+  "caption": "ささぶねが すいすい {流|なが}れる。リュウの {音|おと}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "氵",
+    "picture": "🌊",
+    "motion": "sway"
+   },
+   {
+    "part": "㐬",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "旅": {
+  "word": "たび",
+  "goals": [
+   "たびを、つくろう。"
+  ],
+  "speech": "はたを もった ひとに ついて、みんなで ならんで、とおくへ でかける。たび。",
+  "caption": "はたの あとに みんなで ならんで {遠|とお}くへ。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "㫃",
+    "picture": "🚩",
+    "motion": "sway"
+   },
+   {
+    "part": "从",
+    "picture": "👥",
+    "motion": "walk"
+   }
+  ]
+ },
+ "両": {
+  "word": "りょう",
+  "goals": [],
+  "speech": "かたに ぼうを のせて、みぎと ひだりに、バケツを ひとつずつ。りょうほうの りょう。",
+  "caption": "ぼうの {両|りょう}はしに バケツを さげて {運|はこ}ぶ。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "⚖️",
+    "motion": "sway"
+   }
+  ]
+ },
+ "緑": {
+  "word": "みどり",
+  "goals": [
+   "みどりを、つくろう。"
+  ],
+  "speech": "そめものやさんが、しろい いとを、くさいろに そめる。りょくの おとが つくよ。みどり。",
+  "caption": "そめもの{屋|や}さんが {白|しろ}い {糸|いと}を {緑|みどり}に そめる。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "糸",
+    "picture": "🧵",
+    "motion": "sway"
+   },
+   {
+    "part": "彔",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "礼": {
+  "word": "れい",
+  "goals": [
+   "れいを、つくろう。"
+  ],
+  "speech": "おまいりに きた こが、かみさまの まえで、ぺこりと おじぎ。れいの おとが つくよ。れい。",
+  "caption": "{神|かみ}さまの {前|まえ}で {深|ふか}く おじぎ。レイの {音|おと}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "礻",
+    "picture": "⛩️",
+    "motion": "still"
+   },
+   {
+    "part": "乙",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "列": {
+  "word": "れつ",
+  "goals": [
+   "れつを、つくろう。"
+  ],
+  "speech": "コックさんが、ほねつきの おにくを、ほうちょうで きりわける。ずらりと ならべて、いちれつ。",
+  "caption": "コックさんが お{肉|にく}を {切|き}り{分|わ}けて ずらりと ならべる。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "刂",
+    "picture": "🔪",
+    "motion": "shake"
+   },
+   {
+    "part": "歹",
+    "picture": "🍖",
+    "motion": "still"
+   }
+  ]
+ },
+ "練": {
+  "word": "れん",
+  "goals": [
+   "れんを、つくろう。"
+  ],
+  "speech": "はたおりの ひとが、いとを ぐつぐつ にて、なんども ねる。れんしゅうの れん。",
+  "caption": "{糸|いと}を なべで にて {何|なん}ども {練|ね}って やわらかく。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "糸",
+    "picture": "🧵",
+    "motion": "sway"
+   },
+   {
+    "part": "東",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "路": {
+  "word": "ろ",
+  "goals": [
+   "ろを、つくろう。"
+  ],
+  "speech": "えんそくの こどもたちが、ほそい みちを、てくてく あるく。ろの おとが つくよ。ろ。",
+  "caption": "{足|あし}で てくてく {歩|ある}いて {行|い}く {道|みち}。ロの {音|おと}。",
+  "kind": "naritachi",
+  "actors": [
+   {
+    "part": "足",
+    "picture": "🦶",
+    "motion": "walk"
+   },
+   {
+    "part": "各",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ]
+ },
+ "和": {
+  "word": "わ",
+  "goals": [
+   "わを、つくろう。"
+  ],
+  "speech": "とれたての おこめを、みんなで いただきます。にこにこ なかよし、へいわの わ。",
+  "caption": "いねの お{米|こめ}を {口|くち}に {入|い}れて みんな にっこり。",
+  "kind": "oboekata",
+  "actors": [
+   {
+    "part": "口",
+    "picture": "😋",
+    "motion": "shake"
+   },
+   {
+    "part": "禾",
+    "picture": "🌾",
+    "motion": "sway"
+   }
+  ]
  }
 }

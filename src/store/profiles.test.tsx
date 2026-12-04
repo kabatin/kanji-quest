@@ -118,7 +118,7 @@ describe('「だれが あそぶ？」の画面', () => {
     await user.click(await screen.findByRole('button', { name: 'あんないを とばす' }))
     await user.click(await screen.findByRole('button', { name: /^コインを/ }))
     expect(screen.getByRole('button', { name: 'あそぶ ひと: はな。きりかえる' })).toBeInTheDocument()
-    expect(screen.getByRole('button', { name: /^ずかん/ })).toHaveTextContent('0 / 240')
+    expect(screen.getByRole('button', { name: /^ずかん/ })).toHaveTextContent('0 / 440')
     expect(profiles().profiles).toHaveLength(2)
   })
 
@@ -131,7 +131,7 @@ describe('「だれが あそぶ？」の画面', () => {
     expect(screen.getByRole('heading', { name: 'だれが あそぶ？' })).toBeInTheDocument()
     expect(screen.queryByRole('button', { name: '← ホーム' })).not.toBeInTheDocument()
     await user.click(screen.getByRole('button', { name: 'プレイヤー1 で あそぶ' }))
-    expect(screen.getByRole('button', { name: /^ずかん/ })).toHaveTextContent('1 / 240')
+    expect(screen.getByRole('button', { name: /^ずかん/ })).toHaveTextContent('1 / 440')
   })
 
   it('「なおす」で、名前を変えたり 消したり できる(消す前に たしかめる)', async () => {

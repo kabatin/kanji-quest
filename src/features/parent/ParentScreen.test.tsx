@@ -43,19 +43,19 @@ function seedActive() {
 }
 
 describe('保護者の画面: 学習のようす', () => {
-  it('文の まとめ・これまでの数・習熟マップ(240字・凡例の数・苦手の印)・伸び・割合 が出る', () => {
+  it('文の まとめ・これまでの数・習熟マップ(440字・凡例の数・苦手の印)・伸び・割合 が出る', () => {
     seedActive()
     renderScreen()
     expect(screen.getByRole('heading', { name: '保護者の方へ' })).toBeInTheDocument()
     const summary = screen.getByRole('region', { name: 'プレイヤー1さんの まとめ' })
     expect(summary).toHaveTextContent('この1週間で2字を覚え')
-    expect(within(summary).getByText('覚えた字').nextElementSibling).toHaveTextContent('3 / 240字')
+    expect(within(summary).getByText('覚えた字').nextElementSibling).toHaveTextContent('3 / 440字')
     expect(within(summary).getByText('自力で書けた字').nextElementSibling).toHaveTextContent('1字')
 
     const map = screen.getByRole('region', { name: '習熟マップ' })
-    expect(within(map).getAllByRole('button')).toHaveLength(240)
+    expect(within(map).getAllByRole('button')).toHaveLength(440)
     const legend = within(map).getByRole('list', { name: '凡例' })
-    expect(legend).toHaveTextContent('まだ237')
+    expect(legend).toHaveTextContent('まだ437')
     expect(legend).toHaveTextContent('見ないで書ける1')
     expect(legend).toHaveTextContent('苦手1')
     expect(within(map).getByRole('button', { name: `${FIRST[1]} 学んだ・苦手(2回)` })).toHaveAttribute('data-weak', 'true')
@@ -92,7 +92,7 @@ describe('保護者の画面: 学習のようす', () => {
     await user.click(screen.getByRole('tab', { name: 'はな' }))
     const summary = screen.getByRole('region', { name: 'はなさんの まとめ' })
     expect(summary).toHaveTextContent('まだ記録がありません')
-    expect(within(summary).getByText('覚えた字').nextElementSibling).toHaveTextContent('0 / 240字')
+    expect(within(summary).getByText('覚えた字').nextElementSibling).toHaveTextContent('0 / 440字')
     expect(screen.getByRole('region', { name: '週ごとの伸び' })).toHaveTextContent('まだ覚えた字がありません')
     expect(useProfiles.getState().activeId).toBe('p1')
     await user.click(screen.getByRole('button', { name: `${FIRST[0]} まだ` }))

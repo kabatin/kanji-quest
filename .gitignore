@@ -31,3 +31,6 @@ playwright-report
 
 # 場面の コマ送りの画像(scripts/scene-sheet.mjs が作る)
 .scene-sheets
+
+# KanjiVG の SVG(node scripts/fetch-kanjivg.mjs .kanjivg で取得する)
+.kanjivg

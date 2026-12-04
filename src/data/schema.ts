@@ -35,7 +35,7 @@ export const patternSchema = z.enum(['tantai', 'kurikaeshi', 'sayuu', 'jouge', '
 export const kanjiSchema = z.object({
   char: z.string().min(1),
   /** 習う学年 */
-  grade: z.union([z.literal(1), z.literal(2)]),
+  grade: z.union([z.literal(1), z.literal(2), z.literal(3)]),
   yomi: z.string().min(1),
   /** 手描きアイコンの名前、または絵文字 */
   icon: z.string().min(1),

@@ -64,6 +64,8 @@ try {
       console.error(`× ${char}: 場面を 描けません(${source})${detail ? `\n   ${detail}` : state === 'timeout' ? '\n   読みこみが 終わりません' : '\n   ファイルが ありません'}`)
       continue
     }
+    // コマが多い字・--big では 画面が たて長に なる。たて向きの「よこに してね」(rotate.css)に かくされない ように する
+    await page.addStyleTag({ content: '#root { visibility: visible !important; } .rotate-guide { display: none !important; }' })
     if (big) await page.addStyleTag({ content: '.scene-sheet__grid { grid-template-columns: repeat(3, 1fr) !important; }' })
     // コマが ぜんぶ入るよう、画面の高さを 一覧に合わせる
     const height = await page.locator('.scene-sheet__grid').evaluate((grid) => Math.ceil(grid.getBoundingClientRect().height) + 160)

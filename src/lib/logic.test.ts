@@ -86,9 +86,9 @@ describe('level', () => {
 })
 
 describe('stages', () => {
-  it('240字を5字ずつ48ステージ、8ステージずつ6エリアに分ける', () => {
-    expect(AREAS).toHaveLength(6)
-    expect(ALL_STAGES).toHaveLength(48)
+  it('440字を5字ずつ88ステージ、8ステージずつ11エリアに分ける', () => {
+    expect(AREAS).toHaveLength(11)
+    expect(ALL_STAGES).toHaveLength(88)
     for (const stage of ALL_STAGES) expect(stage.kanji).toHaveLength(STAGE_SIZE)
     expect(new Set(ALL_STAGES.flatMap((s) => s.kanji)).size).toBe(KANJI.length)
   })
@@ -96,7 +96,8 @@ describe('stages', () => {
   it('1年生の字が先で、学年の中では画数の少ない字から出てくる', () => {
     const grade = (char: string) => KANJI.find((k) => k.char === char)?.grade
     expect(ALL_STAGES.slice(0, 16).every((s) => s.kanji.every((c) => grade(c) === 1))).toBe(true)
-    expect(ALL_STAGES.slice(16).every((s) => s.kanji.every((c) => grade(c) === 2))).toBe(true)
+    expect(ALL_STAGES.slice(16, 48).every((s) => s.kanji.every((c) => grade(c) === 2))).toBe(true)
+    expect(ALL_STAGES.slice(48).every((s) => s.kanji.every((c) => grade(c) === 3))).toBe(true)
     expect(ALL_STAGES[0].kanji).toContain('一')
     const strokesOf = (char: string) => fullGlyph(char).strokes.length
     const first = ALL_STAGES.slice(0, 16).flatMap((s) => s.kanji).map(strokesOf)
@@ -149,9 +150,11 @@ describe('stages', () => {
   })
 
   it('ステージもエリアも学年ごとに分かれている', () => {
-    expect(AREAS.map((a) => a.grade)).toEqual([1, 1, 2, 2, 2, 2])
+    expect(AREAS.map((a) => a.grade)).toEqual([1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 3])
     expect(stagesOfGrade(AREAS, 1)).toHaveLength(16)
     expect(stagesOfGrade(AREAS, 2).every((s) => s.grade === 2)).toBe(true)
+    expect(stagesOfGrade(AREAS, 3)).toHaveLength(40)
+    expect(stagesOfGrade(AREAS, 3).every((s) => s.grade === 3)).toBe(true)
   })
 
   it('そつぎょうしけん は、学年の字を全部学び、ボスを全部たおすと開く', () => {
@@ -189,7 +192,7 @@ describe('stages', () => {
     expect(nextStep(AREAS, grade1Kanji, grade1)).toEqual({ kind: 'exam', grade: 1, areaIndex: 1 })
     expect(nextStep(AREAS, grade1Kanji, { ...grade1, [examId(1)]: 'd' })).toMatchObject({ kind: 'learn', stage: ALL_STAGES[16] })
     const everything = ALL_STAGES.flatMap((s) => s.kanji)
-    const allCleared = Object.fromEntries([...AREAS.flatMap((a) => a.bosses.map((b) => b.id)), examId(1), examId(2)].map((id) => [id, 'd']))
+    const allCleared = Object.fromEntries([...AREAS.flatMap((a) => a.bosses.map((b) => b.id)), examId(1), examId(2), examId(3)].map((id) => [id, 'd']))
     expect(nextStep(AREAS, everything, allCleared)).toEqual({ kind: 'done' })
   })
 

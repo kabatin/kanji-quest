@@ -9,8 +9,11 @@ const chars = (target: string, partId: string) =>
     ?.kanji.map((k) => k.char)
 
 describe('findRelated', () => {
-  it('さんずいの仲間: 海 → 活・汽・池', () => {
-    expect(chars('海', '氵')).toEqual(['活', '汽', '池'])
+  it('さんずいの仲間: 海 → 活・汽・池(3年生の 泳・温 なども 入る)', () => {
+    const nakama = chars('海', '氵') ?? []
+    expect(nakama).not.toContain('海')
+    expect(nakama.slice(0, 3)).toEqual(['活', '汽', '池'])
+    expect(nakama).toEqual(expect.arrayContaining(['泳', '温', '漢']))
   })
 
   it('木の仲間に、林・森・休が入る', () => {

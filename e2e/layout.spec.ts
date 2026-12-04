@@ -4,7 +4,7 @@ import { openApp, SIZES } from './auditSetup.js'
 import { writeStrokes } from './learnFlow.js'
 
 // 主要な画面で「文字の はみ出し」「部品の かさなり」「画面の外」「キツキツ」が 0件であること。
-// 中身が いちばん長くなる記録(なまえ8もじ・コイン 99999・レベル 80・れんぞく 365・240字)で見る。
+// 中身が いちばん長くなる記録(なまえ8もじ・コイン 99999・レベル 80・れんぞく 365・440字)で見る。
 async function clean(page: Page, label: string): Promise<void> {
   expect(formatIssues(await auditLayout(page)), label).toEqual([])
 }

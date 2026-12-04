@@ -64,7 +64,7 @@ test('「つづきから」で学び、指で書くと はんこ が押されて
   await expect(page.locator('.result__stamps .stamp.is-on')).toHaveCount(2)
 
   await page.reload()
-  await expect(page.getByRole('button', { name: /^ずかん/ })).toContainText('1 / 240')
+  await expect(page.getByRole('button', { name: /^ずかん/ })).toContainText('1 / 440')
   await expect(page.getByRole('dialog')).toHaveCount(0)
 })
 
@@ -84,6 +84,8 @@ test('休: 人が木にもたれる物語のあと、亻と木を組み合わせ
 })
 
 test('どの画面もタブレットの画面内に収まり、ページ全体はスクロールしない', async ({ page }) => {
+  // たくさんの画面を 回るので、時間を 長めに とる(ほかのテストと いっしょに走ると 30秒では 足りないことがある)
+  test.setTimeout(90_000)
   await start(page)
   expect(await overflow(page)).toEqual(FITS)
 
