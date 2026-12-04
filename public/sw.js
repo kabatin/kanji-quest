@@ -41,18 +41,30 @@ self.addEventListener('activate', (event) => {
   )
 })
 
+/** 音声を 同時に いくつ 取りに行くか(1本ずつだと、数が多くて 時間が かかる) */
+const VOICE_PARALLEL = 6
+
 async function cacheVoice() {
   const list = await loadList()
   const cache = await caches.open(VOICE_PREFIX + list.voiceVersion)
-  for (const url of list.voice) {
-    if (await cache.match(url, { ignoreVary: true })) continue
-    try {
-      await cache.add(url)
-    } catch {
-      // とちゅうで電波が切れたときは、次に開いたときに続きから保存する
-      return
+  // もう保存してあるものは、1回で まとめて しらべる
+  const have = new Set((await cache.keys()).map((request) => request.url))
+  const todo = list.voice.filter((url) => !have.has(new URL(url, self.location.href).href))
+  let next = 0
+  let stopped = false
+  const worker = async () => {
+    while (!stopped && next < todo.length) {
+      const url = todo[next]
+      next += 1
+      try {
+        await cache.add(url)
+      } catch {
+        // とちゅうで電波が切れたときは、次に開いたときに続きから保存する
+        stopped = true
+      }
     }
   }
+  await Promise.all(Array.from({ length: VOICE_PARALLEL }, worker))
 }
 
 self.addEventListener('message', (event) => {
