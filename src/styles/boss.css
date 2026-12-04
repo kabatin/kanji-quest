@@ -621,6 +621,7 @@
 }
 
 .kaku__goal-icon {
+  flex: none;
   width: 56px;
   height: 56px;
 }
@@ -629,6 +630,17 @@
   font-family: var(--font-display);
   font-weight: 400;
   font-size: 1.7rem;
+}
+
+.kaku__goal .yomi-clue {
+  --yomi-size: 1.7rem;
+  /* よこの らん は せまいので、16字の 手がかり が 1行に 入る 大きさ */
+  --cue-size: 0.95rem;
+}
+
+.kaku__goal-sound {
+  flex: none;
+  font-size: 1.3rem;
 }
 
 .kaku__note {

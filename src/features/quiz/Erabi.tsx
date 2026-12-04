@@ -1,12 +1,14 @@
 import { useEffect, useState } from 'react'
 import { KanjiGlyph } from '../../components/KanjiGlyph'
 import { PartIcon } from '../../components/PartIcon'
+import { YomiClue } from '../../components/YomiClue'
 import { getNarration } from '../../data/narration'
 import { fullGlyph } from '../../data/strokes'
 import { plainText } from '../../lib/kanjiText'
 import type { ErabiQuestion } from '../../lib/quiz'
+import { promptLabel } from '../../lib/readings'
 import { useFeedback } from '../../lib/useFeedback'
-import { voiceId } from '../../lib/voice'
+import { promptVoice, voiceId } from '../../lib/voice'
 
 /** 正解を見せてから次へ進むまでの時間 */
 export const ERABI_DONE_MS = 800
@@ -17,7 +19,10 @@ type Props = {
   readonly onSolved: (mistakes: number) => void
 }
 
-/** 絵と読み(または なりたちの話)を見て(聞いて)、合う漢字を4字からえらぶ。 */
+/**
+ * 絵と読み(または なりたちの話)を見て(聞いて)、合う漢字を4字からえらぶ。
+ * 読みの お題は、音・訓 と ことばの 手がかり(「さくしゃ の しゃ」)を出し、手がかり の 音声を 鳴らす。
+ */
 export function Erabi({ question, onSolved }: Props) {
   const { kanji } = question
   const { play, say } = useFeedback()
@@ -25,10 +30,11 @@ export function Erabi({ question, onSolved }: Props) {
   const [solved, setSolved] = useState(false)
   const mistakes = wrong.length
   const isStory = question.clue === 'story'
-  const clip = isStory ? voiceId.explain(kanji.char) : voiceId.word(kanji.char)
+  const prompt = promptVoice(kanji)
+  const clip = isStory ? voiceId.explain(kanji.char) : prompt.clip
   // なりたちの話は、答えの漢字が見えてしまわないよう、ひらがなだけで出す
   const story = isStory ? plainText(getNarration(kanji.char).caption) : ''
-  const spoken = isStory ? story : kanji.yomi
+  const spoken = isStory ? story : prompt.text
 
   useEffect(() => {
     say(clip, spoken)
@@ -58,9 +64,9 @@ export function Erabi({ question, onSolved }: Props) {
           <span className="kumi__goal-text">この かんじは どれ？ 🔊</span>
         </button>
       ) : (
-        <button type="button" className="kumi__goal" onClick={() => say(clip, spoken)} aria-label={`${kanji.yomi} は どれ`}>
+        <button type="button" className="kumi__goal" onClick={() => say(clip, spoken)} aria-label={`${promptLabel(kanji)} は どれ`}>
           <PartIcon id={kanji.icon} className="kumi__goal-icon" />
-          <span className="kumi__goal-label">{kanji.yomi}</span>
+          <YomiClue kanji={kanji} />
           <span className="kumi__goal-text">は どれ？ 🔊</span>
         </button>
       )}

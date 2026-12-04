@@ -1,5 +1,7 @@
 import manifest from '../assets/voice-manifest.json'
+import type { Kanji } from '../data/schema'
 import { duckMusic } from './music'
+import { hasCue } from './readings'
 import { audioContext } from './sound'
 import { speak } from './speech'
 
@@ -7,11 +9,21 @@ const CLIPS: ReadonlySet<string> = new Set(manifest.clips)
 
 const codepoint = (char: string): string => (char.codePointAt(0) ?? 0).toString(16)
 
-/** 事前に作った音声クリップの ID。決め方は scripts/build-voice.mjs と同じ。 */
+/** 事前に作った音声クリップの ID。決め方は scripts/voice-logic.mjs の listClips と同じ。 */
 export const voiceId = {
   word: (char: string) => `word-${codepoint(char)}`,
+  /** ことばの 手がかり(例「びょういんの、いん。」)。手がかり の ある字だけ */
+  cue: (char: string) => `cue-${codepoint(char)}`,
   explain: (char: string) => `explain-${codepoint(char)}`,
   goal: (char: string, stepIndex: number) => `goal-${codepoint(char)}-${stepIndex}`,
+}
+
+/**
+ * お題(えらぶ・書く・パーツえらび)で 鳴らす 音声と、音声が ないときに 読み上げる文。
+ * 手がかり が ある字は 手がかり の 音声。ない字(読みの データが まだ ない字)は、同じ文に なるので これまでの 読みの 音声。
+ */
+export function promptVoice(kanji: Pick<Kanji, 'char' | 'yomi' | 'on' | 'kun' | 'cue'>): { readonly clip: string; readonly text: string } {
+  return hasCue(kanji) ? { clip: voiceId.cue(kanji.char), text: kanji.cue } : { clip: voiceId.word(kanji.char), text: kanji.yomi }
 }
 
 export type VoiceResult = 'clip' | 'speech' | 'none'

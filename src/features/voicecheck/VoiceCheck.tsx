@@ -21,7 +21,7 @@ type Filter = 'all' | 'todo' | 'flag' | 'suspect'
 type KindFilter = 'all' | ClipKind
 
 const FILTER_LABEL: Record<Filter, string> = { all: 'ぜんぶ', todo: 'まだ聞いていない', flag: 'なおしたい', suspect: '自動検出で あやしい' }
-const KIND_LABEL: Record<KindFilter, string> = { all: 'ぜんぶの種類', word: 'よみ', explain: 'せつめい', goal: 'おだい' }
+const KIND_LABEL: Record<KindFilter, string> = { all: 'ぜんぶの種類', word: 'よみ', cue: 'てがかり', explain: 'せつめい', goal: 'おだい' }
 
 /** 学ぶ順(学年・ステージの順)に ならべた、ぜんぶのクリップ。 */
 function orderedClips(): readonly (Clip & { readonly grade: number })[] {

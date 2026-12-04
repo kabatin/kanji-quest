@@ -3,6 +3,7 @@ import { getKanji, KANJI } from '../data/kanji'
 import { getPart } from '../data/parts'
 import { fullGlyph } from '../data/strokes'
 import { buildChoices, buildErabi, buildQuestion, buildQuiz, CHOICE_COUNT, questionFor, shuffle, type Rng } from './quiz'
+import { sharesReading } from './readings'
 
 /** 再現できる乱数 */
 function seeded(seed: number): Rng {
@@ -61,6 +62,34 @@ describe('えらびの問題', () => {
       }
     }
   })
+
+  it('正解と 同じ読みの字は、はずれに 入れない(社 と 者、員 と 院)', () => {
+    // 字の少ない 組で ためす(同じ読みの字が かならず 近くに いる)
+    const pool = [...'社者員院車見言花'].map(getKanji)
+    for (let seed = 1; seed <= 30; seed += 1) {
+      expect(buildErabi(getKanji('社'), pool, seeded(seed)).choices).not.toContain('者')
+      expect(buildErabi(getKanji('者'), pool, seeded(seed)).choices).not.toContain('社')
+      expect(buildErabi(getKanji('院'), pool, seeded(seed), 'story').choices).not.toContain('員')
+    }
+  })
+
+  it('音・訓・よみ の どれか 1つでも 同じなら のぞく(カタカナ・ひらがな の ちがいは みない)', () => {
+    // 山 に 音読み サン を 持たせると、よみ が「さん」の 三 は 同じ読みの字に なる
+    const yama = { ...getKanji('山'), on: ['サン'], kun: ['やま'], cue: 'たかい やま' }
+    const list = KANJI.map((k) => (k.char === '山' ? yama : k))
+    for (let seed = 1; seed <= 30; seed += 1) expect(buildErabi(yama, list, seeded(seed)).choices).not.toContain('三')
+  })
+
+  it('どの字でも 4択で、はずれは 正解と 同じ読みを 持たない', () => {
+    for (const kanji of KANJI) {
+      for (let seed = 1; seed <= 10; seed += 1) {
+        const question = buildErabi(kanji, KANJI, seeded(seed))
+        expect(question.choices).toHaveLength(CHOICE_COUNT)
+        for (const char of question.choices.filter((c) => c !== kanji.char)) expect(sharesReading(getKanji(char), kanji), `${kanji.char} と ${char}`).toBe(false)
+      }
+    }
+    // 440字 × 10とおり を ぜんぶ ためす。カバレッジを はかる ときは おそく なるので、時間を 長めに とる
+  }, 30_000)
 
   it('分けられない字は必ず「えらび」、分けられる字は両方の形で出る', () => {
     for (let seed = 1; seed <= 10; seed += 1) expect(questionFor(getKanji('山'), KANJI, seeded(seed)).type).toBe('erabi')

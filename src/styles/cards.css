@@ -140,6 +140,7 @@ button.part-card--plain {
 }
 
 .kumi__goal-icon {
+  flex: none;
   width: 56px;
   height: 56px;
 }
@@ -153,6 +154,54 @@ button.part-card--plain {
 .kumi__goal-text {
   font-size: 1.2rem;
   color: var(--muted);
+}
+
+/* お題の 読み(src/components/YomiClue.tsx): 1行目 音・訓「シャ・もの」、2行目 ことばの 手がかり「さくしゃ の しゃ」。
+   読みが 長いほど(data-size m・l)文字を 小さくし、はいりきらなければ 読みの きれめ で おりかえす。
+   大きさは 置く場所ごとに --yomi-size・--cue-size で きめる */
+.yomi-clue {
+  --yomi-size: 1.8rem;
+  --cue-size: 1.05rem;
+  --yomi-scale: 1;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  line-height: 1.2;
+  text-align: left;
+}
+
+.yomi-clue[data-size='m'] {
+  --yomi-scale: 0.8;
+}
+
+.yomi-clue[data-size='l'] {
+  --yomi-scale: 0.66;
+}
+
+.yomi-clue__readings {
+  display: flex;
+  flex-wrap: wrap;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: calc(var(--yomi-size) * var(--yomi-scale));
+}
+
+.yomi-clue__reading {
+  white-space: nowrap;
+}
+
+/* 手がかり は ことばの きれめ(空白)で おりかえす(さいごの よみ を まんなかで わけない) */
+.yomi-clue__cue {
+  margin-top: 2px;
+  font-size: var(--cue-size);
+  color: var(--muted);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.yomi-clue__cue strong {
+  color: var(--ink);
 }
 
 .kumi__fixed {

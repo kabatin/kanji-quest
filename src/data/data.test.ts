@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { getKanji, KANJI, kanjiOfGrade } from './kanji'
-import { getPart, PARTS } from './parts'
+import { getPart, partIn, PARTS, withPartName } from './parts'
 import { fitViewBox, fullGlyph, getStrokes, glyphKey, strokeCount, unionBBox } from './strokes'
 
 describe('漢字データ', () => {
@@ -52,6 +52,37 @@ describe('漢字データ', () => {
     expect(() => getKanji('鬱')).toThrow('漢字が見つかりません')
     expect(() => getPart('nai')).toThrow('部位が見つかりません')
     expect(getKanji('海').yomi).toBe('うみ')
+  })
+})
+
+describe('字の中の 部位(partIn)', () => {
+  // フィクスチャ: 本物の 部位の名前の データ(scripts/part-names)に たよらないよう、上書きは テストの 中で 決めた字で 見る
+  const iku = { ...getKanji('育'), partNames: { 月: { label: 'からだ', kind: 'imi' as const, icon: '🫀' } } }
+  const ro = { ...getKanji('路'), partNames: { 各: { label: 'ろ', kind: 'oto' as const } } }
+
+  it('上書きが ない字・部位は、もとの 部位の まま', () => {
+    expect(partIn({ ...getKanji('朝'), partNames: undefined }, '月')).toEqual(getPart('月'))
+    expect(partIn(iku, '𠫓')).toEqual(getPart('𠫓'))
+  })
+
+  it('上書きが ある字では 名前・種類・絵を かえる。形は もとの まま で、かえた しるし(renamed)を つける', () => {
+    expect(partIn(iku, '月')).toEqual({ ...getPart('月'), label: 'からだ', kind: 'imi', icon: '🫀', renamed: true })
+    expect(partIn(iku, '月').glyph).toEqual(getPart('月').glyph)
+  })
+
+  it('絵の ない 上書きでは、もとの 絵を のこさない', () => {
+    const part = partIn(ro, '各')
+    expect(part).toMatchObject({ id: '各', label: 'ろ', kind: 'oto', renamed: true })
+    expect(part.icon).toBeUndefined()
+  })
+
+  it('withPartName は わたした 部位の一覧の 部位にも 使える。ない部位は エラー', () => {
+    expect(withPartName(getPart('月'), iku).label).toBe('からだ')
+    expect(() => partIn(iku, 'nai')).toThrow('部位が見つかりません')
+  })
+
+  it('生成した データの 上書きは、その字の 部位にだけ ある', () => {
+    for (const kanji of KANJI) for (const id of Object.keys(kanji.partNames ?? {})) expect(kanji.parts).toContain(id)
   })
 })
 

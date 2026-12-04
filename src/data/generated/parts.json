@@ -115,9 +115,9 @@
  },
  {
   "id": "王",
-  "label": "おう",
+  "label": "たま",
   "kind": "imi",
-  "icon": "👑",
+  "icon": "💎",
   "glyph": {
    "source": "王",
    "strokes": [
@@ -291,9 +291,9 @@
  },
  {
   "id": "止",
-  "label": "とまる",
+  "label": "あし",
   "kind": "imi",
-  "icon": "🛑",
+  "icon": "🦶",
   "glyph": {
    "source": "止",
    "strokes": [
@@ -351,8 +351,9 @@
  },
  {
   "id": "寸",
-  "label": "すん",
-  "kind": "oto",
+  "label": "て",
+  "kind": "imi",
+  "icon": "✋",
   "glyph": {
    "source": "村",
    "strokes": [
@@ -1097,9 +1098,9 @@
  },
  {
   "id": "八",
-  "label": "はち",
+  "label": "わける",
   "kind": "imi",
-  "icon": "8️⃣",
+  "icon": "👐",
   "glyph": {
    "source": "八",
    "strokes": [
@@ -3120,7 +3121,7 @@
  },
  {
   "id": "主",
-  "label": "ぬし",
+  "label": "ろうそく",
   "kind": "imi",
   "icon": "🕯️",
   "glyph": {
@@ -3383,9 +3384,9 @@
  },
  {
   "id": "自",
-  "label": "じ",
+  "label": "はな",
   "kind": "imi",
-  "icon": "🙋",
+  "icon": "👃",
   "glyph": {
    "source": "自",
    "strokes": [
@@ -3825,7 +3826,7 @@
  },
  {
   "id": "丙",
-  "label": "へい",
+  "label": "びょう",
   "kind": "oto",
   "glyph": {
    "source": "病",

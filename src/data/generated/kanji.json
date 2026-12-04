@@ -3,6 +3,13 @@
   "char": "一",
   "grade": 1,
   "yomi": "いち",
+  "on": [
+   "イチ"
+  ],
+  "kun": [
+   "ひとつ"
+  ],
+  "cue": "いちねんせい の いち",
   "icon": "1️⃣",
   "pattern": "tantai",
   "parts": [
@@ -14,6 +21,14 @@
   "char": "右",
   "grade": 1,
   "yomi": "みぎ",
+  "on": [
+   "ウ",
+   "ユウ"
+  ],
+  "kun": [
+   "みぎ"
+  ],
+  "cue": "みぎて の みぎ",
   "icon": "👉",
   "pattern": "jouge",
   "parts": [
@@ -47,6 +62,14 @@
   "char": "雨",
   "grade": 1,
   "yomi": "あめ",
+  "on": [
+   "ウ"
+  ],
+  "kun": [
+   "あめ",
+   "あま"
+  ],
+  "cue": "ざあざあ ふる あめ",
   "icon": "rain",
   "pattern": "tantai",
   "parts": [
@@ -58,6 +81,11 @@
   "char": "円",
   "grade": 1,
   "yomi": "えん",
+  "on": [
+   "エン"
+  ],
+  "kun": [],
+  "cue": "ひゃくえん の えん",
   "icon": "💴",
   "pattern": "tantai",
   "parts": [],
@@ -67,6 +95,11 @@
   "char": "王",
   "grade": 1,
   "yomi": "おう",
+  "on": [
+   "オウ"
+  ],
+  "kun": [],
+  "cue": "おうさま の おう",
   "icon": "👑",
   "pattern": "tantai",
   "parts": [
@@ -78,6 +111,14 @@
   "char": "音",
   "grade": 1,
   "yomi": "おと",
+  "on": [
+   "オン"
+  ],
+  "kun": [
+   "おと",
+   "ね"
+  ],
+  "cue": "ピアノ の おと",
   "icon": "🔔",
   "pattern": "jouge",
   "parts": [
@@ -116,6 +157,16 @@
   "char": "下",
   "grade": 1,
   "yomi": "した",
+  "on": [
+   "カ",
+   "ゲ"
+  ],
+  "kun": [
+   "した",
+   "さがる",
+   "おりる"
+  ],
+  "cue": "つくえ の した",
   "icon": "⬇️",
   "pattern": "tantai",
   "parts": [],
@@ -125,6 +176,13 @@
   "char": "火",
   "grade": 1,
   "yomi": "ひ",
+  "on": [
+   "カ"
+  ],
+  "kun": [
+   "ひ"
+  ],
+  "cue": "めらめら もえる ひ",
   "icon": "🔥",
   "pattern": "tantai",
   "parts": [
@@ -136,6 +194,13 @@
   "char": "花",
   "grade": 1,
   "yomi": "はな",
+  "on": [
+   "カ"
+  ],
+  "kun": [
+   "はな"
+  ],
+  "cue": "チューリップ の はな",
   "icon": "flower",
   "pattern": "jouge",
   "parts": [
@@ -171,6 +236,11 @@
   "char": "貝",
   "grade": 1,
   "yomi": "かい",
+  "on": [],
+  "kun": [
+   "かい"
+  ],
+  "cue": "かいがら の かい",
   "icon": "🐚",
   "pattern": "tantai",
   "parts": [
@@ -182,6 +252,13 @@
   "char": "学",
   "grade": 1,
   "yomi": "まなぶ",
+  "on": [
+   "ガク"
+  ],
+  "kun": [
+   "まなぶ"
+  ],
+  "cue": "がっこうで まなぶ",
   "icon": "🎒",
   "pattern": "tantai",
   "parts": [],
@@ -191,6 +268,11 @@
   "char": "気",
   "grade": 1,
   "yomi": "き",
+  "on": [
+   "キ"
+  ],
+  "kun": [],
+  "cue": "げんき の き",
   "icon": "💨",
   "pattern": "tantai",
   "parts": [],
@@ -200,6 +282,14 @@
   "char": "九",
   "grade": 1,
   "yomi": "きゅう",
+  "on": [
+   "キュウ",
+   "ク"
+  ],
+  "kun": [
+   "ここのつ"
+  ],
+  "cue": "はち の つぎ の きゅう",
   "icon": "9️⃣",
   "pattern": "tantai",
   "parts": [
@@ -211,6 +301,14 @@
   "char": "休",
   "grade": 1,
   "yomi": "やすむ",
+  "on": [
+   "キュウ"
+  ],
+  "kun": [
+   "やすむ",
+   "やすめる"
+  ],
+  "cue": "がっこうを やすむ",
   "icon": "😴",
   "pattern": "sayuu",
   "parts": [
@@ -245,6 +343,11 @@
   "char": "玉",
   "grade": 1,
   "yomi": "たま",
+  "on": [],
+  "kun": [
+   "たま"
+  ],
+  "cue": "おとしだま の たま",
   "icon": "🔮",
   "pattern": "kakomu",
   "parts": [
@@ -273,12 +376,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "王": {
+    "label": "ほうせき",
+    "kind": "imi",
+    "icon": "💎"
+   }
+  }
  },
  {
   "char": "金",
   "grade": 1,
   "yomi": "かね",
+  "on": [
+   "キン"
+  ],
+  "kun": [
+   "かね"
+  ],
+  "cue": "おかね の かね",
   "icon": "💰",
   "pattern": "tantai",
   "parts": [
@@ -290,6 +407,15 @@
   "char": "空",
   "grade": 1,
   "yomi": "そら",
+  "on": [
+   "クウ"
+  ],
+  "kun": [
+   "そら",
+   "あく",
+   "から"
+  ],
+  "cue": "あおい そら",
   "icon": "🌤️",
   "pattern": "jouge",
   "parts": [
@@ -320,12 +446,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "工": {
+    "label": "くう",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "月",
   "grade": 1,
   "yomi": "つき",
+  "on": [
+   "ゲツ",
+   "ガツ"
+  ],
+  "kun": [
+   "つき"
+  ],
+  "cue": "よぞら の つき",
   "icon": "moon",
   "pattern": "tantai",
   "parts": [
@@ -337,6 +477,13 @@
   "char": "犬",
   "grade": 1,
   "yomi": "いぬ",
+  "on": [
+   "ケン"
+  ],
+  "kun": [
+   "いぬ"
+  ],
+  "cue": "わんわん ほえる いぬ",
   "icon": "🐕",
   "pattern": "kakomu",
   "parts": [
@@ -363,12 +510,33 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "大": {
+    "label": "からだ",
+    "kind": "imi",
+    "icon": "🐕"
+   },
+   "丶": {
+    "label": "みみ",
+    "kind": "imi",
+    "icon": "👂"
+   }
+  }
  },
  {
   "char": "見",
   "grade": 1,
   "yomi": "みる",
+  "on": [
+   "ケン"
+  ],
+  "kun": [
+   "みる",
+   "みえる",
+   "みせる"
+  ],
+  "cue": "テレビを みる",
   "icon": "👀",
   "pattern": "jouge",
   "parts": [
@@ -405,6 +573,13 @@
   "char": "五",
   "grade": 1,
   "yomi": "ご",
+  "on": [
+   "ゴ"
+  ],
+  "kun": [
+   "いつつ"
+  ],
+  "cue": "ごにん の ご",
   "icon": "5️⃣",
   "pattern": "tantai",
   "parts": [],
@@ -414,6 +589,13 @@
   "char": "口",
   "grade": 1,
   "yomi": "くち",
+  "on": [
+   "コウ"
+  ],
+  "kun": [
+   "くち"
+  ],
+  "cue": "おおきく あけた くち",
   "icon": "👄",
   "pattern": "tantai",
   "parts": [
@@ -425,6 +607,11 @@
   "char": "校",
   "grade": 1,
   "yomi": "こう",
+  "on": [
+   "コウ"
+  ],
+  "kun": [],
+  "cue": "がっこう の こう",
   "icon": "🏫",
   "pattern": "sayuu",
   "parts": [
@@ -457,12 +644,25 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "交": {
+    "label": "こう",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "左",
   "grade": 1,
   "yomi": "ひだり",
+  "on": [
+   "サ"
+  ],
+  "kun": [
+   "ひだり"
+  ],
+  "cue": "ひだりて の ひだり",
   "icon": "👈",
   "pattern": "jouge",
   "parts": [
@@ -496,6 +696,13 @@
   "char": "三",
   "grade": 1,
   "yomi": "さん",
+  "on": [
+   "サン"
+  ],
+  "kun": [
+   "みっつ"
+  ],
+  "cue": "さんかく の さん",
   "icon": "3️⃣",
   "pattern": "tantai",
   "parts": [],
@@ -505,6 +712,13 @@
   "char": "山",
   "grade": 1,
   "yomi": "やま",
+  "on": [
+   "サン"
+  ],
+  "kun": [
+   "やま"
+  ],
+  "cue": "たかい やま",
   "icon": "⛰️",
   "pattern": "tantai",
   "parts": [
@@ -516,6 +730,14 @@
   "char": "子",
   "grade": 1,
   "yomi": "こ",
+  "on": [
+   "シ",
+   "ス"
+  ],
+  "kun": [
+   "こ"
+  ],
+  "cue": "こども の こ",
   "icon": "👶",
   "pattern": "tantai",
   "parts": [
@@ -527,6 +749,14 @@
   "char": "四",
   "grade": 1,
   "yomi": "よん",
+  "on": [
+   "シ"
+  ],
+  "kun": [
+   "よん",
+   "よっつ"
+  ],
+  "cue": "さん の つぎ の よん",
   "icon": "4️⃣",
   "pattern": "tantai",
   "parts": [],
@@ -536,6 +766,13 @@
   "char": "糸",
   "grade": 1,
   "yomi": "いと",
+  "on": [
+   "シ"
+  ],
+  "kun": [
+   "いと"
+  ],
+  "cue": "けいと の いと",
   "icon": "thread",
   "pattern": "tantai",
   "parts": [
@@ -547,6 +784,11 @@
   "char": "字",
   "grade": 1,
   "yomi": "じ",
+  "on": [
+   "ジ"
+  ],
+  "kun": [],
+  "cue": "もじ の じ",
   "icon": "🔤",
   "pattern": "jouge",
   "parts": [
@@ -581,6 +823,11 @@
   "char": "耳",
   "grade": 1,
   "yomi": "みみ",
+  "on": [],
+  "kun": [
+   "みみ"
+  ],
+  "cue": "うさぎ の みみ",
   "icon": "👂",
   "pattern": "tantai",
   "parts": [
@@ -592,6 +839,14 @@
   "char": "七",
   "grade": 1,
   "yomi": "なな",
+  "on": [
+   "シチ"
+  ],
+  "kun": [
+   "なな",
+   "ななつ"
+  ],
+  "cue": "ろく の つぎ の なな",
   "icon": "7️⃣",
   "pattern": "tantai",
   "parts": [
@@ -603,6 +858,13 @@
   "char": "車",
   "grade": 1,
   "yomi": "くるま",
+  "on": [
+   "シャ"
+  ],
+  "kun": [
+   "くるま"
+  ],
+  "cue": "みちを はしる くるま",
   "icon": "🚗",
   "pattern": "tantai",
   "parts": [
@@ -614,6 +876,13 @@
   "char": "手",
   "grade": 1,
   "yomi": "て",
+  "on": [
+   "シュ"
+  ],
+  "kun": [
+   "て"
+  ],
+  "cue": "てぶくろ の て",
   "icon": "✋",
   "pattern": "tantai",
   "parts": [],
@@ -623,6 +892,13 @@
   "char": "十",
   "grade": 1,
   "yomi": "じゅう",
+  "on": [
+   "ジュウ"
+  ],
+  "kun": [
+   "とお"
+  ],
+  "cue": "じゅうえん の じゅう",
   "icon": "🔟",
   "pattern": "tantai",
   "parts": [
@@ -634,6 +910,14 @@
   "char": "出",
   "grade": 1,
   "yomi": "でる",
+  "on": [
+   "シュツ"
+  ],
+  "kun": [
+   "でる",
+   "だす"
+  ],
+  "cue": "そとに でる",
   "icon": "🚪",
   "pattern": "tantai",
   "parts": [],
@@ -643,6 +927,13 @@
   "char": "女",
   "grade": 1,
   "yomi": "おんな",
+  "on": [
+   "ジョ"
+  ],
+  "kun": [
+   "おんな"
+  ],
+  "cue": "おんなのこ の おんな",
   "icon": "👩",
   "pattern": "tantai",
   "parts": [
@@ -654,6 +945,14 @@
   "char": "小",
   "grade": 1,
   "yomi": "ちいさい",
+  "on": [
+   "ショウ"
+  ],
+  "kun": [
+   "ちいさい",
+   "こ"
+  ],
+  "cue": "ありは ちいさい",
   "icon": "🐜",
   "pattern": "tantai",
   "parts": [
@@ -665,6 +964,15 @@
   "char": "上",
   "grade": 1,
   "yomi": "うえ",
+  "on": [
+   "ジョウ"
+  ],
+  "kun": [
+   "うえ",
+   "あがる",
+   "のぼる"
+  ],
+  "cue": "つくえ の うえ",
   "icon": "⬆️",
   "pattern": "tantai",
   "parts": [],
@@ -674,6 +982,13 @@
   "char": "森",
   "grade": 1,
   "yomi": "もり",
+  "on": [
+   "シン"
+  ],
+  "kun": [
+   "もり"
+  ],
+  "cue": "ふかい もり",
   "icon": "trees3",
   "pattern": "kurikaeshi",
   "parts": [
@@ -714,6 +1029,14 @@
   "char": "人",
   "grade": 1,
   "yomi": "ひと",
+  "on": [
+   "ジン",
+   "ニン"
+  ],
+  "kun": [
+   "ひと"
+  ],
+  "cue": "たくさん の ひと",
   "icon": "🧍",
   "pattern": "tantai",
   "parts": [
@@ -725,6 +1048,13 @@
   "char": "水",
   "grade": 1,
   "yomi": "みず",
+  "on": [
+   "スイ"
+  ],
+  "kun": [
+   "みず"
+  ],
+  "cue": "つめたい みず",
   "icon": "drop",
   "pattern": "tantai",
   "parts": [
@@ -736,6 +1066,14 @@
   "char": "正",
   "grade": 1,
   "yomi": "ただしい",
+  "on": [
+   "セイ",
+   "ショウ"
+  ],
+  "kun": [
+   "ただしい"
+  ],
+  "cue": "こたえが ただしい",
   "icon": "⭕",
   "pattern": "jouge",
   "parts": [
@@ -764,12 +1102,29 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "一": {
+    "label": "せん",
+    "kind": "imi",
+    "icon": "➖"
+   }
+  }
  },
  {
   "char": "生",
   "grade": 1,
   "yomi": "うまれる",
+  "on": [
+   "セイ",
+   "ショウ"
+  ],
+  "kun": [
+   "いきる",
+   "うまれる",
+   "なま"
+  ],
+  "cue": "たまごから うまれる",
   "icon": "🌱",
   "pattern": "tantai",
   "parts": [
@@ -781,6 +1136,14 @@
   "char": "青",
   "grade": 1,
   "yomi": "あお",
+  "on": [
+   "セイ"
+  ],
+  "kun": [
+   "あお",
+   "あおい"
+  ],
+  "cue": "しんごう の あお",
   "icon": "🔵",
   "pattern": "tantai",
   "parts": [
@@ -792,6 +1155,11 @@
   "char": "夕",
   "grade": 1,
   "yomi": "ゆう",
+  "on": [],
+  "kun": [
+   "ゆう"
+  ],
+  "cue": "ゆうがた の ゆう",
   "icon": "🌆",
   "pattern": "tantai",
   "parts": [
@@ -803,6 +1171,13 @@
   "char": "石",
   "grade": 1,
   "yomi": "いし",
+  "on": [
+   "セキ"
+  ],
+  "kun": [
+   "いし"
+  ],
+  "cue": "ころころ ころがる いし",
   "icon": "🪨",
   "pattern": "tantai",
   "parts": [
@@ -814,6 +1189,14 @@
   "char": "赤",
   "grade": 1,
   "yomi": "あか",
+  "on": [
+   "セキ"
+  ],
+  "kun": [
+   "あか",
+   "あかい"
+  ],
+  "cue": "しんごう の あか",
   "icon": "🔴",
   "pattern": "tantai",
   "parts": [],
@@ -823,6 +1206,11 @@
   "char": "千",
   "grade": 1,
   "yomi": "せん",
+  "on": [
+   "セン"
+  ],
+  "kun": [],
+  "cue": "せんえん の せん",
   "icon": "🧮",
   "pattern": "tantai",
   "parts": [],
@@ -832,6 +1220,11 @@
   "char": "川",
   "grade": 1,
   "yomi": "かわ",
+  "on": [],
+  "kun": [
+   "かわ"
+  ],
+  "cue": "さらさら ながれる かわ",
   "icon": "🏞️",
   "pattern": "tantai",
   "parts": [],
@@ -841,6 +1234,13 @@
   "char": "先",
   "grade": 1,
   "yomi": "さき",
+  "on": [
+   "セン"
+  ],
+  "kun": [
+   "さき"
+  ],
+  "cue": "えんぴつ の さき",
   "icon": "➡️",
   "pattern": "tantai",
   "parts": [],
@@ -850,6 +1250,14 @@
   "char": "早",
   "grade": 1,
   "yomi": "はやい",
+  "on": [
+   "ソウ"
+  ],
+  "kun": [
+   "はやい",
+   "はやめる"
+  ],
+  "cue": "あさが はやい",
   "icon": "⏰",
   "pattern": "jouge",
   "parts": [
@@ -879,12 +1287,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "十": {
+    "label": "じゅうじ",
+    "kind": "imi",
+    "icon": "➕"
+   }
+  }
  },
  {
   "char": "草",
   "grade": 1,
   "yomi": "くさ",
+  "on": [
+   "ソウ"
+  ],
+  "kun": [
+   "くさ"
+  ],
+  "cue": "のはら の くさ",
   "icon": "grass",
   "pattern": "jouge",
   "parts": [
@@ -916,12 +1338,27 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "早": {
+    "label": "そう",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "足",
   "grade": 1,
   "yomi": "あし",
+  "on": [
+   "ソク"
+  ],
+  "kun": [
+   "あし",
+   "たりる",
+   "たす"
+  ],
+  "cue": "くつを はく あし",
   "icon": "🦶",
   "pattern": "jouge",
   "parts": [
@@ -952,12 +1389,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "口": {
+    "label": "ひざ",
+    "kind": "imi",
+    "icon": "🦵"
+   }
+  }
  },
  {
   "char": "村",
   "grade": 1,
   "yomi": "むら",
+  "on": [
+   "ソン"
+  ],
+  "kun": [
+   "むら"
+  ],
+  "cue": "ちいさな むら",
   "icon": "🏘️",
   "pattern": "sayuu",
   "parts": [
@@ -987,12 +1438,27 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "寸": {
+    "label": "そん",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "大",
   "grade": 1,
   "yomi": "おおきい",
+  "on": [
+   "ダイ",
+   "タイ"
+  ],
+  "kun": [
+   "おおきい",
+   "おお"
+  ],
+  "cue": "ぞうは おおきい",
   "icon": "🐘",
   "pattern": "tantai",
   "parts": [
@@ -1004,6 +1470,14 @@
   "char": "男",
   "grade": 1,
   "yomi": "おとこ",
+  "on": [
+   "ダン",
+   "ナン"
+  ],
+  "kun": [
+   "おとこ"
+  ],
+  "cue": "おんなと おとこ",
   "icon": "👨",
   "pattern": "jouge",
   "parts": [
@@ -1039,6 +1513,13 @@
   "char": "竹",
   "grade": 1,
   "yomi": "たけ",
+  "on": [
+   "チク"
+  ],
+  "kun": [
+   "たけ"
+  ],
+  "cue": "たけとんぼ の たけ",
   "icon": "🎋",
   "pattern": "tantai",
   "parts": [
@@ -1050,6 +1531,13 @@
   "char": "中",
   "grade": 1,
   "yomi": "なか",
+  "on": [
+   "チュウ"
+  ],
+  "kun": [
+   "なか"
+  ],
+  "cue": "はこの なか",
   "icon": "🎯",
   "pattern": "tantai",
   "parts": [],
@@ -1059,6 +1547,13 @@
   "char": "虫",
   "grade": 1,
   "yomi": "むし",
+  "on": [
+   "チュウ"
+  ],
+  "kun": [
+   "むし"
+  ],
+  "cue": "ちいさな むし",
   "icon": "🐛",
   "pattern": "tantai",
   "parts": [],
@@ -1068,6 +1563,13 @@
   "char": "町",
   "grade": 1,
   "yomi": "まち",
+  "on": [
+   "チョウ"
+  ],
+  "kun": [
+   "まち"
+  ],
+  "cue": "まちたんけん の まち",
   "icon": "🏙️",
   "pattern": "sayuu",
   "parts": [
@@ -1103,6 +1605,13 @@
   "char": "天",
   "grade": 1,
   "yomi": "てん",
+  "on": [
+   "テン"
+  ],
+  "kun": [
+   "あま"
+  ],
+  "cue": "てんき の てん",
   "icon": "🌠",
   "pattern": "jouge",
   "parts": [
@@ -1129,12 +1638,31 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "一": {
+    "label": "うえ",
+    "kind": "imi",
+    "icon": "⬆️"
+   },
+   "大": {
+    "label": "ひと",
+    "kind": "imi",
+    "icon": "🧍"
+   }
+  }
  },
  {
   "char": "田",
   "grade": 1,
   "yomi": "た",
+  "on": [
+   "デン"
+  ],
+  "kun": [
+   "た"
+  ],
+  "cue": "たんぼ の た",
   "icon": "🌾",
   "pattern": "tantai",
   "parts": [
@@ -1146,6 +1674,14 @@
   "char": "土",
   "grade": 1,
   "yomi": "つち",
+  "on": [
+   "ド",
+   "ト"
+  ],
+  "kun": [
+   "つち"
+  ],
+  "cue": "はたけの つち",
   "icon": "🟤",
   "pattern": "tantai",
   "parts": [
@@ -1157,6 +1693,14 @@
   "char": "二",
   "grade": 1,
   "yomi": "に",
+  "on": [
+   "ニ"
+  ],
+  "kun": [
+   "ふたつ",
+   "ふた"
+  ],
+  "cue": "にねんせい の に",
   "icon": "2️⃣",
   "pattern": "tantai",
   "parts": [
@@ -1168,6 +1712,15 @@
   "char": "日",
   "grade": 1,
   "yomi": "ひ",
+  "on": [
+   "ニチ",
+   "ジツ"
+  ],
+  "kun": [
+   "ひ",
+   "か"
+  ],
+  "cue": "おひさま の ひ",
   "icon": "sun",
   "pattern": "tantai",
   "parts": [
@@ -1179,6 +1732,15 @@
   "char": "入",
   "grade": 1,
   "yomi": "はいる",
+  "on": [
+   "ニュウ"
+  ],
+  "kun": [
+   "はいる",
+   "いれる",
+   "いる"
+  ],
+  "cue": "へやに はいる",
   "icon": "📥",
   "pattern": "tantai",
   "parts": [],
@@ -1188,6 +1750,13 @@
   "char": "年",
   "grade": 1,
   "yomi": "とし",
+  "on": [
+   "ネン"
+  ],
+  "kun": [
+   "とし"
+  ],
+  "cue": "おとしだま の とし",
   "icon": "🎍",
   "pattern": "tantai",
   "parts": [],
@@ -1197,6 +1766,14 @@
   "char": "白",
   "grade": 1,
   "yomi": "しろ",
+  "on": [
+   "ハク"
+  ],
+  "kun": [
+   "しろ",
+   "しろい"
+  ],
+  "cue": "ゆきの いろは しろ",
   "icon": "white",
   "pattern": "tantai",
   "parts": [
@@ -1208,6 +1785,14 @@
   "char": "八",
   "grade": 1,
   "yomi": "はち",
+  "on": [
+   "ハチ"
+  ],
+  "kun": [
+   "やっつ",
+   "や"
+  ],
+  "cue": "はちがつ の はち",
   "icon": "8️⃣",
   "pattern": "tantai",
   "parts": [
@@ -1219,6 +1804,11 @@
   "char": "百",
   "grade": 1,
   "yomi": "ひゃく",
+  "on": [
+   "ヒャク"
+  ],
+  "kun": [],
+  "cue": "ひゃくえん の ひゃく",
   "icon": "💯",
   "pattern": "jouge",
   "parts": [
@@ -1247,12 +1837,24 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "白": {
+    "label": "ひゃく",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "文",
   "grade": 1,
   "yomi": "ぶん",
+  "on": [
+   "ブン",
+   "モン"
+  ],
+  "kun": [],
+  "cue": "さくぶん の ぶん",
   "icon": "📝",
   "pattern": "tantai",
   "parts": [
@@ -1264,6 +1866,14 @@
   "char": "木",
   "grade": 1,
   "yomi": "き",
+  "on": [
+   "モク",
+   "ボク"
+  ],
+  "kun": [
+   "き"
+  ],
+  "cue": "きのぼり の き",
   "icon": "tree",
   "pattern": "tantai",
   "parts": [
@@ -1275,6 +1885,13 @@
   "char": "本",
   "grade": 1,
   "yomi": "ほん",
+  "on": [
+   "ホン"
+  ],
+  "kun": [
+   "もと"
+  ],
+  "cue": "えほん の ほん",
   "icon": "📖",
   "pattern": "kakomu",
   "parts": [
@@ -1303,12 +1920,27 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "一": {
+    "label": "しるし",
+    "kind": "imi",
+    "icon": "📍"
+   }
+  }
  },
  {
   "char": "名",
   "grade": 1,
   "yomi": "な",
+  "on": [
+   "メイ",
+   "ミョウ"
+  ],
+  "kun": [
+   "な"
+  ],
+  "cue": "なまえ の な",
   "icon": "📛",
   "pattern": "jouge",
   "parts": [
@@ -1343,6 +1975,13 @@
   "char": "目",
   "grade": 1,
   "yomi": "め",
+  "on": [
+   "モク"
+  ],
+  "kun": [
+   "め"
+  ],
+  "cue": "めだま の め",
   "icon": "👁️",
   "pattern": "tantai",
   "parts": [
@@ -1354,6 +1993,14 @@
   "char": "立",
   "grade": 1,
   "yomi": "たつ",
+  "on": [
+   "リツ"
+  ],
+  "kun": [
+   "たつ",
+   "たてる"
+  ],
+  "cue": "いすから たつ",
   "icon": "🧍",
   "pattern": "tantai",
   "parts": [
@@ -1365,6 +2012,14 @@
   "char": "力",
   "grade": 1,
   "yomi": "ちから",
+  "on": [
+   "リョク",
+   "リキ"
+  ],
+  "kun": [
+   "ちから"
+  ],
+  "cue": "ちからもち の ちから",
   "icon": "💪",
   "pattern": "tantai",
   "parts": [
@@ -1376,6 +2031,13 @@
   "char": "林",
   "grade": 1,
   "yomi": "はやし",
+  "on": [
+   "リン"
+  ],
+  "kun": [
+   "はやし"
+  ],
+  "cue": "きが ならぶ はやし",
   "icon": "trees2",
   "pattern": "kurikaeshi",
   "parts": [
@@ -1412,6 +2074,14 @@
   "char": "六",
   "grade": 1,
   "yomi": "ろく",
+  "on": [
+   "ロク"
+  ],
+  "kun": [
+   "むっつ",
+   "む"
+  ],
+  "cue": "ろくがつ の ろく",
   "icon": "6️⃣",
   "pattern": "tantai",
   "parts": [],
@@ -1421,6 +2091,13 @@
   "char": "引",
   "grade": 2,
   "yomi": "ひく",
+  "on": [
+   "イン"
+  ],
+  "kun": [
+   "ひく"
+  ],
+  "cue": "つなを ひく",
   "icon": "🏹",
   "pattern": "sayuu",
   "parts": [
@@ -1447,12 +2124,27 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "丨": {
+    "label": "つる",
+    "kind": "imi",
+    "icon": "🧵"
+   }
+  }
  },
  {
   "char": "羽",
   "grade": 2,
   "yomi": "はね",
+  "on": [
+   "ウ"
+  ],
+  "kun": [
+   "はね",
+   "は"
+  ],
+  "cue": "とりの はね",
   "icon": "🪶",
   "pattern": "kurikaeshi",
   "parts": [
@@ -1487,6 +2179,13 @@
   "char": "雲",
   "grade": 2,
   "yomi": "くも",
+  "on": [
+   "ウン"
+  ],
+  "kun": [
+   "くも"
+  ],
+  "cue": "そらに うかぶ くも",
   "icon": "cloud",
   "pattern": "jouge",
   "parts": [
@@ -1527,6 +2226,11 @@
   "char": "園",
   "grade": 2,
   "yomi": "えん",
+  "on": [
+   "エン"
+  ],
+  "kun": [],
+  "cue": "どうぶつえん の えん",
   "icon": "🎡",
   "pattern": "kakomu",
   "parts": [
@@ -1568,6 +2272,13 @@
   "char": "遠",
   "grade": 2,
   "yomi": "とおい",
+  "on": [
+   "エン"
+  ],
+  "kun": [
+   "とおい"
+  ],
+  "cue": "がっこうまで とおい",
   "icon": "🔭",
   "pattern": "kakomu",
   "parts": [
@@ -1609,6 +2320,12 @@
   "char": "何",
   "grade": 2,
   "yomi": "なに",
+  "on": [],
+  "kun": [
+   "なに",
+   "なん"
+  ],
+  "cue": "これは なに",
   "icon": "❓",
   "pattern": "sayuu",
   "parts": [
@@ -1645,6 +2362,11 @@
   "char": "科",
   "grade": 2,
   "yomi": "か",
+  "on": [
+   "カ"
+  ],
+  "kun": [],
+  "cue": "きょうかしょ の か",
   "icon": "🔬",
   "pattern": "sayuu",
   "parts": [
@@ -1682,6 +2404,13 @@
   "char": "夏",
   "grade": 2,
   "yomi": "なつ",
+  "on": [
+   "カ"
+  ],
+  "kun": [
+   "なつ"
+  ],
+  "cue": "なつやすみ の なつ",
   "icon": "🌻",
   "pattern": "tantai",
   "parts": [],
@@ -1691,6 +2420,14 @@
   "char": "家",
   "grade": 2,
   "yomi": "いえ",
+  "on": [
+   "カ",
+   "ケ"
+  ],
+  "kun": [
+   "いえ"
+  ],
+  "cue": "あかい やねの いえ",
   "icon": "🏠",
   "pattern": "jouge",
   "parts": [
@@ -1729,6 +2466,14 @@
   "char": "歌",
   "grade": 2,
   "yomi": "うた",
+  "on": [
+   "カ"
+  ],
+  "kun": [
+   "うた",
+   "うたう"
+  ],
+  "cue": "みんなで うたう うた",
   "icon": "🎤",
   "pattern": "sayuu",
   "parts": [
@@ -1771,6 +2516,12 @@
   "char": "画",
   "grade": 2,
   "yomi": "が",
+  "on": [
+   "ガ",
+   "カク"
+  ],
+  "kun": [],
+  "cue": "がようし の が",
   "icon": "🖼️",
   "pattern": "tantai",
   "parts": [],
@@ -1780,6 +2531,14 @@
   "char": "回",
   "grade": 2,
   "yomi": "まわる",
+  "on": [
+   "カイ"
+  ],
+  "kun": [
+   "まわる",
+   "まわす"
+  ],
+  "cue": "こまが まわる",
   "icon": "🔄",
   "pattern": "kakomu",
   "parts": [
@@ -1808,12 +2567,31 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "囗": {
+    "label": "うず",
+    "kind": "imi",
+    "icon": "🌀"
+   },
+   "口": {
+    "label": "うず",
+    "kind": "imi",
+    "icon": "🌀"
+   }
+  }
  },
  {
   "char": "会",
   "grade": 2,
   "yomi": "あう",
+  "on": [
+   "カイ"
+  ],
+  "kun": [
+   "あう"
+  ],
+  "cue": "ともだちに あう",
   "icon": "🤝",
   "pattern": "jouge",
   "parts": [
@@ -1843,12 +2621,31 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "人": {
+    "label": "ふた",
+    "kind": "imi",
+    "icon": "🔺"
+   },
+   "云": {
+    "label": "なべ",
+    "kind": "imi",
+    "icon": "🍲"
+   }
+  }
  },
  {
   "char": "海",
   "grade": 2,
   "yomi": "うみ",
+  "on": [
+   "カイ"
+  ],
+  "kun": [
+   "うみ"
+  ],
+  "cue": "あおい うみ",
   "icon": "wave",
   "pattern": "sayuu",
   "parts": [
@@ -1886,6 +2683,12 @@
   "char": "絵",
   "grade": 2,
   "yomi": "え",
+  "on": [
+   "エ",
+   "カイ"
+  ],
+  "kun": [],
+  "cue": "えのぐ の え",
   "icon": "🎨",
   "pattern": "sayuu",
   "parts": [
@@ -1920,12 +2723,27 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "会": {
+    "label": "え",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "外",
   "grade": 2,
   "yomi": "そと",
+  "on": [
+   "ガイ"
+  ],
+  "kun": [
+   "そと",
+   "はずれる",
+   "はずす"
+  ],
+  "cue": "まどの そと",
   "icon": "🏕️",
   "pattern": "sayuu",
   "parts": [
@@ -1959,6 +2777,14 @@
   "char": "角",
   "grade": 2,
   "yomi": "つの",
+  "on": [
+   "カク"
+  ],
+  "kun": [
+   "つの",
+   "かど"
+  ],
+  "cue": "おにの つの",
   "icon": "🦌",
   "pattern": "tantai",
   "parts": [],
@@ -1968,6 +2794,15 @@
   "char": "楽",
   "grade": 2,
   "yomi": "たのしい",
+  "on": [
+   "ガク",
+   "ラク"
+  ],
+  "kun": [
+   "たのしい",
+   "たのしむ"
+  ],
+  "cue": "えんそくは たのしい",
   "icon": "🎶",
   "pattern": "tantai",
   "parts": [
@@ -1979,6 +2814,11 @@
   "char": "活",
   "grade": 2,
   "yomi": "かつ",
+  "on": [
+   "カツ"
+  ],
+  "kun": [],
+  "cue": "せいかつ の かつ",
   "icon": "🏃",
   "pattern": "sayuu",
   "parts": [
@@ -2010,12 +2850,27 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "舌": {
+    "label": "かつ",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "間",
   "grade": 2,
   "yomi": "あいだ",
+  "on": [
+   "カン",
+   "ケン"
+  ],
+  "kun": [
+   "あいだ",
+   "ま"
+  ],
+  "cue": "ふたりの あいだ",
   "icon": "between",
   "pattern": "kakomu",
   "parts": [
@@ -2056,6 +2911,13 @@
   "char": "丸",
   "grade": 2,
   "yomi": "まる",
+  "on": [],
+  "kun": [
+   "まる",
+   "まるい",
+   "まるめる"
+  ],
+  "cue": "はなまる の まる",
   "icon": "⚪",
   "pattern": "kakomu",
   "parts": [
@@ -2087,6 +2949,13 @@
   "char": "岩",
   "grade": 2,
   "yomi": "いわ",
+  "on": [
+   "ガン"
+  ],
+  "kun": [
+   "いわ"
+  ],
+  "cue": "ごつごつした いわ",
   "icon": "🗿",
   "pattern": "jouge",
   "parts": [
@@ -2123,6 +2992,13 @@
   "char": "顔",
   "grade": 2,
   "yomi": "かお",
+  "on": [
+   "ガン"
+  ],
+  "kun": [
+   "かお"
+  ],
+  "cue": "わらった かお",
   "icon": "😀",
   "pattern": "sayuu",
   "parts": [
@@ -2169,6 +3045,11 @@
   "char": "汽",
   "grade": 2,
   "yomi": "き",
+  "on": [
+   "キ"
+  ],
+  "kun": [],
+  "cue": "きしゃぽっぽ の き",
   "icon": "🚂",
   "pattern": "sayuu",
   "parts": [
@@ -2198,12 +3079,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "气": {
+    "label": "ゆげ",
+    "kind": "imi",
+    "icon": "♨️"
+   }
+  }
  },
  {
   "char": "記",
   "grade": 2,
   "yomi": "しるす",
+  "on": [
+   "キ"
+  ],
+  "kun": [
+   "しるす"
+  ],
+  "cue": "にっきに しるす",
   "icon": "✍️",
   "pattern": "sayuu",
   "parts": [
@@ -2242,6 +3137,14 @@
   "char": "帰",
   "grade": 2,
   "yomi": "かえる",
+  "on": [
+   "キ"
+  ],
+  "kun": [
+   "かえる",
+   "かえす"
+  ],
+  "cue": "いえに かえる",
   "icon": "🏡",
   "pattern": "sayuu",
   "parts": [
@@ -2274,12 +3177,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "刂": {
+    "label": "あるく",
+    "kind": "imi",
+    "icon": "🚶"
+   }
+  }
  },
  {
   "char": "弓",
   "grade": 2,
   "yomi": "ゆみ",
+  "on": [
+   "キュウ"
+  ],
+  "kun": [
+   "ゆみ"
+  ],
+  "cue": "やを とばす ゆみ",
   "icon": "🏹",
   "pattern": "tantai",
   "parts": [
@@ -2291,6 +3208,13 @@
   "char": "牛",
   "grade": 2,
   "yomi": "うし",
+  "on": [
+   "ギュウ"
+  ],
+  "kun": [
+   "うし"
+  ],
+  "cue": "モーと なく うし",
   "icon": "🐄",
   "pattern": "tantai",
   "parts": [
@@ -2302,6 +3226,14 @@
   "char": "魚",
   "grade": 2,
   "yomi": "さかな",
+  "on": [
+   "ギョ"
+  ],
+  "kun": [
+   "さかな",
+   "うお"
+  ],
+  "cue": "すいすい およぐ さかな",
   "icon": "🐟",
   "pattern": "tantai",
   "parts": [],
@@ -2311,6 +3243,11 @@
   "char": "京",
   "grade": 2,
   "yomi": "きょう",
+  "on": [
+   "キョウ"
+  ],
+  "kun": [],
+  "cue": "とうきょう の きょう",
   "icon": "🏯",
   "pattern": "tantai",
   "parts": [],
@@ -2320,6 +3257,15 @@
   "char": "強",
   "grade": 2,
   "yomi": "つよい",
+  "on": [
+   "キョウ"
+  ],
+  "kun": [
+   "つよい",
+   "つよまる",
+   "つよめる"
+  ],
+  "cue": "ちからが つよい",
   "icon": "🦁",
   "pattern": "sayuu",
   "parts": [
@@ -2359,6 +3305,14 @@
   "char": "教",
   "grade": 2,
   "yomi": "おしえる",
+  "on": [
+   "キョウ"
+  ],
+  "kun": [
+   "おしえる",
+   "おそわる"
+  ],
+  "cue": "せんせいが おしえる",
   "icon": "👩‍🏫",
   "pattern": "sayuu",
   "parts": [
@@ -2392,12 +3346,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "孝": {
+    "label": "こども",
+    "kind": "imi",
+    "icon": "🧒"
+   }
+  }
  },
  {
   "char": "近",
   "grade": 2,
   "yomi": "ちかい",
+  "on": [
+   "キン"
+  ],
+  "kun": [
+   "ちかい"
+  ],
+  "cue": "えきが ちかい",
   "icon": "📍",
   "pattern": "kakomu",
   "parts": [
@@ -2427,12 +3395,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "斤": {
+    "label": "きん",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "兄",
   "grade": 2,
   "yomi": "あに",
+  "on": [
+   "キョウ",
+   "ケイ"
+  ],
+  "kun": [
+   "あに"
+  ],
+  "cue": "ぼくの あに",
   "icon": "👦",
   "pattern": "jouge",
   "parts": [
@@ -2466,6 +3448,15 @@
   "char": "形",
   "grade": 2,
   "yomi": "かたち",
+  "on": [
+   "ケイ",
+   "ギョウ"
+  ],
+  "kun": [
+   "かたち",
+   "かた"
+  ],
+  "cue": "まるい かたち",
   "icon": "🔷",
   "pattern": "sayuu",
   "parts": [
@@ -2501,6 +3492,13 @@
   "char": "計",
   "grade": 2,
   "yomi": "はかる",
+  "on": [
+   "ケイ"
+  ],
+  "kun": [
+   "はかる"
+  ],
+  "cue": "じかんを はかる",
   "icon": "⏱️",
   "pattern": "sayuu",
   "parts": [
@@ -2538,6 +3536,14 @@
   "char": "元",
   "grade": 2,
   "yomi": "もと",
+  "on": [
+   "ゲン",
+   "ガン"
+  ],
+  "kun": [
+   "もと"
+  ],
+  "cue": "じもと の もと",
   "icon": "🌰",
   "pattern": "jouge",
   "parts": [
@@ -2564,12 +3570,28 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "二": {
+    "label": "あたま",
+    "kind": "imi",
+    "icon": "👤"
+   }
+  }
  },
  {
   "char": "言",
   "grade": 2,
   "yomi": "いう",
+  "on": [
+   "ゲン",
+   "ゴン"
+  ],
+  "kun": [
+   "いう",
+   "こと"
+  ],
+  "cue": "ありがとうと いう",
   "icon": "💬",
   "pattern": "tantai",
   "parts": [
@@ -2581,6 +3603,13 @@
   "char": "原",
   "grade": 2,
   "yomi": "はら",
+  "on": [
+   "ゲン"
+  ],
+  "kun": [
+   "はら"
+  ],
+  "cue": "のはら の はら",
   "icon": "🌿",
   "pattern": "kakomu",
   "parts": [
@@ -2619,6 +3648,13 @@
   "char": "戸",
   "grade": 2,
   "yomi": "と",
+  "on": [
+   "コ"
+  ],
+  "kun": [
+   "と"
+  ],
+  "cue": "とだな の と",
   "icon": "🚪",
   "pattern": "tantai",
   "parts": [
@@ -2630,6 +3666,13 @@
   "char": "古",
   "grade": 2,
   "yomi": "ふるい",
+  "on": [
+   "コ"
+  ],
+  "kun": [
+   "ふるい"
+  ],
+  "cue": "いえが ふるい",
   "icon": "🏺",
   "pattern": "jouge",
   "parts": [
@@ -2664,6 +3707,11 @@
   "char": "午",
   "grade": 2,
   "yomi": "ご",
+  "on": [
+   "ゴ"
+  ],
+  "kun": [],
+  "cue": "ごぜん の ご",
   "icon": "🕛",
   "pattern": "tantai",
   "parts": [],
@@ -2673,6 +3721,16 @@
   "char": "後",
   "grade": 2,
   "yomi": "うしろ",
+  "on": [
+   "ゴ",
+   "コウ"
+  ],
+  "kun": [
+   "うしろ",
+   "あと",
+   "のち"
+  ],
+  "cue": "まえと うしろ",
   "icon": "🔙",
   "pattern": "tantai",
   "parts": [],
@@ -2682,6 +3740,13 @@
   "char": "語",
   "grade": 2,
   "yomi": "ご",
+  "on": [
+   "ゴ"
+  ],
+  "kun": [
+   "かたる"
+  ],
+  "cue": "こくご の ご",
   "icon": "🗣️",
   "pattern": "sayuu",
   "parts": [
@@ -2724,6 +3789,12 @@
   "char": "工",
   "grade": 2,
   "yomi": "こう",
+  "on": [
+   "コウ",
+   "ク"
+  ],
+  "kun": [],
+  "cue": "ずこう の こう",
   "icon": "🔨",
   "pattern": "tantai",
   "parts": [
@@ -2735,6 +3806,11 @@
   "char": "公",
   "grade": 2,
   "yomi": "こう",
+  "on": [
+   "コウ"
+  ],
+  "kun": [],
+  "cue": "しゅじんこう の こう",
   "icon": "🏛️",
   "pattern": "jouge",
   "parts": [
@@ -2761,12 +3837,33 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "八": {
+    "label": "ひらく",
+    "kind": "imi",
+    "icon": "👐"
+   },
+   "厶": {
+    "label": "ひとりじめ",
+    "kind": "imi",
+    "icon": "🔒"
+   }
+  }
  },
  {
   "char": "広",
   "grade": 2,
   "yomi": "ひろい",
+  "on": [
+   "コウ"
+  ],
+  "kun": [
+   "ひろい",
+   "ひろがる",
+   "ひろげる"
+  ],
+  "cue": "うみは ひろい",
   "icon": "🏟️",
   "pattern": "kakomu",
   "parts": [
@@ -2794,12 +3891,27 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "厶": {
+    "label": "こう",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "交",
   "grade": 2,
   "yomi": "まじわる",
+  "on": [
+   "コウ"
+  ],
+  "kun": [
+   "まじわる",
+   "まじる",
+   "まぜる"
+  ],
+  "cue": "みちが まじわる",
   "icon": "🔀",
   "pattern": "jouge",
   "parts": [
@@ -2829,12 +3941,32 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "亠": {
+    "label": "あたま",
+    "kind": "imi",
+    "icon": "👤"
+   },
+   "父": {
+    "label": "あし",
+    "kind": "imi",
+    "icon": "🦵"
+   }
+  }
  },
  {
   "char": "光",
   "grade": 2,
   "yomi": "ひかり",
+  "on": [
+   "コウ"
+  ],
+  "kun": [
+   "ひかり",
+   "ひかる"
+  ],
+  "cue": "ほしの ひかり",
   "icon": "💡",
   "pattern": "tantai",
   "parts": [],
@@ -2844,6 +3976,13 @@
   "char": "考",
   "grade": 2,
   "yomi": "かんがえる",
+  "on": [
+   "コウ"
+  ],
+  "kun": [
+   "かんがえる"
+  ],
+  "cue": "よく かんがえる",
   "icon": "🤔",
   "pattern": "kakomu",
   "parts": [
@@ -2878,6 +4017,16 @@
   "char": "行",
   "grade": 2,
   "yomi": "いく",
+  "on": [
+   "コウ",
+   "ギョウ"
+  ],
+  "kun": [
+   "いく",
+   "ゆく",
+   "おこなう"
+  ],
+  "cue": "がっこうに いく",
   "icon": "🚶",
   "pattern": "sayuu",
   "parts": [
@@ -2912,6 +4061,15 @@
   "char": "高",
   "grade": 2,
   "yomi": "たかい",
+  "on": [
+   "コウ"
+  ],
+  "kun": [
+   "たかい",
+   "たかまる",
+   "たかめる"
+  ],
+  "cue": "せが たかい",
   "icon": "🗼",
   "pattern": "tantai",
   "parts": [],
@@ -2921,6 +4079,14 @@
   "char": "黄",
   "grade": 2,
   "yomi": "き",
+  "on": [
+   "オウ",
+   "コウ"
+  ],
+  "kun": [
+   "き"
+  ],
+  "cue": "きいろ の き",
   "icon": "🟡",
   "pattern": "tantai",
   "parts": [
@@ -2932,6 +4098,16 @@
   "char": "合",
   "grade": 2,
   "yomi": "あう",
+  "on": [
+   "ゴウ",
+   "ガッ"
+  ],
+  "kun": [
+   "あう",
+   "あわせる",
+   "あわす"
+  ],
+  "cue": "こたえが あう",
   "icon": "🧩",
   "pattern": "jouge",
   "parts": [
@@ -2961,12 +4137,29 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "亼": {
+    "label": "ふた",
+    "kind": "imi",
+    "icon": "🔺"
+   },
+   "口": {
+    "label": "いれもの",
+    "kind": "imi",
+    "icon": "🥣"
+   }
+  }
  },
  {
   "char": "谷",
   "grade": 2,
   "yomi": "たに",
+  "on": [],
+  "kun": [
+   "たに"
+  ],
+  "cue": "ふかい たに",
   "icon": "🏔️",
   "pattern": "tantai",
   "parts": [],
@@ -2976,6 +4169,13 @@
   "char": "国",
   "grade": 2,
   "yomi": "くに",
+  "on": [
+   "コク"
+  ],
+  "kun": [
+   "くに"
+  ],
+  "cue": "とおい くに",
   "icon": "🗾",
   "pattern": "kakomu",
   "parts": [
@@ -3012,6 +4212,14 @@
   "char": "黒",
   "grade": 2,
   "yomi": "くろ",
+  "on": [
+   "コク"
+  ],
+  "kun": [
+   "くろ",
+   "くろい"
+  ],
+  "cue": "しろと くろ",
   "icon": "⚫",
   "pattern": "jouge",
   "parts": [
@@ -3045,12 +4253,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "里": {
+    "label": "けむだし",
+    "kind": "imi",
+    "icon": "🏭"
+   }
+  }
  },
  {
   "char": "今",
   "grade": 2,
   "yomi": "いま",
+  "on": [
+   "コン"
+  ],
+  "kun": [
+   "いま"
+  ],
+  "cue": "むかしと いま",
   "icon": "⌚",
   "pattern": "tantai",
   "parts": [],
@@ -3060,6 +4282,11 @@
   "char": "才",
   "grade": 2,
   "yomi": "さい",
+  "on": [
+   "サイ"
+  ],
+  "kun": [],
+  "cue": "さいのう の さい",
   "icon": "🎂",
   "pattern": "tantai",
   "parts": [],
@@ -3069,6 +4296,15 @@
   "char": "細",
   "grade": 2,
   "yomi": "ほそい",
+  "on": [
+   "サイ"
+  ],
+  "kun": [
+   "ほそい",
+   "こまかい",
+   "ほそる"
+  ],
+  "cue": "いとが ほそい",
   "icon": "🧵",
   "pattern": "sayuu",
   "parts": [
@@ -3102,12 +4338,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "田": {
+    "label": "さい",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "作",
   "grade": 2,
   "yomi": "つくる",
+  "on": [
+   "サク",
+   "サ"
+  ],
+  "kun": [
+   "つくる"
+  ],
+  "cue": "ごはんを つくる",
   "icon": "🛠️",
   "pattern": "sayuu",
   "parts": [
@@ -3143,6 +4393,11 @@
   "char": "算",
   "grade": 2,
   "yomi": "さん",
+  "on": [
+   "サン"
+  ],
+  "kun": [],
+  "cue": "さんすう の さん",
   "icon": "🧮",
   "pattern": "tantai",
   "parts": [],
@@ -3152,6 +4407,14 @@
   "char": "止",
   "grade": 2,
   "yomi": "とまる",
+  "on": [
+   "シ"
+  ],
+  "kun": [
+   "とまる",
+   "とめる"
+  ],
+  "cue": "しんごうで とまる",
   "icon": "🛑",
   "pattern": "tantai",
   "parts": [
@@ -3163,6 +4426,13 @@
   "char": "市",
   "grade": 2,
   "yomi": "いち",
+  "on": [
+   "シ"
+  ],
+  "kun": [
+   "いち"
+  ],
+  "cue": "いちば の いち",
   "icon": "🏪",
   "pattern": "jouge",
   "parts": [
@@ -3191,12 +4461,24 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "亠": {
+    "label": "やね",
+    "kind": "imi",
+    "icon": "🏠"
+   }
+  }
  },
  {
   "char": "矢",
   "grade": 2,
   "yomi": "や",
+  "on": [],
+  "kun": [
+   "や"
+  ],
+  "cue": "ゆみと や",
   "icon": "🏹",
   "pattern": "tantai",
   "parts": [
@@ -3208,6 +4490,13 @@
   "char": "姉",
   "grade": 2,
   "yomi": "あね",
+  "on": [
+   "シ"
+  ],
+  "kun": [
+   "あね"
+  ],
+  "cue": "わたしの あね",
   "icon": "👧",
   "pattern": "sayuu",
   "parts": [
@@ -3238,12 +4527,25 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "市": {
+    "label": "し",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "思",
   "grade": 2,
   "yomi": "おもう",
+  "on": [
+   "シ"
+  ],
+  "kun": [
+   "おもう"
+  ],
+  "cue": "そうだと おもう",
   "icon": "💭",
   "pattern": "jouge",
   "parts": [
@@ -3275,12 +4577,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "田": {
+    "label": "あたま",
+    "kind": "imi",
+    "icon": "🧠"
+   }
+  }
  },
  {
   "char": "紙",
   "grade": 2,
   "yomi": "かみ",
+  "on": [
+   "シ"
+  ],
+  "kun": [
+   "かみ"
+  ],
+  "cue": "かみひこうき の かみ",
   "icon": "📄",
   "pattern": "sayuu",
   "parts": [
@@ -3319,6 +4635,13 @@
   "char": "寺",
   "grade": 2,
   "yomi": "てら",
+  "on": [
+   "ジ"
+  ],
+  "kun": [
+   "てら"
+  ],
+  "cue": "おてら の てら",
   "icon": "🛕",
   "pattern": "jouge",
   "parts": [
@@ -3348,12 +4671,25 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "寸": {
+    "label": "て",
+    "kind": "imi",
+    "icon": "🙏"
+   }
+  }
  },
  {
   "char": "自",
   "grade": 2,
   "yomi": "じ",
+  "on": [
+   "ジ",
+   "シ"
+  ],
+  "kun": [],
+  "cue": "じぶん の じ",
   "icon": "🙋",
   "pattern": "tantai",
   "parts": [
@@ -3365,6 +4701,13 @@
   "char": "時",
   "grade": 2,
   "yomi": "とき",
+  "on": [
+   "ジ"
+  ],
+  "kun": [
+   "とき"
+  ],
+  "cue": "こどもの とき",
   "icon": "🕒",
   "pattern": "sayuu",
   "parts": [
@@ -3397,12 +4740,23 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "寺": {
+    "label": "じ",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "室",
   "grade": 2,
   "yomi": "しつ",
+  "on": [
+   "シツ"
+  ],
+  "kun": [],
+  "cue": "きょうしつ の しつ",
   "icon": "🛏️",
   "pattern": "jouge",
   "parts": [
@@ -3440,6 +4794,11 @@
   "char": "社",
   "grade": 2,
   "yomi": "しゃ",
+  "on": [
+   "シャ"
+  ],
+  "kun": [],
+  "cue": "かいしゃ の しゃ",
   "icon": "⛩️",
   "pattern": "sayuu",
   "parts": [
@@ -3475,6 +4834,15 @@
   "char": "弱",
   "grade": 2,
   "yomi": "よわい",
+  "on": [
+   "ジャク"
+  ],
+  "kun": [
+   "よわい",
+   "よわる",
+   "よわまる"
+  ],
+  "cue": "かぜが よわい",
   "icon": "🥀",
   "pattern": "tantai",
   "parts": [],
@@ -3484,6 +4852,13 @@
   "char": "首",
   "grade": 2,
   "yomi": "くび",
+  "on": [
+   "シュ"
+  ],
+  "kun": [
+   "くび"
+  ],
+  "cue": "きりんの くび",
   "icon": "🦒",
   "pattern": "tantai",
   "parts": [
@@ -3495,6 +4870,13 @@
   "char": "秋",
   "grade": 2,
   "yomi": "あき",
+  "on": [
+   "シュウ"
+  ],
+  "kun": [
+   "あき"
+  ],
+  "cue": "なつの つぎは あき",
   "icon": "🍁",
   "pattern": "sayuu",
   "parts": [
@@ -3532,6 +4914,11 @@
   "char": "週",
   "grade": 2,
   "yomi": "しゅう",
+  "on": [
+   "シュウ"
+  ],
+  "kun": [],
+  "cue": "らいしゅう の しゅう",
   "icon": "📅",
   "pattern": "kakomu",
   "parts": [
@@ -3571,6 +4958,13 @@
   "char": "春",
   "grade": 2,
   "yomi": "はる",
+  "on": [
+   "シュン"
+  ],
+  "kun": [
+   "はる"
+  ],
+  "cue": "ふゆの つぎは はる",
   "icon": "🌸",
   "pattern": "tantai",
   "parts": [],
@@ -3580,6 +4974,13 @@
   "char": "書",
   "grade": 2,
   "yomi": "かく",
+  "on": [
+   "ショ"
+  ],
+  "kun": [
+   "かく"
+  ],
+  "cue": "てがみを かく",
   "icon": "✏️",
   "pattern": "jouge",
   "parts": [
@@ -3612,12 +5013,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "日": {
+    "label": "しょ",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "少",
   "grade": 2,
   "yomi": "すこし",
+  "on": [
+   "ショウ"
+  ],
+  "kun": [
+   "すこし",
+   "すくない"
+  ],
+  "cue": "ほんの すこし",
   "icon": "🤏",
   "pattern": "kakomu",
   "parts": [
@@ -3651,6 +5066,13 @@
   "char": "場",
   "grade": 2,
   "yomi": "ば",
+  "on": [
+   "ジョウ"
+  ],
+  "kun": [
+   "ば"
+  ],
+  "cue": "ばしょ の ば",
   "icon": "🎪",
   "pattern": "sayuu",
   "parts": [
@@ -3691,6 +5113,14 @@
   "char": "色",
   "grade": 2,
   "yomi": "いろ",
+  "on": [
+   "ショク",
+   "シキ"
+  ],
+  "kun": [
+   "いろ"
+  ],
+  "cue": "すきな いろ",
   "icon": "🌈",
   "pattern": "tantai",
   "parts": [],
@@ -3700,6 +5130,14 @@
   "char": "食",
   "grade": 2,
   "yomi": "たべる",
+  "on": [
+   "ショク"
+  ],
+  "kun": [
+   "たべる",
+   "くう"
+  ],
+  "cue": "りんごを たべる",
   "icon": "🍙",
   "pattern": "tantai",
   "parts": [],
@@ -3709,6 +5147,13 @@
   "char": "心",
   "grade": 2,
   "yomi": "こころ",
+  "on": [
+   "シン"
+  ],
+  "kun": [
+   "こころ"
+  ],
+  "cue": "やさしい こころ",
   "icon": "❤️",
   "pattern": "tantai",
   "parts": [
@@ -3720,6 +5165,14 @@
   "char": "新",
   "grade": 2,
   "yomi": "あたらしい",
+  "on": [
+   "シン"
+  ],
+  "kun": [
+   "あたらしい",
+   "あらた"
+  ],
+  "cue": "ふくが あたらしい",
   "icon": "🆕",
   "pattern": "sayuu",
   "parts": [
@@ -3761,6 +5214,14 @@
   "char": "親",
   "grade": 2,
   "yomi": "おや",
+  "on": [
+   "シン"
+  ],
+  "kun": [
+   "おや",
+   "したしい"
+  ],
+  "cue": "おやこ の おや",
   "icon": "👪",
   "pattern": "sayuu",
   "parts": [
@@ -3805,6 +5266,12 @@
   "char": "図",
   "grade": 2,
   "yomi": "ず",
+  "on": [
+   "ズ",
+   "ト"
+  ],
+  "kun": [],
+  "cue": "ちず の ず",
   "icon": "🗺️",
   "pattern": "tantai",
   "parts": [],
@@ -3814,6 +5281,14 @@
   "char": "数",
   "grade": 2,
   "yomi": "かず",
+  "on": [
+   "スウ"
+  ],
+  "kun": [
+   "かず",
+   "かぞえる"
+  ],
+  "cue": "りんごの かず",
   "icon": "🔢",
   "pattern": "sayuu",
   "parts": [
@@ -3855,6 +5330,14 @@
   "char": "西",
   "grade": 2,
   "yomi": "にし",
+  "on": [
+   "セイ",
+   "サイ"
+  ],
+  "kun": [
+   "にし"
+  ],
+  "cue": "おひさまが しずむ にし",
   "icon": "🌇",
   "pattern": "tantai",
   "parts": [],
@@ -3864,6 +5347,13 @@
   "char": "声",
   "grade": 2,
   "yomi": "こえ",
+  "on": [
+   "セイ"
+  ],
+  "kun": [
+   "こえ"
+  ],
+  "cue": "おおきな こえ",
   "icon": "📣",
   "pattern": "tantai",
   "parts": [],
@@ -3873,6 +5363,13 @@
   "char": "星",
   "grade": 2,
   "yomi": "ほし",
+  "on": [
+   "セイ"
+  ],
+  "kun": [
+   "ほし"
+  ],
+  "cue": "よぞらの ほし",
   "icon": "⭐",
   "pattern": "jouge",
   "parts": [
@@ -3904,12 +5401,31 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "日": {
+    "label": "ひかり",
+    "kind": "imi",
+    "icon": "✨"
+   },
+   "生": {
+    "label": "せい",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "晴",
   "grade": 2,
   "yomi": "はれ",
+  "on": [
+   "セイ"
+  ],
+  "kun": [
+   "はれ",
+   "はれる"
+  ],
+  "cue": "きょうの てんきは はれ",
   "icon": "☀️",
   "pattern": "sayuu",
   "parts": [
@@ -3950,6 +5466,14 @@
   "char": "切",
   "grade": 2,
   "yomi": "きる",
+  "on": [
+   "セツ"
+  ],
+  "kun": [
+   "きる",
+   "きれる"
+  ],
+  "cue": "はさみで きる",
   "icon": "✂️",
   "pattern": "sayuu",
   "parts": [
@@ -3976,12 +5500,25 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "七": {
+    "label": "せつ",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "雪",
   "grade": 2,
   "yomi": "ゆき",
+  "on": [
+   "セツ"
+  ],
+  "kun": [
+   "ゆき"
+  ],
+  "cue": "ゆきだるま の ゆき",
   "icon": "❄️",
   "pattern": "jouge",
   "parts": [
@@ -4021,6 +5558,13 @@
   "char": "船",
   "grade": 2,
   "yomi": "ふね",
+  "on": [
+   "セン"
+  ],
+  "kun": [
+   "ふね"
+  ],
+  "cue": "うみを すすむ ふね",
   "icon": "🚢",
   "pattern": "sayuu",
   "parts": [
@@ -4060,6 +5604,11 @@
   "char": "線",
   "grade": 2,
   "yomi": "せん",
+  "on": [
+   "セン"
+  ],
+  "kun": [],
+  "cue": "せんろ の せん",
   "icon": "line",
   "pattern": "fukusuu",
   "parts": [
@@ -4130,6 +5679,13 @@
   "char": "前",
   "grade": 2,
   "yomi": "まえ",
+  "on": [
+   "ゼン"
+  ],
+  "kun": [
+   "まえ"
+  ],
+  "cue": "うしろと まえ",
   "icon": "⏩",
   "pattern": "tantai",
   "parts": [],
@@ -4139,6 +5695,14 @@
   "char": "組",
   "grade": 2,
   "yomi": "くみ",
+  "on": [
+   "ソ"
+  ],
+  "kun": [
+   "くみ",
+   "くむ"
+  ],
+  "cue": "いちねん いちくみ",
   "icon": "🧑‍🤝‍🧑",
   "pattern": "sayuu",
   "parts": [
@@ -4178,6 +5742,13 @@
   "char": "走",
   "grade": 2,
   "yomi": "はしる",
+  "on": [
+   "ソウ"
+  ],
+  "kun": [
+   "はしる"
+  ],
+  "cue": "かけっこで はしる",
   "icon": "🏃",
   "pattern": "jouge",
   "parts": [
@@ -4208,12 +5779,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "土": {
+    "label": "ひと",
+    "kind": "imi",
+    "icon": "🏃"
+   }
+  }
  },
  {
   "char": "多",
   "grade": 2,
   "yomi": "おおい",
+  "on": [
+   "タ"
+  ],
+  "kun": [
+   "おおい"
+  ],
+  "cue": "ひとが おおい",
   "icon": "🍇",
   "pattern": "kurikaeshi",
   "parts": [
@@ -4241,12 +5826,27 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "夕": {
+    "label": "にく",
+    "kind": "imi",
+    "icon": "🥩"
+   }
+  }
  },
  {
   "char": "太",
   "grade": 2,
   "yomi": "ふとい",
+  "on": [
+   "タイ"
+  ],
+  "kun": [
+   "ふとい",
+   "ふとる"
+  ],
+  "cue": "ぞうの あしは ふとい",
   "icon": "🍖",
   "pattern": "kakomu",
   "parts": [
@@ -4279,6 +5879,13 @@
   "char": "体",
   "grade": 2,
   "yomi": "からだ",
+  "on": [
+   "タイ"
+  ],
+  "kun": [
+   "からだ"
+  ],
+  "cue": "じょうぶな からだ",
   "icon": "🧘",
   "pattern": "sayuu",
   "parts": [
@@ -4308,12 +5915,25 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "本": {
+    "label": "ねもと",
+    "kind": "imi",
+    "icon": "🌳"
+   }
+  }
  },
  {
   "char": "台",
   "grade": 2,
   "yomi": "だい",
+  "on": [
+   "ダイ",
+   "タイ"
+  ],
+  "kun": [],
+  "cue": "すべりだい の だい",
   "icon": "🪑",
   "pattern": "jouge",
   "parts": [
@@ -4342,12 +5962,30 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "厶": {
+    "label": "つみき",
+    "kind": "imi",
+    "icon": "🔺"
+   },
+   "口": {
+    "label": "だい",
+    "kind": "imi",
+    "icon": "🟫"
+   }
+  }
  },
  {
   "char": "地",
   "grade": 2,
   "yomi": "ち",
+  "on": [
+   "チ",
+   "ジ"
+  ],
+  "kun": [],
+  "cue": "ちきゅう の ち",
   "icon": "🌍",
   "pattern": "sayuu",
   "parts": [
@@ -4382,6 +6020,13 @@
   "char": "池",
   "grade": 2,
   "yomi": "いけ",
+  "on": [
+   "チ"
+  ],
+  "kun": [
+   "いけ"
+  ],
+  "cue": "さかなが およぐ いけ",
   "icon": "pond",
   "pattern": "sayuu",
   "parts": [
@@ -4416,6 +6061,13 @@
   "char": "知",
   "grade": 2,
   "yomi": "しる",
+  "on": [
+   "チ"
+  ],
+  "kun": [
+   "しる"
+  ],
+  "cue": "いろいろな ことを しる",
   "icon": "🎓",
   "pattern": "sayuu",
   "parts": [
@@ -4452,6 +6104,12 @@
   "char": "茶",
   "grade": 2,
   "yomi": "ちゃ",
+  "on": [
+   "チャ",
+   "サ"
+  ],
+  "kun": [],
+  "cue": "ちゃいろ の ちゃ",
   "icon": "🍵",
   "pattern": "tantai",
   "parts": [],
@@ -4461,6 +6119,13 @@
   "char": "昼",
   "grade": 2,
   "yomi": "ひる",
+  "on": [
+   "チュウ"
+  ],
+  "kun": [
+   "ひる"
+  ],
+  "cue": "ひるごはん の ひる",
   "icon": "🌞",
   "pattern": "jouge",
   "parts": [
@@ -4498,6 +6163,13 @@
   "char": "長",
   "grade": 2,
   "yomi": "ながい",
+  "on": [
+   "チョウ"
+  ],
+  "kun": [
+   "ながい"
+  ],
+  "cue": "きりんの くびは ながい",
   "icon": "🐍",
   "pattern": "tantai",
   "parts": [
@@ -4509,6 +6181,13 @@
   "char": "鳥",
   "grade": 2,
   "yomi": "とり",
+  "on": [
+   "チョウ"
+  ],
+  "kun": [
+   "とり"
+  ],
+  "cue": "そらを とぶ とり",
   "icon": "🐦",
   "pattern": "tantai",
   "parts": [
@@ -4520,6 +6199,13 @@
   "char": "朝",
   "grade": 2,
   "yomi": "あさ",
+  "on": [
+   "チョウ"
+  ],
+  "kun": [
+   "あさ"
+  ],
+  "cue": "あさごはん の あさ",
   "icon": "🌅",
   "pattern": "sayuu",
   "parts": [
@@ -4560,6 +6246,15 @@
   "char": "直",
   "grade": 2,
   "yomi": "なおす",
+  "on": [
+   "チョク",
+   "ジキ"
+  ],
+  "kun": [
+   "なおす",
+   "なおる"
+  ],
+  "cue": "まちがいを なおす",
   "icon": "🔧",
   "pattern": "tantai",
   "parts": [
@@ -4571,6 +6266,15 @@
   "char": "通",
   "grade": 2,
   "yomi": "とおる",
+  "on": [
+   "ツウ"
+  ],
+  "kun": [
+   "とおる",
+   "かよう",
+   "とおす"
+  ],
+  "cue": "くるまが とおる",
   "icon": "🚇",
   "pattern": "kakomu",
   "parts": [
@@ -4609,6 +6313,14 @@
   "char": "弟",
   "grade": 2,
   "yomi": "おとうと",
+  "on": [
+   "ダイ",
+   "テイ"
+  ],
+  "kun": [
+   "おとうと"
+  ],
+  "cue": "ぼくの おとうと",
   "icon": "👦",
   "pattern": "tantai",
   "parts": [
@@ -4620,6 +6332,13 @@
   "char": "店",
   "grade": 2,
   "yomi": "みせ",
+  "on": [
+   "テン"
+  ],
+  "kun": [
+   "みせ"
+  ],
+  "cue": "パンを うる みせ",
   "icon": "🏬",
   "pattern": "kakomu",
   "parts": [
@@ -4656,6 +6375,11 @@
   "char": "点",
   "grade": 2,
   "yomi": "てん",
+  "on": [
+   "テン"
+  ],
+  "kun": [],
+  "cue": "ひゃくてん の てん",
   "icon": "📌",
   "pattern": "jouge",
   "parts": [
@@ -4693,6 +6417,11 @@
   "char": "電",
   "grade": 2,
   "yomi": "でん",
+  "on": [
+   "デン"
+  ],
+  "kun": [],
+  "cue": "でんしゃ の でん",
   "icon": "⚡",
   "pattern": "jouge",
   "parts": [
@@ -4734,6 +6463,13 @@
   "char": "刀",
   "grade": 2,
   "yomi": "かたな",
+  "on": [
+   "トウ"
+  ],
+  "kun": [
+   "かたな"
+  ],
+  "cue": "さむらいの かたな",
   "icon": "🗡️",
   "pattern": "tantai",
   "parts": [
@@ -4745,6 +6481,13 @@
   "char": "冬",
   "grade": 2,
   "yomi": "ふゆ",
+  "on": [
+   "トウ"
+  ],
+  "kun": [
+   "ふゆ"
+  ],
+  "cue": "ふゆやすみ の ふゆ",
   "icon": "⛄",
   "pattern": "jouge",
   "parts": [
@@ -4779,6 +6522,14 @@
   "char": "当",
   "grade": 2,
   "yomi": "あたる",
+  "on": [
+   "トウ"
+  ],
+  "kun": [
+   "あたる",
+   "あてる"
+  ],
+  "cue": "ボールが あたる",
   "icon": "🎯",
   "pattern": "tantai",
   "parts": [],
@@ -4788,6 +6539,13 @@
   "char": "東",
   "grade": 2,
   "yomi": "ひがし",
+  "on": [
+   "トウ"
+  ],
+  "kun": [
+   "ひがし"
+  ],
+  "cue": "おひさまが のぼる ひがし",
   "icon": "🌄",
   "pattern": "kakomu",
   "parts": [
@@ -4825,6 +6583,14 @@
   "char": "答",
   "grade": 2,
   "yomi": "こたえ",
+  "on": [
+   "トウ"
+  ],
+  "kun": [
+   "こたえ",
+   "こたえる"
+  ],
+  "cue": "もんだいの こたえ",
   "icon": "✅",
   "pattern": "jouge",
   "parts": [
@@ -4865,6 +6631,14 @@
   "char": "頭",
   "grade": 2,
   "yomi": "あたま",
+  "on": [
+   "トウ",
+   "ズ"
+  ],
+  "kun": [
+   "あたま"
+  ],
+  "cue": "ぼうしを かぶる あたま",
   "icon": "🧠",
   "pattern": "sayuu",
   "parts": [
@@ -4903,12 +6677,25 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "豆": {
+    "label": "とう",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "同",
   "grade": 2,
   "yomi": "おなじ",
+  "on": [
+   "ドウ"
+  ],
+  "kun": [
+   "おなじ"
+  ],
+  "cue": "いろが おなじ",
   "icon": "👯",
   "pattern": "tantai",
   "parts": [],
@@ -4918,6 +6705,13 @@
   "char": "道",
   "grade": 2,
   "yomi": "みち",
+  "on": [
+   "ドウ"
+  ],
+  "kun": [
+   "みち"
+  ],
+  "cue": "がっこうへ いく みち",
   "icon": "🛣️",
   "pattern": "kakomu",
   "parts": [
@@ -4952,12 +6746,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "首": {
+    "label": "あたま",
+    "kind": "imi",
+    "icon": "👤"
+   }
+  }
  },
  {
   "char": "読",
   "grade": 2,
   "yomi": "よむ",
+  "on": [
+   "ドク"
+  ],
+  "kun": [
+   "よむ"
+  ],
+  "cue": "ほんを よむ",
   "icon": "📚",
   "pattern": "sayuu",
   "parts": [
@@ -4994,12 +6802,25 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "売": {
+    "label": "どく",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "内",
   "grade": 2,
   "yomi": "うち",
+  "on": [
+   "ナイ"
+  ],
+  "kun": [
+   "うち"
+  ],
+  "cue": "うちがわ の うち",
   "icon": "📦",
   "pattern": "kakomu",
   "parts": [
@@ -5026,12 +6847,31 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "冂": {
+    "label": "いえ",
+    "kind": "imi",
+    "icon": "🏠"
+   },
+   "人": {
+    "label": "はいる",
+    "kind": "imi",
+    "icon": "🚶"
+   }
+  }
  },
  {
   "char": "南",
   "grade": 2,
   "yomi": "みなみ",
+  "on": [
+   "ナン"
+  ],
+  "kun": [
+   "みなみ"
+  ],
+  "cue": "きたと みなみ",
   "icon": "🏝️",
   "pattern": "tantai",
   "parts": [],
@@ -5041,6 +6881,11 @@
   "char": "肉",
   "grade": 2,
   "yomi": "にく",
+  "on": [
+   "ニク"
+  ],
+  "kun": [],
+  "cue": "やきにく の にく",
   "icon": "🥩",
   "pattern": "tantai",
   "parts": [],
@@ -5050,6 +6895,13 @@
   "char": "馬",
   "grade": 2,
   "yomi": "うま",
+  "on": [
+   "バ"
+  ],
+  "kun": [
+   "うま"
+  ],
+  "cue": "パカパカ はしる うま",
   "icon": "🐎",
   "pattern": "tantai",
   "parts": [
@@ -5061,6 +6913,14 @@
   "char": "売",
   "grade": 2,
   "yomi": "うる",
+  "on": [
+   "バイ"
+  ],
+  "kun": [
+   "うる",
+   "うれる"
+  ],
+  "cue": "やさいを うる",
   "icon": "🏷️",
   "pattern": "tantai",
   "parts": [
@@ -5072,6 +6932,13 @@
   "char": "買",
   "grade": 2,
   "yomi": "かう",
+  "on": [
+   "バイ"
+  ],
+  "kun": [
+   "かう"
+  ],
+  "cue": "おかねで かう",
   "icon": "🛒",
   "pattern": "jouge",
   "parts": [
@@ -5112,6 +6979,11 @@
   "char": "麦",
   "grade": 2,
   "yomi": "むぎ",
+  "on": [],
+  "kun": [
+   "むぎ"
+  ],
+  "cue": "むぎちゃ の むぎ",
   "icon": "🌾",
   "pattern": "tantai",
   "parts": [],
@@ -5121,6 +6993,11 @@
   "char": "半",
   "grade": 2,
   "yomi": "はん",
+  "on": [
+   "ハン"
+  ],
+  "kun": [],
+  "cue": "はんぶん の はん",
   "icon": "🌗",
   "pattern": "tantai",
   "parts": [],
@@ -5130,6 +7007,11 @@
   "char": "番",
   "grade": 2,
   "yomi": "ばん",
+  "on": [
+   "バン"
+  ],
+  "kun": [],
+  "cue": "じゅんばん の ばん",
   "icon": "🥇",
   "pattern": "jouge",
   "parts": [
@@ -5170,6 +7052,13 @@
   "char": "父",
   "grade": 2,
   "yomi": "ちち",
+  "on": [
+   "フ"
+  ],
+  "kun": [
+   "ちち"
+  ],
+  "cue": "ははと ちち",
   "icon": "👨",
   "pattern": "tantai",
   "parts": [
@@ -5181,6 +7070,13 @@
   "char": "風",
   "grade": 2,
   "yomi": "かぜ",
+  "on": [
+   "フウ"
+  ],
+  "kun": [
+   "かぜ"
+  ],
+  "cue": "ひゅうひゅう ふく かぜ",
   "icon": "🍃",
   "pattern": "tantai",
   "parts": [],
@@ -5190,6 +7086,16 @@
   "char": "分",
   "grade": 2,
   "yomi": "わける",
+  "on": [
+   "ブン",
+   "フン"
+  ],
+  "kun": [
+   "わける",
+   "わかる",
+   "わかれる"
+  ],
+  "cue": "ふたつに わける",
   "icon": "➗",
   "pattern": "jouge",
   "parts": [
@@ -5216,12 +7122,27 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "八": {
+    "label": "わかれる",
+    "kind": "imi",
+    "icon": "↔️"
+   }
+  }
  },
  {
   "char": "聞",
   "grade": 2,
   "yomi": "きく",
+  "on": [
+   "ブン"
+  ],
+  "kun": [
+   "きく",
+   "きこえる"
+  ],
+  "cue": "みみで きく",
   "icon": "👂",
   "pattern": "kakomu",
   "parts": [
@@ -5264,6 +7185,14 @@
   "char": "米",
   "grade": 2,
   "yomi": "こめ",
+  "on": [
+   "マイ",
+   "ベイ"
+  ],
+  "kun": [
+   "こめ"
+  ],
+  "cue": "ごはんに なる こめ",
   "icon": "🍚",
   "pattern": "tantai",
   "parts": [],
@@ -5273,6 +7202,14 @@
   "char": "歩",
   "grade": 2,
   "yomi": "あるく",
+  "on": [
+   "ホ"
+  ],
+  "kun": [
+   "あるく",
+   "あゆむ"
+  ],
+  "cue": "みちを あるく",
   "icon": "🚶",
   "pattern": "jouge",
   "parts": [
@@ -5303,12 +7240,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "少": {
+    "label": "あし",
+    "kind": "imi",
+    "icon": "🦶"
+   }
+  }
  },
  {
   "char": "母",
   "grade": 2,
   "yomi": "はは",
+  "on": [
+   "ボ"
+  ],
+  "kun": [
+   "はは"
+  ],
+  "cue": "ちちと はは",
   "icon": "👩",
   "pattern": "tantai",
   "parts": [],
@@ -5318,6 +7269,13 @@
   "char": "方",
   "grade": 2,
   "yomi": "ほう",
+  "on": [
+   "ホウ"
+  ],
+  "kun": [
+   "かた"
+  ],
+  "cue": "りょうほう の ほう",
   "icon": "🧭",
   "pattern": "tantai",
   "parts": [
@@ -5329,6 +7287,13 @@
   "char": "北",
   "grade": 2,
   "yomi": "きた",
+  "on": [
+   "ホク"
+  ],
+  "kun": [
+   "きた"
+  ],
+  "cue": "みなみと きた",
   "icon": "🐧",
   "pattern": "tantai",
   "parts": [],
@@ -5338,6 +7303,11 @@
   "char": "毎",
   "grade": 2,
   "yomi": "まい",
+  "on": [
+   "マイ"
+  ],
+  "kun": [],
+  "cue": "まいにち の まい",
   "icon": "🔁",
   "pattern": "tantai",
   "parts": [
@@ -5349,6 +7319,13 @@
   "char": "妹",
   "grade": 2,
   "yomi": "いもうと",
+  "on": [
+   "マイ"
+  ],
+  "kun": [
+   "いもうと"
+  ],
+  "cue": "かわいい いもうと",
   "icon": "👧",
   "pattern": "sayuu",
   "parts": [
@@ -5385,6 +7362,12 @@
   "char": "万",
   "grade": 2,
   "yomi": "まん",
+  "on": [
+   "マン",
+   "バン"
+  ],
+  "kun": [],
+  "cue": "いちまんえん の まん",
   "icon": "💴",
   "pattern": "tantai",
   "parts": [],
@@ -5394,6 +7377,15 @@
   "char": "明",
   "grade": 2,
   "yomi": "あかるい",
+  "on": [
+   "メイ"
+  ],
+  "kun": [
+   "あかるい",
+   "あかり",
+   "あきらか"
+  ],
+  "cue": "へやが あかるい",
   "icon": "sparkle",
   "pattern": "sayuu",
   "parts": [
@@ -5430,6 +7422,15 @@
   "char": "鳴",
   "grade": 2,
   "yomi": "なく",
+  "on": [
+   "メイ"
+  ],
+  "kun": [
+   "なく",
+   "なる",
+   "ならす"
+  ],
+  "cue": "とりが なく",
   "icon": "🐔",
   "pattern": "sayuu",
   "parts": [
@@ -5472,6 +7473,13 @@
   "char": "毛",
   "grade": 2,
   "yomi": "け",
+  "on": [
+   "モウ"
+  ],
+  "kun": [
+   "け"
+  ],
+  "cue": "かみのけ の け",
   "icon": "🐑",
   "pattern": "tantai",
   "parts": [],
@@ -5481,6 +7489,11 @@
   "char": "門",
   "grade": 2,
   "yomi": "もん",
+  "on": [
+   "モン"
+  ],
+  "kun": [],
+  "cue": "がっこうの もん",
   "icon": "gate",
   "pattern": "tantai",
   "parts": [
@@ -5492,6 +7505,14 @@
   "char": "夜",
   "grade": 2,
   "yomi": "よる",
+  "on": [
+   "ヤ"
+  ],
+  "kun": [
+   "よる",
+   "よ"
+  ],
+  "cue": "ひると よる",
   "icon": "🌙",
   "pattern": "tantai",
   "parts": [],
@@ -5501,6 +7522,13 @@
   "char": "野",
   "grade": 2,
   "yomi": "の",
+  "on": [
+   "ヤ"
+  ],
+  "kun": [
+   "の"
+  ],
+  "cue": "のはら の の",
   "icon": "🌼",
   "pattern": "sayuu",
   "parts": [
@@ -5534,12 +7562,25 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "予": {
+    "label": "や",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "友",
   "grade": 2,
   "yomi": "とも",
+  "on": [
+   "ユウ"
+  ],
+  "kun": [
+   "とも"
+  ],
+  "cue": "ともだち の とも",
   "icon": "🤝",
   "pattern": "tantai",
   "parts": [],
@@ -5549,6 +7590,13 @@
   "char": "用",
   "grade": 2,
   "yomi": "よう",
+  "on": [
+   "ヨウ"
+  ],
+  "kun": [
+   "もちいる"
+  ],
+  "cue": "よういどん の よう",
   "icon": "📌",
   "pattern": "tantai",
   "parts": [],
@@ -5558,6 +7606,11 @@
   "char": "曜",
   "grade": 2,
   "yomi": "よう",
+  "on": [
+   "ヨウ"
+  ],
+  "kun": [],
+  "cue": "にちようび の よう",
   "icon": "📆",
   "pattern": "sayuu",
   "parts": [
@@ -5604,6 +7657,13 @@
   "char": "来",
   "grade": 2,
   "yomi": "くる",
+  "on": [
+   "ライ"
+  ],
+  "kun": [
+   "くる"
+  ],
+  "cue": "ともだちが くる",
   "icon": "🚌",
   "pattern": "tantai",
   "parts": [],
@@ -5613,6 +7673,13 @@
   "char": "里",
   "grade": 2,
   "yomi": "さと",
+  "on": [
+   "リ"
+  ],
+  "kun": [
+   "さと"
+  ],
+  "cue": "さとやま の さと",
   "icon": "🏡",
   "pattern": "tantai",
   "parts": [
@@ -5624,6 +7691,11 @@
   "char": "理",
   "grade": 2,
   "yomi": "り",
+  "on": [
+   "リ"
+  ],
+  "kun": [],
+  "cue": "りか の り",
   "icon": "🧪",
   "pattern": "sayuu",
   "parts": [
@@ -5657,12 +7729,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "里": {
+    "label": "り",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "話",
   "grade": 2,
   "yomi": "はなす",
+  "on": [
+   "ワ"
+  ],
+  "kun": [
+   "はなす",
+   "はなし"
+  ],
+  "cue": "でんわで はなす",
   "icon": "📞",
   "pattern": "sayuu",
   "parts": [
@@ -5704,6 +7790,13 @@
   "char": "悪",
   "grade": 3,
   "yomi": "わるい",
+  "on": [
+   "アク"
+  ],
+  "kun": [
+   "わるい"
+  ],
+  "cue": "てんきが わるい",
   "icon": "👎",
   "pattern": "jouge",
   "parts": [
@@ -5737,12 +7830,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "亜": {
+    "label": "いし",
+    "kind": "imi",
+    "icon": "🪨"
+   }
+  }
  },
  {
   "char": "安",
   "grade": 3,
   "yomi": "やすい",
+  "on": [
+   "アン"
+  ],
+  "kun": [
+   "やすい"
+  ],
+  "cue": "ねだんが やすい",
   "icon": "😌",
   "pattern": "jouge",
   "parts": [
@@ -5777,6 +7884,13 @@
   "char": "暗",
   "grade": 3,
   "yomi": "くらい",
+  "on": [
+   "アン"
+  ],
+  "kun": [
+   "くらい"
+  ],
+  "cue": "よるは くらい",
   "icon": "🌑",
   "pattern": "sayuu",
   "parts": [
@@ -5818,6 +7932,11 @@
   "char": "医",
   "grade": 3,
   "yomi": "い",
+  "on": [
+   "イ"
+  ],
+  "kun": [],
+  "cue": "いしゃ の い",
   "icon": "🩺",
   "pattern": "kakomu",
   "parts": [
@@ -5853,6 +7972,11 @@
   "char": "委",
   "grade": 3,
   "yomi": "い",
+  "on": [
+   "イ"
+  ],
+  "kun": [],
+  "cue": "いいんかい の い",
   "icon": "📋",
   "pattern": "jouge",
   "parts": [
@@ -5889,6 +8013,11 @@
   "char": "意",
   "grade": 3,
   "yomi": "い",
+  "on": [
+   "イ"
+  ],
+  "kun": [],
+  "cue": "いみ の い",
   "icon": "💡",
   "pattern": "jouge",
   "parts": [
@@ -5930,6 +8059,14 @@
   "char": "育",
   "grade": 3,
   "yomi": "そだつ",
+  "on": [
+   "イク"
+  ],
+  "kun": [
+   "そだつ",
+   "そだてる"
+  ],
+  "cue": "すくすく そだつ",
   "icon": "🍼",
   "pattern": "jouge",
   "parts": [
@@ -5960,12 +8097,24 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "月": {
+    "label": "からだ",
+    "kind": "imi",
+    "icon": "🫀"
+   }
+  }
  },
  {
   "char": "員",
   "grade": 3,
   "yomi": "いん",
+  "on": [
+   "イン"
+  ],
+  "kun": [],
+  "cue": "ぜんいん の いん",
   "icon": "👥",
   "pattern": "jouge",
   "parts": [
@@ -6004,6 +8153,11 @@
   "char": "院",
   "grade": 3,
   "yomi": "いん",
+  "on": [
+   "イン"
+  ],
+  "kun": [],
+  "cue": "びょういん の いん",
   "icon": "🏥",
   "pattern": "sayuu",
   "parts": [
@@ -6036,12 +8190,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "完": {
+    "label": "たてもの",
+    "kind": "imi",
+    "icon": "🏛️"
+   }
+  }
  },
  {
   "char": "飲",
   "grade": 3,
   "yomi": "のむ",
+  "on": [
+   "イン"
+  ],
+  "kun": [
+   "のむ"
+  ],
+  "cue": "みずを のむ",
   "icon": "🥤",
   "pattern": "sayuu",
   "parts": [
@@ -6082,6 +8250,13 @@
   "char": "運",
   "grade": 3,
   "yomi": "はこぶ",
+  "on": [
+   "ウン"
+  ],
+  "kun": [
+   "はこぶ"
+  ],
+  "cue": "にもつを はこぶ",
   "icon": "🚚",
   "pattern": "kakomu",
   "parts": [
@@ -6116,12 +8291,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "軍": {
+    "label": "くるま",
+    "kind": "imi",
+    "icon": "🚚"
+   }
+  }
  },
  {
   "char": "泳",
   "grade": 3,
   "yomi": "およぐ",
+  "on": [
+   "エイ"
+  ],
+  "kun": [
+   "およぐ"
+  ],
+  "cue": "プールで およぐ",
   "icon": "🏊",
   "pattern": "sayuu",
   "parts": [
@@ -6158,6 +8347,11 @@
   "char": "駅",
   "grade": 3,
   "yomi": "えき",
+  "on": [
+   "エキ"
+  ],
+  "kun": [],
+  "cue": "でんしゃの えき",
   "icon": "🚉",
   "pattern": "sayuu",
   "parts": [
@@ -6200,6 +8394,11 @@
   "char": "央",
   "grade": 3,
   "yomi": "おう",
+  "on": [
+   "オウ"
+  ],
+  "kun": [],
+  "cue": "ちゅうおう の おう",
   "icon": "🎯",
   "pattern": "kakomu",
   "parts": [
@@ -6227,12 +8426,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "大": {
+    "label": "ひと",
+    "kind": "imi",
+    "icon": "🙆"
+   }
+  }
  },
  {
   "char": "横",
   "grade": 3,
   "yomi": "よこ",
+  "on": [
+   "オウ"
+  ],
+  "kun": [
+   "よこ"
+  ],
+  "cue": "たてと よこ",
   "icon": "↔️",
   "pattern": "sayuu",
   "parts": [
@@ -6276,6 +8489,13 @@
   "char": "屋",
   "grade": 3,
   "yomi": "や",
+  "on": [
+   "オク"
+  ],
+  "kun": [
+   "や"
+  ],
+  "cue": "ほんや の や",
   "icon": "🏪",
   "pattern": "kakomu",
   "parts": [
@@ -6307,12 +8527,28 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "至": {
+    "label": "たどりつく",
+    "kind": "imi",
+    "icon": "🏁"
+   }
+  }
  },
  {
   "char": "温",
   "grade": 3,
   "yomi": "あたたかい",
+  "on": [
+   "オン"
+  ],
+  "kun": [
+   "あたたかい",
+   "あたためる",
+   "あたたまる"
+  ],
+  "cue": "スープが あたたかい",
   "icon": "♨️",
   "pattern": "sayuu",
   "parts": [
@@ -6353,6 +8589,14 @@
   "char": "化",
   "grade": 3,
   "yomi": "ばける",
+  "on": [
+   "カ"
+  ],
+  "kun": [
+   "ばける",
+   "ばかす"
+  ],
+  "cue": "きつねが ばける",
   "icon": "👻",
   "pattern": "sayuu",
   "parts": [
@@ -6386,6 +8630,11 @@
   "char": "荷",
   "grade": 3,
   "yomi": "に",
+  "on": [],
+  "kun": [
+   "に"
+  ],
+  "cue": "にもつ の に",
   "icon": "🧳",
   "pattern": "jouge",
   "parts": [
@@ -6418,12 +8667,24 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "何": {
+    "label": "かつぐ",
+    "kind": "imi",
+    "icon": "🎒"
+   }
+  }
  },
  {
   "char": "界",
   "grade": 3,
   "yomi": "かい",
+  "on": [
+   "カイ"
+  ],
+  "kun": [],
+  "cue": "せかい の かい",
   "icon": "🌐",
   "pattern": "jouge",
   "parts": [
@@ -6461,6 +8722,15 @@
   "char": "開",
   "grade": 3,
   "yomi": "あける",
+  "on": [
+   "カイ"
+  ],
+  "kun": [
+   "あける",
+   "ひらく",
+   "あく"
+  ],
+  "cue": "まどを あける",
   "icon": "🔓",
   "pattern": "kakomu",
   "parts": [
@@ -6495,12 +8765,24 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "开": {
+    "label": "りょうて",
+    "kind": "imi",
+    "icon": "🙌"
+   }
+  }
  },
  {
   "char": "階",
   "grade": 3,
   "yomi": "かい",
+  "on": [
+   "カイ"
+  ],
+  "kun": [],
+  "cue": "にかいだて の かい",
   "icon": "🪜",
   "pattern": "sayuu",
   "parts": [
@@ -6541,6 +8823,13 @@
   "char": "寒",
   "grade": 3,
   "yomi": "さむい",
+  "on": [
+   "カン"
+  ],
+  "kun": [
+   "さむい"
+  ],
+  "cue": "ふゆは さむい",
   "icon": "🥶",
   "pattern": "tantai",
   "parts": [],
@@ -6550,6 +8839,13 @@
   "char": "感",
   "grade": 3,
   "yomi": "かんじる",
+  "on": [
+   "カン"
+  ],
+  "kun": [
+   "かんじる"
+  ],
+  "cue": "さむさを かんじる",
   "icon": "💓",
   "pattern": "jouge",
   "parts": [
@@ -6591,6 +8887,11 @@
   "char": "漢",
   "grade": 3,
   "yomi": "かん",
+  "on": [
+   "カン"
+  ],
+  "kun": [],
+  "cue": "かんじドリル の かん",
   "icon": "🀄",
   "pattern": "sayuu",
   "parts": [
@@ -6632,6 +8933,11 @@
   "char": "館",
   "grade": 3,
   "yomi": "かん",
+  "on": [
+   "カン"
+  ],
+  "kun": [],
+  "cue": "としょかん の かん",
   "icon": "🏛️",
   "pattern": "sayuu",
   "parts": [
@@ -6676,6 +8982,13 @@
   "char": "岸",
   "grade": 3,
   "yomi": "きし",
+  "on": [
+   "ガン"
+  ],
+  "kun": [
+   "きし"
+  ],
+  "cue": "かわの きし",
   "icon": "🏖️",
   "pattern": "jouge",
   "parts": [
@@ -6712,6 +9025,15 @@
   "char": "起",
   "grade": 3,
   "yomi": "おきる",
+  "on": [
+   "キ"
+  ],
+  "kun": [
+   "おきる",
+   "おこす",
+   "おこる"
+  ],
+  "cue": "あさ はやく おきる",
   "icon": "⏰",
   "pattern": "kakomu",
   "parts": [
@@ -6750,6 +9072,11 @@
   "char": "期",
   "grade": 3,
   "yomi": "き",
+  "on": [
+   "キ"
+  ],
+  "kun": [],
+  "cue": "にがっき の き",
   "icon": "🗓️",
   "pattern": "sayuu",
   "parts": [
@@ -6790,6 +9117,11 @@
   "char": "客",
   "grade": 3,
   "yomi": "きゃく",
+  "on": [
+   "キャク"
+  ],
+  "kun": [],
+  "cue": "おきゃくさん の きゃく",
   "icon": "🧳",
   "pattern": "jouge",
   "parts": [
@@ -6827,6 +9159,11 @@
   "char": "究",
   "grade": 3,
   "yomi": "きゅう",
+  "on": [
+   "キュウ"
+  ],
+  "kun": [],
+  "cue": "けんきゅう の きゅう",
   "icon": "🔬",
   "pattern": "jouge",
   "parts": [
@@ -6856,12 +9193,25 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "九": {
+    "label": "きゅう",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "急",
   "grade": 3,
   "yomi": "いそぐ",
+  "on": [
+   "キュウ"
+  ],
+  "kun": [
+   "いそぐ"
+  ],
+  "cue": "がっこうへ いそぐ",
   "icon": "🚑",
   "pattern": "jouge",
   "parts": [
@@ -6899,6 +9249,11 @@
   "char": "級",
   "grade": 3,
   "yomi": "きゅう",
+  "on": [
+   "キュウ"
+  ],
+  "kun": [],
+  "cue": "がっきゅう の きゅう",
   "icon": "🪜",
   "pattern": "sayuu",
   "parts": [
@@ -6936,6 +9291,14 @@
   "char": "宮",
   "grade": 3,
   "yomi": "みや",
+  "on": [
+   "キュウ",
+   "グウ"
+  ],
+  "kun": [
+   "みや"
+  ],
+  "cue": "かみさまの おみや",
   "icon": "⛩️",
   "pattern": "jouge",
   "parts": [
@@ -6974,6 +9337,13 @@
   "char": "球",
   "grade": 3,
   "yomi": "たま",
+  "on": [
+   "キュウ"
+  ],
+  "kun": [
+   "たま"
+  ],
+  "cue": "やきゅうの たま",
   "icon": "⚾",
   "pattern": "sayuu",
   "parts": [
@@ -7013,6 +9383,14 @@
   "char": "去",
   "grade": 3,
   "yomi": "さる",
+  "on": [
+   "キョ",
+   "コ"
+  ],
+  "kun": [
+   "さる"
+  ],
+  "cue": "たいふうが さる",
   "icon": "👋",
   "pattern": "jouge",
   "parts": [
@@ -7040,12 +9418,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "厶": {
+    "label": "たびびと",
+    "kind": "imi",
+    "icon": "🚶"
+   }
+  }
  },
  {
   "char": "橋",
   "grade": 3,
   "yomi": "はし",
+  "on": [
+   "キョウ"
+  ],
+  "kun": [
+   "はし"
+  ],
+  "cue": "かわに かかる はし",
   "icon": "🌉",
   "pattern": "sayuu",
   "parts": [
@@ -7090,6 +9482,11 @@
   "char": "業",
   "grade": 3,
   "yomi": "ぎょう",
+  "on": [
+   "ギョウ"
+  ],
+  "kun": [],
+  "cue": "じゅぎょう の ぎょう",
   "icon": "💼",
   "pattern": "tantai",
   "parts": [],
@@ -7099,6 +9496,14 @@
   "char": "曲",
   "grade": 3,
   "yomi": "まがる",
+  "on": [
+   "キョク"
+  ],
+  "kun": [
+   "まがる",
+   "まげる"
+  ],
+  "cue": "かどを まがる",
   "icon": "↪️",
   "pattern": "tantai",
   "parts": [
@@ -7110,6 +9515,11 @@
   "char": "局",
   "grade": 3,
   "yomi": "きょく",
+  "on": [
+   "キョク"
+  ],
+  "kun": [],
+  "cue": "ゆうびんきょく の きょく",
   "icon": "🏤",
   "pattern": "tantai",
   "parts": [],
@@ -7119,6 +9529,11 @@
   "char": "銀",
   "grade": 3,
   "yomi": "ぎん",
+  "on": [
+   "ギン"
+  ],
+  "kun": [],
+  "cue": "ぎんいろ の ぎん",
   "icon": "🥈",
   "pattern": "sayuu",
   "parts": [
@@ -7155,12 +9570,23 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "艮": {
+    "label": "ぎん",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "区",
   "grade": 3,
   "yomi": "く",
+  "on": [
+   "ク"
+  ],
+  "kun": [],
+  "cue": "くべつ の く",
   "icon": "🗺️",
   "pattern": "kakomu",
   "parts": [
@@ -7193,6 +9619,14 @@
   "char": "苦",
   "grade": 3,
   "yomi": "にがい",
+  "on": [
+   "ク"
+  ],
+  "kun": [
+   "くるしい",
+   "にがい"
+  ],
+  "cue": "くすりが にがい",
   "icon": "😖",
   "pattern": "jouge",
   "parts": [
@@ -7229,6 +9663,11 @@
   "char": "具",
   "grade": 3,
   "yomi": "ぐ",
+  "on": [
+   "グ"
+  ],
+  "kun": [],
+  "cue": "どうぐ の ぐ",
   "icon": "🧰",
   "pattern": "jouge",
   "parts": [
@@ -7259,12 +9698,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "目": {
+    "label": "うつわ",
+    "kind": "imi",
+    "icon": "🍲"
+   }
+  }
  },
  {
   "char": "君",
   "grade": 3,
   "yomi": "きみ",
+  "on": [
+   "クン"
+  ],
+  "kun": [
+   "きみ"
+  ],
+  "cue": "ぼくと きみ",
   "icon": "🫵",
   "pattern": "kakomu",
   "parts": [
@@ -7300,6 +9753,13 @@
   "char": "係",
   "grade": 3,
   "yomi": "かかり",
+  "on": [
+   "ケイ"
+  ],
+  "kun": [
+   "かかり"
+  ],
+  "cue": "クラスの かかり",
   "icon": "📋",
   "pattern": "sayuu",
   "parts": [
@@ -7337,6 +9797,13 @@
   "char": "軽",
   "grade": 3,
   "yomi": "かるい",
+  "on": [
+   "ケイ"
+  ],
+  "kun": [
+   "かるい"
+  ],
+  "cue": "かばんが かるい",
   "icon": "🎈",
   "pattern": "sayuu",
   "parts": [
@@ -7377,6 +9844,13 @@
   "char": "血",
   "grade": 3,
   "yomi": "ち",
+  "on": [
+   "ケツ"
+  ],
+  "kun": [
+   "ち"
+  ],
+  "cue": "からだを めぐる ち",
   "icon": "🩸",
   "pattern": "jouge",
   "parts": [
@@ -7405,12 +9879,27 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "丿": {
+    "label": "しずく",
+    "kind": "imi",
+    "icon": "🩸"
+   }
+  }
  },
  {
   "char": "決",
   "grade": 3,
   "yomi": "きめる",
+  "on": [
+   "ケツ"
+  ],
+  "kun": [
+   "きめる",
+   "きまる"
+  ],
+  "cue": "ルールを きめる",
   "icon": "✊",
   "pattern": "sayuu",
   "parts": [
@@ -7446,6 +9935,11 @@
   "char": "研",
   "grade": 3,
   "yomi": "けん",
+  "on": [
+   "ケン"
+  ],
+  "kun": [],
+  "cue": "じゆうけんきゅう の けん",
   "icon": "🔍",
   "pattern": "sayuu",
   "parts": [
@@ -7477,12 +9971,23 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "开": {
+    "label": "けん",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "県",
   "grade": 3,
   "yomi": "けん",
+  "on": [
+   "ケン"
+  ],
+  "kun": [],
+  "cue": "とどうふけん の けん",
   "icon": "🗾",
   "pattern": "jouge",
   "parts": [
@@ -7520,6 +10025,11 @@
   "char": "庫",
   "grade": 3,
   "yomi": "こ",
+  "on": [
+   "コ"
+  ],
+  "kun": [],
+  "cue": "れいぞうこ の こ",
   "icon": "📦",
   "pattern": "kakomu",
   "parts": [
@@ -7558,6 +10068,13 @@
   "char": "湖",
   "grade": 3,
   "yomi": "みずうみ",
+  "on": [
+   "コ"
+  ],
+  "kun": [
+   "みずうみ"
+  ],
+  "cue": "ひろい みずうみ",
   "icon": "🏞️",
   "pattern": "sayuu",
   "parts": [
@@ -7598,6 +10115,15 @@
   "char": "向",
   "grade": 3,
   "yomi": "むく",
+  "on": [
+   "コウ"
+  ],
+  "kun": [
+   "むく",
+   "むかう",
+   "むこう"
+  ],
+  "cue": "まえを むく",
   "icon": "👆",
   "pattern": "kakomu",
   "parts": [
@@ -7626,12 +10152,27 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "冂": {
+    "label": "いえ",
+    "kind": "imi",
+    "icon": "🏠"
+   }
+  }
  },
  {
   "char": "幸",
   "grade": 3,
   "yomi": "しあわせ",
+  "on": [
+   "コウ"
+  ],
+  "kun": [
+   "しあわせ",
+   "さいわい"
+  ],
+  "cue": "とても しあわせ",
   "icon": "🍀",
   "pattern": "tantai",
   "parts": [],
@@ -7641,6 +10182,13 @@
   "char": "港",
   "grade": 3,
   "yomi": "みなと",
+  "on": [
+   "コウ"
+  ],
+  "kun": [
+   "みなと"
+  ],
+  "cue": "ふねが つく みなと",
   "icon": "⚓",
   "pattern": "sayuu",
   "parts": [
@@ -7681,6 +10229,11 @@
   "char": "号",
   "grade": 3,
   "yomi": "ごう",
+  "on": [
+   "ゴウ"
+  ],
+  "kun": [],
+  "cue": "ばんごう の ごう",
   "icon": "📢",
   "pattern": "jouge",
   "parts": [
@@ -7708,12 +10261,25 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "丂": {
+    "label": "ごう",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "根",
   "grade": 3,
   "yomi": "ね",
+  "on": [
+   "コン"
+  ],
+  "kun": [
+   "ね"
+  ],
+  "cue": "ねっこ の ね",
   "icon": "🥕",
   "pattern": "sayuu",
   "parts": [
@@ -7752,6 +10318,14 @@
   "char": "祭",
   "grade": 3,
   "yomi": "まつり",
+  "on": [
+   "サイ"
+  ],
+  "kun": [
+   "まつり",
+   "まつる"
+  ],
+  "cue": "なつの おまつり",
   "icon": "🏮",
   "pattern": "tantai",
   "parts": [],
@@ -7761,6 +10335,11 @@
   "char": "皿",
   "grade": 3,
   "yomi": "さら",
+  "on": [],
+  "kun": [
+   "さら"
+  ],
+  "cue": "りょうりを のせる さら",
   "icon": "🍽️",
   "pattern": "tantai",
   "parts": [
@@ -7772,6 +10351,11 @@
   "char": "仕",
   "grade": 3,
   "yomi": "し",
+  "on": [
+   "シ"
+  ],
+  "kun": [],
+  "cue": "しごと の し",
   "icon": "💼",
   "pattern": "sayuu",
   "parts": [
@@ -7805,6 +10389,13 @@
   "char": "死",
   "grade": 3,
   "yomi": "しぬ",
+  "on": [
+   "シ"
+  ],
+  "kun": [
+   "しぬ"
+  ],
+  "cue": "いきものが しぬ",
   "icon": "🪦",
   "pattern": "sayuu",
   "parts": [
@@ -7833,12 +10424,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "歹": {
+    "label": "おはか",
+    "kind": "imi",
+    "icon": "🪦"
+   }
+  }
  },
  {
   "char": "使",
   "grade": 3,
   "yomi": "つかう",
+  "on": [
+   "シ"
+  ],
+  "kun": [
+   "つかう"
+  ],
+  "cue": "はさみを つかう",
   "icon": "🥢",
   "pattern": "sayuu",
   "parts": [
@@ -7875,6 +10480,14 @@
   "char": "始",
   "grade": 3,
   "yomi": "はじめる",
+  "on": [
+   "シ"
+  ],
+  "kun": [
+   "はじめる",
+   "はじまる"
+  ],
+  "cue": "べんきょうを はじめる",
   "icon": "🔰",
   "pattern": "sayuu",
   "parts": [
@@ -7911,6 +10524,14 @@
   "char": "指",
   "grade": 3,
   "yomi": "ゆび",
+  "on": [
+   "シ"
+  ],
+  "kun": [
+   "ゆび",
+   "さす"
+  ],
+  "cue": "ごほんの ゆび",
   "icon": "☝️",
   "pattern": "sayuu",
   "parts": [
@@ -7948,6 +10569,13 @@
   "char": "歯",
   "grade": 3,
   "yomi": "は",
+  "on": [
+   "シ"
+  ],
+  "kun": [
+   "は"
+  ],
+  "cue": "くちの なかの は",
   "icon": "🦷",
   "pattern": "tantai",
   "parts": [],
@@ -7957,6 +10585,11 @@
   "char": "詩",
   "grade": 3,
   "yomi": "し",
+  "on": [
+   "シ"
+  ],
+  "kun": [],
+  "cue": "しじん の し",
   "icon": "📜",
   "pattern": "sayuu",
   "parts": [
@@ -7992,12 +10625,25 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "寺": {
+    "label": "し",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "次",
   "grade": 3,
   "yomi": "つぎ",
+  "on": [
+   "ジ"
+  ],
+  "kun": [
+   "つぎ"
+  ],
+  "cue": "いちばんの つぎ",
   "icon": "⏭️",
   "pattern": "sayuu",
   "parts": [
@@ -8032,6 +10678,13 @@
   "char": "事",
   "grade": 3,
   "yomi": "こと",
+  "on": [
+   "ジ"
+  ],
+  "kun": [
+   "こと"
+  ],
+  "cue": "だいじな こと",
   "icon": "📋",
   "pattern": "tantai",
   "parts": [],
@@ -8041,6 +10694,13 @@
   "char": "持",
   "grade": 3,
   "yomi": "もつ",
+  "on": [
+   "ジ"
+  ],
+  "kun": [
+   "もつ"
+  ],
+  "cue": "にもつを もつ",
   "icon": "🤲",
   "pattern": "sayuu",
   "parts": [
@@ -8072,12 +10732,23 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "寺": {
+    "label": "じ",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "式",
   "grade": 3,
   "yomi": "しき",
+  "on": [
+   "シキ"
+  ],
+  "kun": [],
+  "cue": "にゅうがくしき の しき",
   "icon": "🎊",
   "pattern": "kakomu",
   "parts": [
@@ -8112,6 +10783,14 @@
   "char": "実",
   "grade": 3,
   "yomi": "み",
+  "on": [
+   "ジツ"
+  ],
+  "kun": [
+   "み",
+   "みのる"
+  ],
+  "cue": "きの み",
   "icon": "🍒",
   "pattern": "jouge",
   "parts": [
@@ -8148,6 +10827,14 @@
   "char": "写",
   "grade": 3,
   "yomi": "うつす",
+  "on": [
+   "シャ"
+  ],
+  "kun": [
+   "うつす",
+   "うつる"
+  ],
+  "cue": "おてほんを うつす",
   "icon": "📷",
   "pattern": "jouge",
   "parts": [
@@ -8181,6 +10868,13 @@
   "char": "者",
   "grade": 3,
   "yomi": "しゃ",
+  "on": [
+   "シャ"
+  ],
+  "kun": [
+   "もの"
+  ],
+  "cue": "さくしゃ の しゃ",
   "icon": "🧑",
   "pattern": "kakomu",
   "parts": [
@@ -8218,6 +10912,14 @@
   "char": "主",
   "grade": 3,
   "yomi": "ぬし",
+  "on": [
+   "シュ"
+  ],
+  "kun": [
+   "ぬし",
+   "おも"
+  ],
+  "cue": "いけの ぬし",
   "icon": "🕯️",
   "pattern": "jouge",
   "parts": [
@@ -8246,12 +10948,32 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "王": {
+    "label": "ろうそく",
+    "kind": "imi",
+    "icon": "🕯️"
+   },
+   "丶": {
+    "label": "ひ",
+    "kind": "imi",
+    "icon": "🔥"
+   }
+  }
  },
  {
   "char": "守",
   "grade": 3,
   "yomi": "まもる",
+  "on": [
+   "シュ",
+   "ス"
+  ],
+  "kun": [
+   "まもる"
+  ],
+  "cue": "やくそくを まもる",
   "icon": "🛡️",
   "pattern": "jouge",
   "parts": [
@@ -8286,6 +11008,13 @@
   "char": "取",
   "grade": 3,
   "yomi": "とる",
+  "on": [
+   "シュ"
+  ],
+  "kun": [
+   "とる"
+  ],
+  "cue": "てに とる",
   "icon": "✊",
   "pattern": "sayuu",
   "parts": [
@@ -8322,6 +11051,13 @@
   "char": "酒",
   "grade": 3,
   "yomi": "さけ",
+  "on": [
+   "シュ"
+  ],
+  "kun": [
+   "さけ"
+  ],
+  "cue": "おとなが のむ おさけ",
   "icon": "🍶",
   "pattern": "sayuu",
   "parts": [
@@ -8360,6 +11096,14 @@
   "char": "受",
   "grade": 3,
   "yomi": "うける",
+  "on": [
+   "ジュ"
+  ],
+  "kun": [
+   "うける",
+   "うかる"
+  ],
+  "cue": "テストを うける",
   "icon": "🤲",
   "pattern": "jouge",
   "parts": [
@@ -8396,6 +11140,11 @@
   "char": "州",
   "grade": 3,
   "yomi": "しゅう",
+  "on": [
+   "シュウ"
+  ],
+  "kun": [],
+  "cue": "ほんしゅう の しゅう",
   "icon": "🏝️",
   "pattern": "tantai",
   "parts": [],
@@ -8405,6 +11154,13 @@
   "char": "拾",
   "grade": 3,
   "yomi": "ひろう",
+  "on": [
+   "シュウ"
+  ],
+  "kun": [
+   "ひろう"
+  ],
+  "cue": "どんぐりを ひろう",
   "icon": "🌰",
   "pattern": "sayuu",
   "parts": [
@@ -8442,6 +11198,14 @@
   "char": "終",
   "grade": 3,
   "yomi": "おわる",
+  "on": [
+   "シュウ"
+  ],
+  "kun": [
+   "おわる",
+   "おえる"
+  ],
+  "cue": "がっこうが おわる",
   "icon": "🏁",
   "pattern": "sayuu",
   "parts": [
@@ -8481,6 +11245,13 @@
   "char": "習",
   "grade": 3,
   "yomi": "ならう",
+  "on": [
+   "シュウ"
+  ],
+  "kun": [
+   "ならう"
+  ],
+  "cue": "ピアノを ならう",
   "icon": "🎹",
   "pattern": "jouge",
   "parts": [
@@ -8520,6 +11291,14 @@
   "char": "集",
   "grade": 3,
   "yomi": "あつまる",
+  "on": [
+   "シュウ"
+  ],
+  "kun": [
+   "あつまる",
+   "あつめる"
+  ],
+  "cue": "みんなが あつまる",
   "icon": "👥",
   "pattern": "jouge",
   "parts": [
@@ -8560,6 +11339,13 @@
   "char": "住",
   "grade": 3,
   "yomi": "すむ",
+  "on": [
+   "ジュウ"
+  ],
+  "kun": [
+   "すむ"
+  ],
+  "cue": "いえに すむ",
   "icon": "🏢",
   "pattern": "sayuu",
   "parts": [
@@ -8589,12 +11375,28 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "主": {
+    "label": "あかり",
+    "kind": "imi",
+    "icon": "🕯️"
+   }
+  }
  },
  {
   "char": "重",
   "grade": 3,
   "yomi": "おもい",
+  "on": [
+   "ジュウ"
+  ],
+  "kun": [
+   "おもい",
+   "かさねる",
+   "かさなる"
+  ],
+  "cue": "ランドセルが おもい",
   "icon": "🏋️",
   "pattern": "tantai",
   "parts": [
@@ -8606,6 +11408,13 @@
   "char": "宿",
   "grade": 3,
   "yomi": "やど",
+  "on": [
+   "シュク"
+  ],
+  "kun": [
+   "やど"
+  ],
+  "cue": "たびで とまる やど",
   "icon": "🏨",
   "pattern": "jouge",
   "parts": [
@@ -8645,6 +11454,13 @@
   "char": "所",
   "grade": 3,
   "yomi": "ところ",
+  "on": [
+   "ショ"
+  ],
+  "kun": [
+   "ところ"
+  ],
+  "cue": "すんでいる ところ",
   "icon": "🚩",
   "pattern": "sayuu",
   "parts": [
@@ -8681,6 +11497,13 @@
   "char": "暑",
   "grade": 3,
   "yomi": "あつい",
+  "on": [
+   "ショ"
+  ],
+  "kun": [
+   "あつい"
+  ],
+  "cue": "なつは あつい",
   "icon": "🥵",
   "pattern": "jouge",
   "parts": [
@@ -8721,6 +11544,14 @@
   "char": "助",
   "grade": 3,
   "yomi": "たすける",
+  "on": [
+   "ジョ"
+  ],
+  "kun": [
+   "たすける",
+   "たすかる"
+  ],
+  "cue": "ともだちを たすける",
   "icon": "🦸",
   "pattern": "sayuu",
   "parts": [
@@ -8750,12 +11581,23 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "且": {
+    "label": "じょ",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "昭",
   "grade": 3,
   "yomi": "しょう",
+  "on": [
+   "ショウ"
+  ],
+  "kun": [],
+  "cue": "しょうわ の しょう",
   "icon": "🔆",
   "pattern": "sayuu",
   "parts": [
@@ -8793,6 +11635,14 @@
   "char": "消",
   "grade": 3,
   "yomi": "けす",
+  "on": [
+   "ショウ"
+  ],
+  "kun": [
+   "けす",
+   "きえる"
+  ],
+  "cue": "でんきを けす",
   "icon": "🧯",
   "pattern": "sayuu",
   "parts": [
@@ -8831,6 +11681,11 @@
   "char": "商",
   "grade": 3,
   "yomi": "しょう",
+  "on": [
+   "ショウ"
+  ],
+  "kun": [],
+  "cue": "しょうてんがい の しょう",
   "icon": "🛍️",
   "pattern": "jouge",
   "parts": [
@@ -8870,6 +11725,11 @@
   "char": "章",
   "grade": 3,
   "yomi": "しょう",
+  "on": [
+   "ショウ"
+  ],
+  "kun": [],
+  "cue": "ぶんしょう の しょう",
   "icon": "📑",
   "pattern": "jouge",
   "parts": [
@@ -8909,6 +11769,13 @@
   "char": "勝",
   "grade": 3,
   "yomi": "かつ",
+  "on": [
+   "ショウ"
+  ],
+  "kun": [
+   "かつ"
+  ],
+  "cue": "しあいに かつ",
   "icon": "🏆",
   "pattern": "sayuu",
   "parts": [
@@ -8943,12 +11810,27 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "月": {
+    "label": "ふね",
+    "kind": "imi",
+    "icon": "⛵"
+   }
+  }
  },
  {
   "char": "乗",
   "grade": 3,
   "yomi": "のる",
+  "on": [
+   "ジョウ"
+  ],
+  "kun": [
+   "のる",
+   "のせる"
+  ],
+  "cue": "でんしゃに のる",
   "icon": "🚃",
   "pattern": "tantai",
   "parts": [],
@@ -8958,6 +11840,13 @@
   "char": "植",
   "grade": 3,
   "yomi": "うえる",
+  "on": [
+   "ショク"
+  ],
+  "kun": [
+   "うえる"
+  ],
+  "cue": "はなを うえる",
   "icon": "🪴",
   "pattern": "sayuu",
   "parts": [
@@ -8992,12 +11881,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "直": {
+    "label": "まっすぐ",
+    "kind": "imi",
+    "icon": "📏"
+   }
+  }
  },
  {
   "char": "申",
   "grade": 3,
   "yomi": "もうす",
+  "on": [
+   "シン"
+  ],
+  "kun": [
+   "もうす"
+  ],
+  "cue": "おれいを もうす",
   "icon": "🙇",
   "pattern": "tantai",
   "parts": [
@@ -9009,6 +11912,13 @@
   "char": "身",
   "grade": 3,
   "yomi": "み",
+  "on": [
+   "シン"
+  ],
+  "kun": [
+   "み"
+  ],
+  "cue": "みのまわり の み",
   "icon": "🤸",
   "pattern": "tantai",
   "parts": [],
@@ -9018,6 +11928,14 @@
   "char": "神",
   "grade": 3,
   "yomi": "かみ",
+  "on": [
+   "シン",
+   "ジン"
+  ],
+  "kun": [
+   "かみ"
+  ],
+  "cue": "かみさま の かみ",
   "icon": "🙏",
   "pattern": "sayuu",
   "parts": [
@@ -9055,6 +11973,13 @@
   "char": "真",
   "grade": 3,
   "yomi": "しん",
+  "on": [
+   "シン"
+  ],
+  "kun": [
+   "ま"
+  ],
+  "cue": "しゃしん の しん",
   "icon": "📷",
   "pattern": "tantai",
   "parts": [],
@@ -9064,6 +11989,13 @@
   "char": "深",
   "grade": 3,
   "yomi": "ふかい",
+  "on": [
+   "シン"
+  ],
+  "kun": [
+   "ふかい"
+  ],
+  "cue": "うみは ふかい",
   "icon": "🤿",
   "pattern": "sayuu",
   "parts": [
@@ -9103,6 +12035,14 @@
   "char": "進",
   "grade": 3,
   "yomi": "すすむ",
+  "on": [
+   "シン"
+  ],
+  "kun": [
+   "すすむ",
+   "すすめる"
+  ],
+  "cue": "まえに すすむ",
   "icon": "➡️",
   "pattern": "kakomu",
   "parts": [
@@ -9142,6 +12082,14 @@
   "char": "世",
   "grade": 3,
   "yomi": "よ",
+  "on": [
+   "セ",
+   "セイ"
+  ],
+  "kun": [
+   "よ"
+  ],
+  "cue": "よのなか の よ",
   "icon": "🌏",
   "pattern": "tantai",
   "parts": [],
@@ -9151,6 +12099,14 @@
   "char": "整",
   "grade": 3,
   "yomi": "ととのえる",
+  "on": [
+   "セイ"
+  ],
+  "kun": [
+   "ととのえる",
+   "ととのう"
+  ],
+  "cue": "れつを ととのえる",
   "icon": "🗂️",
   "pattern": "jouge",
   "parts": [
@@ -9195,6 +12151,13 @@
   "char": "昔",
   "grade": 3,
   "yomi": "むかし",
+  "on": [
+   "セキ"
+  ],
+  "kun": [
+   "むかし"
+  ],
+  "cue": "むかしばなし の むかし",
   "icon": "📜",
   "pattern": "tantai",
   "parts": [],
@@ -9204,6 +12167,13 @@
   "char": "全",
   "grade": 3,
   "yomi": "ぜん",
+  "on": [
+   "ゼン"
+  ],
+  "kun": [
+   "まったく"
+  ],
+  "cue": "ぜんぶ の ぜん",
   "icon": "💯",
   "pattern": "jouge",
   "parts": [
@@ -9238,6 +12208,13 @@
   "char": "相",
   "grade": 3,
   "yomi": "あい",
+  "on": [
+   "ソウ"
+  ],
+  "kun": [
+   "あい"
+  ],
+  "cue": "あいて の あい",
   "icon": "🤝",
   "pattern": "sayuu",
   "parts": [
@@ -9276,6 +12253,13 @@
   "char": "送",
   "grade": 3,
   "yomi": "おくる",
+  "on": [
+   "ソウ"
+  ],
+  "kun": [
+   "おくる"
+  ],
+  "cue": "てがみを おくる",
   "icon": "📮",
   "pattern": "kakomu",
   "parts": [
@@ -9313,6 +12297,11 @@
   "char": "想",
   "grade": 3,
   "yomi": "そう",
+  "on": [
+   "ソウ"
+  ],
+  "kun": [],
+  "cue": "かんそうぶん の そう",
   "icon": "💭",
   "pattern": "jouge",
   "parts": [
@@ -9354,6 +12343,13 @@
   "char": "息",
   "grade": 3,
   "yomi": "いき",
+  "on": [
+   "ソク"
+  ],
+  "kun": [
+   "いき"
+  ],
+  "cue": "いきつぎ の いき",
   "icon": "🌬️",
   "pattern": "jouge",
   "parts": [
@@ -9392,6 +12388,13 @@
   "char": "速",
   "grade": 3,
   "yomi": "はやい",
+  "on": [
+   "ソク"
+  ],
+  "kun": [
+   "はやい"
+  ],
+  "cue": "しんかんせんは はやい",
   "icon": "🚄",
   "pattern": "kakomu",
   "parts": [
@@ -9430,6 +12433,11 @@
   "char": "族",
   "grade": 3,
   "yomi": "ぞく",
+  "on": [
+   "ゾク"
+  ],
+  "kun": [],
+  "cue": "かぞく の ぞく",
   "icon": "👪",
   "pattern": "kakomu",
   "parts": [
@@ -9469,6 +12477,13 @@
   "char": "他",
   "grade": 3,
   "yomi": "ほか",
+  "on": [
+   "タ"
+  ],
+  "kun": [
+   "ほか"
+  ],
+  "cue": "そのほか の ほか",
   "icon": "👥",
   "pattern": "sayuu",
   "parts": [
@@ -9496,12 +12511,25 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "也": {
+    "label": "た",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "打",
   "grade": 3,
   "yomi": "うつ",
+  "on": [
+   "ダ"
+  ],
+  "kun": [
+   "うつ"
+  ],
+  "cue": "くぎを うつ",
   "icon": "🔨",
   "pattern": "sayuu",
   "parts": [
@@ -9529,12 +12557,24 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "丁": {
+    "label": "くぎ",
+    "kind": "imi",
+    "icon": "📌"
+   }
+  }
  },
  {
   "char": "対",
   "grade": 3,
   "yomi": "たい",
+  "on": [
+   "タイ"
+  ],
+  "kun": [],
+  "cue": "はんたい の たい",
   "icon": "🆚",
   "pattern": "sayuu",
   "parts": [
@@ -9570,6 +12610,13 @@
   "char": "待",
   "grade": 3,
   "yomi": "まつ",
+  "on": [
+   "タイ"
+  ],
+  "kun": [
+   "まつ"
+  ],
+  "cue": "バスを まつ",
   "icon": "⏳",
   "pattern": "sayuu",
   "parts": [
@@ -9607,6 +12654,15 @@
   "char": "代",
   "grade": 3,
   "yomi": "かわる",
+  "on": [
+   "ダイ",
+   "タイ"
+  ],
+  "kun": [
+   "かわる",
+   "かえる"
+  ],
+  "cue": "でんわを かわる",
   "icon": "🔃",
   "pattern": "sayuu",
   "parts": [
@@ -9634,12 +12690,23 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "弋": {
+    "label": "だい",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "第",
   "grade": 3,
   "yomi": "だい",
+  "on": [
+   "ダイ"
+  ],
+  "kun": [],
+  "cue": "だいいっかい の だい",
   "icon": "🏅",
   "pattern": "jouge",
   "parts": [
@@ -9679,6 +12746,11 @@
   "char": "題",
   "grade": 3,
   "yomi": "だい",
+  "on": [
+   "ダイ"
+  ],
+  "kun": [],
+  "cue": "しゅくだい の だい",
   "icon": "📋",
   "pattern": "sayuu",
   "parts": [
@@ -9725,6 +12797,13 @@
   "char": "炭",
   "grade": 3,
   "yomi": "すみ",
+  "on": [
+   "タン"
+  ],
+  "kun": [
+   "すみ"
+  ],
+  "cue": "バーベキュー の すみ",
   "icon": "🔥",
   "pattern": "jouge",
   "parts": [
@@ -9762,6 +12841,13 @@
   "char": "短",
   "grade": 3,
   "yomi": "みじかい",
+  "on": [
+   "タン"
+  ],
+  "kun": [
+   "みじかい"
+  ],
+  "cue": "えんぴつが みじかい",
   "icon": "📏",
   "pattern": "sayuu",
   "parts": [
@@ -9802,6 +12888,11 @@
   "char": "談",
   "grade": 3,
   "yomi": "だん",
+  "on": [
+   "ダン"
+  ],
+  "kun": [],
+  "cue": "そうだん の だん",
   "icon": "🗨️",
   "pattern": "sayuu",
   "parts": [
@@ -9845,6 +12936,15 @@
   "char": "着",
   "grade": 3,
   "yomi": "きる",
+  "on": [
+   "チャク"
+  ],
+  "kun": [
+   "きる",
+   "つく",
+   "きせる"
+  ],
+  "cue": "ふくを きる",
   "icon": "👕",
   "pattern": "tantai",
   "parts": [],
@@ -9854,6 +12954,13 @@
   "char": "注",
   "grade": 3,
   "yomi": "そそぐ",
+  "on": [
+   "チュウ"
+  ],
+  "kun": [
+   "そそぐ"
+  ],
+  "cue": "みずを そそぐ",
   "icon": "🫗",
   "pattern": "sayuu",
   "parts": [
@@ -9884,12 +12991,25 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "主": {
+    "label": "ちゅう",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "柱",
   "grade": 3,
   "yomi": "はしら",
+  "on": [
+   "チュウ"
+  ],
+  "kun": [
+   "はしら"
+  ],
+  "cue": "いえの はしら",
   "icon": "🏛️",
   "pattern": "sayuu",
   "parts": [
@@ -9927,6 +13047,11 @@
   "char": "丁",
   "grade": 3,
   "yomi": "ちょう",
+  "on": [
+   "チョウ"
+  ],
+  "kun": [],
+  "cue": "ほうちょう の ちょう",
   "icon": "🔨",
   "pattern": "tantai",
   "parts": [
@@ -9938,6 +13063,11 @@
   "char": "帳",
   "grade": 3,
   "yomi": "ちょう",
+  "on": [
+   "チョウ"
+  ],
+  "kun": [],
+  "cue": "れんらくちょう の ちょう",
   "icon": "📒",
   "pattern": "sayuu",
   "parts": [
@@ -9977,6 +13107,13 @@
   "char": "調",
   "grade": 3,
   "yomi": "しらべる",
+  "on": [
+   "チョウ"
+  ],
+  "kun": [
+   "しらべる"
+  ],
+  "cue": "ずかんで しらべる",
   "icon": "🔍",
   "pattern": "sayuu",
   "parts": [
@@ -10014,12 +13151,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "周": {
+    "label": "まわり",
+    "kind": "imi",
+    "icon": "🔄"
+   }
+  }
  },
  {
   "char": "追",
   "grade": 3,
   "yomi": "おう",
+  "on": [
+   "ツイ"
+  ],
+  "kun": [
+   "おう"
+  ],
+  "cue": "ねこが ねずみを おう",
   "icon": "🏃",
   "pattern": "kakomu",
   "parts": [
@@ -10057,6 +13208,12 @@
   "char": "定",
   "grade": 3,
   "yomi": "てい",
+  "on": [
+   "テイ",
+   "ジョウ"
+  ],
+  "kun": [],
+  "cue": "よてい の てい",
   "icon": "🗓️",
   "pattern": "jouge",
   "parts": [
@@ -10087,12 +13244,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "正": {
+    "label": "あし",
+    "kind": "imi",
+    "icon": "🦶"
+   }
+  }
  },
  {
   "char": "庭",
   "grade": 3,
   "yomi": "にわ",
+  "on": [
+   "テイ"
+  ],
+  "kun": [
+   "にわ"
+  ],
+  "cue": "ひろい にわ",
   "icon": "🏡",
   "pattern": "kakomu",
   "parts": [
@@ -10131,6 +13302,13 @@
   "char": "笛",
   "grade": 3,
   "yomi": "ふえ",
+  "on": [
+   "テキ"
+  ],
+  "kun": [
+   "ふえ"
+  ],
+  "cue": "ピーッと なる ふえ",
   "icon": "🎵",
   "pattern": "jouge",
   "parts": [
@@ -10170,6 +13348,11 @@
   "char": "鉄",
   "grade": 3,
   "yomi": "てつ",
+  "on": [
+   "テツ"
+  ],
+  "kun": [],
+  "cue": "てつぼう の てつ",
   "icon": "🔩",
   "pattern": "sayuu",
   "parts": [
@@ -10211,6 +13394,15 @@
   "char": "転",
   "grade": 3,
   "yomi": "ころがる",
+  "on": [
+   "テン"
+  ],
+  "kun": [
+   "ころがる",
+   "ころぶ",
+   "ころがす"
+  ],
+  "cue": "ボールが ころがる",
   "icon": "🛞",
   "pattern": "sayuu",
   "parts": [
@@ -10244,12 +13436,27 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "云": {
+    "label": "まわる",
+    "kind": "imi",
+    "icon": "🔄"
+   }
+  }
  },
  {
   "char": "都",
   "grade": 3,
   "yomi": "みやこ",
+  "on": [
+   "ト",
+   "ツ"
+  ],
+  "kun": [
+   "みやこ"
+  ],
+  "cue": "むかしの みやこ",
   "icon": "🏙️",
   "pattern": "sayuu",
   "parts": [
@@ -10289,6 +13496,11 @@
   "char": "度",
   "grade": 3,
   "yomi": "ど",
+  "on": [
+   "ド"
+  ],
+  "kun": [],
+  "cue": "いちど の ど",
   "icon": "🌡️",
   "pattern": "tantai",
   "parts": [],
@@ -10298,6 +13510,13 @@
   "char": "投",
   "grade": 3,
   "yomi": "なげる",
+  "on": [
+   "トウ"
+  ],
+  "kun": [
+   "なげる"
+  ],
+  "cue": "ボールを なげる",
   "icon": "⚾",
   "pattern": "sayuu",
   "parts": [
@@ -10333,6 +13552,14 @@
   "char": "豆",
   "grade": 3,
   "yomi": "まめ",
+  "on": [
+   "トウ",
+   "ズ"
+  ],
+  "kun": [
+   "まめ"
+  ],
+  "cue": "まめまき の まめ",
   "icon": "🫘",
   "pattern": "tantai",
   "parts": [
@@ -10344,6 +13571,13 @@
   "char": "島",
   "grade": 3,
   "yomi": "しま",
+  "on": [
+   "トウ"
+  ],
+  "kun": [
+   "しま"
+  ],
+  "cue": "うみに うかぶ しま",
   "icon": "🏝️",
   "pattern": "kakomu",
   "parts": [
@@ -10382,6 +13616,13 @@
   "char": "湯",
   "grade": 3,
   "yomi": "ゆ",
+  "on": [
+   "トウ"
+  ],
+  "kun": [
+   "ゆ"
+  ],
+  "cue": "おふろの おゆ",
   "icon": "♨️",
   "pattern": "sayuu",
   "parts": [
@@ -10416,12 +13657,27 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "昜": {
+    "label": "あさひ",
+    "kind": "imi",
+    "icon": "🌅"
+   }
+  }
  },
  {
   "char": "登",
   "grade": 3,
   "yomi": "のぼる",
+  "on": [
+   "トウ",
+   "ト"
+  ],
+  "kun": [
+   "のぼる"
+  ],
+  "cue": "やまに のぼる",
   "icon": "🧗",
   "pattern": "jouge",
   "parts": [
@@ -10456,12 +13712,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "豆": {
+    "label": "ふみだい",
+    "kind": "imi",
+    "icon": "🪜"
+   }
+  }
  },
  {
   "char": "等",
   "grade": 3,
   "yomi": "とう",
+  "on": [
+   "トウ"
+  ],
+  "kun": [
+   "ひとしい"
+  ],
+  "cue": "いっとうしょう の とう",
   "icon": "🏅",
   "pattern": "jouge",
   "parts": [
@@ -10502,6 +13772,14 @@
   "char": "動",
   "grade": 3,
   "yomi": "うごく",
+  "on": [
+   "ドウ"
+  ],
+  "kun": [
+   "うごく",
+   "うごかす"
+  ],
+  "cue": "くるまが うごく",
   "icon": "🤸",
   "pattern": "sayuu",
   "parts": [
@@ -10541,6 +13819,13 @@
   "char": "童",
   "grade": 3,
   "yomi": "わらべ",
+  "on": [
+   "ドウ"
+  ],
+  "kun": [
+   "わらべ"
+  ],
+  "cue": "わらべうた の わらべ",
   "icon": "🧒",
   "pattern": "jouge",
   "parts": [
@@ -10581,6 +13866,11 @@
   "char": "農",
   "grade": 3,
   "yomi": "のう",
+  "on": [
+   "ノウ"
+  ],
+  "kun": [],
+  "cue": "のうか の のう",
   "icon": "🧑‍🌾",
   "pattern": "jouge",
   "parts": [
@@ -10616,12 +13906,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "曲": {
+    "label": "はたけ",
+    "kind": "imi",
+    "icon": "🌾"
+   }
+  }
  },
  {
   "char": "波",
   "grade": 3,
   "yomi": "なみ",
+  "on": [
+   "ハ"
+  ],
+  "kun": [
+   "なみ"
+  ],
+  "cue": "うみ の なみ",
   "icon": "🌊",
   "pattern": "sayuu",
   "parts": [
@@ -10658,6 +13962,13 @@
   "char": "配",
   "grade": 3,
   "yomi": "くばる",
+  "on": [
+   "ハイ"
+  ],
+  "kun": [
+   "くばる"
+  ],
+  "cue": "プリントを くばる",
   "icon": "🎁",
   "pattern": "sayuu",
   "parts": [
@@ -10690,12 +14001,24 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "己": {
+    "label": "ひと",
+    "kind": "imi",
+    "icon": "🧎"
+   }
+  }
  },
  {
   "char": "倍",
   "grade": 3,
   "yomi": "ばい",
+  "on": [
+   "バイ"
+  ],
+  "kun": [],
+  "cue": "にばい の ばい",
   "icon": "✖️",
   "pattern": "sayuu",
   "parts": [
@@ -10734,6 +14057,11 @@
   "char": "箱",
   "grade": 3,
   "yomi": "はこ",
+  "on": [],
+  "kun": [
+   "はこ"
+  ],
+  "cue": "ふでばこ の はこ",
   "icon": "📦",
   "pattern": "jouge",
   "parts": [
@@ -10771,12 +14099,25 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "相": {
+    "label": "いれもの",
+    "kind": "imi",
+    "icon": "📦"
+   }
+  }
  },
  {
   "char": "畑",
   "grade": 3,
   "yomi": "はたけ",
+  "on": [],
+  "kun": [
+   "はたけ",
+   "はた"
+  ],
+  "cue": "やさい の はたけ",
   "icon": "🥕",
   "pattern": "sayuu",
   "parts": [
@@ -10814,6 +14155,11 @@
   "char": "発",
   "grade": 3,
   "yomi": "はつ",
+  "on": [
+   "ハツ"
+  ],
+  "kun": [],
+  "cue": "はつめい の はつ",
   "icon": "🚀",
   "pattern": "tantai",
   "parts": [],
@@ -10823,6 +14169,11 @@
   "char": "反",
   "grade": 3,
   "yomi": "はん",
+  "on": [
+   "ハン"
+  ],
+  "kun": [],
+  "cue": "はんたい の はん",
   "icon": "🙃",
   "pattern": "kakomu",
   "parts": [
@@ -10856,6 +14207,11 @@
   "char": "坂",
   "grade": 3,
   "yomi": "さか",
+  "on": [],
+  "kun": [
+   "さか"
+  ],
+  "cue": "さかみち の さか",
   "icon": "🚵",
   "pattern": "sayuu",
   "parts": [
@@ -10891,6 +14247,14 @@
   "char": "板",
   "grade": 3,
   "yomi": "いた",
+  "on": [
+   "バン",
+   "ハン"
+  ],
+  "kun": [
+   "いた"
+  ],
+  "cue": "まないた の いた",
   "icon": "🪵",
   "pattern": "sayuu",
   "parts": [
@@ -10927,6 +14291,13 @@
   "char": "皮",
   "grade": 3,
   "yomi": "かわ",
+  "on": [
+   "ヒ"
+  ],
+  "kun": [
+   "かわ"
+  ],
+  "cue": "バナナ の かわ",
   "icon": "🍌",
   "pattern": "tantai",
   "parts": [
@@ -10938,6 +14309,14 @@
   "char": "悲",
   "grade": 3,
   "yomi": "かなしい",
+  "on": [
+   "ヒ"
+  ],
+  "kun": [
+   "かなしい",
+   "かなしむ"
+  ],
+  "cue": "とても かなしい",
   "icon": "😢",
   "pattern": "jouge",
   "parts": [
@@ -10978,6 +14357,13 @@
   "char": "美",
   "grade": 3,
   "yomi": "うつくしい",
+  "on": [
+   "ビ"
+  ],
+  "kun": [
+   "うつくしい"
+  ],
+  "cue": "けしきが うつくしい",
   "icon": "💐",
   "pattern": "jouge",
   "parts": [
@@ -11009,12 +14395,24 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "大": {
+    "label": "ひと",
+    "kind": "imi",
+    "icon": "💃"
+   }
+  }
  },
  {
   "char": "鼻",
   "grade": 3,
   "yomi": "はな",
+  "on": [],
+  "kun": [
+   "はな"
+  ],
+  "cue": "ぞう の はな",
   "icon": "👃",
   "pattern": "jouge",
   "parts": [
@@ -11057,6 +14455,13 @@
   "char": "筆",
   "grade": 3,
   "yomi": "ふで",
+  "on": [
+   "ヒツ"
+  ],
+  "kun": [
+   "ふで"
+  ],
+  "cue": "しゅうじ の ふで",
   "icon": "🖌️",
   "pattern": "jouge",
   "parts": [
@@ -11097,6 +14502,13 @@
   "char": "氷",
   "grade": 3,
   "yomi": "こおり",
+  "on": [
+   "ヒョウ"
+  ],
+  "kun": [
+   "こおり"
+  ],
+  "cue": "つめたい こおり",
   "icon": "🧊",
   "pattern": "kakomu",
   "parts": [
@@ -11124,12 +14536,28 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "丶": {
+    "label": "こおり",
+    "kind": "imi",
+    "icon": "🧊"
+   }
+  }
  },
  {
   "char": "表",
   "grade": 3,
   "yomi": "おもて",
+  "on": [
+   "ヒョウ"
+  ],
+  "kun": [
+   "おもて",
+   "あらわす",
+   "あらわれる"
+  ],
+  "cue": "うらおもて の おもて",
   "icon": "🧥",
   "pattern": "tantai",
   "parts": [],
@@ -11139,6 +14567,11 @@
   "char": "秒",
   "grade": 3,
   "yomi": "びょう",
+  "on": [
+   "ビョウ"
+  ],
+  "kun": [],
+  "cue": "いちびょう の びょう",
   "icon": "⏲️",
   "pattern": "sayuu",
   "parts": [
@@ -11176,6 +14609,11 @@
   "char": "病",
   "grade": 3,
   "yomi": "びょう",
+  "on": [
+   "ビョウ"
+  ],
+  "kun": [],
+  "cue": "びょうき の びょう",
   "icon": "🤒",
   "pattern": "kakomu",
   "parts": [
@@ -11214,6 +14652,13 @@
   "char": "品",
   "grade": 3,
   "yomi": "しな",
+  "on": [
+   "ヒン"
+  ],
+  "kun": [
+   "しな"
+  ],
+  "cue": "しなもの の しな",
   "icon": "🛍️",
   "pattern": "tantai",
   "parts": [],
@@ -11223,6 +14668,15 @@
   "char": "負",
   "grade": 3,
   "yomi": "まける",
+  "on": [
+   "フ"
+  ],
+  "kun": [
+   "まける",
+   "まかす",
+   "おう"
+  ],
+  "cue": "しあいに まける",
   "icon": "😣",
   "pattern": "jouge",
   "parts": [
@@ -11254,12 +14708,24 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "貝": {
+    "label": "たから",
+    "kind": "imi",
+    "icon": "💰"
+   }
+  }
  },
  {
   "char": "部",
   "grade": 3,
   "yomi": "ぶ",
+  "on": [
+   "ブ"
+  ],
+  "kun": [],
+  "cue": "ぜんぶ の ぶ",
   "icon": "🗂️",
   "pattern": "sayuu",
   "parts": [
@@ -11293,12 +14759,23 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "咅": {
+    "label": "ぶ",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "服",
   "grade": 3,
   "yomi": "ふく",
+  "on": [
+   "フク"
+  ],
+  "kun": [],
+  "cue": "たいそうふく の ふく",
   "icon": "👕",
   "pattern": "sayuu",
   "parts": [
@@ -11335,6 +14812,11 @@
   "char": "福",
   "grade": 3,
   "yomi": "ふく",
+  "on": [
+   "フク"
+  ],
+  "kun": [],
+  "cue": "ふくびき の ふく",
   "icon": "🍀",
   "pattern": "sayuu",
   "parts": [
@@ -11376,6 +14858,14 @@
   "char": "物",
   "grade": 3,
   "yomi": "もの",
+  "on": [
+   "ブツ",
+   "モツ"
+  ],
+  "kun": [
+   "もの"
+  ],
+  "cue": "たべもの の もの",
   "icon": "📦",
   "pattern": "sayuu",
   "parts": [
@@ -11412,6 +14902,15 @@
   "char": "平",
   "grade": 3,
   "yomi": "たいら",
+  "on": [
+   "ヘイ",
+   "ビョウ"
+  ],
+  "kun": [
+   "たいら",
+   "ひら"
+  ],
+  "cue": "じめんが たいら",
   "icon": "⚖️",
   "pattern": "tantai",
   "parts": [],
@@ -11421,6 +14920,14 @@
   "char": "返",
   "grade": 3,
   "yomi": "かえす",
+  "on": [
+   "ヘン"
+  ],
+  "kun": [
+   "かえす",
+   "かえる"
+  ],
+  "cue": "ほんを かえす",
   "icon": "↩️",
   "pattern": "kakomu",
   "parts": [
@@ -11456,6 +14963,11 @@
   "char": "勉",
   "grade": 3,
   "yomi": "べん",
+  "on": [
+   "ベン"
+  ],
+  "kun": [],
+  "cue": "べんきょう の べん",
   "icon": "🤓",
   "pattern": "kakomu",
   "parts": [
@@ -11494,6 +15006,14 @@
   "char": "放",
   "grade": 3,
   "yomi": "はなす",
+  "on": [
+   "ホウ"
+  ],
+  "kun": [
+   "はなす",
+   "はなつ"
+  ],
+  "cue": "さかなを かわに はなす",
   "icon": "🕊️",
   "pattern": "sayuu",
   "parts": [
@@ -11530,6 +15050,14 @@
   "char": "味",
   "grade": 3,
   "yomi": "あじ",
+  "on": [
+   "ミ"
+  ],
+  "kun": [
+   "あじ",
+   "あじわう"
+  ],
+  "cue": "あまい あじ",
   "icon": "😋",
   "pattern": "sayuu",
   "parts": [
@@ -11560,12 +15088,25 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "未": {
+    "label": "み",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "命",
   "grade": 3,
   "yomi": "いのち",
+  "on": [
+   "メイ"
+  ],
+  "kun": [
+   "いのち"
+  ],
+  "cue": "だいじな いのち",
   "icon": "💓",
   "pattern": "kakomu",
   "parts": [
@@ -11602,6 +15143,11 @@
   "char": "面",
   "grade": 3,
   "yomi": "めん",
+  "on": [
+   "メン"
+  ],
+  "kun": [],
+  "cue": "おめん の めん",
   "icon": "🎭",
   "pattern": "tantai",
   "parts": [],
@@ -11611,6 +15157,14 @@
   "char": "問",
   "grade": 3,
   "yomi": "とい",
+  "on": [
+   "モン"
+  ],
+  "kun": [
+   "とい",
+   "とう"
+  ],
+  "cue": "テスト の とい",
   "icon": "❔",
   "pattern": "kakomu",
   "parts": [
@@ -11650,6 +15204,11 @@
   "char": "役",
   "grade": 3,
   "yomi": "やく",
+  "on": [
+   "ヤク"
+  ],
+  "kun": [],
+  "cue": "しゅやく の やく",
   "icon": "🦺",
   "pattern": "sayuu",
   "parts": [
@@ -11685,6 +15244,13 @@
   "char": "薬",
   "grade": 3,
   "yomi": "くすり",
+  "on": [
+   "ヤク"
+  ],
+  "kun": [
+   "くすり"
+  ],
+  "cue": "かぜ の くすり",
   "icon": "💊",
   "pattern": "jouge",
   "parts": [
@@ -11729,6 +15295,12 @@
   "char": "由",
   "grade": 3,
   "yomi": "ゆう",
+  "on": [
+   "ユウ",
+   "ユ"
+  ],
+  "kun": [],
+  "cue": "じゆう の ゆう",
   "icon": "🌱",
   "pattern": "tantai",
   "parts": [
@@ -11740,6 +15312,13 @@
   "char": "油",
   "grade": 3,
   "yomi": "あぶら",
+  "on": [
+   "ユ"
+  ],
+  "kun": [
+   "あぶら"
+  ],
+  "cue": "てんぷら の あぶら",
   "icon": "🛢️",
   "pattern": "sayuu",
   "parts": [
@@ -11770,12 +15349,25 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "由": {
+    "label": "ゆ",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "有",
   "grade": 3,
   "yomi": "ある",
+  "on": [
+   "ユウ"
+  ],
+  "kun": [
+   "ある"
+  ],
+  "cue": "おかねが ある",
   "icon": "🎁",
   "pattern": "jouge",
   "parts": [
@@ -11804,12 +15396,26 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "月": {
+    "label": "にく",
+    "kind": "imi",
+    "icon": "🍖"
+   }
+  }
  },
  {
   "char": "遊",
   "grade": 3,
   "yomi": "あそぶ",
+  "on": [
+   "ユウ"
+  ],
+  "kun": [
+   "あそぶ"
+  ],
+  "cue": "ともだちと あそぶ",
   "icon": "⚽",
   "pattern": "kakomu",
   "parts": [
@@ -11850,6 +15456,11 @@
   "char": "予",
   "grade": 3,
   "yomi": "よ",
+  "on": [
+   "ヨ"
+  ],
+  "kun": [],
+  "cue": "よてい の よ",
   "icon": "🗓️",
   "pattern": "tantai",
   "parts": [
@@ -11861,6 +15472,13 @@
   "char": "羊",
   "grade": 3,
   "yomi": "ひつじ",
+  "on": [
+   "ヨウ"
+  ],
+  "kun": [
+   "ひつじ"
+  ],
+  "cue": "めえめえ なく ひつじ",
   "icon": "🐑",
   "pattern": "tantai",
   "parts": [
@@ -11872,6 +15490,11 @@
   "char": "洋",
   "grade": 3,
   "yomi": "よう",
+  "on": [
+   "ヨウ"
+  ],
+  "kun": [],
+  "cue": "ようふく の よう",
   "icon": "🌊",
   "pattern": "sayuu",
   "parts": [
@@ -11903,12 +15526,25 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "羊": {
+    "label": "よう",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "葉",
   "grade": 3,
   "yomi": "は",
+  "on": [
+   "ヨウ"
+  ],
+  "kun": [
+   "は"
+  ],
+  "cue": "はっぱ の は",
   "icon": "🍃",
   "pattern": "jouge",
   "parts": [
@@ -11949,6 +15585,11 @@
   "char": "陽",
   "grade": 3,
   "yomi": "よう",
+  "on": [
+   "ヨウ"
+  ],
+  "kun": [],
+  "cue": "まぶしい たいよう の よう",
   "icon": "☀️",
   "pattern": "sayuu",
   "parts": [
@@ -11983,12 +15624,25 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "昜": {
+    "label": "よう",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "様",
   "grade": 3,
   "yomi": "さま",
+  "on": [
+   "ヨウ"
+  ],
+  "kun": [
+   "さま"
+  ],
+  "cue": "おうさま の さま",
   "icon": "👸",
   "pattern": "sayuu",
   "parts": [
@@ -12031,6 +15685,14 @@
   "char": "落",
   "grade": 3,
   "yomi": "おちる",
+  "on": [
+   "ラク"
+  ],
+  "kun": [
+   "おちる",
+   "おとす"
+  ],
+  "cue": "りんごが おちる",
   "icon": "🍂",
   "pattern": "jouge",
   "parts": [
@@ -12071,6 +15733,14 @@
   "char": "流",
   "grade": 3,
   "yomi": "ながれる",
+  "on": [
+   "リュウ"
+  ],
+  "kun": [
+   "ながれる",
+   "ながす"
+  ],
+  "cue": "かわが ながれる",
   "icon": "🏞️",
   "pattern": "sayuu",
   "parts": [
@@ -12109,6 +15779,13 @@
   "char": "旅",
   "grade": 3,
   "yomi": "たび",
+  "on": [
+   "リョ"
+  ],
+  "kun": [
+   "たび"
+  ],
+  "cue": "たのしい たび",
   "icon": "🧳",
   "pattern": "kakomu",
   "parts": [
@@ -12147,6 +15824,11 @@
   "char": "両",
   "grade": 3,
   "yomi": "りょう",
+  "on": [
+   "リョウ"
+  ],
+  "kun": [],
+  "cue": "りょうて の りょう",
   "icon": "🙌",
   "pattern": "tantai",
   "parts": [],
@@ -12156,6 +15838,13 @@
   "char": "緑",
   "grade": 3,
   "yomi": "みどり",
+  "on": [
+   "リョク"
+  ],
+  "kun": [
+   "みどり"
+  ],
+  "cue": "しばふ の みどり",
   "icon": "🟢",
   "pattern": "sayuu",
   "parts": [
@@ -12198,6 +15887,11 @@
   "char": "礼",
   "grade": 3,
   "yomi": "れい",
+  "on": [
+   "レイ"
+  ],
+  "kun": [],
+  "cue": "おれい の れい",
   "icon": "🙇",
   "pattern": "sayuu",
   "parts": [
@@ -12231,6 +15925,11 @@
   "char": "列",
   "grade": 3,
   "yomi": "れつ",
+  "on": [
+   "レツ"
+  ],
+  "kun": [],
+  "cue": "いちれつ の れつ",
   "icon": "🐜",
   "pattern": "sayuu",
   "parts": [
@@ -12265,6 +15964,11 @@
   "char": "練",
   "grade": 3,
   "yomi": "れん",
+  "on": [
+   "レン"
+  ],
+  "kun": [],
+  "cue": "れんしゅう の れん",
   "icon": "🥋",
   "pattern": "sayuu",
   "parts": [
@@ -12301,12 +16005,23 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "東": {
+    "label": "れん",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "路",
   "grade": 3,
   "yomi": "ろ",
+  "on": [
+   "ロ"
+  ],
+  "kun": [],
+  "cue": "どうろ の ろ",
   "icon": "🛤️",
   "pattern": "sayuu",
   "parts": [
@@ -12342,12 +16057,23 @@
      ]
     }
    }
-  ]
+  ],
+  "partNames": {
+   "各": {
+    "label": "ろ",
+    "kind": "oto"
+   }
+  }
  },
  {
   "char": "和",
   "grade": 3,
   "yomi": "わ",
+  "on": [
+   "ワ"
+  ],
+  "kun": [],
+  "cue": "へいわ の わ",
   "icon": "🕊️",
   "pattern": "sayuu",
   "parts": [

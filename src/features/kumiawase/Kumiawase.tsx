@@ -3,7 +3,7 @@ import { KanjiGlyph, type GlyphLayer } from '../../components/KanjiGlyph'
 import { KText } from '../../components/KText'
 import { PartCard, type CardState } from '../../components/PartCard'
 import { PartIcon } from '../../components/PartIcon'
-import { getPart } from '../../data/parts'
+import { partIn } from '../../data/parts'
 import type { Layout } from '../../data/schema'
 import { refsViewBox } from '../../data/strokes'
 import type { KumiQuestion } from '../../lib/quiz'
@@ -39,12 +39,13 @@ export function Kumiawase({ question, showHint, plain = false, onSolved }: Props
   const [wrong, setWrong] = useState<readonly string[]>([])
   const [solved, setSolved] = useState(false)
 
-  const fixedPart = getPart(step.fixed)
-  const answerPart = getPart(step.answer)
+  // 部位の 名前・種類・絵は、この字の中での もの(育 の 月 は「からだ」)
+  const fixedPart = partIn(kanji, step.fixed)
+  const answerPart = partIn(kanji, step.answer)
   const frame = refsViewBox([step.fixedGlyph, step.answerGlyph], 14)
   const mistakes = wrong.length
   // 何を作る問題なのか(途中の段階なら、その段階でできる部位)
-  const madePart = step.makes ? getPart(step.makes) : undefined
+  const madePart = step.makes ? partIn(kanji, step.makes) : undefined
   const goal = { icon: madePart?.icon ?? kanji.icon, label: madePart?.label ?? kanji.yomi }
   const goalLabel = goal.label
   const goalClip = voiceId.goal(kanji.char, question.stepIndex)
@@ -113,7 +114,7 @@ export function Kumiawase({ question, showHint, plain = false, onSolved }: Props
         {question.choices.map((partId) => (
           <PartCard
             key={partId}
-            part={getPart(partId)}
+            part={partIn(kanji, partId)}
             // 正解の部位は、この漢字の中での形(へんの細い木など)で見せる
             glyph={partId === step.answer ? step.answerGlyph : undefined}
             showHint={showHint}

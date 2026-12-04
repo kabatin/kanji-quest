@@ -1,5 +1,6 @@
 import type { Kanji, Step } from '../data/schema'
 import { strokeCount } from '../data/strokes'
+import { sharesReadingWith } from './readings'
 
 export type Rng = () => number
 
@@ -68,11 +69,16 @@ export function buildQuestion(kanji: Kanji, stepIndex: number, kanjiList: readon
 /** はずれの候補にする、画数の近い漢字の数 */
 const ERABI_NEIGHBORS = 9
 
-/** 絵と読みから漢字をえらぶ問題。はずれは画数の近い漢字にして、見た目で すぐ分からないようにする。 */
+/**
+ * 絵と読みから漢字をえらぶ問題。はずれは画数の近い漢字にして、見た目で すぐ分からないようにする。
+ * 正解と 同じ読みを 1つでも 持つ字(社 と 者 など)は、どちらか 分からないので はずれに しない。
+ * (漢字を えらばせる 選択肢は、ボス・ふくしゅう・きょうの チャレンジ も ここで 作る)
+ */
 export function buildErabi(kanji: Kanji, kanjiList: readonly Kanji[], rng: Rng = Math.random, clue: ErabiClue = 'picture'): ErabiQuestion {
   const strokes = strokeCount(kanji.char)
+  const sameReading = sharesReadingWith(kanji)
   const neighbors = kanjiList
-    .filter((k) => k.char !== kanji.char)
+    .filter((k) => k.char !== kanji.char && !sameReading(k))
     .map((k) => ({ char: k.char, gap: Math.abs(strokeCount(k.char) - strokes) }))
     .sort((a, b) => a.gap - b.gap)
     .slice(0, ERABI_NEIGHBORS)

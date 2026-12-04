@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import {
   accentSignature,
   buildKana,
+  changedClips,
   compareAccent,
   compareReading,
   hasOverride,
@@ -101,6 +102,18 @@ describe('上書きの適用', () => {
   const clips = listClips({ 入: { word: 'はいる', speech: 'はいる、ひと。', goals: ['はいるを、つくろう。'] } })
   it('クリップ一覧の ID(src/lib/voice.ts と同じ)', () => {
     expect(clips.map((c) => c.id)).toEqual(['word-5165', 'explain-5165', 'goal-5165-0'])
+  })
+  it('手がかり(cue)が ある字だけ、手がかり の クリップが ふえる', () => {
+    const withCue = listClips({ 院: { word: 'いん', cue: 'びょういんの、いん。', speech: 'いん。', goals: [] } })
+    expect(withCue.map((c) => c.id)).toEqual(['word-9662', 'cue-9662', 'explain-9662'])
+    expect(withCue[1]).toEqual({ id: 'cue-9662', kind: 'cue', char: '院', text: 'びょういんの、いん。' })
+  })
+  it('文が かわった クリップと、あたらしい クリップを 見分ける', () => {
+    const before = { 院: { word: 'いん', speech: 'こざとへんと、かんで、いん。', goals: ['いんを、つくろう。'] } }
+    const after = { 院: { word: 'いん', cue: 'びょういんの、いん。', speech: 'おかと、かんで、いん。', goals: ['いんを、つくろう。'] } }
+    expect(changedClips(before, after)).toEqual({ changed: ['explain-9662'], added: ['cue-9662'] })
+    expect(changedClips(after, after)).toEqual({ changed: [], added: [] })
+    expect(changedClips({}, before).added).toHaveLength(3)
   })
   it('なにも無ければ もとの文', () => {
     expect(resolveSpec(clips[0]!, {})).toEqual({ kind: 'text', value: 'はいる。' })

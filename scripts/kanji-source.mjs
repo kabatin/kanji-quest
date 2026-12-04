@@ -761,7 +761,7 @@ export const PART_ROWS = `
 儿 あし imi 🦵
 宀 やね imi 🏠
 龰 あし imi 🦶
-寸 すん oto
+寸 て imi ✋
 丁 ちょう oto
 丶 てん imi ⚫
 丨 ぼう imi 📏
@@ -910,7 +910,7 @@ export const PART_ROWS = `
 ⺷ ひつじ imi 🐑
 畀 ひ oto
 疒 びょうき imi 🛌
-丙 へい oto
+丙 びょう oto
 𠂊 ひと imi 🧍
 𠬝 ふく oto
 畐 ふく oto
@@ -926,6 +926,11 @@ export const PART_ROWS = `
 从 ひとびと imi 👥
 彔 りょく oto
 乙 れい oto
+王 たま imi 💎
+止 あし imi 🦶
+八 わける imi 👐
+自 はな imi 👃
+主 ろうそく imi 🕯️
 `
 
 /**

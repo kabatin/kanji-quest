@@ -120,13 +120,30 @@ export function validateSpec(spec) {
 
 const codepoint = (char) => char.codePointAt(0).toString(16)
 
-/** narration.json から「クリップID → 読ませる文」の一覧。ID の決め方は src/lib/voice.ts と同じ。 */
+/**
+ * narration.json から「クリップID → 読ませる文」の一覧。ID の決め方は src/lib/voice.ts と同じ。
+ * cue(ことばの 手がかり。例「びょういんの、いん。」)は、手がかり の ある字だけ。
+ */
 export function listClips(narration) {
   return Object.entries(narration).flatMap(([char, entry]) => [
     { id: `word-${codepoint(char)}`, kind: 'word', char, text: `${entry.word}。` },
+    ...(entry.cue ? [{ id: `cue-${codepoint(char)}`, kind: 'cue', char, text: entry.cue }] : []),
     { id: `explain-${codepoint(char)}`, kind: 'explain', char, text: entry.speech },
     ...entry.goals.map((text, i) => ({ id: `goal-${codepoint(char)}-${i}`, kind: 'goal', char, text })),
   ])
+}
+
+/**
+ * 前の narration と 今の narration を くらべて、文が かわった クリップ(作りなおす)と、あたらしい クリップ を返す。
+ * 文が かわっても ID は同じなので、npm run voice(まだ ない物だけ作る)では 作りなおされない。
+ */
+export function changedClips(before, after) {
+  const old = new Map(listClips(before).map((clip) => [clip.id, clip.text]))
+  const now = listClips(after)
+  return {
+    changed: now.filter((clip) => old.has(clip.id) && old.get(clip.id) !== clip.text).map((clip) => clip.id),
+    added: now.filter((clip) => !old.has(clip.id)).map((clip) => clip.id),
+  }
 }
 
 /** 文の中の「語」を置きかえる。区切り(文のはじめ・、・。のあと)にある語だけ。 */

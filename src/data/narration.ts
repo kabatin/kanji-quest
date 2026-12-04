@@ -15,6 +15,8 @@ const actorSchema = z.object({
 const narrationSchema = z.object({
   /** 漢字の読み */
   word: z.string().min(1),
+  /** ことばの 手がかり の 音声の文(例「びょういんの、いん。」)。手がかり の ある字だけ */
+  cue: z.string().min(1).optional(),
   /** くみあわせの段階ごとの「〜を つくろう」 */
   goals: z.array(z.string().min(1)),
   /** 成り立ちの物語(音声にする文) */

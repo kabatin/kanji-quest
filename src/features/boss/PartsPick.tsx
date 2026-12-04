@@ -1,10 +1,12 @@
 import { useEffect, useState } from 'react'
 import { PartCard, type CardState } from '../../components/PartCard'
 import { PartIcon } from '../../components/PartIcon'
-import { getPart } from '../../data/parts'
+import { YomiClue } from '../../components/YomiClue'
+import { partIn } from '../../data/parts'
 import type { PartsQuestion } from '../../lib/boss'
+import { promptLabel } from '../../lib/readings'
 import { useFeedback } from '../../lib/useFeedback'
-import { voiceId } from '../../lib/voice'
+import { promptVoice } from '../../lib/voice'
 
 /** 全部えらびおわってから次へ進むまでの時間 */
 export const PARTS_DONE_MS = 900
@@ -15,19 +17,19 @@ type Props = {
   readonly onSolved: (mistakes: number) => void
 }
 
-/** その漢字を作っている部位を、6枚の中から全部えらぶ。 */
+/** その漢字を作っている部位を、6枚の中から全部えらぶ。お題は 音・訓 と ことばの 手がかり。部位は その字の中での 名前・色。 */
 export function PartsPick({ question, onSolved }: Props) {
   const { kanji, answers } = question
   const { play, say } = useFeedback()
   const [picked, setPicked] = useState<readonly string[]>([])
   const [wrong, setWrong] = useState<readonly string[]>([])
-  const clip = voiceId.word(kanji.char)
+  const { clip, text } = promptVoice(kanji)
   const solved = picked.length >= answers.length
   const mistakes = wrong.length
 
   useEffect(() => {
-    say(clip, kanji.yomi)
-  }, [say, clip, kanji.yomi])
+    say(clip, text)
+  }, [say, clip, text])
 
   useEffect(() => {
     if (!solved) return
@@ -49,9 +51,9 @@ export function PartsPick({ question, onSolved }: Props) {
 
   return (
     <div className="parts-pick">
-      <button type="button" className="kumi__goal" onClick={() => say(clip, kanji.yomi)} aria-label={`${kanji.yomi} の パーツを ぜんぶ えらぼう`}>
+      <button type="button" className="kumi__goal" onClick={() => say(clip, text)} aria-label={`${promptLabel(kanji)} の パーツを ぜんぶ えらぼう`}>
         <PartIcon id={kanji.icon} className="kumi__goal-icon" />
-        <span className="kumi__goal-label">{kanji.yomi}</span>
+        <YomiClue kanji={kanji} />
         <span className="kumi__goal-text">の パーツを ぜんぶ えらぼう 🔊</span>
       </button>
       <p className="parts-pick__count" aria-live="polite">
@@ -61,7 +63,7 @@ export function PartsPick({ question, onSolved }: Props) {
         {question.choices.map((partId) => (
           <PartCard
             key={partId}
-            part={getPart(partId)}
+            part={partIn(kanji, partId)}
             glyph={answers.find((a) => a.id === partId)?.glyph}
             showHint={false}
             state={solved && !picked.includes(partId) ? 'wrong' : cardState(partId)}

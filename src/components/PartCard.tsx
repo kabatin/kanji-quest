@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react'
-import type { GlyphRef, Part } from '../data/schema'
+import type { PartView } from '../data/parts'
+import type { GlyphRef } from '../data/schema'
 import { refsViewBox } from '../data/strokes'
 import { useLearnedSet } from '../lib/useKanjiText'
 import { KanjiGlyph } from './KanjiGlyph'
@@ -8,7 +9,8 @@ import { PartIcon } from './PartIcon'
 export type CardState = 'idle' | 'wrong' | 'right'
 
 type Props = {
-  readonly part: Part
+  /** 部位(特定の 字の 問題では partIn で その字の中での 名前に したもの) */
+  readonly part: PartView
   /** 部位の見本の形のかわりに使う形(その漢字の中での形を見せたいとき) */
   readonly glyph?: GlyphRef
   /** 絵と名前を見せるか(チャレンジの難しい段階では隠す) */
@@ -26,8 +28,9 @@ const KIND_LABEL = { imi: 'いみ', oto: 'おと' } as const
 /** 部位1つを表すカード。絵(いみ)+ 形 + 名前。onSelect があれば押せる。 */
 export function PartCard({ part, glyph = part.glyph, showHint, plain = false, state = 'idle', onSelect, children }: Props) {
   const learned = useLearnedSet()
-  // 部位が「もう覚えた漢字」そのものなら、ひらがなの名前のかわりに漢字で出す
-  const name = learned.has(part.id) ? part.id : part.label
+  // 部位が「もう覚えた漢字」そのものなら、ひらがなの名前のかわりに漢字で出す。
+  // ただし その字の中で 名前を かえた 部位(育 の 月 =「からだ」)は、漢字(月)だと いみが ちがうので 名前で出す
+  const name = learned.has(part.id) && !part.renamed ? part.id : part.label
   const className = ['part-card', `part-card--${part.kind}`, `is-${state}`, plain ? 'part-card--plain' : '']
     .filter(Boolean)
     .join(' ')

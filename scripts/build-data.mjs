@@ -1,16 +1,20 @@
 // scripts/kanji-source.mjs の一覧と KanjiVG の SVG から、アプリが読むデータを作る。
-// 使い方: node scripts/build-data.mjs <KanjiVG の SVG が入ったフォルダ>
-//   (SVG は node scripts/fetch-kanjivg.mjs <フォルダ> で取得できる)
+// 使い方: node scripts/build-data.mjs <KanjiVG の SVG が入ったフォルダ> [--readings <フォルダ>] [--part-names <フォルダ>]
+//   (SVG は node scripts/fetch-kanjivg.mjs <フォルダ> で取得できる。--readings・--part-names は ためしに べつの フォルダを 読むとき)
 // 出力: src/assets/kanjivg/strokes.json, src/data/generated/{kanji,parts}.json, src/data/narration.json
 // scripts/stories/*.json があれば、そこに書かれた「成り立ちの物語」を説明として使う。
 // scripts/stories-markup/*.json があれば、物語の文の {漢字|よみ} の印(覚えた漢字を漢字で出すためのもの)も取り込む。
-import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
-import { dirname, join } from 'node:path'
+// scripts/readings/*.json があれば、字ごとの 音読み・訓読み・ことばの 手がかり を 取り込む(ない字は 今の よみ だけ)。
+// scripts/part-names/*.json があれば、字ごとの 部位の 名前・種類・絵 の 上書きを 取り込む(scripts/reading-data.mjs)。
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { basename, dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { strokeData } from './build-strokes.mjs'
 import { ALL, GRADE1, GRADE2 } from './kanji-list.mjs'
 import { COMPOUNDS, KANJI_ROWS, NARRATION_OVERRIDES, PART_ROWS, PICTURE_FIXES } from './kanji-source.mjs'
 import { loadKanjiVG } from './kvg-structure.mjs'
+import { buildPartNames, buildReadings, loadFolder, partNameIn } from './reading-data.mjs'
+import { changedClips } from './voice-logic.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const LAYOUTS = ['yoko', 'tate', 'kakomu']
@@ -96,13 +100,8 @@ const MOTIONS = ['still', 'lean-left', 'lean-right', 'drop', 'rise', 'enter', 's
 const KANJI_CHAR = /[\u3400-\u9fff]/
 const SPEECH_OK = /^[\u3041-\u309f\u30a0-\u30ff、。\s]+$/
 
-/** フォルダの *.json を全部読んで、漢字 → 中身 の表にする。 */
-function loadStories(folder = 'stories') {
-  const dir = join(root, 'scripts', folder)
-  if (!existsSync(dir)) return new Map()
-  const files = readdirSync(dir).filter((f) => f.endsWith('.json')).sort()
-  return new Map(files.flatMap((file) => Object.entries(JSON.parse(readFileSync(join(dir, file), 'utf8')))))
-}
+/** scripts/<フォルダ> の *.json を全部読んで、漢字 → 中身 の表にする。 */
+const loadStories = (folder = 'stories') => loadFolder(join(root, 'scripts', folder))
 
 /** 物語がアプリで使える形か確かめる。使えないときは理由を返す。 */
 function storyProblem(story, row, expectedParts) {
@@ -119,12 +118,15 @@ function storyProblem(story, row, expectedParts) {
   return null
 }
 
-/** 自動で作った説明に、物語(あれば)と、アニメーションに出す絵をつける。 */
-function withStory(char, row, steps, partById, base, stories, markups, problems) {
+/**
+ * 自動で作った説明に、物語(あれば)と、アニメーションに出す絵をつける。
+ * nameOf(部位ID) = この字の中での 部位(字ごとの 名前の 上書き つき)。
+ */
+function withStory(char, row, steps, nameOf, base, stories, markups, problems) {
   const last = steps[steps.length - 1]
   const expectedParts = last ? [last.fixed, last.answer] : ['whole']
   const defaultActors = last
-    ? [last.fixed, last.answer].map((id) => ({ part: id, picture: partById.get(id).icon ?? '♪', motion: 'still' }))
+    ? [last.fixed, last.answer].map((id) => ({ part: id, picture: nameOf(id).icon ?? '♪', motion: 'still' }))
     : [{ part: 'whole', picture: row.icon, motion: 'grow' }]
   const fallback = { ...base, kind: row.pictograph || NARRATION_OVERRIDES[char] ? 'naritachi' : 'oboekata', actors: defaultActors }
   const story = stories.get(char)
@@ -145,14 +147,15 @@ function withStory(char, row, steps, partById, base, stories, markups, problems)
   return { ...base, kind: story.kind, speech: story.speech, caption: markupOk ? markup : story.caption, actors }
 }
 
-function narrationOf(char, row, steps, partById) {
-  const goals = steps.map((step) => `${step.makes ? partById.get(step.makes).label : row.yomi}を、つくろう。`)
+/** 自動の 説明と お題。部位の 名前は、この字の中での 名前(nameOf)を 使う。 */
+function narrationOf(char, row, steps, nameOf) {
+  const goals = steps.map((step) => `${step.makes ? nameOf(step.makes).label : row.yomi}を、つくろう。`)
   const override = NARRATION_OVERRIDES[char]
   if (override) return { word: row.yomi, goals, ...override }
   const last = steps[steps.length - 1]
   if (last) {
-    const fixed = partById.get(last.fixed)
-    const answer = partById.get(last.answer)
+    const fixed = nameOf(last.fixed)
+    const answer = nameOf(last.answer)
     return {
       word: row.yomi,
       goals,
@@ -176,18 +179,19 @@ function writeJson(path, data) {
   writeFileSync(path, `${JSON.stringify(data, null, 1)}\n`)
 }
 
-function main() {
-  const srcDir = process.argv[2]
-  if (!srcDir) throw new Error('KanjiVG の SVG フォルダを引数で指定してください')
+/** 手で書いた データの 置き場所から、取り込む 表を 読む(ない フォルダは 空) */
+export function loadSources(options = {}) {
+  return {
+    stories: loadStories(),
+    markups: loadStories('stories-markup'),
+    readings: loadFolder(options.readings ?? join(root, 'scripts', 'readings')),
+    partNames: loadFolder(options.partNames ?? join(root, 'scripts', 'part-names')),
+  }
+}
 
-  const rows = parseKanjiRows()
+/** 部位の一覧: はじめて出てきた場所の形を見本にする。収録している漢字そのものなら、その漢字の形を使う。 */
+function buildPartTable(rows, compounds, strokeCounts) {
   const partRows = parsePartRows()
-  const strokes = new Map(ALL.map((char) => [char, loadKanjiVG(srcDir, char).paths.map(({ d }) => strokeData(d))]))
-  const strokeCounts = new Map([...strokes].map(([char, list]) => [char, list.length]))
-  const compounds = parseCompounds(strokeCounts)
-  for (const char of compounds.keys()) if (!rows.has(char)) throw new Error(`一覧にない漢字です: ${char}`)
-
-  // 部位: はじめて出てきた場所の形を見本にする。収録している漢字そのものなら、その漢字の形を使う。
   const partById = new Map()
   for (const char of ALL) {
     for (const step of compounds.get(char) ?? []) {
@@ -203,37 +207,111 @@ function main() {
   for (const steps of compounds.values()) {
     for (const step of steps) if (step.makes && !partById.has(step.makes)) throw new Error(`部位がありません: ${step.makes}`)
   }
+  return partById
+}
+
+/**
+ * アプリが読む データを 作る(ファイルには 書かない)。sources = loadSources() の形(テストでは フィクスチャを わたす)。
+ * 返す report: 物語・読み・部位の名前 の 使えなかった物 と、読みが ない字。
+ */
+export function buildAll(srcDir, sources) {
+  const rows = parseKanjiRows()
+  const strokes = new Map(ALL.map((char) => [char, loadKanjiVG(srcDir, char).paths.map(({ d }) => strokeData(d))]))
+  const strokeCounts = new Map([...strokes].map(([char, list]) => [char, list.length]))
+  const compounds = parseCompounds(strokeCounts)
+  for (const char of compounds.keys()) if (!rows.has(char)) throw new Error(`一覧にない漢字です: ${char}`)
+  const partById = buildPartTable(rows, compounds, strokeCounts)
+
+  const partsOf = (char) => {
+    const steps = compounds.get(char) ?? []
+    const own = partById.has(char) ? [char] : []
+    return [...new Set([...steps.flatMap((s) => [s.fixed, s.answer, ...(s.makes ? [s.makes] : [])]), ...own])]
+  }
+  const readings = buildReadings(ALL, (char) => rows.get(char).yomi, sources.readings)
+  const partNames = buildPartNames(new Map(ALL.map((char) => [char, partsOf(char)])), partById, sources.partNames)
 
   const kanji = ALL.map((char) => {
     const row = rows.get(char)
     const steps = compounds.get(char) ?? []
-    const own = partById.has(char) ? [char] : []
-    const parts = [...new Set([...steps.flatMap((s) => [s.fixed, s.answer, ...(s.makes ? [s.makes] : [])]), ...own])]
-    return { char, grade: GRADE1.includes(char) ? 1 : GRADE2.includes(char) ? 2 : 3, yomi: row.yomi, icon: row.icon, pattern: patternOf(steps), parts, steps }
+    const names = partNames.byChar.get(char)
+    return {
+      char,
+      grade: GRADE1.includes(char) ? 1 : GRADE2.includes(char) ? 2 : 3,
+      yomi: row.yomi,
+      ...readings.byChar.get(char),
+      icon: row.icon,
+      pattern: patternOf(steps),
+      parts: partsOf(char),
+      steps,
+      ...(names ? { partNames: names } : {}),
+    }
   })
-  const stories = loadStories()
-  const markups = loadStories('stories-markup')
-  const problems = []
+  const storyProblems = []
   const narration = Object.fromEntries(
     ALL.map((char) => {
       const steps = compounds.get(char) ?? []
-      const base = narrationOf(char, rows.get(char), steps, partById)
-      return [char, withStory(char, rows.get(char), steps, partById, base, stories, markups, problems)]
+      const nameOf = (id) => partNameIn(partById, partNames.byChar, char, id)
+      const { word, ...rest } = withStory(char, rows.get(char), steps, nameOf, narrationOf(char, rows.get(char), steps, nameOf), sources.stories, sources.markups, storyProblems)
+      // 手がかり の 音声の文は、手がかり の ある字だけ(ない字は、word の 音声を そのまま 使う)
+      const cue = readings.speech.get(char)
+      return [char, { word, ...(cue ? { cue } : {}), ...rest }]
     }),
   )
-
-  writeJson(join(root, 'src', 'assets', 'kanjivg', 'strokes.json'), Object.fromEntries(strokes))
-  writeJson(join(root, 'src', 'data', 'generated', 'kanji.json'), kanji)
-  writeJson(join(root, 'src', 'data', 'generated', 'parts.json'), [...partById.values()])
-  writeJson(join(root, 'src', 'data', 'narration.json'), narration)
-  const storyCount = ALL.filter((char) => stories.has(char)).length - problems.length
-  process.stdout.write(`漢字 ${kanji.length} 字 (くみあわせ ${compounds.size} 字) / 部位 ${partById.size} 個 / 物語 ${storyCount} 字\n`)
-  if (problems.length > 0) process.stdout.write(`使えなかった物語(自動の説明で代用):\n  ${problems.join('\n  ')}\n`)
+  const report = {
+    stories: ALL.filter((char) => sources.stories.has(char)).length - storyProblems.length,
+    storyProblems,
+    missingReadings: readings.missing,
+    readingProblems: readings.problems,
+    cueVoiceProblems: readings.voiceProblems,
+    partNameCount: partNames.byChar.size,
+    partNameProblems: partNames.problems,
+  }
+  return { strokes, kanji, parts: [...partById.values()], narration, compounds: compounds.size, report }
 }
 
-try {
-  main()
-} catch (error) {
-  process.stderr.write(`データの生成に失敗しました: ${error.message}\n`)
-  process.exitCode = 1
+/** --readings <フォルダ> などの 値を 取る */
+function optionOf(argv, name) {
+  const at = argv.indexOf(name)
+  return at >= 0 && argv[at + 1] ? resolve(argv[at + 1]) : undefined
+}
+
+const readJsonIfAny = (path) => (existsSync(path) ? JSON.parse(readFileSync(path, 'utf8')) : {})
+const list = (title, items) => (items.length > 0 ? `${title}:\n  ${items.join('\n  ')}\n` : '')
+
+function main() {
+  const argv = process.argv.slice(2)
+  const srcDir = argv[0]
+  if (!srcDir || srcDir.startsWith('--')) throw new Error('KanjiVG の SVG フォルダを引数で指定してください')
+  const sources = loadSources({ readings: optionOf(argv, '--readings'), partNames: optionOf(argv, '--part-names') })
+  const { strokes, kanji, parts, narration, compounds, report } = buildAll(srcDir, sources)
+
+  const narrationPath = join(root, 'src', 'data', 'narration.json')
+  const clips = changedClips(readJsonIfAny(narrationPath), narration)
+  writeJson(join(root, 'src', 'assets', 'kanjivg', 'strokes.json'), Object.fromEntries(strokes))
+  writeJson(join(root, 'src', 'data', 'generated', 'kanji.json'), kanji)
+  writeJson(join(root, 'src', 'data', 'generated', 'parts.json'), parts)
+  writeJson(narrationPath, narration)
+
+  const out = [
+    `漢字 ${kanji.length} 字 (くみあわせ ${compounds} 字) / 部位 ${parts.length} 個 / 物語 ${report.stories} 字\n`,
+    `読み ${kanji.length - report.missingReadings.length} 字 / 読みが ない字 ${report.missingReadings.length}(今の よみ だけで 出す) / 部位の名前を 上書きした字 ${report.partNameCount}\n`,
+    list('使えなかった物語(自動の説明で代用)', report.storyProblems),
+    list('使えなかった読み(今の よみ だけで 出す)', report.readingProblems),
+    list('cueVoice の まちがい(音声は ひらがな の 文で 作る)', report.cueVoiceProblems),
+    list('使えなかった部位の名前', report.partNameProblems),
+    clips.added.length > 0 ? `あたらしい 音声 ${clips.added.length} 本(npm run voice で 作る)\n` : '',
+    clips.changed.length > 0 ? `文が かわった 音声 ${clips.changed.length} 本(作りなおす: npm run voice -- --only ${clips.changed.join(' ')})\n` : '',
+  ]
+  process.stdout.write(out.join(''))
+}
+
+// node scripts/build-data.mjs として 動かした ときだけ 作る(テストから 読みこんだ ときは 作らない)。
+// Windows では ドライブ名の 大文字・小文字が ずれることが あるので、ファイル名で くらべる
+if (basename(process.argv[1] ?? '') === basename(fileURLToPath(import.meta.url))) {
+  try {
+    main()
+  } catch (error) {
+    process.stderr.write(`データの生成に失敗しました: ${error.message}\n`)
+    process.exitCode = 1
+  }
 }

@@ -1,4 +1,5 @@
 import { PartIcon } from '../../components/PartIcon'
+import { withPartName } from '../../data/parts'
 import type { PartProgress } from '../../lib/partQuest'
 import { COINS_PART_COMPLETE } from '../../lib/rewards'
 
@@ -13,7 +14,10 @@ type Props = {
   readonly onOpen: (char: string) => void
 }
 
-/** えらんだ パーツの なかまの漢字と、コンプリートまでの すすみぐあい。 */
+/**
+ * えらんだ パーツの なかまの漢字と、コンプリートまでの すすみぐあい。
+ * パーツは 部位ID ごとの まとめ。その字では 名前が ちがう字(育 の 月 =「からだ」)には、その字での 名前を そえる。
+ */
 export function PartDetail({ progress, learned, claimed, onClaim, onOpen }: Props) {
   const { part, users, known, complete } = progress
   return (
@@ -51,11 +55,14 @@ export function PartDetail({ progress, learned, claimed, onClaim, onOpen }: Prop
       <ul className="parts__users">
         {users.map((k) => {
           const isLearned = learned.has(k.char)
+          const local = withPartName(part, k)
+          const note = local.renamed ? `(この字では ${local.label})` : ''
           return (
             <li key={k.char}>
-              <button type="button" className={`parts-user ${isLearned ? 'is-learned' : ''}`} onClick={() => onOpen(k.char)} aria-label={`${k.char} ${k.yomi}${isLearned ? ' おぼえた' : ''}`}>
+              <button type="button" className={`parts-user ${isLearned ? 'is-learned' : ''}`} onClick={() => onOpen(k.char)} aria-label={`${k.char} ${k.yomi}${note}${isLearned ? ' おぼえた' : ''}`}>
                 <span className="parts-user__char">{k.char}</span>
                 <small>{k.yomi}</small>
+                {local.renamed && <span className={`parts-user__as parts-user__as--${local.kind}`}>{local.label}</span>}
               </button>
             </li>
           )

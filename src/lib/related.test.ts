@@ -38,6 +38,25 @@ describe('findRelated', () => {
     }
   })
 
+  it('字の中で 名前が ちがう 部位は、その名前で 出し、同じ 名前の字だけを なかまに する', () => {
+    // フィクスチャ: 本物の 部位の名前(scripts/part-names)は はずし、育 と 有 の 月 だけ「からだ」(にくづき)に する
+    const plain = KANJI.map((k) => ({ ...k, partNames: undefined }))
+    const body = { label: 'からだ', kind: 'imi' as const, icon: '🫀' }
+    const iku = { ...getKanji('育'), partNames: { 月: body } }
+    const list = plain.map((k) => (k.char === '育' ? iku : k.char === '有' ? { ...k, partNames: { 月: body } } : k))
+    const group = findRelated(iku, list, PARTS).find((g) => g.part.id === '月')
+    expect(group?.part).toMatchObject({ label: 'からだ', icon: '🫀', renamed: true })
+    expect(group?.kanji.map((k) => k.char)).toEqual(['有'])
+    // つき の 月(明)の なかまには、からだ の 育・有 は 入らない
+    const moon = findRelated({ ...getKanji('明'), partNames: undefined }, list, PARTS).find((g) => g.part.id === '月')
+    expect(moon?.part.label).toBe('つき')
+    expect(moon?.kanji.map((k) => k.char)).toEqual(expect.arrayContaining(['月', '朝']))
+    expect(moon?.kanji.map((k) => k.char)).not.toContain('育')
+    // 同じ 名前の字が ほかに なければ、その部位の なかまは 出さない(路 の 各 は「ろ」、客 の 各 は「かく」)
+    const ro = { ...getKanji('路'), partNames: { 各: { label: 'ろ', kind: 'oto' as const } } }
+    expect(findRelated(ro, plain.map((k) => (k.char === '路' ? ro : k)), PARTS).find((g) => g.part.id === '各')).toBeUndefined()
+  })
+
   it('知らない部位を持つ漢字はエラーになる', () => {
     const broken = { ...getKanji('海'), parts: ['nai'] }
     expect(() => findRelated(broken, KANJI, PARTS)).toThrow('部位が見つかりません')

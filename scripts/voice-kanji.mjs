@@ -3,10 +3,12 @@
 //   node scripts/voice-kanji.mjs --dry      検査だけ(書かない)
 //   node scripts/voice-kanji.mjs --kana out.json   各クリップの読み(アクセントつき)を out.json に書く
 // 材料: scripts/voice-kanji-words.json(字 → 語の表記)、voice-kanji-explain.json(字 → 説明の漢字まじりの文。
-// 文末の「@」と、最後の語は、語の表記に置きかわる)、voice-kanji-fix.json(クリップID → 文。いちばん強い)。
+// 文末の「@」と、最後の語は、語の表記に置きかわる)、voice-kanji-fix.json(クリップID → 文。いちばん強い)、
+// scripts/readings/*.json の cueVoice(手がかり の クリップ。例「病院の、いん。」)。
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { engineVersion, kanaOf, loadClips, loadOverrides, loadStyleId, queryFor, root, saveOverrides } from './voice-engine.mjs'
+import { loadFolder } from './reading-data.mjs'
 import { compareReading } from './voice-logic.mjs'
 
 const readJson = (name) => {
@@ -26,6 +28,11 @@ function explainText(clip, body, word, reading) {
 function candidateFor(clip, ctx) {
   const fix = ctx.fix[clip.id]
   if (fix) return fix
+  // 手がかり: 読みの データの 漢字まじりの文(空白は とる)
+  if (clip.kind === 'cue') {
+    const cueVoice = ctx.readings.get(clip.char)?.cueVoice
+    return typeof cueVoice === 'string' ? cueVoice.replace(/[\s　]+/g, '') : undefined
+  }
   const word = ctx.words[clip.char]
   if (!word) return undefined
   const reading = ctx.narration[clip.char].word
@@ -47,6 +54,7 @@ async function main() {
     explain: readJson('voice-kanji-explain.json'),
     fix: readJson('voice-kanji-fix.json'),
     narration: readJson('../src/data/narration.json'),
+    readings: loadFolder(join(root, 'scripts', 'readings')),
   }
   const accepted = {}
   const kanas = {}
@@ -67,7 +75,7 @@ async function main() {
   if (kanaOut) writeFileSync(kanaOut, JSON.stringify(kanas, null, 1))
   if (!dry) saveOverrides({ ...overrides, clips: { ...overrides.clips, ...accepted } })
   const count = (kind) => Object.keys(accepted).filter((id) => id.startsWith(`${kind}-`)).length
-  process.stdout.write(`入れた: word ${count('word')} / explain ${count('explain')} / goal ${count('goal')}、ひらがなのまま(同じ文) ${same}、合わない ${failed.length}\n`)
+  process.stdout.write(`入れた: word ${count('word')} / cue ${count('cue')} / explain ${count('explain')} / goal ${count('goal')}、ひらがなのまま(同じ文) ${same}、合わない ${failed.length}\n`)
   for (const row of failed) process.stdout.write(`${row.join('\t')}\n`)
 }
 

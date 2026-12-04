@@ -117,6 +117,19 @@
   font-size: 1.5rem;
 }
 
+/* 音読み・訓読み(読みの データが ある字だけ) */
+.result__readings {
+  --yomi-size: 1.35rem;
+  align-items: center;
+  max-width: 100%;
+  margin-top: -4px;
+  text-align: center;
+}
+
+.result__readings .yomi-clue__readings {
+  justify-content: center;
+}
+
 .result__stamps {
   gap: 14px;
   font-size: 1.25rem;

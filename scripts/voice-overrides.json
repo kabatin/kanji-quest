@@ -4331,6 +4331,1662 @@
   "explain-6b6f": {
    "kind": "text",
    "value": "口を、いーっとあける。上にも、下にも、歯が、ずらり。上は、しのおと。歯。"
+  },
+  "cue-4e00": {
+   "kind": "text",
+   "value": "一年生の、いち。"
+  },
+  "cue-53f3": {
+   "kind": "text",
+   "value": "右手の、みぎ。"
+  },
+  "cue-96e8": {
+   "kind": "text",
+   "value": "ざあざあ降る、あめ。"
+  },
+  "cue-5186": {
+   "kind": "text",
+   "value": "百円の、えん。"
+  },
+  "cue-738b": {
+   "kind": "text",
+   "value": "王様の、おう。"
+  },
+  "cue-4e0b": {
+   "kind": "text",
+   "value": "机の、した。"
+  },
+  "cue-706b": {
+   "kind": "text",
+   "value": "めらめら燃える、ひ。"
+  },
+  "cue-8c9d": {
+   "kind": "text",
+   "value": "貝殻の、かい。"
+  },
+  "cue-5b66": {
+   "kind": "text",
+   "value": "学校で学ぶ。"
+  },
+  "cue-6c17": {
+   "kind": "text",
+   "value": "元気の、き。"
+  },
+  "cue-4e5d": {
+   "kind": "text",
+   "value": "八の次の、きゅう。"
+  },
+  "cue-4f11": {
+   "kind": "text",
+   "value": "学校を休む。"
+  },
+  "cue-7389": {
+   "kind": "text",
+   "value": "お年玉の、たま。"
+  },
+  "cue-91d1": {
+   "kind": "text",
+   "value": "お金の、かね。"
+  },
+  "cue-7a7a": {
+   "kind": "text",
+   "value": "青い、そら。"
+  },
+  "cue-6708": {
+   "kind": "text",
+   "value": "夜空の、つき。"
+  },
+  "cue-72ac": {
+   "kind": "text",
+   "value": "わんわん吠える、いぬ。"
+  },
+  "cue-898b": {
+   "kind": "text",
+   "value": "テレビを見る。"
+  },
+  "cue-4e94": {
+   "kind": "text",
+   "value": "五人の、ご。"
+  },
+  "cue-53e3": {
+   "kind": "text",
+   "value": "大きく開けた、くち。"
+  },
+  "cue-6821": {
+   "kind": "text",
+   "value": "学校の、こう。"
+  },
+  "cue-5de6": {
+   "kind": "text",
+   "value": "左手の、ひだり。"
+  },
+  "cue-4e09": {
+   "kind": "text",
+   "value": "三角の、さん。"
+  },
+  "cue-5c71": {
+   "kind": "text",
+   "value": "高い、やま。"
+  },
+  "cue-5b50": {
+   "kind": "text",
+   "value": "子どもの、こ。"
+  },
+  "cue-56db": {
+   "kind": "text",
+   "value": "三の次の、よん。"
+  },
+  "cue-7cf8": {
+   "kind": "text",
+   "value": "毛糸の、いと。"
+  },
+  "cue-5b57": {
+   "kind": "text",
+   "value": "文字の、じ。"
+  },
+  "cue-4e03": {
+   "kind": "text",
+   "value": "六の次の、なな。"
+  },
+  "cue-8eca": {
+   "kind": "text",
+   "value": "道を走る、くるま。"
+  },
+  "cue-624b": {
+   "kind": "text",
+   "value": "手袋の、て。"
+  },
+  "cue-5341": {
+   "kind": "text",
+   "value": "十円の、じゅう。"
+  },
+  "cue-51fa": {
+   "kind": "text",
+   "value": "外に出る。"
+  },
+  "cue-5973": {
+   "kind": "text",
+   "value": "女の子の、おんな。"
+  },
+  "cue-5c0f": {
+   "kind": "text",
+   "value": "ありは小さい。"
+  },
+  "cue-4e0a": {
+   "kind": "text",
+   "value": "机の、うえ。"
+  },
+  "cue-68ee": {
+   "kind": "text",
+   "value": "深い、もり。"
+  },
+  "cue-6c34": {
+   "kind": "text",
+   "value": "冷たい、みず。"
+  },
+  "cue-6b63": {
+   "kind": "text",
+   "value": "答えが正しい。"
+  },
+  "cue-751f": {
+   "kind": "text",
+   "value": "卵から生まれる。"
+  },
+  "cue-9752": {
+   "kind": "text",
+   "value": "信号の、あお。"
+  },
+  "cue-5915": {
+   "kind": "text",
+   "value": "夕方の、ゆう。"
+  },
+  "cue-77f3": {
+   "kind": "text",
+   "value": "ころころ転がる、いし。"
+  },
+  "cue-8d64": {
+   "kind": "text",
+   "value": "信号の、あか。"
+  },
+  "cue-5343": {
+   "kind": "text",
+   "value": "千円の、せん。"
+  },
+  "cue-5ddd": {
+   "kind": "text",
+   "value": "さらさら流れる、かわ。"
+  },
+  "cue-5148": {
+   "kind": "text",
+   "value": "鉛筆の、さき。"
+  },
+  "cue-65e9": {
+   "kind": "text",
+   "value": "朝が早い。"
+  },
+  "cue-8349": {
+   "kind": "text",
+   "value": "野原の、くさ。"
+  },
+  "cue-8db3": {
+   "kind": "text",
+   "value": "靴を履く、あし。"
+  },
+  "cue-6751": {
+   "kind": "text",
+   "value": "小さな、むら。"
+  },
+  "cue-5927": {
+   "kind": "text",
+   "value": "象は大きい。"
+  },
+  "cue-7537": {
+   "kind": "text",
+   "value": "女と男。"
+  },
+  "cue-7af9": {
+   "kind": "text",
+   "value": "竹とんぼの、たけ。"
+  },
+  "cue-4e2d": {
+   "kind": "text",
+   "value": "箱の中。"
+  },
+  "cue-866b": {
+   "kind": "text",
+   "value": "小さな虫。"
+  },
+  "cue-753a": {
+   "kind": "text",
+   "value": "町たんけんの、まち。"
+  },
+  "cue-5929": {
+   "kind": "text",
+   "value": "天気の、てん。"
+  },
+  "cue-7530": {
+   "kind": "text",
+   "value": "田んぼの、た。"
+  },
+  "cue-571f": {
+   "kind": "text",
+   "value": "畑の土。"
+  },
+  "cue-4e8c": {
+   "kind": "text",
+   "value": "二年生の、に。"
+  },
+  "cue-65e5": {
+   "kind": "text",
+   "value": "お日さまの、ひ。"
+  },
+  "cue-5165": {
+   "kind": "text",
+   "value": "部屋に入る。"
+  },
+  "cue-5e74": {
+   "kind": "text",
+   "value": "お年玉の、とし。"
+  },
+  "cue-767d": {
+   "kind": "text",
+   "value": "雪の色は白。"
+  },
+  "cue-516b": {
+   "kind": "text",
+   "value": "八月の、はち。"
+  },
+  "cue-767e": {
+   "kind": "text",
+   "value": "百円の、ひゃく。"
+  },
+  "cue-6587": {
+   "kind": "text",
+   "value": "作文の、ぶん。"
+  },
+  "cue-6728": {
+   "kind": "text",
+   "value": "木登りの、き。"
+  },
+  "cue-672c": {
+   "kind": "text",
+   "value": "絵本の、ほん。"
+  },
+  "cue-540d": {
+   "kind": "text",
+   "value": "名前の、な。"
+  },
+  "cue-76ee": {
+   "kind": "text",
+   "value": "目玉の、め。"
+  },
+  "cue-7acb": {
+   "kind": "text",
+   "value": "いすから立つ。"
+  },
+  "cue-529b": {
+   "kind": "text",
+   "value": "力持ちの、ちから。"
+  },
+  "cue-6797": {
+   "kind": "text",
+   "value": "木が並ぶ林。"
+  },
+  "cue-516d": {
+   "kind": "text",
+   "value": "六月の、ろく。"
+  },
+  "cue-5f15": {
+   "kind": "text",
+   "value": "綱を引く。"
+  },
+  "cue-7fbd": {
+   "kind": "text",
+   "value": "鳥のはね。"
+  },
+  "cue-96f2": {
+   "kind": "text",
+   "value": "空に浮かぶ雲。"
+  },
+  "cue-5712": {
+   "kind": "text",
+   "value": "動物園の、えん。"
+  },
+  "cue-9060": {
+   "kind": "text",
+   "value": "学校まで遠い。"
+  },
+  "cue-79d1": {
+   "kind": "text",
+   "value": "教科書の、か。"
+  },
+  "cue-590f": {
+   "kind": "text",
+   "value": "夏休みの、なつ。"
+  },
+  "cue-5bb6": {
+   "kind": "text",
+   "value": "赤い屋根のいえ。"
+  },
+  "cue-6b4c": {
+   "kind": "text",
+   "value": "みんなで歌う歌。"
+  },
+  "cue-753b": {
+   "kind": "text",
+   "value": "画用紙の、が。"
+  },
+  "cue-56de": {
+   "kind": "text",
+   "value": "こまが回る。"
+  },
+  "cue-4f1a": {
+   "kind": "text",
+   "value": "友だちに会う。"
+  },
+  "cue-6d77": {
+   "kind": "text",
+   "value": "青い海。"
+  },
+  "cue-7d75": {
+   "kind": "text",
+   "value": "絵の具の、え。"
+  },
+  "cue-5916": {
+   "kind": "text",
+   "value": "窓の外。"
+  },
+  "cue-89d2": {
+   "kind": "text",
+   "value": "鬼のつの。"
+  },
+  "cue-697d": {
+   "kind": "text",
+   "value": "遠足は楽しい。"
+  },
+  "cue-6d3b": {
+   "kind": "text",
+   "value": "生活の、かつ。"
+  },
+  "cue-9593": {
+   "kind": "text",
+   "value": "二人のあいだ。"
+  },
+  "cue-4e38": {
+   "kind": "text",
+   "value": "花丸の、まる。"
+  },
+  "cue-5ca9": {
+   "kind": "text",
+   "value": "ごつごつした岩。"
+  },
+  "cue-9854": {
+   "kind": "text",
+   "value": "笑った顔。"
+  },
+  "cue-6c7d": {
+   "kind": "text",
+   "value": "汽車ぽっぽの、き。"
+  },
+  "cue-8a18": {
+   "kind": "text",
+   "value": "日記に記す。"
+  },
+  "cue-5e30": {
+   "kind": "text",
+   "value": "いえに帰る。"
+  },
+  "cue-5f13": {
+   "kind": "text",
+   "value": "矢を飛ばす弓。"
+  },
+  "cue-725b": {
+   "kind": "text",
+   "value": "モーと鳴く牛。"
+  },
+  "cue-9b5a": {
+   "kind": "text",
+   "value": "すいすい泳ぐ魚。"
+  },
+  "cue-4eac": {
+   "kind": "text",
+   "value": "東京の、きょう。"
+  },
+  "cue-5f37": {
+   "kind": "text",
+   "value": "力が強い。"
+  },
+  "cue-6559": {
+   "kind": "text",
+   "value": "先生が教える。"
+  },
+  "cue-8fd1": {
+   "kind": "text",
+   "value": "駅が近い。"
+  },
+  "cue-5f62": {
+   "kind": "text",
+   "value": "丸いかたち。"
+  },
+  "cue-8a08": {
+   "kind": "text",
+   "value": "時間を計る。"
+  },
+  "cue-5143": {
+   "kind": "text",
+   "value": "地元の、もと。"
+  },
+  "cue-8a00": {
+   "kind": "text",
+   "value": "ありがとうと言う。"
+  },
+  "cue-539f": {
+   "kind": "text",
+   "value": "野原の、はら。"
+  },
+  "cue-6238": {
+   "kind": "text",
+   "value": "戸棚の、と。"
+  },
+  "cue-53e4": {
+   "kind": "text",
+   "value": "いえが古い。"
+  },
+  "cue-5348": {
+   "kind": "text",
+   "value": "午前の、ご。"
+  },
+  "cue-5f8c": {
+   "kind": "text",
+   "value": "前と後ろ。"
+  },
+  "cue-8a9e": {
+   "kind": "text",
+   "value": "国語の、ご。"
+  },
+  "cue-5de5": {
+   "kind": "text",
+   "value": "図工の、こう。"
+  },
+  "cue-516c": {
+   "kind": "text",
+   "value": "主人公の、こう。"
+  },
+  "cue-5e83": {
+   "kind": "text",
+   "value": "海は広い。"
+  },
+  "cue-4ea4": {
+   "kind": "text",
+   "value": "道が交わる。"
+  },
+  "cue-5149": {
+   "kind": "text",
+   "value": "星のひかり。"
+  },
+  "cue-8003": {
+   "kind": "text",
+   "value": "よく考える。"
+  },
+  "cue-884c": {
+   "kind": "text",
+   "value": "学校に行く。"
+  },
+  "cue-9ad8": {
+   "kind": "text",
+   "value": "背が高い。"
+  },
+  "cue-5408": {
+   "kind": "text",
+   "value": "答えが合う。"
+  },
+  "cue-8c37": {
+   "kind": "text",
+   "value": "深いたに。"
+  },
+  "cue-56fd": {
+   "kind": "text",
+   "value": "遠いくに。"
+  },
+  "cue-9ed2": {
+   "kind": "text",
+   "value": "白とくろ。"
+  },
+  "cue-4eca": {
+   "kind": "text",
+   "value": "昔といま。"
+  },
+  "cue-624d": {
+   "kind": "text",
+   "value": "才能の、さい。"
+  },
+  "cue-7d30": {
+   "kind": "text",
+   "value": "糸が細い。"
+  },
+  "cue-4f5c": {
+   "kind": "text",
+   "value": "ご飯を作る。"
+  },
+  "cue-7b97": {
+   "kind": "text",
+   "value": "算数の、さん。"
+  },
+  "cue-6b62": {
+   "kind": "text",
+   "value": "信号で止まる。"
+  },
+  "cue-77e2": {
+   "kind": "text",
+   "value": "弓と、や。"
+  },
+  "cue-601d": {
+   "kind": "text",
+   "value": "そうだと思う。"
+  },
+  "cue-7d19": {
+   "kind": "text",
+   "value": "紙飛行機の、かみ。"
+  },
+  "cue-5bfa": {
+   "kind": "text",
+   "value": "お寺の、てら。"
+  },
+  "cue-81ea": {
+   "kind": "text",
+   "value": "自分の、じ。"
+  },
+  "cue-6642": {
+   "kind": "text",
+   "value": "子どものとき。"
+  },
+  "cue-5ba4": {
+   "kind": "text",
+   "value": "教室の、しつ。"
+  },
+  "cue-793e": {
+   "kind": "text",
+   "value": "会社の、しゃ。"
+  },
+  "cue-5f31": {
+   "kind": "text",
+   "value": "風が弱い。"
+  },
+  "cue-79cb": {
+   "kind": "text",
+   "value": "夏の次はあき。"
+  },
+  "cue-9031": {
+   "kind": "text",
+   "value": "来週の、しゅう。"
+  },
+  "cue-6625": {
+   "kind": "text",
+   "value": "冬の次ははる。"
+  },
+  "cue-66f8": {
+   "kind": "text",
+   "value": "手紙を書く。"
+  },
+  "cue-5c11": {
+   "kind": "text",
+   "value": "ほんの少し。"
+  },
+  "cue-5834": {
+   "kind": "text",
+   "value": "場所の、ば。"
+  },
+  "cue-8272": {
+   "kind": "text",
+   "value": "好きないろ。"
+  },
+  "cue-98df": {
+   "kind": "text",
+   "value": "りんごを食べる。"
+  },
+  "cue-5fc3": {
+   "kind": "text",
+   "value": "優しいこころ。"
+  },
+  "cue-65b0": {
+   "kind": "text",
+   "value": "服が新しい。"
+  },
+  "cue-89aa": {
+   "kind": "text",
+   "value": "親子の、おや。"
+  },
+  "cue-56f3": {
+   "kind": "text",
+   "value": "地図の、ず。"
+  },
+  "cue-897f": {
+   "kind": "text",
+   "value": "お日さまがしずむ、にし。"
+  },
+  "cue-58f0": {
+   "kind": "text",
+   "value": "大きな、こえ。"
+  },
+  "cue-661f": {
+   "kind": "text",
+   "value": "夜空の、ほし。"
+  },
+  "cue-6674": {
+   "kind": "text",
+   "value": "今日の天気は、はれ。"
+  },
+  "cue-5207": {
+   "kind": "text",
+   "value": "はさみで切る。"
+  },
+  "cue-96ea": {
+   "kind": "text",
+   "value": "雪だるまの、ゆき。"
+  },
+  "cue-8239": {
+   "kind": "text",
+   "value": "海をすすむ、ふね。"
+  },
+  "cue-7dda": {
+   "kind": "text",
+   "value": "線路の、せん。"
+  },
+  "cue-524d": {
+   "kind": "text",
+   "value": "後ろと、まえ。"
+  },
+  "cue-7d44": {
+   "kind": "text",
+   "value": "一年、いちくみ。"
+  },
+  "cue-8d70": {
+   "kind": "text",
+   "value": "かけっこで走る。"
+  },
+  "cue-591a": {
+   "kind": "text",
+   "value": "人が多い。"
+  },
+  "cue-592a": {
+   "kind": "text",
+   "value": "ぞうの足は太い。"
+  },
+  "cue-53f0": {
+   "kind": "text",
+   "value": "すべり台の、だい。"
+  },
+  "cue-5730": {
+   "kind": "text",
+   "value": "地球の、ち。"
+  },
+  "cue-6c60": {
+   "kind": "text",
+   "value": "魚が泳ぐ、いけ。"
+  },
+  "cue-77e5": {
+   "kind": "text",
+   "value": "いろいろなことを知る。"
+  },
+  "cue-8336": {
+   "kind": "text",
+   "value": "茶色の、ちゃ。"
+  },
+  "cue-663c": {
+   "kind": "text",
+   "value": "昼ごはんの、ひる。"
+  },
+  "cue-9577": {
+   "kind": "text",
+   "value": "きりんの首は長い。"
+  },
+  "cue-9ce5": {
+   "kind": "text",
+   "value": "空を飛ぶ、とり。"
+  },
+  "cue-671d": {
+   "kind": "text",
+   "value": "朝ごはんの、あさ。"
+  },
+  "cue-76f4": {
+   "kind": "text",
+   "value": "まちがいを直す。"
+  },
+  "cue-901a": {
+   "kind": "text",
+   "value": "車が通る。"
+  },
+  "cue-5e97": {
+   "kind": "text",
+   "value": "パンを売る、みせ。"
+  },
+  "cue-70b9": {
+   "kind": "text",
+   "value": "百点の、てん。"
+  },
+  "cue-96fb": {
+   "kind": "text",
+   "value": "電車の、でん。"
+  },
+  "cue-51ac": {
+   "kind": "text",
+   "value": "冬休みの、ふゆ。"
+  },
+  "cue-5f53": {
+   "kind": "text",
+   "value": "ボールが当たる。"
+  },
+  "cue-6771": {
+   "kind": "text",
+   "value": "お日さまがのぼる、ひがし。"
+  },
+  "cue-7b54": {
+   "kind": "text",
+   "value": "問題の、こたえ。"
+  },
+  "cue-540c": {
+   "kind": "text",
+   "value": "色が同じ。"
+  },
+  "cue-9053": {
+   "kind": "text",
+   "value": "学校へ行く、みち。"
+  },
+  "cue-8aad": {
+   "kind": "text",
+   "value": "本を読む。"
+  },
+  "cue-5185": {
+   "kind": "text",
+   "value": "内側の、うち。"
+  },
+  "cue-5357": {
+   "kind": "text",
+   "value": "北と、みなみ。"
+  },
+  "cue-8089": {
+   "kind": "text",
+   "value": "焼き肉の、にく。"
+  },
+  "cue-99ac": {
+   "kind": "text",
+   "value": "パカパカ走る、うま。"
+  },
+  "cue-58f2": {
+   "kind": "text",
+   "value": "野菜を売る。"
+  },
+  "cue-8cb7": {
+   "kind": "text",
+   "value": "お金で買う。"
+  },
+  "cue-9ea6": {
+   "kind": "text",
+   "value": "麦茶の、むぎ。"
+  },
+  "cue-534a": {
+   "kind": "text",
+   "value": "半分の、はん。"
+  },
+  "cue-756a": {
+   "kind": "text",
+   "value": "順番の、ばん。"
+  },
+  "cue-7236": {
+   "kind": "text",
+   "value": "母と、ちち。"
+  },
+  "cue-98a8": {
+   "kind": "text",
+   "value": "ひゅうひゅう吹く、かぜ。"
+  },
+  "cue-5206": {
+   "kind": "text",
+   "value": "二つに分ける。"
+  },
+  "cue-805e": {
+   "kind": "text",
+   "value": "耳で聞く。"
+  },
+  "cue-6b69": {
+   "kind": "text",
+   "value": "道を歩く。"
+  },
+  "cue-6bcd": {
+   "kind": "text",
+   "value": "父と母。"
+  },
+  "cue-65b9": {
+   "kind": "text",
+   "value": "両方の、ほう。"
+  },
+  "cue-5317": {
+   "kind": "text",
+   "value": "南と北。"
+  },
+  "cue-6bce": {
+   "kind": "text",
+   "value": "毎日の、まい。"
+  },
+  "cue-59b9": {
+   "kind": "text",
+   "value": "かわいい妹。"
+  },
+  "cue-4e07": {
+   "kind": "text",
+   "value": "一万円の、まん。"
+  },
+  "cue-660e": {
+   "kind": "text",
+   "value": "部屋が明るい。"
+  },
+  "cue-9cf4": {
+   "kind": "text",
+   "value": "鳥が鳴く。"
+  },
+  "cue-6bdb": {
+   "kind": "text",
+   "value": "髪の毛の、け。"
+  },
+  "cue-9580": {
+   "kind": "text",
+   "value": "学校の門。"
+  },
+  "cue-591c": {
+   "kind": "text",
+   "value": "昼と夜。"
+  },
+  "cue-91ce": {
+   "kind": "text",
+   "value": "野原の、の。"
+  },
+  "cue-53cb": {
+   "kind": "text",
+   "value": "友達の、とも。"
+  },
+  "cue-7528": {
+   "kind": "text",
+   "value": "用意ドンの、よう。"
+  },
+  "cue-66dc": {
+   "kind": "text",
+   "value": "日曜日の、よう。"
+  },
+  "cue-6765": {
+   "kind": "text",
+   "value": "友達が来る。"
+  },
+  "cue-91cc": {
+   "kind": "text",
+   "value": "里山の、さと。"
+  },
+  "cue-7406": {
+   "kind": "text",
+   "value": "理科の、り。"
+  },
+  "cue-8a71": {
+   "kind": "text",
+   "value": "電話で話す。"
+  },
+  "cue-60aa": {
+   "kind": "text",
+   "value": "天気が悪い。"
+  },
+  "cue-5b89": {
+   "kind": "text",
+   "value": "値段が安い。"
+  },
+  "cue-6697": {
+   "kind": "text",
+   "value": "夜は暗い。"
+  },
+  "cue-533b": {
+   "kind": "text",
+   "value": "医者の、い。"
+  },
+  "cue-59d4": {
+   "kind": "text",
+   "value": "委員会の、い。"
+  },
+  "cue-610f": {
+   "kind": "text",
+   "value": "意味の、い。"
+  },
+  "cue-80b2": {
+   "kind": "text",
+   "value": "すくすく育つ。"
+  },
+  "cue-54e1": {
+   "kind": "text",
+   "value": "全員の、いん。"
+  },
+  "cue-9662": {
+   "kind": "text",
+   "value": "病院の、いん。"
+  },
+  "cue-98f2": {
+   "kind": "text",
+   "value": "水を飲む。"
+  },
+  "cue-904b": {
+   "kind": "text",
+   "value": "荷物を運ぶ。"
+  },
+  "cue-6cf3": {
+   "kind": "text",
+   "value": "プールで泳ぐ。"
+  },
+  "cue-99c5": {
+   "kind": "text",
+   "value": "電車の駅。"
+  },
+  "cue-592e": {
+   "kind": "text",
+   "value": "中央の、おう。"
+  },
+  "cue-6a2a": {
+   "kind": "text",
+   "value": "縦と横。"
+  },
+  "cue-5c4b": {
+   "kind": "text",
+   "value": "本屋の、や。"
+  },
+  "cue-6e29": {
+   "kind": "text",
+   "value": "スープが温かい。"
+  },
+  "cue-5316": {
+   "kind": "text",
+   "value": "きつねが化ける。"
+  },
+  "cue-8377": {
+   "kind": "text",
+   "value": "荷物の、に。"
+  },
+  "cue-754c": {
+   "kind": "text",
+   "value": "世界の、かい。"
+  },
+  "cue-958b": {
+   "kind": "text",
+   "value": "窓を開ける。"
+  },
+  "cue-968e": {
+   "kind": "text",
+   "value": "二階建ての、かい。"
+  },
+  "cue-5bd2": {
+   "kind": "text",
+   "value": "冬は寒い。"
+  },
+  "cue-611f": {
+   "kind": "text",
+   "value": "寒さを感じる。"
+  },
+  "cue-6f22": {
+   "kind": "text",
+   "value": "漢字ドリルの、かん。"
+  },
+  "cue-9928": {
+   "kind": "text",
+   "value": "図書館の、かん。"
+  },
+  "cue-5cb8": {
+   "kind": "text",
+   "value": "川の岸。"
+  },
+  "cue-8d77": {
+   "kind": "text",
+   "value": "朝早く起きる。"
+  },
+  "cue-671f": {
+   "kind": "text",
+   "value": "二学期の、き。"
+  },
+  "cue-5ba2": {
+   "kind": "text",
+   "value": "お客さんの、きゃく。"
+  },
+  "cue-7a76": {
+   "kind": "text",
+   "value": "研究の、きゅう。"
+  },
+  "cue-6025": {
+   "kind": "text",
+   "value": "学校へ急ぐ。"
+  },
+  "cue-7d1a": {
+   "kind": "text",
+   "value": "学級の、きゅう。"
+  },
+  "cue-5bae": {
+   "kind": "text",
+   "value": "神様のお宮。"
+  },
+  "cue-7403": {
+   "kind": "text",
+   "value": "野球のたま。"
+  },
+  "cue-53bb": {
+   "kind": "text",
+   "value": "台風が去る。"
+  },
+  "cue-6a4b": {
+   "kind": "text",
+   "value": "川にかかる橋。"
+  },
+  "cue-696d": {
+   "kind": "text",
+   "value": "授業の、ぎょう。"
+  },
+  "cue-66f2": {
+   "kind": "text",
+   "value": "かどを曲がる。"
+  },
+  "cue-5c40": {
+   "kind": "text",
+   "value": "郵便局の、きょく。"
+  },
+  "cue-9280": {
+   "kind": "text",
+   "value": "銀色の、ぎん。"
+  },
+  "cue-533a": {
+   "kind": "text",
+   "value": "区別の、く。"
+  },
+  "cue-82e6": {
+   "kind": "text",
+   "value": "薬が苦い。"
+  },
+  "cue-5177": {
+   "kind": "text",
+   "value": "道具の、ぐ。"
+  },
+  "cue-8efd": {
+   "kind": "text",
+   "value": "かばんが軽い。"
+  },
+  "cue-8840": {
+   "kind": "text",
+   "value": "体をめぐる、ち。"
+  },
+  "cue-6c7a": {
+   "kind": "text",
+   "value": "ルールを決める。"
+  },
+  "cue-7814": {
+   "kind": "text",
+   "value": "自由研究の、けん。"
+  },
+  "cue-770c": {
+   "kind": "text",
+   "value": "都道府県の、けん。"
+  },
+  "cue-5eab": {
+   "kind": "text",
+   "value": "冷蔵庫の、こ。"
+  },
+  "cue-6e56": {
+   "kind": "text",
+   "value": "広い湖。"
+  },
+  "cue-5411": {
+   "kind": "text",
+   "value": "前を向く。"
+  },
+  "cue-5e78": {
+   "kind": "text",
+   "value": "とても幸せ。"
+  },
+  "cue-6e2f": {
+   "kind": "text",
+   "value": "船が着く港。"
+  },
+  "cue-53f7": {
+   "kind": "text",
+   "value": "番号の、ごう。"
+  },
+  "cue-6839": {
+   "kind": "text",
+   "value": "根っこの、ね。"
+  },
+  "cue-796d": {
+   "kind": "text",
+   "value": "夏のお祭り。"
+  },
+  "cue-76bf": {
+   "kind": "text",
+   "value": "料理をのせる皿。"
+  },
+  "cue-4ed5": {
+   "kind": "text",
+   "value": "仕事の、し。"
+  },
+  "cue-6b7b": {
+   "kind": "text",
+   "value": "生き物が死ぬ。"
+  },
+  "cue-4f7f": {
+   "kind": "text",
+   "value": "はさみを使う。"
+  },
+  "cue-59cb": {
+   "kind": "text",
+   "value": "勉強を始める。"
+  },
+  "cue-6307": {
+   "kind": "text",
+   "value": "五本の指。"
+  },
+  "cue-6b6f": {
+   "kind": "text",
+   "value": "口の中の歯。"
+  },
+  "cue-8a69": {
+   "kind": "text",
+   "value": "詩人の、し。"
+  },
+  "cue-6b21": {
+   "kind": "text",
+   "value": "一番の次。"
+  },
+  "cue-4e8b": {
+   "kind": "text",
+   "value": "大事な事。"
+  },
+  "cue-6301": {
+   "kind": "text",
+   "value": "荷物を持つ。"
+  },
+  "cue-5f0f": {
+   "kind": "text",
+   "value": "入学式の、しき。"
+  },
+  "cue-5199": {
+   "kind": "text",
+   "value": "お手本を写す。"
+  },
+  "cue-8005": {
+   "kind": "text",
+   "value": "作者の、しゃ。"
+  },
+  "cue-4e3b": {
+   "kind": "text",
+   "value": "池の、ぬし。"
+  },
+  "cue-5b88": {
+   "kind": "text",
+   "value": "約束を守る。"
+  },
+  "cue-53d6": {
+   "kind": "text",
+   "value": "手に取る。"
+  },
+  "cue-9152": {
+   "kind": "text",
+   "value": "大人が飲むお酒。"
+  },
+  "cue-53d7": {
+   "kind": "text",
+   "value": "テストを受ける。"
+  },
+  "cue-5dde": {
+   "kind": "text",
+   "value": "本州の、しゅう。"
+  },
+  "cue-62fe": {
+   "kind": "text",
+   "value": "どんぐりを拾う。"
+  },
+  "cue-7d42": {
+   "kind": "text",
+   "value": "学校が終わる。"
+  },
+  "cue-7fd2": {
+   "kind": "text",
+   "value": "ピアノを習う。"
+  },
+  "cue-96c6": {
+   "kind": "text",
+   "value": "みんなが集まる。"
+  },
+  "cue-4f4f": {
+   "kind": "text",
+   "value": "いえに住む。"
+  },
+  "cue-91cd": {
+   "kind": "text",
+   "value": "ランドセルが重い。"
+  },
+  "cue-5bbf": {
+   "kind": "text",
+   "value": "旅でとまる宿。"
+  },
+  "cue-6240": {
+   "kind": "text",
+   "value": "住んでいる所。"
+  },
+  "cue-6691": {
+   "kind": "text",
+   "value": "夏は暑い。"
+  },
+  "cue-52a9": {
+   "kind": "text",
+   "value": "友だちを助ける。"
+  },
+  "cue-662d": {
+   "kind": "text",
+   "value": "昭和の、しょう。"
+  },
+  "cue-6d88": {
+   "kind": "text",
+   "value": "電気を消す。"
+  },
+  "cue-5546": {
+   "kind": "text",
+   "value": "商店街の、しょう。"
+  },
+  "cue-7ae0": {
+   "kind": "text",
+   "value": "文章の、しょう。"
+  },
+  "cue-52dd": {
+   "kind": "text",
+   "value": "試合に勝つ。"
+  },
+  "cue-4e57": {
+   "kind": "text",
+   "value": "電車に乗る。"
+  },
+  "cue-690d": {
+   "kind": "text",
+   "value": "花を植える。"
+  },
+  "cue-7533": {
+   "kind": "text",
+   "value": "お礼を申す。"
+  },
+  "cue-8eab": {
+   "kind": "text",
+   "value": "身の回りの、み。"
+  },
+  "cue-795e": {
+   "kind": "text",
+   "value": "神様の、かみ。"
+  },
+  "cue-771f": {
+   "kind": "text",
+   "value": "写真の、しん。"
+  },
+  "cue-6df1": {
+   "kind": "text",
+   "value": "海は深い。"
+  },
+  "cue-9032": {
+   "kind": "text",
+   "value": "前に進む。"
+  },
+  "cue-4e16": {
+   "kind": "text",
+   "value": "世の中の、よ。"
+  },
+  "cue-6574": {
+   "kind": "text",
+   "value": "列を整える。"
+  },
+  "cue-6614": {
+   "kind": "text",
+   "value": "昔話の、むかし。"
+  },
+  "cue-5168": {
+   "kind": "text",
+   "value": "全部の、ぜん。"
+  },
+  "cue-76f8": {
+   "kind": "text",
+   "value": "相手の、あい。"
+  },
+  "cue-9001": {
+   "kind": "text",
+   "value": "手紙を送る。"
+  },
+  "cue-60f3": {
+   "kind": "text",
+   "value": "感想文の、そう。"
+  },
+  "cue-606f": {
+   "kind": "text",
+   "value": "息継ぎの、いき。"
+  },
+  "cue-901f": {
+   "kind": "text",
+   "value": "新幹線は速い。"
+  },
+  "cue-65cf": {
+   "kind": "text",
+   "value": "家族の、ぞく。"
+  },
+  "cue-6253": {
+   "kind": "text",
+   "value": "くぎを打つ。"
+  },
+  "cue-5bfe": {
+   "kind": "text",
+   "value": "反対の、たい。"
+  },
+  "cue-5f85": {
+   "kind": "text",
+   "value": "バスを待つ。"
+  },
+  "cue-4ee3": {
+   "kind": "text",
+   "value": "電話を代わる。"
+  },
+  "cue-7b2c": {
+   "kind": "text",
+   "value": "第一回の、だい。"
+  },
+  "cue-984c": {
+   "kind": "text",
+   "value": "宿題の、だい。"
+  },
+  "cue-77ed": {
+   "kind": "text",
+   "value": "鉛筆が短い。"
+  },
+  "cue-8ac7": {
+   "kind": "text",
+   "value": "相談の、だん。"
+  },
+  "cue-7740": {
+   "kind": "text",
+   "value": "服を着る。"
+  },
+  "cue-6ce8": {
+   "kind": "text",
+   "value": "水をそそぐ。"
+  },
+  "cue-4e01": {
+   "kind": "text",
+   "value": "包丁の、ちょう。"
+  },
+  "cue-5e33": {
+   "kind": "text",
+   "value": "連絡帳の、ちょう。"
+  },
+  "cue-8abf": {
+   "kind": "text",
+   "value": "図鑑で調べる。"
+  },
+  "cue-8ffd": {
+   "kind": "text",
+   "value": "猫がねずみを追う。"
+  },
+  "cue-5b9a": {
+   "kind": "text",
+   "value": "予定の、てい。"
+  },
+  "cue-5ead": {
+   "kind": "text",
+   "value": "広い、にわ。"
+  },
+  "cue-7b1b": {
+   "kind": "text",
+   "value": "ピーッと鳴る、ふえ。"
+  },
+  "cue-9244": {
+   "kind": "text",
+   "value": "鉄棒の、てつ。"
+  },
+  "cue-8ee2": {
+   "kind": "text",
+   "value": "ボールが転がる。"
+  },
+  "cue-90fd": {
+   "kind": "text",
+   "value": "昔の、みやこ。"
+  },
+  "cue-5ea6": {
+   "kind": "text",
+   "value": "一度の、ど。"
+  },
+  "cue-6295": {
+   "kind": "text",
+   "value": "ボールを投げる。"
+  },
+  "cue-8c46": {
+   "kind": "text",
+   "value": "豆まきの、まめ。"
+  },
+  "cue-5cf6": {
+   "kind": "text",
+   "value": "海に浮かぶ、しま。"
+  },
+  "cue-6e6f": {
+   "kind": "text",
+   "value": "お風呂の、おゆ。"
+  },
+  "cue-767b": {
+   "kind": "text",
+   "value": "山に登る。"
+  },
+  "cue-7b49": {
+   "kind": "text",
+   "value": "一等賞の、とう。"
+  },
+  "cue-52d5": {
+   "kind": "text",
+   "value": "車が動く。"
+  },
+  "cue-8fb2": {
+   "kind": "text",
+   "value": "農家の、のう。"
+  },
+  "cue-6ce2": {
+   "kind": "text",
+   "value": "海の、なみ。"
+  },
+  "cue-914d": {
+   "kind": "text",
+   "value": "プリントを配る。"
+  },
+  "cue-500d": {
+   "kind": "text",
+   "value": "二倍の、ばい。"
+  },
+  "cue-7bb1": {
+   "kind": "text",
+   "value": "筆箱の、はこ。"
+  },
+  "cue-7551": {
+   "kind": "text",
+   "value": "野菜の、はたけ。"
+  },
+  "cue-767a": {
+   "kind": "text",
+   "value": "発明の、はつ。"
+  },
+  "cue-53cd": {
+   "kind": "text",
+   "value": "反対の、はん。"
+  },
+  "cue-5742": {
+   "kind": "text",
+   "value": "坂道の、さか。"
+  },
+  "cue-677f": {
+   "kind": "text",
+   "value": "まな板の、いた。"
+  },
+  "cue-60b2": {
+   "kind": "text",
+   "value": "とても悲しい。"
+  },
+  "cue-7f8e": {
+   "kind": "text",
+   "value": "景色が美しい。"
+  },
+  "cue-7b46": {
+   "kind": "text",
+   "value": "習字の、ふで。"
+  },
+  "cue-6c37": {
+   "kind": "text",
+   "value": "冷たい、こおり。"
+  },
+  "cue-8868": {
+   "kind": "text",
+   "value": "裏表の、おもて。"
+  },
+  "cue-79d2": {
+   "kind": "text",
+   "value": "一秒の、びょう。"
+  },
+  "cue-75c5": {
+   "kind": "text",
+   "value": "病気の、びょう。"
+  },
+  "cue-54c1": {
+   "kind": "text",
+   "value": "品物の、しな。"
+  },
+  "cue-8ca0": {
+   "kind": "text",
+   "value": "試合に負ける。"
+  },
+  "cue-90e8": {
+   "kind": "text",
+   "value": "全部の、ぶ。"
+  },
+  "cue-670d": {
+   "kind": "text",
+   "value": "体操服の、ふく。"
+  },
+  "cue-798f": {
+   "kind": "text",
+   "value": "福引きの、ふく。"
+  },
+  "cue-7269": {
+   "kind": "text",
+   "value": "食べ物の、もの。"
+  },
+  "cue-5e73": {
+   "kind": "text",
+   "value": "地面が平ら。"
+  },
+  "cue-8fd4": {
+   "kind": "text",
+   "value": "本を返す。"
+  },
+  "cue-52c9": {
+   "kind": "text",
+   "value": "勉強の、べん。"
+  },
+  "cue-653e": {
+   "kind": "text",
+   "value": "魚を川に放す。"
+  },
+  "cue-5473": {
+   "kind": "text",
+   "value": "甘い、あじ。"
+  },
+  "cue-547d": {
+   "kind": "text",
+   "value": "大事な、いのち。"
+  },
+  "cue-9762": {
+   "kind": "text",
+   "value": "お面の、めん。"
+  },
+  "cue-5f79": {
+   "kind": "text",
+   "value": "主役の、やく。"
+  },
+  "cue-85ac": {
+   "kind": "text",
+   "value": "風邪の、くすり。"
+  },
+  "cue-7531": {
+   "kind": "text",
+   "value": "自由の、ゆう。"
+  },
+  "cue-6cb9": {
+   "kind": "text",
+   "value": "天ぷらの、あぶら。"
+  },
+  "cue-6709": {
+   "kind": "text",
+   "value": "お金が有る。"
+  },
+  "cue-904a": {
+   "kind": "text",
+   "value": "友達と遊ぶ。"
+  },
+  "cue-4e88": {
+   "kind": "text",
+   "value": "予定の、よ。"
+  },
+  "cue-7f8a": {
+   "kind": "text",
+   "value": "めえめえ鳴く、ひつじ。"
+  },
+  "cue-6d0b": {
+   "kind": "text",
+   "value": "洋服の、よう。"
+  },
+  "cue-967d": {
+   "kind": "text",
+   "value": "まぶしい太陽の、よう。"
+  },
+  "cue-69d8": {
+   "kind": "text",
+   "value": "王様の、さま。"
+  },
+  "cue-843d": {
+   "kind": "text",
+   "value": "りんごが落ちる。"
+  },
+  "cue-6d41": {
+   "kind": "text",
+   "value": "川が流れる。"
+  },
+  "cue-65c5": {
+   "kind": "text",
+   "value": "楽しい、たび。"
+  },
+  "cue-4e21": {
+   "kind": "text",
+   "value": "両手の、りょう。"
+  },
+  "cue-7dd1": {
+   "kind": "text",
+   "value": "芝生の、みどり。"
+  },
+  "cue-793c": {
+   "kind": "text",
+   "value": "お礼の、れい。"
+  },
+  "cue-5217": {
+   "kind": "text",
+   "value": "一列の、れつ。"
+  },
+  "cue-7df4": {
+   "kind": "text",
+   "value": "練習の、れん。"
+  },
+  "cue-8def": {
+   "kind": "text",
+   "value": "道路の、ろ。"
+  },
+  "cue-548c": {
+   "kind": "text",
+   "value": "平和の、わ。"
+  },
+  "cue-8449": {
+   "kind": "text",
+   "value": "葉っぱの、歯。"
   }
  },
  "words": {}

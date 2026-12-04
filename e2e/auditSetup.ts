@@ -4,6 +4,8 @@ import { skipIntro } from './skipIntro.js'
 export const SIZES = {
   phone: { width: 844, height: 390, isMobile: true, hasTouch: true },
   phoneShort: { width: 844, height: 280, isMobile: true, hasTouch: true },
+  /** 小さい スマホ(iPhone SE など)の よこ向き */
+  phoneSmall: { width: 568, height: 320, isMobile: true, hasTouch: true },
   tablet: { width: 1024, height: 768 },
 } as const
 

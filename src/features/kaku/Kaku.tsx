@@ -6,7 +6,7 @@ import { guideParts } from '../../lib/strokeHint'
 import { strokeTones } from '../../lib/strokeTones'
 import { useFeedback } from '../../lib/useFeedback'
 import { useHanded } from '../../lib/useHanded'
-import { voiceId } from '../../lib/voice'
+import { promptVoice } from '../../lib/voice'
 import { CompareLayer, ComparePanel } from './KakuCompare'
 import { StrokeGuide } from './StrokeGuide'
 import { useKakuWriting, type OnWriteDone } from './useKakuWriting'
@@ -56,11 +56,13 @@ export function Kaku({ kanji, strokes: strokeNumbers, given = [], model = true, 
   const { state, finished, replay } = writing
   const input = useStrokeInput(svgRef, { enabled: !finished, onStroke: writing.handleStroke })
   const next = targets[state.done]
-  const sayWord = () => say(voiceId.word(kanji.char), kanji.yomi)
+  // テストの お題は、ことばの 手がかり(あれば)の 音声で 出す
+  const prompt = promptVoice(kanji)
+  const sayPrompt = () => say(prompt.clip, prompt.text)
 
   useEffect(() => {
-    if (strict) say(voiceId.word(kanji.char), kanji.yomi)
-  }, [strict, say, kanji.char, kanji.yomi])
+    if (strict) say(prompt.clip, prompt.text)
+  }, [strict, say, prompt.clip, prompt.text])
 
   const strokeClass = (n: number): string | null => {
     const doneIndex = numbers.indexOf(n)
@@ -101,7 +103,7 @@ export function Kaku({ kanji, strokes: strokeNumbers, given = [], model = true, 
             state={state}
             total={targets.length}
             finished={finished}
-            onSay={sayWord}
+            onSay={sayPrompt}
             onGiveUp={writing.giveUp}
             onModel={writing.showModel}
             onRestart={writing.restart}

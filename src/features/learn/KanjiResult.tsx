@@ -4,8 +4,9 @@ import { KanjiGlyph, type GlyphLayer } from '../../components/KanjiGlyph'
 import { KText } from '../../components/KText'
 import { MascotSays } from '../../components/MascotSays'
 import { STAMP_FIRST_MS, STAMP_GAP_MS, Stamps } from '../../components/Stamps'
+import { YomiClue } from '../../components/YomiClue'
 import { getNarration } from '../../data/narration'
-import { getPart } from '../../data/parts'
+import { partIn } from '../../data/parts'
 import type { Kanji } from '../../data/schema'
 import { fullGlyph } from '../../data/strokes'
 import { useFeedback } from '../../lib/useFeedback'
@@ -13,6 +14,7 @@ import { voiceId } from '../../lib/voice'
 import { KANJI } from '../../data/kanji'
 import { PARTS } from '../../data/parts'
 import { newlyCompleted } from '../../lib/partQuest'
+import { hasCue } from '../../lib/readings'
 import type { StampKind } from '../../lib/rewards'
 import { useLearnedSet } from '../../lib/useKanjiText'
 import { useProgress, type LearnGain, type WriteGain } from '../../store/progress'
@@ -30,13 +32,13 @@ type Props = {
   readonly next: NextAction
 }
 
-/** できあがった漢字を、部位ごとに色分けして描くための層を作る。 */
+/** できあがった漢字を、部位ごとに色分けして描くための層を作る(色は その字の中での 部位の 種類)。 */
 function resultLayers(kanji: Kanji): GlyphLayer[] {
   const last = kanji.steps[kanji.steps.length - 1]
   if (!last) return [{ glyph: fullGlyph(kanji.char), tone: 'ink' }]
   return [
-    { glyph: last.fixedGlyph, tone: getPart(last.fixed).kind },
-    { glyph: last.answerGlyph, tone: getPart(last.answer).kind },
+    { glyph: last.fixedGlyph, tone: partIn(kanji, last.fixed).kind },
+    { glyph: last.answerGlyph, tone: partIn(kanji, last.answer).kind },
   ]
 }
 
@@ -83,6 +85,8 @@ export function KanjiResult({ kanji, learnGain, writeGain, onOpen, onWrite, onSt
           <KanjiGlyph layers={resultLayers(kanji)} label={kanji.char} />
           <span className="result__yomi">🔊 {kanji.yomi}</span>
         </button>
+        {/* 音読み・訓読み(読みの データが ある字だけ。ない字は 上の よみ と 同じに なるので 出さない) */}
+        {hasCue(kanji) && <YomiClue kanji={kanji} withCue={false} className="result__readings" />}
         <Stamps mask={mask} withLabel className="result__stamps" fresh={fresh} />
         <button type="button" className="result__explain" onClick={onStory} aria-label="ものがたり を もういちど みる">
           <span aria-hidden="true">▶</span>

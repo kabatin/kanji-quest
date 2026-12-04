@@ -698,6 +698,28 @@
   color: var(--muted);
 }
 
+/* その字では 部位の 名前が ちがう(育 の 月 は「からだ」): その字での 名前を 色つきで そえる。
+   長い 名前は おりかえす(列の はばを ひろげない) */
+.parts-user__as {
+  max-width: 100%;
+  margin-top: 2px;
+  padding: 0 6px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.parts-user__as--imi {
+  background: var(--imi-bg);
+  color: var(--imi);
+}
+
+.parts-user__as--oto {
+  background: var(--oto-bg);
+  color: var(--oto);
+}
+
 /* きせかえ */
 .shop__body {
   flex: 1;

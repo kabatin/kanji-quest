@@ -532,6 +532,30 @@
     font-size: 1rem;
   }
 
+  .kumi__goal .yomi-clue,
+  .kaku__goal .yomi-clue {
+    --yomi-size: 1.3rem;
+    --cue-size: 0.9rem;
+    line-height: 1.15;
+  }
+
+  /* スマホは ページぜんたいが ちぢむので、長い 読みを ちぢめすぎない(はいりきらなければ 読みの きれめ で おりかえす) */
+  .yomi-clue[data-size='m'] {
+    --yomi-scale: 0.88;
+  }
+
+  .yomi-clue[data-size='l'] {
+    --yomi-scale: 0.76;
+  }
+
+  .yomi-clue__cue {
+    margin-top: 0;
+  }
+
+  .kaku__goal-sound {
+    font-size: 1rem;
+  }
+
   .kumi__goal--story {
     padding: 6px 18px;
     border-radius: 20px;
@@ -878,6 +902,19 @@
 
   .result__yomi {
     font-size: 1.15rem;
+  }
+
+  .result__readings {
+    --yomi-size: 1rem;
+    margin-top: 0;
+  }
+
+  .result__readings[data-size='m'] {
+    --yomi-scale: 0.95;
+  }
+
+  .result__readings[data-size='l'] {
+    --yomi-scale: 0.88;
   }
 
   .result__stamps {

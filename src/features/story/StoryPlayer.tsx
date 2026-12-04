@@ -4,7 +4,7 @@ import { KText } from '../../components/KText'
 import { PartIcon } from '../../components/PartIcon'
 import type { Tone } from '../../components/KanjiGlyph'
 import { getNarration, type Actor, type Motion } from '../../data/narration'
-import { getPart } from '../../data/parts'
+import { partIn } from '../../data/parts'
 import type { GlyphRef, Kanji } from '../../data/schema'
 import { fullGlyph, getStrokes, GLYPH_SIZE, unionBBox } from '../../data/strokes'
 import { useFeedback, useStopVoiceOnLeave } from '../../lib/useFeedback'
@@ -31,13 +31,13 @@ const KIND_LABEL = { naritachi: 'なりたち', oboekata: 'おぼえかた' } as
 
 type Cast = { readonly actor: Actor; readonly glyph: GlyphRef; readonly tone: Tone }
 
-/** 物語に出てくる絵と、それが変わっていく先の筆画を組にする。 */
+/** 物語に出てくる絵と、それが変わっていく先の筆画を組にする。筆画の色は、その字の中での 部位の 種類。 */
 function castOf(kanji: Kanji, actors: readonly Actor[]): Cast[] {
   const last = kanji.steps[kanji.steps.length - 1]
   if (!last || actors.length < 2) return [{ actor: actors[0], glyph: fullGlyph(kanji.char), tone: 'ink' }]
   return [
-    { actor: actors[0], glyph: last.fixedGlyph, tone: getPart(last.fixed).kind },
-    { actor: actors[1], glyph: last.answerGlyph, tone: getPart(last.answer).kind },
+    { actor: actors[0], glyph: last.fixedGlyph, tone: partIn(kanji, last.fixed).kind },
+    { actor: actors[1], glyph: last.answerGlyph, tone: partIn(kanji, last.answer).kind },
   ]
 }
 

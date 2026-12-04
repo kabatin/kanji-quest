@@ -1,6 +1,8 @@
 import { KText } from '../../components/KText'
 import { PartIcon } from '../../components/PartIcon'
+import { YomiClue } from '../../components/YomiClue'
 import type { Kanji } from '../../data/schema'
+import { promptLabel } from '../../lib/readings'
 import { MODEL_HINT } from '../../lib/strokeHint'
 import type { WriteState } from '../../lib/kakuSession'
 import { IssueNote } from './IssueNote'
@@ -32,9 +34,11 @@ export function WritingPanel({ kanji, strict, model, state, total, finished, onS
   return (
     <>
       {strict && (
-        <button type="button" className="kaku__goal" onClick={onSay} aria-label={`${kanji.yomi} を きく`}>
+        <button type="button" className="kaku__goal" onClick={onSay} aria-label={`${promptLabel(kanji)} を きく`}>
           <PartIcon id={kanji.icon} className="kaku__goal-icon" />
-          <span className="kaku__goal-label">{kanji.yomi} 🔊</span>
+          {/* 音・訓 と ことばの 手がかり(同じ読みの字が あっても、どの字を 書くか 分かるように) */}
+          <YomiClue kanji={kanji} />
+          <span className="kaku__goal-sound">🔊</span>
         </button>
       )}
       <p className="kaku__lead">
