@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import { ALL_STAGES } from '../../data/areas'
+import { GRADES } from '../../data/kanji'
 import narrationJson from '../../data/narration.json'
 import {
   listClips,
@@ -114,7 +115,7 @@ export function VoiceCheck() {
             </button>
           ))}
           <span>｜</span>
-          {[null, 1, 2].map((value) => (
+          {[null, ...GRADES].map((value) => (
             <button key={String(value)} type="button" aria-pressed={grade === value} onClick={() => setGrade(value)}>
               {value === null ? '全学年' : `${value}年`}
             </button>

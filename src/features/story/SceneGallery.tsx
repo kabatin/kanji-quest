@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { ALL_STAGES } from '../../data/areas'
-import { getKanji } from '../../data/kanji'
+import { getKanji, GRADES } from '../../data/kanji'
 import { getNarration } from '../../data/narration'
 import { plainText } from '../../lib/kanjiText'
 import { useSceneClock } from './sceneClock'
@@ -186,7 +186,7 @@ export function SceneGallery() {
             </button>
           ))}
           <span>｜</span>
-          {[null, 1, 2].map((value) => (
+          {[null, ...GRADES].map((value) => (
             <button key={String(value)} type="button" aria-pressed={grade === value} onClick={() => setGrade(value)}>
               {value === null ? '全学年' : `${value}年`}
             </button>
