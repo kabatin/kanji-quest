@@ -6,7 +6,14 @@ import { buildAll } from './build-data.mjs'
 // KanjiVG の SVG(.kanjivg、git に 入れない)が ある PC だけで 走る。読み・部位の名前・物語は フィクスチャ
 const KVG = join(process.cwd(), '.kanjivg')
 
-describe.skipIf(!existsSync(KVG))('build-data: 読み と 字ごとの 部位の名前 を 取りこむ', () => {
+const HAS_KVG = existsSync(KVG)
+
+// skipIf でも describe の 中身は 走るので、SVG が ない所(CI)では ここで やめる
+describe.skipIf(!HAS_KVG)('build-data: 読み と 字ごとの 部位の名前 を 取りこむ', () => {
+  if (!HAS_KVG) {
+    it('KanjiVG の SVG が ないので とばす', () => {})
+    return
+  }
   const { kanji, parts, narration, report } = buildAll(KVG, {
     // 物語を わたさないと、自動の 説明(「AとBで、C」)に なる
     stories: new Map(),
