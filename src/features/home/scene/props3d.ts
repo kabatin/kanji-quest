@@ -245,7 +245,9 @@ function bloomParts(kind: number, bloom: number): THREE.Object3D[] {
   if (bloom <= 0) return []
   const golden = bloom > BLOOM_TIER * 2
   const fruitMaterial = golden ? new THREE.MeshStandardMaterial({ color: '#ffc233', emissive: '#ffc233', emissiveIntensity: 0.55 }) : flat(FRUIT_COLOR)
-  const fruits = Array.from({ length: Math.min(bloom, BLOOM_TIER) * BLOOM_STEP }, (_, i) => mesh(new THREE.SphereGeometry(0.15, 7, 6), fruitMaterial, fruitSpot(kind, i)))
+  // 実は 数が多いので、形は 1つを 使い回し、影も 落とさない(描く手間を へらす)
+  const fruitShape = new THREE.SphereGeometry(0.15, 7, 6)
+  const fruits = Array.from({ length: Math.min(bloom, BLOOM_TIER) * BLOOM_STEP }, (_, i) => mesh(fruitShape, fruitMaterial, fruitSpot(kind, i), false))
   const flowerCount = Math.min(Math.max(bloom - BLOOM_TIER, 0), BLOOM_TIER) * BLOOM_STEP
   const flowers = Array.from({ length: flowerCount }, (_, i) => {
     const angle = i * 2.4 + 0.6
