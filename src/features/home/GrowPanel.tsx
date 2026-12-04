@@ -67,7 +67,7 @@ export function GrowPanel() {
           <span style={{ width: `${(forestSteps / FOREST_FULL) * 100}%` }} />
         </div>
         <p className="grow__hint">
-          {!forestFull ? <KText text="あと 1{字|じ}で {森|もり}が そだつ" /> : bloom === 0 ? <KText text="{森|もり}が そだちきった！" /> : <KText text={`{森|もり}に {実|み}と {花|はな}が ${bloom}こ`} />}
+          {!forestFull ? <KText text="あと 1{字|じ}で {森|もり}が そだつ" /> : bloom === 0 ? <KText text="{森|もり}が そだちきった！" /> : <KText text={bloom === 1 ? '{森|もり}に {実|み}が 1こ' : `{森|もり}に {実|み}と {花|はな}が ${bloom}こ`} />}
         </p>
       </div>
     </section>

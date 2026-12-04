@@ -217,10 +217,13 @@ function pineTree(stage: number): THREE.Object3D[] {
   return parts
 }
 
-/** かざり の段 1つで ふえる 実・花の数 */
-const BLOOM_STEP = 2
-/** 実が なる段の数(1〜4)。そのあと 同じ数だけ、根もとに 花が さく(5〜8)。それより上は、実が 金色に なる */
-const BLOOM_TIER = 4
+/** 木1本に つく 実・花の 上限(それぞれ) */
+export const BLOOM_MAX_EACH = 8
+/** かざり の段から、実と花の数を出す。段が 1つ 上がるたびに 実 → 花 → 実… と 1こずつ ふえる(段の数 = 実と花の 合計)。上限を こえたら、実が 金色に なる */
+export function bloomCounts(bloom: number): { readonly fruits: number; readonly flowers: number; readonly golden: boolean } {
+  const level = Math.max(bloom, 0)
+  return { fruits: Math.min(Math.ceil(level / 2), BLOOM_MAX_EACH), flowers: Math.min(Math.floor(level / 2), BLOOM_MAX_EACH), golden: level > BLOOM_MAX_EACH * 2 }
+}
 const FRUIT_COLOR = '#ff8a3d'
 const FLOWER_COLORS = ['#ff9ec4', '#ffffff', '#ffd95a', '#c08bff'] as const
 
@@ -239,16 +242,15 @@ function fruitSpot(kind: number, i: number): [number, number, number] {
 
 /**
  * 育ちきった木の かざり(bloom)。森が 育ちきった あとも、字を おぼえるたびに 目に見えて ふえる。
- * 段 1〜4: 実が 2こずつ ふえる / 5〜8: 根もとに 花が 2りんずつ さく / 9〜: 実が 金色に ひかる
+ * 1字 おぼえるたびに、実か 花が 1こ ふえる(実は 枝に、花は 根もとに)。上限まで ついたら、実が 金色に ひかる
  */
 function bloomParts(kind: number, bloom: number): THREE.Object3D[] {
   if (bloom <= 0) return []
-  const golden = bloom > BLOOM_TIER * 2
+  const { fruits: fruitCount, flowers: flowerCount, golden } = bloomCounts(bloom)
   const fruitMaterial = golden ? new THREE.MeshStandardMaterial({ color: '#ffc233', emissive: '#ffc233', emissiveIntensity: 0.55 }) : flat(FRUIT_COLOR)
   // 実は 数が多いので、形は 1つを 使い回し、影も 落とさない(描く手間を へらす)
   const fruitShape = new THREE.SphereGeometry(0.15, 7, 6)
-  const fruits = Array.from({ length: Math.min(bloom, BLOOM_TIER) * BLOOM_STEP }, (_, i) => mesh(fruitShape, fruitMaterial, fruitSpot(kind, i), false))
-  const flowerCount = Math.min(Math.max(bloom - BLOOM_TIER, 0), BLOOM_TIER) * BLOOM_STEP
+  const fruits = Array.from({ length: fruitCount }, (_, i) => mesh(fruitShape, fruitMaterial, fruitSpot(kind, i), false))
   const flowers = Array.from({ length: flowerCount }, (_, i) => {
     const angle = i * 2.4 + 0.6
     const r = 0.55 + (i % 3) * 0.16

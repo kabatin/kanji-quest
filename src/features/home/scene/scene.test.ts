@@ -4,7 +4,7 @@ import { MASCOT_FORM_COUNT } from '../../../lib/level'
 import { itemName, SHOP_ITEMS } from '../../../lib/shop'
 import { forestPlan, groundHeight, TREE_KINDS, TREE_STAGES } from './layout'
 import { buildMascot } from './mascot3d'
-import { buildCloud, buildDeco, buildFarIsland, buildInkstone, buildIsland, buildTree, seeded } from './props3d'
+import { buildCloud, buildDeco, buildFarIsland, buildInkstone, buildIsland, bloomCounts, buildTree, seeded } from './props3d'
 
 function meshCount(object: THREE.Object3D): number {
   let count = 0
@@ -83,11 +83,21 @@ describe('3D の しま', () => {
 
   it('育ちきった木は、かざり の段が 上がるほど 実・花が ふえる(木の種類が ちがっても)', () => {
     for (let kind = 0; kind < TREE_KINDS; kind += 1) {
-      const counts = [0, 1, 4, 5, 8, 9].map((bloom) => meshCount(buildTree({ x: 5, z: 0, stage: TREE_STAGES, kind, bloom }, kind)))
-      // 段 1〜4 で 実、5〜8 で 花が ふえる。9 より上は 数は そのままで、実が 金色に なる
-      expect(counts.slice(0, 5)).toEqual([...counts.slice(0, 5)].sort((a, b) => a - b))
-      expect(new Set(counts.slice(0, 5)).size).toBe(5)
-      expect(counts[5]).toBe(counts[4])
+      const count = (bloom: number) => meshCount(buildTree({ x: 5, z: 0, stage: TREE_STAGES, kind, bloom }, kind))
+      // 段が 1つ 上がると、実か 花が ちょうど 1こ ふえる(画面に出す数と 合う)
+      for (const bloom of [1, 2, 3, 7, 16]) expect(count(bloom) - count(0)).toBe(bloom)
+      // 上限より上は 数は そのままで、実が 金色に なる
+      expect(count(17)).toBe(count(16))
+    }
+    expect([0, 1, 2, 3, 16, 17].map(bloomCounts)).toEqual([
+      { fruits: 0, flowers: 0, golden: false },
+      { fruits: 1, flowers: 0, golden: false },
+      { fruits: 1, flowers: 1, golden: false },
+      { fruits: 2, flowers: 1, golden: false },
+      { fruits: 8, flowers: 8, golden: false },
+      { fruits: 8, flowers: 8, golden: true },
+    ])
+    {
     }
   })
 

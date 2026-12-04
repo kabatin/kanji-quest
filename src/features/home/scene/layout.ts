@@ -155,7 +155,7 @@ export type TreePlan = Spot & {
   readonly stage: number
   /** 木の種類(0〜TREE_KINDS-1) */
   readonly kind: number
-  /** 育ちきった あとの かざり の段(0 = なし)。1つ ふえるごとに 実が なり、つぎに 根もとに 花が さき、さいごに 実が 金色に なる */
+  /** 育ちきった あとの かざり の段(0 = なし)。1つ ふえるごとに 実と花が かわりばんこに 1こ ふえ、さいごに 実が 金色に なる */
   readonly bloom: number
 }
 
