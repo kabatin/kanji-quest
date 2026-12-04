@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type PointerEvent } from 'react'
 import { prefersReducedMotion } from '../../lib/motion'
+import { canUseWebGL } from '../../lib/webgl'
 import { ForestScene } from './ForestScene'
 import type { DecoDrop, IslandScene, IslandState } from './scene/islandScene'
 
@@ -16,17 +17,6 @@ type Props = IslandState & {
   readonly onPlace?: (drop: DecoDrop) => void
   /** もようがえ で えらんでいる かざり */
   readonly selected?: string | null
-}
-
-/** この端末で WebGL(3D)が使えるか。テストの環境(jsdom)では使えない。 */
-function canUseWebGL(): boolean {
-  if (typeof WebGLRenderingContext === 'undefined') return false
-  try {
-    const canvas = document.createElement('canvas')
-    return Boolean(canvas.getContext('webgl2') ?? canvas.getContext('webgl'))
-  } catch {
-    return false
-  }
 }
 
 /** 指の場所を、画面の まんなか が 0、はしが ±1 の数に直す(上が +1)。 */
@@ -56,7 +46,12 @@ export function IslandCanvas({ onPoke, editing = false, onReady, onGrab, onPlace
     if (!canvas || !canUseWebGL()) return
     let disposed = false
     let observer: ResizeObserver | undefined
-    // three.js は大きいので、ホームを開いたときに あとから読みこむ
+    // 端末が 3D を止めたとき(メモリが足りない など)は、絵の森に もどす。もどってきたら、また しま を見せる
+    const handleLost = () => setReady(false)
+    const handleRestored = () => setReady(sceneRef.current !== null)
+    canvas.addEventListener('webglcontextlost', handleLost)
+    canvas.addEventListener('webglcontextrestored', handleRestored)
+    // three.js は大きいので、アプリ本体とは 分けて読みこむ(はじめの「よみこみちゅう」の間に 読んである)
     import('./scene/islandScene')
       .then(({ createIslandScene }) => {
         if (disposed) return
@@ -74,6 +69,8 @@ export function IslandCanvas({ onPoke, editing = false, onReady, onGrab, onPlace
       })
     return () => {
       disposed = true
+      canvas.removeEventListener('webglcontextlost', handleLost)
+      canvas.removeEventListener('webglcontextrestored', handleRestored)
       observer?.disconnect()
       sceneRef.current?.dispose()
       sceneRef.current = null

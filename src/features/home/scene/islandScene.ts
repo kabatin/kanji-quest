@@ -551,6 +551,9 @@ export function createIslandScene(canvas: HTMLCanvasElement, initial: IslandStat
       disposeObject(scene)
       texture.dispose()
       renderer.dispose()
+      // 3D の場所(コンテキスト)を すぐ かえす。端末が持てる数には かぎりがあり、
+      // ためこむと ホームに もどったときの しま が 出なくなる
+      renderer.forceContextLoss()
     },
   }
 }

@@ -18,6 +18,9 @@ import './styles/compact.css'
 import './styles/compact-map.css'
 import './styles/compact-audit.css'
 import App from './App.tsx'
+import { runBoot } from './boot/boot'
+import { bootSplash } from './boot/splash'
+import { bootTasks } from './boot/tasks'
 import { registerServiceWorker } from './lib/pwa'
 import { startViewportFit } from './lib/viewportFit'
 
@@ -39,7 +42,13 @@ startViewportFit()
 const params = import.meta.env.DEV ? new URLSearchParams(window.location.search) : new URLSearchParams()
 const previewChar = params.get('scene')
 
+const splash = bootSplash()
+
+/** 画面が 2回 えがかれるのを まつ(ホームの しま が出てから、「よみこみちゅう」を けすため)。 */
+const afterPaint = (run: () => void) => requestAnimationFrame(() => requestAnimationFrame(run))
+
 if (params.has('voices')) {
+  splash.hide()
   void import('./features/voicecheck/VoiceCheck').then(({ VoiceCheck }) => {
     createRoot(root).render(
       <StrictMode>
@@ -48,6 +57,7 @@ if (params.has('voices')) {
     )
   })
 } else if (params.has('gallery')) {
+  splash.hide()
   void import('./features/story/SceneGallery').then(({ SceneGallery }) => {
     createRoot(root).render(
       <StrictMode>
@@ -56,15 +66,21 @@ if (params.has('voices')) {
     )
   })
 } else if (previewChar || params.has('compare')) {
+  splash.hide()
   void import('./features/story/ScenePreview').then(({ ScenePreview, SceneCompare }) => {
     createRoot(root).render(
       <StrictMode>{previewChar ? <ScenePreview char={previewChar} variant={params.get('variant')} /> : <SceneCompare chars={params.get('compare') ?? ''} />}</StrictMode>,
     )
   })
 } else {
-  createRoot(root).render(
-    <StrictMode>
-      <App />
-    </StrictMode>,
-  )
+  // はじめの読みこみ(ホームの 3D・絵・文字)が 終わるまで、「よみこみちゅう」を出したまま まつ。
+  // 読みこめないものが あっても、時間で あきらめて はじめる(3D は 絵の森に、文字は 端末の文字になる)
+  void runBoot(bootTasks(), splash.progress).then(() => {
+    createRoot(root).render(
+      <StrictMode>
+        <App />
+      </StrictMode>,
+    )
+    afterPaint(splash.hide)
+  })
 }
