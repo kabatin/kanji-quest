@@ -157,7 +157,7 @@ export function MapScreen({ area, onArea, onStage, onBoss, onExam, onBack }: Pro
             <button
               key={stage.id}
               type="button"
-              className={`map-node map-node--stage is-${state}`}
+              className={`map-node map-node--stage is-${state}${stage.number >= 100 ? ' is-wide-number' : ''}`}
               style={style}
               disabled={!unlocked && !done}
               onClick={() => onStage(stage.id)}
