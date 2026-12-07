@@ -43,5 +43,5 @@ test('一度ひらけば、電波がなくても ひらけて、物語の音声�
   await page.getByRole('button', { name: 'ひらく' }).click()
   await page.getByRole('tab', { name: '設定' }).click()
   await expect(page.getByRole('status')).toContainText('端末に保存済み')
-  await expect(page.getByRole('status')).toContainText('音声 1612 / 1612')
+  await expect(page.getByRole('status')).toContainText('音声 2386 / 2386')
 })
