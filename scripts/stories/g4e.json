@@ -1,0 +1,452 @@
+{
+ "照": {
+  "kind": "naritachi",
+  "caption": "たきびの ひが おひさまみたいに あかるく てらす。",
+  "speech": "よるの キャンプ。たきびの ひが、おひさまみたいに、みんなを あかるく てらす。",
+  "actors": [
+   {
+    "part": "灬",
+    "picture": "🔥",
+    "motion": "sway"
+   },
+   {
+    "part": "昭",
+    "picture": "🔆",
+    "motion": "shine"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/照",
+  "note": "形声文字(Wiktionary)。灬(火)が意味、昭が音(ショウ)で、「てらす」の意味。昭は「日の光があかるい」意味の字で、漢字源などは昭に「あかるい」意味ももたせる(会意兼形声)。それにそって、お日さまのように明るい火があたりを照らす場面にした。"
+ },
+ "城": {
+  "kind": "naritachi",
+  "caption": "つちを たかく つみあげて、りっぱな しろが できた。",
+  "speech": "みんなで つちを はこんで、たかく たかく つみあげる。できあがった、しろ。",
+  "actors": [
+   {
+    "part": "土",
+    "picture": "🟫",
+    "motion": "still"
+   },
+   {
+    "part": "成",
+    "picture": "🏗️",
+    "motion": "rise"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/城",
+  "note": "形声文字(Wiktionary)。土が意味、成が音(セイ→ジョウ)。漢字源は成に「まとめあげる」意味をもたせ、土を盛ってまとめあげた城壁とする(会意兼形声)。それにそって、成を「できあがる」とした。"
+ },
+ "縄": {
+  "kind": "oboekata",
+  "caption": "いとを ねじって ねじって、むすびめの ある なわ。",
+  "speech": "ほそい いとを、ぐるぐる ねじって、ぎゅっと むすぶ。むすびめの ある、ながい なわ。",
+  "actors": [
+   {
+    "part": "糸",
+    "picture": "🧵",
+    "motion": "sway"
+   },
+   {
+    "part": "电",
+    "picture": "🪢",
+    "motion": "shake"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/繩",
+  "note": "「繩」の略体。繩は形声文字で、糸が意味、黽(カエルの一種)が音(Wiktionary)。略体の右がわ(KanjiVGでは电。電の「いなずま」とは別物)を、結び目がならぶ縄に見立てたのは形からの覚え方。"
+ },
+ "臣": {
+  "kind": "naritachi",
+  "caption": "おうさまの まえで めを したに むける けらい。",
+  "speech": "けらいが、おうさまの まえで、めを したに むけて、ふかく おじぎ。だいじんの、じん。",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "👁️",
+    "motion": "drop"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/臣",
+  "note": "象形。縦にした目の形(Wiktionaryは「見開いた目」で、もとは「見る」の意味、「しもべ・家来」は音を借りた使い方とする)。漢字源などは、下に伏せた目で、主君の前でかしこまる家来を表すとする。目の形からできたことは諸説で一致するので、家来が目を下に向ける場面にした。"
+ },
+ "信": {
+  "kind": "oboekata",
+  "caption": "ともだちの ことばを しんじて、じっと まつ。",
+  "speech": "ともだちが、かならず いくよ、と いった。その ことばを しんじて まつ。しんじるの、しん。",
+  "actors": [
+   {
+    "part": "亻",
+    "picture": "🧍",
+    "motion": "still"
+   },
+   {
+    "part": "言",
+    "picture": "💬",
+    "motion": "enter"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/信",
+  "note": "形声文字(Wiktionary)。言が意味、人が音(ニン→シン)で、「まこと」の意味。『説文解字』の「人の言葉(人+言)」という会意の分析は誤りとされるが、今の形にそのまま見えるので、人の言葉を信じる、という覚え方にした。"
+ },
+ "井": {
+  "kind": "naritachi",
+  "caption": "きを くんだ いどの わく。うえから みた かたち。",
+  "speech": "むかしの いど。きを しかくく くんだ わく。うえから みた かたち。いどの、い。",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🪣",
+    "motion": "drop"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/井",
+  "note": "象形。井戸のまわりの木の枠(井桁)を象る(Wiktionary)。Wiktionaryは、同じ形で「型(かた)」を表す枠とする別の字源も挙げる。"
+ },
+ "成": {
+  "kind": "oboekata",
+  "caption": "とんとん うちつけて、こやが できあがった。",
+  "speech": "だいくさんが、かなづちで とんとん。こやが、りっぱに できあがった。かんせいの、せい。",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🔨",
+    "motion": "shake"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/成",
+  "note": "字源は不詳(Wiktionary)。『説文解字』は「戊(まさかり)+音符の丁」とし、漢字源などはそれにもとづいて「打ちかためて仕上げる」と説明するが、Wiktionaryは誤った分析とする。そのため、道具で打ちつけて仕上げる(完成する)場面を覚え方とした。形が入り組んでいて分けにくいので、くみあわせにはしない。"
+ },
+ "省": {
+  "kind": "oboekata",
+  "caption": "めを とじて、きょう あった ことを すこし ふりかえる。",
+  "speech": "ねる まえに、めを とじて、きょうの ことを すこし ふりかえる。はんせいの、せい。",
+  "actors": [
+   {
+    "part": "目",
+    "picture": "😌",
+    "motion": "still"
+   },
+   {
+    "part": "少",
+    "picture": "🤏",
+    "motion": "drop"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/省",
+  "note": "形声文字(Wiktionary)。目が意味、上はもと「生」で音(セイ)を表し、「みる・よく見る」の意味。上が「少」の形になったので、目をとじて少しふりかえる(かえりみる=反省)という形からの覚え方にした。"
+ },
+ "清": {
+  "kind": "naritachi",
+  "caption": "そこまで すきとおった みず。あおく きれいに ひかる。",
+  "speech": "やまの かわ。みずが すきとおって、そこまで あおく みえる。せいけつの、せい。",
+  "actors": [
+   {
+    "part": "氵",
+    "picture": "💧",
+    "motion": "sway"
+   },
+   {
+    "part": "青",
+    "picture": "🔵",
+    "motion": "shine"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/清",
+  "note": "形声文字(Wiktionary)。水が意味、青が音(セイ)で、「きよめる・すみきった」の意味。青に「すみきった」意味ももたせる会意兼形声の説明(漢字源など)にそって、青くすきとおる水とした。"
+ },
+ "静": {
+  "kind": "oboekata",
+  "caption": "けんかが やんで、あおい よぞらの した しんと しずか。",
+  "speech": "ふたりの けんかが、やっと おわった。あおい よぞらの した、しーんと しずか。",
+  "actors": [
+   {
+    "part": "青",
+    "picture": "🌌",
+    "motion": "still"
+   },
+   {
+    "part": "争",
+    "picture": "🤼",
+    "motion": "shake"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/靜",
+  "note": "「靜」の略体。Wiktionaryは、青と爭の両方が音を表す両声字で、意味の部分をもたないとする。漢字源は爭(引っぱり合う)と青(すみきる)の会意兼形声とする。けんか(争い)がおさまって、青い夜空の下で静か、は形からの覚え方。"
+ },
+ "席": {
+  "kind": "oboekata",
+  "caption": "やねの したに しきものを しいて、ここが ぼくの せき。",
+  "speech": "やねの したに、しきものを しいて、すわる ばしょ。ここが、ぼくの せき。",
+  "actors": [
+   {
+    "part": "广",
+    "picture": "🛖",
+    "motion": "still"
+   },
+   {
+    "part": "𫷄",
+    "picture": "🟫",
+    "motion": "drop"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/席",
+  "note": "形声文字(Wiktionary)。巾(ぬの)が意味、上の部分は石が変形したもので音(セキ)を表し、もとは敷物(むしろ)の意味。『説文解字』は庶の省略形を音とする。今の形を广(やね)と、中の敷物(廿+巾)に分けて、屋根の下に敷物を敷いた座る場所、という覚え方にした。部位の文字「𫷄」(U+2BDC4)は、en.wiktionary の席の構成「⿸广𫷄」による、中の部分(廿+巾)の字。"
+ },
+ "積": {
+  "kind": "naritachi",
+  "caption": "かりとった いねを たかく たかく つむ。",
+  "speech": "のうかの ひとが、かりとった いねの たばを、どんどん かさねて、たかく つむ。",
+  "actors": [
+   {
+    "part": "禾",
+    "picture": "🌾",
+    "motion": "rise"
+   },
+   {
+    "part": "責",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/積",
+  "note": "形声文字(Wiktionary)。禾(いね)が意味、責が音(セキ)で、「たくわえる・つみあげる」の意味。刈り取った稲を積み上げる場面にした。"
+ },
+ "折": {
+  "kind": "oboekata",
+  "caption": "てに おのを もって、えだを ぽきっと おる。",
+  "speech": "きこりさんが、てに おのを もって、かれた えだを、ぽきっと おる。",
+  "actors": [
+   {
+    "part": "扌",
+    "picture": "✋",
+    "motion": "still"
+   },
+   {
+    "part": "斤",
+    "picture": "🪓",
+    "motion": "shake"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/折",
+  "note": "会意文字(Wiktionary)。もとは「半分に折れた木(𣏄)+斤(おの)」で、斧で木を断ち切るさま。左の折れた木が、のちに扌(て)の形に変わった。今の形から、手に斧を持って枝を折る、という覚え方にした。"
+ },
+ "節": {
+  "kind": "naritachi",
+  "caption": "パンダが たけの ふしに あしを かけて のぼる。",
+  "speech": "パンダが、たけの ふしに、あしを かけて のぼる。ふしは、くぎりめ。きせつの、せつ。",
+  "actors": [
+   {
+    "part": "竹",
+    "picture": "🎋",
+    "motion": "grow"
+   },
+   {
+    "part": "即",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/節",
+  "note": "形声文字(Wiktionary)。竹が意味、即が音(ソク→セツ)で、竹の「ふし」を表す。ふしは竹の区切りで、そこから季節・節分などの「区切り」の意味になった。"
+ },
+ "説": {
+  "kind": "oboekata",
+  "caption": "おにいさんが ことばで わかりやすく せつめい する。",
+  "speech": "おにいさんが、ゲームの ルールを、ことばで わかりやすく おしえる。せつめいの、せつ。",
+  "actors": [
+   {
+    "part": "言",
+    "picture": "💬",
+    "motion": "shake"
+   },
+   {
+    "part": "兌",
+    "picture": "👦",
+    "motion": "enter"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/說",
+  "note": "形声文字(Wiktionary)。言が意味、兌が音で、「ときあかす・説明する」の意味。漢字源は兌に「ぬけ出る」意味をもたせ、言葉でしこりを解きほぐすとする。兌の下が「兄」の形なので、お兄さんが言葉で説明する、という形からの覚え方にした。"
+ },
+ "浅": {
+  "kind": "naritachi",
+  "caption": "みずが すくない。ひざまでの あさい かわ。",
+  "speech": "こどもが、かわを じゃぶじゃぶ わたる。みずは すくなくて、ひざまで。あさい。",
+  "actors": [
+   {
+    "part": "氵",
+    "picture": "💧",
+    "motion": "sway"
+   },
+   {
+    "part": "戋",
+    "picture": "🤏",
+    "motion": "drop"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/淺",
+  "note": "「淺」の略体。淺は形声文字で、水が意味、戔が音(セン)(Wiktionary)。漢字源は戔に「小さい・少ない」意味をもたせ、水が少ない=あさい、とする(会意兼形声)。それにそって、右を「すくない」とした。"
+ },
+ "戦": {
+  "kind": "oboekata",
+  "caption": "おもちゃの たてと ほこで、えいっ。たたかいごっこ。",
+  "speech": "ダンボールの たてと、おもちゃの ほこを もって、えいっ。ごっこあそびで、たたかう。",
+  "actors": [
+   {
+    "part": "戈",
+    "picture": "🔱",
+    "motion": "shake"
+   },
+   {
+    "part": "単",
+    "picture": "🛡️",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/戰",
+  "note": "「戰」の略体。戰は形声文字で、戈(ほこ)が意味、單が音(タン→セン)(Wiktionary)。單を盾の形とする説(白川静)もあり、それを借りて、盾と矛をもった「たたかいごっこ」という覚え方にした(こわい場面は避けた)。"
+ },
+ "選": {
+  "kind": "naritachi",
+  "caption": "ならんだ ふたりから、リレーで はしる ひとを えらぶ。",
+  "speech": "だいの うえに、ふたりが ならぶ。どっちが はしるかな。リレーの せんしゅを、えらぶ。",
+  "actors": [
+   {
+    "part": "⻌",
+    "picture": "🛣️",
+    "motion": "still"
+   },
+   {
+    "part": "巽",
+    "picture": "🧑‍🤝‍🧑",
+    "motion": "enter"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/選",
+  "note": "形声文字(Wiktionary)。辵(道を行く)が意味、巽が音(ソン→セン)。漢字源は巽を「台の上に人がそろって並ぶ形」とし、そろえて並べた中から選び出して送る、とする(会意兼形声)。それにそって、並んだ二人からリレーの選手を選ぶ場面にした。"
+ },
+ "然": {
+  "kind": "oboekata",
+  "caption": "つきよに いぬと たきび。しぜんの なかで キャンプ。",
+  "speech": "つきが でた よる、いぬと いっしょに、たきびを かこむ。しぜんの、ぜん。",
+  "actors": [
+   {
+    "part": "灬",
+    "picture": "🔥",
+    "motion": "sway"
+   },
+   {
+    "part": "肰",
+    "picture": "🐕",
+    "motion": "enter"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/然",
+  "note": "形声文字(Wiktionary)。火が意味、肰が音(ゼン)で、もとは「もえる」(燃の原字)。のちに「そのとおり」などの意味に借りて使われた。肰は月(にくづき)と犬からなり、「犬の肉を火であぶる」とする会意の説明もあるが、子ども向けではないので使わず、月夜に犬とたき火(自然の中のキャンプ)という形からの覚え方にした。"
+ },
+ "争": {
+  "kind": "naritachi",
+  "caption": "ふたりで 1ぽんの ぼうを ひっぱりあう。あらそう。",
+  "speech": "うえの てと、したの て。いっぽんの ぼうを、ぐいぐい ひっぱりあう。あらそう。",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🤼",
+    "motion": "shake"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/爭",
+  "note": "「爭」の略体。爭は象形で、U字形の物を上下二つの手で引っぱり合うさま(Wiktionary)。綱引きのように棒を引っぱり合う場面にした。上下の手が入り組んでいて分けにくいので、くみあわせにはしない。"
+ },
+ "倉": {
+  "kind": "naritachi",
+  "caption": "やねと とびらの ある くら。おこめを しまうよ。",
+  "speech": "のうかの ひとが、とびらを あけて、とれた おこめを しまう。そうこの、そう。",
+  "actors": [
+   {
+    "part": "人",
+    "picture": "🔺",
+    "motion": "drop"
+   },
+   {
+    "part": "启",
+    "picture": "🚪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/倉",
+  "note": "会意文字(Wiktionary)。甲骨文字では「合」と「戸」からなり、本義は不明。「くら」の意味。漢字源などは、屋根・戸・土台のある倉の形(象形)とする。上の「人」の形を屋根、下を戸(とびら)のある建物とした(人の意味はない)。下の部分の文字「启」は、戸と口からなる字(⿸户口)を形の名前として使った。"
+ },
+ "巣": {
+  "kind": "naritachi",
+  "caption": "きの うえの す。ひなが くちを あけて ぴよぴよ。",
+  "speech": "たかい きの うえに、まるい す。ひなが さんわ、くちを あけて ぴよぴよ。とりの、す。",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🪺",
+    "motion": "rise"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/巢",
+  "note": "象形。木の上にある鳥の巣を象る(Wiktionary)。上の三つの点(旧字では巛)を、巣の中のひなと見る説明が多い。"
+ },
+ "束": {
+  "kind": "oboekata",
+  "caption": "きの えだを あつめて、ひもで ぎゅっと たばねる。",
+  "speech": "おじいさんが、きの えだを あつめて、ひもで ぐるっと しばる。ひとまとめの、たば。",
+  "actors": [
+   {
+    "part": "木",
+    "picture": "🪵",
+    "motion": "still"
+   },
+   {
+    "part": "口",
+    "picture": "🪢",
+    "motion": "shake"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/束",
+  "note": "象形(Wiktionary)。両端をしばった袋の形で、もと「東」と同じ字。漢字源などは「木+口(たばねるひも)」で、木をたばねた形とする。今の形(木と口)から、枝をひもでしばってたばにする、という覚え方にした(東と同じあつかい)。"
+ },
+ "側": {
+  "kind": "naritachi",
+  "caption": "ともだちの すぐ よこに すわる。ぼくは みぎがわ。",
+  "speech": "ベンチで、ともだちの すぐ よこに すわる。ぼくは、みぎがわ。",
+  "actors": [
+   {
+    "part": "亻",
+    "picture": "🧍",
+    "motion": "enter"
+   },
+   {
+    "part": "則",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/側",
+  "note": "形声文字(Wiktionary)。人が意味、則が音(ソク)で、「かたわら・そば」の意味。漢字源は則に「くっつく」意味をもたせ、人のそばにくっつく所とする(会意兼形声)。"
+ },
+ "続": {
+  "kind": "naritachi",
+  "caption": "たこの いとを のばすと、そらまで ながく つづく。",
+  "speech": "たこあげ。いとを するする のばすと、たこは たかく、いとは どこまでも つづく。",
+  "actors": [
+   {
+    "part": "糸",
+    "picture": "🪁",
+    "motion": "rise"
+   },
+   {
+    "part": "売",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/續",
+  "note": "「續」の略体で、旁の𧶠を「売」の形に省略したもの。續は形声文字で、糸が意味、𧶠(賣)が音(ゾク)(Wiktionary)。右の「売」は音を表す部分で、「うる」の意味はない。糸がつながって続く意味。"
+ }
+}

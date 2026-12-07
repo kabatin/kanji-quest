@@ -667,7 +667,8 @@
   "pattern": "jouge",
   "parts": [
    "ナ",
-   "工"
+   "工",
+   "左"
   ],
   "steps": [
    {
@@ -885,7 +886,9 @@
   "cue": "てぶくろ の て",
   "icon": "✋",
   "pattern": "tantai",
-  "parts": [],
+  "parts": [
+   "手"
+  ],
   "steps": []
  },
  {
@@ -1227,7 +1230,9 @@
   "cue": "さらさら ながれる かわ",
   "icon": "🏞️",
   "pattern": "tantai",
-  "parts": [],
+  "parts": [
+   "川"
+  ],
   "steps": []
  },
  {
@@ -1540,7 +1545,9 @@
   "cue": "はこの なか",
   "icon": "🎯",
   "pattern": "tantai",
-  "parts": [],
+  "parts": [
+   "中"
+  ],
   "steps": []
  },
  {
@@ -3236,7 +3243,9 @@
   "cue": "すいすい およぐ さかな",
   "icon": "🐟",
   "pattern": "tantai",
-  "parts": [],
+  "parts": [
+   "魚"
+  ],
   "steps": []
  },
  {
@@ -3250,7 +3259,9 @@
   "cue": "とうきょう の きょう",
   "icon": "🏯",
   "pattern": "tantai",
-  "parts": [],
+  "parts": [
+   "京"
+  ],
   "steps": []
  },
  {
@@ -3419,7 +3430,8 @@
   "pattern": "jouge",
   "parts": [
    "口",
-   "儿"
+   "儿",
+   "兄"
   ],
   "steps": [
    {
@@ -3548,7 +3560,8 @@
   "pattern": "jouge",
   "parts": [
    "二",
-   "儿"
+   "儿",
+   "元"
   ],
   "steps": [
    {
@@ -3614,7 +3627,8 @@
   "pattern": "kakomu",
   "parts": [
    "厂",
-   "泉"
+   "泉",
+   "原"
   ],
   "steps": [
    {
@@ -3815,7 +3829,8 @@
   "pattern": "jouge",
   "parts": [
    "八",
-   "厶"
+   "厶",
+   "公"
   ],
   "steps": [
    {
@@ -4031,7 +4046,8 @@
   "pattern": "sayuu",
   "parts": [
    "彳",
-   "亍"
+   "亍",
+   "行"
   ],
   "steps": [
    {
@@ -4162,7 +4178,9 @@
   "cue": "ふかい たに",
   "icon": "🏔️",
   "pattern": "tantai",
-  "parts": [],
+  "parts": [
+   "谷"
+  ],
   "steps": []
  },
  {
@@ -4275,7 +4293,9 @@
   "cue": "むかしと いま",
   "icon": "⌚",
   "pattern": "tantai",
-  "parts": [],
+  "parts": [
+   "今"
+  ],
   "steps": []
  },
  {
@@ -4289,7 +4309,9 @@
   "cue": "さいのう の さい",
   "icon": "🎂",
   "pattern": "tantai",
-  "parts": [],
+  "parts": [
+   "才"
+  ],
   "steps": []
  },
  {
@@ -5140,7 +5162,9 @@
   "cue": "りんごを たべる",
   "icon": "🍙",
   "pattern": "tantai",
-  "parts": [],
+  "parts": [
+   "食"
+  ],
   "steps": []
  },
  {
@@ -7195,7 +7219,9 @@
   "cue": "ごはんに なる こめ",
   "icon": "🍚",
   "pattern": "tantai",
-  "parts": [],
+  "parts": [
+   "米"
+  ],
   "steps": []
  },
  {
@@ -7854,7 +7880,8 @@
   "pattern": "jouge",
   "parts": [
    "宀",
-   "女"
+   "女",
+   "安"
   ],
   "steps": [
    {
@@ -8022,7 +8049,8 @@
   "pattern": "jouge",
   "parts": [
    "心",
-   "音"
+   "音",
+   "意"
   ],
   "steps": [
    {
@@ -8403,7 +8431,8 @@
   "pattern": "kakomu",
   "parts": [
    "大",
-   "冂"
+   "冂",
+   "央"
   ],
   "steps": [
    {
@@ -9395,7 +9424,8 @@
   "pattern": "jouge",
   "parts": [
    "土",
-   "厶"
+   "厶",
+   "去"
   ],
   "steps": [
    {
@@ -9722,7 +9752,8 @@
   "pattern": "kakomu",
   "parts": [
    "口",
-   "尹"
+   "尹",
+   "君"
   ],
   "steps": [
    {
@@ -10328,7 +10359,9 @@
   "cue": "なつの おまつり",
   "icon": "🏮",
   "pattern": "tantai",
-  "parts": [],
+  "parts": [
+   "祭"
+  ],
   "steps": []
  },
  {
@@ -10648,7 +10681,8 @@
   "pattern": "sayuu",
   "parts": [
    "欠",
-   "冫"
+   "冫",
+   "次"
   ],
   "steps": [
    {
@@ -10753,7 +10787,8 @@
   "pattern": "kakomu",
   "parts": [
    "工",
-   "弋"
+   "弋",
+   "式"
   ],
   "steps": [
    {
@@ -11019,7 +11054,8 @@
   "pattern": "sayuu",
   "parts": [
    "又",
-   "耳"
+   "耳",
+   "取"
   ],
   "steps": [
    {
@@ -11602,7 +11638,8 @@
   "pattern": "sayuu",
   "parts": [
    "日",
-   "召"
+   "召",
+   "昭"
   ],
   "steps": [
    {
@@ -12160,7 +12197,9 @@
   "cue": "むかしばなし の むかし",
   "icon": "📜",
   "pattern": "tantai",
-  "parts": [],
+  "parts": [
+   "昔"
+  ],
   "steps": []
  },
  {
@@ -13784,7 +13823,8 @@
   "pattern": "sayuu",
   "parts": [
    "力",
-   "重"
+   "重",
+   "動"
   ],
   "steps": [
    {
@@ -15934,7 +15974,8 @@
   "pattern": "sayuu",
   "parts": [
    "刂",
-   "歹"
+   "歹",
+   "列"
   ],
   "steps": [
    {
@@ -16105,5 +16146,8610 @@
     }
    }
   ]
+ },
+ {
+  "char": "愛",
+  "grade": 4,
+  "yomi": "あい",
+  "on": [
+   "アイ"
+  ],
+  "kun": [],
+  "cue": "あいけん の あい",
+  "icon": "💕",
+  "pattern": "kakomu",
+  "parts": [
+   "心",
+   "旡"
+  ],
+  "steps": [
+   {
+    "fixed": "心",
+    "answer": "旡",
+    "layout": "kakomu",
+    "fixedGlyph": {
+     "source": "愛",
+     "strokes": [
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    "answerGlyph": {
+     "source": "愛",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      11,
+      12,
+      13
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "旡": {
+    "label": "りょうて",
+    "kind": "imi",
+    "icon": "🤲"
+   }
+  }
+ },
+ {
+  "char": "案",
+  "grade": 4,
+  "yomi": "あん",
+  "on": [
+   "アン"
+  ],
+  "kun": [],
+  "cue": "あんない の あん",
+  "icon": "🗒️",
+  "pattern": "jouge",
+  "parts": [
+   "木",
+   "安"
+  ],
+  "steps": [
+   {
+    "fixed": "木",
+    "answer": "安",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "案",
+     "strokes": [
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    "answerGlyph": {
+     "source": "案",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "安": {
+    "label": "あん",
+    "kind": "oto"
+   }
+  }
+ },
+ {
+  "char": "以",
+  "grade": 4,
+  "yomi": "い",
+  "on": [
+   "イ"
+  ],
+  "kun": [],
+  "cue": "ごにん いじょう の い",
+  "icon": "↕️",
+  "pattern": "tantai",
+  "parts": [],
+  "steps": []
+ },
+ {
+  "char": "衣",
+  "grade": 4,
+  "yomi": "い",
+  "on": [
+   "イ"
+  ],
+  "kun": [],
+  "cue": "いふく の い",
+  "icon": "👘",
+  "pattern": "tantai",
+  "parts": [],
+  "steps": []
+ },
+ {
+  "char": "位",
+  "grade": 4,
+  "yomi": "くらい",
+  "on": [
+   "イ"
+  ],
+  "kun": [
+   "くらい"
+  ],
+  "cue": "いちの くらい",
+  "icon": "🎖️",
+  "pattern": "sayuu",
+  "parts": [
+   "亻",
+   "立"
+  ],
+  "steps": [
+   {
+    "fixed": "亻",
+    "answer": "立",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "位",
+     "strokes": [
+      1,
+      2
+     ]
+    },
+    "answerGlyph": {
+     "source": "位",
+     "strokes": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "茨",
+  "grade": 4,
+  "yomi": "いばら",
+  "on": [],
+  "kun": [
+   "いばら"
+  ],
+  "cue": "いばらき の いばら",
+  "icon": "🌹",
+  "pattern": "jouge",
+  "parts": [
+   "艹",
+   "次"
+  ],
+  "steps": [
+   {
+    "fixed": "艹",
+    "answer": "次",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "茨",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "茨",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "印",
+  "grade": 4,
+  "yomi": "しるし",
+  "on": [
+   "イン"
+  ],
+  "kun": [
+   "しるし"
+  ],
+  "cue": "やじるし の しるし",
+  "icon": "💮",
+  "pattern": "sayuu",
+  "parts": [
+   "卩",
+   "𠀉"
+  ],
+  "steps": [
+   {
+    "fixed": "卩",
+    "answer": "𠀉",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "印",
+     "strokes": [
+      5,
+      6
+     ]
+    },
+    "answerGlyph": {
+     "source": "印",
+     "strokes": [
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "英",
+  "grade": 4,
+  "yomi": "えい",
+  "on": [
+   "エイ"
+  ],
+  "kun": [],
+  "cue": "えいご の えい",
+  "icon": "🔠",
+  "pattern": "jouge",
+  "parts": [
+   "艹",
+   "央"
+  ],
+  "steps": [
+   {
+    "fixed": "艹",
+    "answer": "央",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "英",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "英",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "央": {
+    "label": "まんなか",
+    "kind": "imi",
+    "icon": "🎯"
+   }
+  }
+ },
+ {
+  "char": "栄",
+  "grade": 4,
+  "yomi": "えい",
+  "on": [
+   "エイ"
+  ],
+  "kun": [
+   "さかえる"
+  ],
+  "cue": "えいよう の えい",
+  "icon": "🥗",
+  "pattern": "jouge",
+  "parts": [
+   "木",
+   "𤇾"
+  ],
+  "steps": [
+   {
+    "fixed": "木",
+    "answer": "𤇾",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "栄",
+     "strokes": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    "answerGlyph": {
+     "source": "栄",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "媛",
+  "grade": 4,
+  "yomi": "ひめ",
+  "on": [],
+  "kun": [
+   "ひめ"
+  ],
+  "cue": "えひめ の ひめ",
+  "icon": "👸",
+  "pattern": "sayuu",
+  "parts": [
+   "女",
+   "爰"
+  ],
+  "steps": [
+   {
+    "fixed": "女",
+    "answer": "爰",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "媛",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "媛",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "爰": {
+    "label": "さしのべる",
+    "kind": "imi",
+    "icon": "🤝"
+   }
+  }
+ },
+ {
+  "char": "塩",
+  "grade": 4,
+  "yomi": "しお",
+  "on": [
+   "エン"
+  ],
+  "kun": [
+   "しお"
+  ],
+  "cue": "しょっぱい しお",
+  "icon": "🧂",
+  "pattern": "sayuu",
+  "parts": [
+   "土",
+   "監"
+  ],
+  "steps": [
+   {
+    "fixed": "土",
+    "answer": "監",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "塩",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "塩",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "監": {
+    "label": "おさら",
+    "kind": "imi",
+    "icon": "🍽️"
+   }
+  }
+ },
+ {
+  "char": "岡",
+  "grade": 4,
+  "yomi": "おか",
+  "on": [],
+  "kun": [
+   "おか"
+  ],
+  "cue": "おかやま の おか",
+  "icon": "⛰️",
+  "pattern": "tantai",
+  "parts": [],
+  "steps": []
+ },
+ {
+  "char": "億",
+  "grade": 4,
+  "yomi": "おく",
+  "on": [
+   "オク"
+  ],
+  "kun": [],
+  "cue": "いちおくえん の おく",
+  "icon": "🌌",
+  "pattern": "sayuu",
+  "parts": [
+   "亻",
+   "意"
+  ],
+  "steps": [
+   {
+    "fixed": "亻",
+    "answer": "意",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "億",
+     "strokes": [
+      1,
+      2
+     ]
+    },
+    "answerGlyph": {
+     "source": "億",
+     "strokes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "意": {
+    "label": "おもう",
+    "kind": "imi",
+    "icon": "💭"
+   }
+  }
+ },
+ {
+  "char": "加",
+  "grade": 4,
+  "yomi": "くわえる",
+  "on": [
+   "カ"
+  ],
+  "kun": [
+   "くわえる",
+   "くわわる"
+  ],
+  "cue": "なかまに くわえる",
+  "icon": "➕",
+  "pattern": "sayuu",
+  "parts": [
+   "力",
+   "口",
+   "加"
+  ],
+  "steps": [
+   {
+    "fixed": "力",
+    "answer": "口",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "加",
+     "strokes": [
+      1,
+      2
+     ]
+    },
+    "answerGlyph": {
+     "source": "加",
+     "strokes": [
+      3,
+      4,
+      5
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "果",
+  "grade": 4,
+  "yomi": "か",
+  "on": [
+   "カ"
+  ],
+  "kun": [
+   "はたす",
+   "はてる",
+   "はて"
+  ],
+  "cue": "けっか の か",
+  "icon": "🍎",
+  "pattern": "tantai",
+  "parts": [
+   "果"
+  ],
+  "steps": []
+ },
+ {
+  "char": "貨",
+  "grade": 4,
+  "yomi": "か",
+  "on": [
+   "カ"
+  ],
+  "kun": [],
+  "cue": "かもつれっしゃ の か",
+  "icon": "🪙",
+  "pattern": "jouge",
+  "parts": [
+   "貝",
+   "化"
+  ],
+  "steps": [
+   {
+    "fixed": "貝",
+    "answer": "化",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "貨",
+     "strokes": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    "answerGlyph": {
+     "source": "貨",
+     "strokes": [
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "課",
+  "grade": 4,
+  "yomi": "か",
+  "on": [
+   "カ"
+  ],
+  "kun": [],
+  "cue": "ほうかご の か",
+  "icon": "📓",
+  "pattern": "sayuu",
+  "parts": [
+   "言",
+   "果"
+  ],
+  "steps": [
+   {
+    "fixed": "言",
+    "answer": "果",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "課",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    "answerGlyph": {
+     "source": "課",
+     "strokes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "果": {
+    "label": "くだもの",
+    "kind": "imi",
+    "icon": "🍎"
+   }
+  }
+ },
+ {
+  "char": "芽",
+  "grade": 4,
+  "yomi": "め",
+  "on": [
+   "ガ"
+  ],
+  "kun": [
+   "め"
+  ],
+  "cue": "たねから でた め",
+  "icon": "🌱",
+  "pattern": "jouge",
+  "parts": [
+   "艹",
+   "牙"
+  ],
+  "steps": [
+   {
+    "fixed": "艹",
+    "answer": "牙",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "芽",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "芽",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "賀",
+  "grade": 4,
+  "yomi": "が",
+  "on": [
+   "ガ"
+  ],
+  "kun": [],
+  "cue": "ねんがじょう の が",
+  "icon": "🎉",
+  "pattern": "jouge",
+  "parts": [
+   "貝",
+   "加"
+  ],
+  "steps": [
+   {
+    "fixed": "貝",
+    "answer": "加",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "賀",
+     "strokes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    "answerGlyph": {
+     "source": "賀",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "改",
+  "grade": 4,
+  "yomi": "あらためる",
+  "on": [
+   "カイ"
+  ],
+  "kun": [
+   "あらためる",
+   "あらたまる"
+  ],
+  "cue": "やりかたを あらためる",
+  "icon": "✨",
+  "pattern": "sayuu",
+  "parts": [
+   "攵",
+   "己"
+  ],
+  "steps": [
+   {
+    "fixed": "攵",
+    "answer": "己",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "改",
+     "strokes": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    "answerGlyph": {
+     "source": "改",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "攵": {
+    "label": "つえ",
+    "kind": "imi",
+    "icon": "🪄"
+   },
+   "己": {
+    "label": "じぶん",
+    "kind": "imi",
+    "icon": "🙋"
+   }
+  }
+ },
+ {
+  "char": "械",
+  "grade": 4,
+  "yomi": "かい",
+  "on": [
+   "カイ"
+  ],
+  "kun": [],
+  "cue": "うごく きかい の かい",
+  "icon": "⚙️",
+  "pattern": "sayuu",
+  "parts": [
+   "木",
+   "戒"
+  ],
+  "steps": [
+   {
+    "fixed": "木",
+    "answer": "戒",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "械",
+     "strokes": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "answerGlyph": {
+     "source": "械",
+     "strokes": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "戒": {
+    "label": "しかけ",
+    "kind": "imi",
+    "icon": "⚙️"
+   }
+  }
+ },
+ {
+  "char": "害",
+  "grade": 4,
+  "yomi": "がい",
+  "on": [
+   "ガイ"
+  ],
+  "kun": [],
+  "cue": "がいちゅう の がい",
+  "icon": "⚠️",
+  "pattern": "tantai",
+  "parts": [],
+  "steps": []
+ },
+ {
+  "char": "街",
+  "grade": 4,
+  "yomi": "がい",
+  "on": [
+   "ガイ"
+  ],
+  "kun": [
+   "まち"
+  ],
+  "cue": "しょうてんがい の がい",
+  "icon": "🚦",
+  "pattern": "kakomu",
+  "parts": [
+   "行",
+   "圭"
+  ],
+  "steps": [
+   {
+    "fixed": "行",
+    "answer": "圭",
+    "layout": "kakomu",
+    "fixedGlyph": {
+     "source": "街",
+     "strokes": [
+      1,
+      2,
+      3,
+      10,
+      11,
+      12
+     ]
+    },
+    "answerGlyph": {
+     "source": "街",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "行": {
+    "label": "みち",
+    "kind": "imi",
+    "icon": "🛣️"
+   },
+   "圭": {
+    "label": "おみせ",
+    "kind": "imi",
+    "icon": "🏪"
+   }
+  }
+ },
+ {
+  "char": "各",
+  "grade": 4,
+  "yomi": "かく",
+  "on": [
+   "カク"
+  ],
+  "kun": [],
+  "cue": "かくえきていしゃ の かく",
+  "icon": "🚏",
+  "pattern": "jouge",
+  "parts": [
+   "口",
+   "夂",
+   "各"
+  ],
+  "steps": [
+   {
+    "fixed": "口",
+    "answer": "夂",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "各",
+     "strokes": [
+      4,
+      5,
+      6
+     ]
+    },
+    "answerGlyph": {
+     "source": "各",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "口": {
+    "label": "いりぐち",
+    "kind": "imi",
+    "icon": "🚪"
+   }
+  }
+ },
+ {
+  "char": "覚",
+  "grade": 4,
+  "yomi": "おぼえる",
+  "on": [
+   "カク"
+  ],
+  "kun": [
+   "おぼえる",
+   "さめる",
+   "さます"
+  ],
+  "cue": "かんじを おぼえる",
+  "icon": "📇",
+  "pattern": "jouge",
+  "parts": [
+   "見",
+   "𤇾"
+  ],
+  "steps": [
+   {
+    "fixed": "見",
+    "answer": "𤇾",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "覚",
+     "strokes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    "answerGlyph": {
+     "source": "覚",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "𤇾": {
+    "label": "まなぶ",
+    "kind": "imi",
+    "icon": "🎒"
+   }
+  }
+ },
+ {
+  "char": "潟",
+  "grade": 4,
+  "yomi": "かた",
+  "on": [],
+  "kun": [
+   "かた"
+  ],
+  "cue": "にいがた の かた",
+  "icon": "🦀",
+  "pattern": "sayuu",
+  "parts": [
+   "氵",
+   "舄"
+  ],
+  "steps": [
+   {
+    "fixed": "氵",
+    "answer": "舄",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "潟",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "潟",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "完",
+  "grade": 4,
+  "yomi": "かん",
+  "on": [
+   "カン"
+  ],
+  "kun": [],
+  "cue": "かんぜん の かん",
+  "icon": "🎉",
+  "pattern": "jouge",
+  "parts": [
+   "宀",
+   "元",
+   "完"
+  ],
+  "steps": [
+   {
+    "fixed": "宀",
+    "answer": "元",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "完",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "完",
+     "strokes": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "元": {
+    "label": "だいくさん",
+    "kind": "imi",
+    "icon": "👷"
+   }
+  }
+ },
+ {
+  "char": "官",
+  "grade": 4,
+  "yomi": "かん",
+  "on": [
+   "カン"
+  ],
+  "kun": [],
+  "cue": "けいさつかん の かん",
+  "icon": "👮",
+  "pattern": "jouge",
+  "parts": [
+   "宀",
+   "𠂤",
+   "官"
+  ],
+  "steps": [
+   {
+    "fixed": "宀",
+    "answer": "𠂤",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "官",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "官",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "管",
+  "grade": 4,
+  "yomi": "くだ",
+  "on": [
+   "カン"
+  ],
+  "kun": [
+   "くだ"
+  ],
+  "cue": "ほそながい くだ",
+  "icon": "🧪",
+  "pattern": "jouge",
+  "parts": [
+   "竹",
+   "官"
+  ],
+  "steps": [
+   {
+    "fixed": "竹",
+    "answer": "官",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "管",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "answerGlyph": {
+     "source": "管",
+     "strokes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "関",
+  "grade": 4,
+  "yomi": "かん",
+  "on": [
+   "カン"
+  ],
+  "kun": [
+   "せき"
+  ],
+  "cue": "げんかん の かん",
+  "icon": "🚪",
+  "pattern": "kakomu",
+  "parts": [
+   "門",
+   "关"
+  ],
+  "steps": [
+   {
+    "fixed": "門",
+    "answer": "关",
+    "layout": "kakomu",
+    "fixedGlyph": {
+     "source": "関",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    "answerGlyph": {
+     "source": "関",
+     "strokes": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "关": {
+    "label": "かんぬき",
+    "kind": "imi",
+    "icon": "🔒"
+   }
+  }
+ },
+ {
+  "char": "観",
+  "grade": 4,
+  "yomi": "かん",
+  "on": [
+   "カン"
+  ],
+  "kun": [],
+  "cue": "かんさつ の かん",
+  "icon": "🧐",
+  "pattern": "sayuu",
+  "parts": [
+   "見",
+   "雚"
+  ],
+  "steps": [
+   {
+    "fixed": "見",
+    "answer": "雚",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "観",
+     "strokes": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    "answerGlyph": {
+     "source": "観",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "雚": {
+    "label": "とり",
+    "kind": "imi",
+    "icon": "🐦"
+   }
+  }
+ },
+ {
+  "char": "願",
+  "grade": 4,
+  "yomi": "ねがう",
+  "on": [
+   "ガン"
+  ],
+  "kun": [
+   "ねがう"
+  ],
+  "cue": "ながれぼしに ねがう",
+  "icon": "🙏",
+  "pattern": "sayuu",
+  "parts": [
+   "頁",
+   "原"
+  ],
+  "steps": [
+   {
+    "fixed": "頁",
+    "answer": "原",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "願",
+     "strokes": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    "answerGlyph": {
+     "source": "願",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "岐",
+  "grade": 4,
+  "yomi": "ぎ",
+  "on": [
+   "キ",
+   "ギ"
+  ],
+  "kun": [],
+  "cue": "ぎふ の ぎ",
+  "icon": "🪧",
+  "pattern": "sayuu",
+  "parts": [
+   "山",
+   "支"
+  ],
+  "steps": [
+   {
+    "fixed": "山",
+    "answer": "支",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "岐",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "岐",
+     "strokes": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "希",
+  "grade": 4,
+  "yomi": "き",
+  "on": [
+   "キ"
+  ],
+  "kun": [],
+  "cue": "きぼう の き",
+  "icon": "🌟",
+  "pattern": "jouge",
+  "parts": [
+   "布",
+   "乂"
+  ],
+  "steps": [
+   {
+    "fixed": "布",
+    "answer": "乂",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "希",
+     "strokes": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    "answerGlyph": {
+     "source": "希",
+     "strokes": [
+      1,
+      2
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "乂": {
+    "label": "いと",
+    "kind": "imi",
+    "icon": "🧵"
+   }
+  }
+ },
+ {
+  "char": "季",
+  "grade": 4,
+  "yomi": "き",
+  "on": [
+   "キ"
+  ],
+  "kun": [],
+  "cue": "きせつ の き",
+  "icon": "🎑",
+  "pattern": "jouge",
+  "parts": [
+   "禾",
+   "子"
+  ],
+  "steps": [
+   {
+    "fixed": "禾",
+    "answer": "子",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "季",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "answerGlyph": {
+     "source": "季",
+     "strokes": [
+      6,
+      7,
+      8
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "旗",
+  "grade": 4,
+  "yomi": "はた",
+  "on": [
+   "キ"
+  ],
+  "kun": [
+   "はた"
+  ],
+  "cue": "うんどうかいの はた",
+  "icon": "🎌",
+  "pattern": "kakomu",
+  "parts": [
+   "㫃",
+   "其"
+  ],
+  "steps": [
+   {
+    "fixed": "㫃",
+    "answer": "其",
+    "layout": "kakomu",
+    "fixedGlyph": {
+     "source": "旗",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "answerGlyph": {
+     "source": "旗",
+     "strokes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "器",
+  "grade": 4,
+  "yomi": "うつわ",
+  "on": [
+   "キ"
+  ],
+  "kun": [
+   "うつわ"
+  ],
+  "cue": "ごはんを もる うつわ",
+  "icon": "🥣",
+  "pattern": "kakomu",
+  "parts": [
+   "㗊",
+   "大"
+  ],
+  "steps": [
+   {
+    "fixed": "㗊",
+    "answer": "大",
+    "layout": "kakomu",
+    "fixedGlyph": {
+     "source": "器",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    "answerGlyph": {
+     "source": "器",
+     "strokes": [
+      7,
+      8,
+      9
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "大": {
+    "label": "いぬ",
+    "kind": "imi",
+    "icon": "🐕"
+   }
+  }
+ },
+ {
+  "char": "機",
+  "grade": 4,
+  "yomi": "き",
+  "on": [
+   "キ"
+  ],
+  "kun": [],
+  "cue": "ひこうき の き",
+  "icon": "✈️",
+  "pattern": "sayuu",
+  "parts": [
+   "木",
+   "幾"
+  ],
+  "steps": [
+   {
+    "fixed": "木",
+    "answer": "幾",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "機",
+     "strokes": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "answerGlyph": {
+     "source": "機",
+     "strokes": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "議",
+  "grade": 4,
+  "yomi": "ぎ",
+  "on": [
+   "ギ"
+  ],
+  "kun": [],
+  "cue": "かいぎ の ぎ",
+  "icon": "🗳️",
+  "pattern": "sayuu",
+  "parts": [
+   "言",
+   "義"
+  ],
+  "steps": [
+   {
+    "fixed": "言",
+    "answer": "義",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "議",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    "answerGlyph": {
+     "source": "議",
+     "strokes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "求",
+  "grade": 4,
+  "yomi": "もとめる",
+  "on": [
+   "キュウ"
+  ],
+  "kun": [
+   "もとめる"
+  ],
+  "cue": "たすけを もとめる",
+  "icon": "🫴",
+  "pattern": "tantai",
+  "parts": [
+   "求"
+  ],
+  "steps": []
+ },
+ {
+  "char": "泣",
+  "grade": 4,
+  "yomi": "なく",
+  "on": [
+   "キュウ"
+  ],
+  "kun": [
+   "なく"
+  ],
+  "cue": "かなしくて なく",
+  "icon": "😭",
+  "pattern": "sayuu",
+  "parts": [
+   "氵",
+   "立"
+  ],
+  "steps": [
+   {
+    "fixed": "氵",
+    "answer": "立",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "泣",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "泣",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "氵": {
+    "label": "なみだ",
+    "kind": "imi",
+    "icon": "💧"
+   }
+  }
+ },
+ {
+  "char": "給",
+  "grade": 4,
+  "yomi": "きゅう",
+  "on": [
+   "キュウ"
+  ],
+  "kun": [],
+  "cue": "きゅうしょく の きゅう",
+  "icon": "🍱",
+  "pattern": "sayuu",
+  "parts": [
+   "糸",
+   "合"
+  ],
+  "steps": [
+   {
+    "fixed": "糸",
+    "answer": "合",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "給",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "answerGlyph": {
+     "source": "給",
+     "strokes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "糸": {
+    "label": "ひも",
+    "kind": "imi",
+    "icon": "🎀"
+   },
+   "合": {
+    "label": "おなべ",
+    "kind": "imi",
+    "icon": "🍲"
+   }
+  }
+ },
+ {
+  "char": "挙",
+  "grade": 4,
+  "yomi": "あげる",
+  "on": [
+   "キョ"
+  ],
+  "kun": [
+   "あげる",
+   "あがる"
+  ],
+  "cue": "こたえたくて てを あげる",
+  "icon": "🙋‍♀️",
+  "pattern": "jouge",
+  "parts": [
+   "手",
+   "與"
+  ],
+  "steps": [
+   {
+    "fixed": "手",
+    "answer": "與",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "挙",
+     "strokes": [
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    "answerGlyph": {
+     "source": "挙",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "漁",
+  "grade": 4,
+  "yomi": "りょう",
+  "on": [
+   "ギョ",
+   "リョウ"
+  ],
+  "kun": [],
+  "cue": "うみの りょうし の りょう",
+  "icon": "🎣",
+  "pattern": "sayuu",
+  "parts": [
+   "氵",
+   "魚"
+  ],
+  "steps": [
+   {
+    "fixed": "氵",
+    "answer": "魚",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "漁",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "漁",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "共",
+  "grade": 4,
+  "yomi": "きょう",
+  "on": [
+   "キョウ"
+  ],
+  "kun": [
+   "とも"
+  ],
+  "cue": "きょうつう の きょう",
+  "icon": "👫",
+  "pattern": "jouge",
+  "parts": [
+   "八",
+   "龷"
+  ],
+  "steps": [
+   {
+    "fixed": "八",
+    "answer": "龷",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "共",
+     "strokes": [
+      5,
+      6
+     ]
+    },
+    "answerGlyph": {
+     "source": "共",
+     "strokes": [
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "八": {
+    "label": "りょうて",
+    "kind": "imi",
+    "icon": "🙌"
+   }
+  }
+ },
+ {
+  "char": "協",
+  "grade": 4,
+  "yomi": "きょう",
+  "on": [
+   "キョウ"
+  ],
+  "kun": [],
+  "cue": "みなで きょうりょく の きょう",
+  "icon": "🪢",
+  "pattern": "sayuu",
+  "parts": [
+   "十",
+   "劦"
+  ],
+  "steps": [
+   {
+    "fixed": "十",
+    "answer": "劦",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "協",
+     "strokes": [
+      1,
+      2
+     ]
+    },
+    "answerGlyph": {
+     "source": "協",
+     "strokes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "鏡",
+  "grade": 4,
+  "yomi": "かがみ",
+  "on": [
+   "キョウ"
+  ],
+  "kun": [
+   "かがみ"
+  ],
+  "cue": "かおを うつす かがみ",
+  "icon": "🪞",
+  "pattern": "sayuu",
+  "parts": [
+   "金",
+   "竟"
+  ],
+  "steps": [
+   {
+    "fixed": "金",
+    "answer": "竟",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "鏡",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    "answerGlyph": {
+     "source": "鏡",
+     "strokes": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "競",
+  "grade": 4,
+  "yomi": "きそう",
+  "on": [
+   "キョウ",
+   "ケイ"
+  ],
+  "kun": [
+   "きそう"
+  ],
+  "cue": "かけっこで きそう",
+  "icon": "🤼",
+  "pattern": "kurikaeshi",
+  "parts": [
+   "竞"
+  ],
+  "steps": [
+   {
+    "fixed": "竞",
+    "answer": "竞",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "競",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    "answerGlyph": {
+     "source": "競",
+     "strokes": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "極",
+  "grade": 4,
+  "yomi": "きょく",
+  "on": [
+   "キョク"
+  ],
+  "kun": [],
+  "cue": "ほっきょく の きょく",
+  "icon": "🔝",
+  "pattern": "sayuu",
+  "parts": [
+   "木",
+   "亟"
+  ],
+  "steps": [
+   {
+    "fixed": "木",
+    "answer": "亟",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "極",
+     "strokes": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "answerGlyph": {
+     "source": "極",
+     "strokes": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "熊",
+  "grade": 4,
+  "yomi": "くま",
+  "on": [],
+  "kun": [
+   "くま"
+  ],
+  "cue": "くまもと の くま",
+  "icon": "🐻",
+  "pattern": "jouge",
+  "parts": [
+   "灬",
+   "能"
+  ],
+  "steps": [
+   {
+    "fixed": "灬",
+    "answer": "能",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "熊",
+     "strokes": [
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    "answerGlyph": {
+     "source": "熊",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "灬": {
+    "label": "あし",
+    "kind": "imi",
+    "icon": "🐾"
+   }
+  }
+ },
+ {
+  "char": "訓",
+  "grade": 4,
+  "yomi": "くん",
+  "on": [
+   "クン"
+  ],
+  "kun": [],
+  "cue": "くんよみ の くん",
+  "icon": "🧑‍🏫",
+  "pattern": "sayuu",
+  "parts": [
+   "言",
+   "川"
+  ],
+  "steps": [
+   {
+    "fixed": "言",
+    "answer": "川",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "訓",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    "answerGlyph": {
+     "source": "訓",
+     "strokes": [
+      8,
+      9,
+      10
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "軍",
+  "grade": 4,
+  "yomi": "ぐん",
+  "on": [
+   "グン"
+  ],
+  "kun": [],
+  "cue": "ぐんて の ぐん",
+  "icon": "💂",
+  "pattern": "jouge",
+  "parts": [
+   "冖",
+   "車",
+   "軍"
+  ],
+  "steps": [
+   {
+    "fixed": "冖",
+    "answer": "車",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "軍",
+     "strokes": [
+      1,
+      2
+     ]
+    },
+    "answerGlyph": {
+     "source": "軍",
+     "strokes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "郡",
+  "grade": 4,
+  "yomi": "ぐん",
+  "on": [
+   "グン"
+  ],
+  "kun": [],
+  "cue": "じゅうしょに かく ぐん",
+  "icon": "🏘️",
+  "pattern": "sayuu",
+  "parts": [
+   "⻏",
+   "君"
+  ],
+  "steps": [
+   {
+    "fixed": "⻏",
+    "answer": "君",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "郡",
+     "strokes": [
+      8,
+      9,
+      10
+     ]
+    },
+    "answerGlyph": {
+     "source": "郡",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "君": {
+    "label": "ぐん",
+    "kind": "oto"
+   }
+  }
+ },
+ {
+  "char": "群",
+  "grade": 4,
+  "yomi": "むれ",
+  "on": [
+   "グン"
+  ],
+  "kun": [
+   "むれ",
+   "むれる"
+  ],
+  "cue": "ひつじの むれ",
+  "icon": "🐑",
+  "pattern": "sayuu",
+  "parts": [
+   "羊",
+   "君"
+  ],
+  "steps": [
+   {
+    "fixed": "羊",
+    "answer": "君",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "群",
+     "strokes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    "answerGlyph": {
+     "source": "群",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "君": {
+    "label": "ぐん",
+    "kind": "oto"
+   }
+  }
+ },
+ {
+  "char": "径",
+  "grade": 4,
+  "yomi": "けい",
+  "on": [
+   "ケイ"
+  ],
+  "kun": [],
+  "cue": "ちょっけい の けい",
+  "icon": "📐",
+  "pattern": "sayuu",
+  "parts": [
+   "彳",
+   "圣"
+  ],
+  "steps": [
+   {
+    "fixed": "彳",
+    "answer": "圣",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "径",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "径",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "景",
+  "grade": 4,
+  "yomi": "けい",
+  "on": [
+   "ケイ"
+  ],
+  "kun": [],
+  "cue": "ふうけい の けい",
+  "icon": "🏞️",
+  "pattern": "jouge",
+  "parts": [
+   "日",
+   "京"
+  ],
+  "steps": [
+   {
+    "fixed": "日",
+    "answer": "京",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "景",
+     "strokes": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "answerGlyph": {
+     "source": "景",
+     "strokes": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "京": {
+    "label": "けい",
+    "kind": "oto"
+   }
+  }
+ },
+ {
+  "char": "芸",
+  "grade": 4,
+  "yomi": "げい",
+  "on": [
+   "ゲイ"
+  ],
+  "kun": [],
+  "cue": "げいじゅつ の げい",
+  "icon": "🤹",
+  "pattern": "jouge",
+  "parts": [
+   "艹",
+   "云"
+  ],
+  "steps": [
+   {
+    "fixed": "艹",
+    "answer": "云",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "芸",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "芸",
+     "strokes": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "云": {
+    "label": "ひと",
+    "kind": "imi",
+    "icon": "🧑‍🌾"
+   }
+  }
+ },
+ {
+  "char": "欠",
+  "grade": 4,
+  "yomi": "かける",
+  "on": [
+   "ケツ"
+  ],
+  "kun": [
+   "かける",
+   "かく"
+  ],
+  "cue": "ちゃわんの ふちが かける",
+  "icon": "🌘",
+  "pattern": "tantai",
+  "parts": [
+   "欠"
+  ],
+  "steps": []
+ },
+ {
+  "char": "結",
+  "grade": 4,
+  "yomi": "むすぶ",
+  "on": [
+   "ケツ"
+  ],
+  "kun": [
+   "むすぶ"
+  ],
+  "cue": "ひもを むすぶ",
+  "icon": "🎀",
+  "pattern": "sayuu",
+  "parts": [
+   "糸",
+   "吉"
+  ],
+  "steps": [
+   {
+    "fixed": "糸",
+    "answer": "吉",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "結",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "answerGlyph": {
+     "source": "結",
+     "strokes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "吉": {
+    "label": "けつ",
+    "kind": "oto"
+   }
+  }
+ },
+ {
+  "char": "建",
+  "grade": 4,
+  "yomi": "たてる",
+  "on": [
+   "ケン"
+  ],
+  "kun": [
+   "たてる",
+   "たつ"
+  ],
+  "cue": "いえを たてる",
+  "icon": "🏗️",
+  "pattern": "kakomu",
+  "parts": [
+   "廴",
+   "聿",
+   "建"
+  ],
+  "steps": [
+   {
+    "fixed": "廴",
+    "answer": "聿",
+    "layout": "kakomu",
+    "fixedGlyph": {
+     "source": "建",
+     "strokes": [
+      7,
+      8,
+      9
+     ]
+    },
+    "answerGlyph": {
+     "source": "建",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "聿": {
+    "label": "はしら",
+    "kind": "imi",
+    "icon": "🪵"
+   },
+   "廴": {
+    "label": "じめん",
+    "kind": "imi",
+    "icon": "🟫"
+   }
+  }
+ },
+ {
+  "char": "健",
+  "grade": 4,
+  "yomi": "けん",
+  "on": [
+   "ケン"
+  ],
+  "kun": [],
+  "cue": "けんこう の けん",
+  "icon": "💪",
+  "pattern": "sayuu",
+  "parts": [
+   "亻",
+   "建"
+  ],
+  "steps": [
+   {
+    "fixed": "亻",
+    "answer": "建",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "健",
+     "strokes": [
+      1,
+      2
+     ]
+    },
+    "answerGlyph": {
+     "source": "健",
+     "strokes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "験",
+  "grade": 4,
+  "yomi": "けん",
+  "on": [
+   "ケン"
+  ],
+  "kun": [],
+  "cue": "じっけん の けん",
+  "icon": "🧪",
+  "pattern": "sayuu",
+  "parts": [
+   "馬",
+   "㑒"
+  ],
+  "steps": [
+   {
+    "fixed": "馬",
+    "answer": "㑒",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "験",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    "answerGlyph": {
+     "source": "験",
+     "strokes": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "固",
+  "grade": 4,
+  "yomi": "かためる",
+  "on": [
+   "コ"
+  ],
+  "kun": [
+   "かたい",
+   "かためる",
+   "かたまる"
+  ],
+  "cue": "ゆきを かためる",
+  "icon": "🧱",
+  "pattern": "kakomu",
+  "parts": [
+   "囗",
+   "古"
+  ],
+  "steps": [
+   {
+    "fixed": "囗",
+    "answer": "古",
+    "layout": "kakomu",
+    "fixedGlyph": {
+     "source": "固",
+     "strokes": [
+      1,
+      2,
+      8
+     ]
+    },
+    "answerGlyph": {
+     "source": "固",
+     "strokes": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "古": {
+    "label": "こ",
+    "kind": "oto"
+   }
+  }
+ },
+ {
+  "char": "功",
+  "grade": 4,
+  "yomi": "こう",
+  "on": [
+   "コウ"
+  ],
+  "kun": [],
+  "cue": "せいこう の こう",
+  "icon": "🎉",
+  "pattern": "sayuu",
+  "parts": [
+   "力",
+   "工"
+  ],
+  "steps": [
+   {
+    "fixed": "力",
+    "answer": "工",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "功",
+     "strokes": [
+      4,
+      5
+     ]
+    },
+    "answerGlyph": {
+     "source": "功",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "好",
+  "grade": 4,
+  "yomi": "すき",
+  "on": [
+   "コウ"
+  ],
+  "kun": [
+   "すき",
+   "このむ"
+  ],
+  "cue": "ねこが すき",
+  "icon": "💕",
+  "pattern": "sayuu",
+  "parts": [
+   "女",
+   "子"
+  ],
+  "steps": [
+   {
+    "fixed": "女",
+    "answer": "子",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "好",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "好",
+     "strokes": [
+      4,
+      5,
+      6
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "香",
+  "grade": 4,
+  "yomi": "かおり",
+  "on": [
+   "コウ"
+  ],
+  "kun": [
+   "かおり",
+   "かおる"
+  ],
+  "cue": "はなの かおり",
+  "icon": "🌺",
+  "pattern": "jouge",
+  "parts": [
+   "禾",
+   "日"
+  ],
+  "steps": [
+   {
+    "fixed": "禾",
+    "answer": "日",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "香",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "answerGlyph": {
+     "source": "香",
+     "strokes": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "日": {
+    "label": "なべ",
+    "kind": "imi",
+    "icon": "🍲"
+   }
+  }
+ },
+ {
+  "char": "候",
+  "grade": 4,
+  "yomi": "こう",
+  "on": [
+   "コウ"
+  ],
+  "kun": [],
+  "cue": "りっこうほ の こう",
+  "icon": "🌦️",
+  "pattern": "sayuu",
+  "parts": [
+   "亻",
+   "矦"
+  ],
+  "steps": [
+   {
+    "fixed": "亻",
+    "answer": "矦",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "候",
+     "strokes": [
+      1,
+      2
+     ]
+    },
+    "answerGlyph": {
+     "source": "候",
+     "strokes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "康",
+  "grade": 4,
+  "yomi": "こう",
+  "on": [
+   "コウ"
+  ],
+  "kun": [],
+  "cue": "けんこう の こう",
+  "icon": "🍎",
+  "pattern": "kakomu",
+  "parts": [
+   "广",
+   "隶"
+  ],
+  "steps": [
+   {
+    "fixed": "广",
+    "answer": "隶",
+    "layout": "kakomu",
+    "fixedGlyph": {
+     "source": "康",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "康",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "隶": {
+    "label": "てあらい",
+    "kind": "imi",
+    "icon": "🧼"
+   }
+  }
+ },
+ {
+  "char": "佐",
+  "grade": 4,
+  "yomi": "さ",
+  "on": [
+   "サ"
+  ],
+  "kun": [],
+  "cue": "さがけん の さ",
+  "icon": "🤝",
+  "pattern": "sayuu",
+  "parts": [
+   "亻",
+   "左"
+  ],
+  "steps": [
+   {
+    "fixed": "亻",
+    "answer": "左",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "佐",
+     "strokes": [
+      1,
+      2
+     ]
+    },
+    "answerGlyph": {
+     "source": "佐",
+     "strokes": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "差",
+  "grade": 4,
+  "yomi": "さ",
+  "on": [
+   "サ"
+  ],
+  "kun": [
+   "さす"
+  ],
+  "cue": "こうさてん の さ",
+  "icon": "📊",
+  "pattern": "jouge",
+  "parts": [
+   "⺷",
+   "左"
+  ],
+  "steps": [
+   {
+    "fixed": "⺷",
+    "answer": "左",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "差",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "answerGlyph": {
+     "source": "差",
+     "strokes": [
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "左": {
+    "label": "さ",
+    "kind": "oto"
+   }
+  }
+ },
+ {
+  "char": "菜",
+  "grade": 4,
+  "yomi": "さい",
+  "on": [
+   "サイ"
+  ],
+  "kun": [
+   "な"
+  ],
+  "cue": "やさい の さい",
+  "icon": "🥬",
+  "pattern": "jouge",
+  "parts": [
+   "艹",
+   "采"
+  ],
+  "steps": [
+   {
+    "fixed": "艹",
+    "answer": "采",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "菜",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "菜",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "最",
+  "grade": 4,
+  "yomi": "さい",
+  "on": [
+   "サイ"
+  ],
+  "kun": [
+   "もっとも"
+  ],
+  "cue": "さいご の さい",
+  "icon": "🔝",
+  "pattern": "jouge",
+  "parts": [
+   "日",
+   "取"
+  ],
+  "steps": [
+   {
+    "fixed": "日",
+    "answer": "取",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "最",
+     "strokes": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "answerGlyph": {
+     "source": "最",
+     "strokes": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "埼",
+  "grade": 4,
+  "yomi": "さい",
+  "on": [],
+  "kun": [
+   "さい"
+  ],
+  "cue": "さいたまけん の さい",
+  "icon": "🗾",
+  "pattern": "sayuu",
+  "parts": [
+   "土",
+   "奇"
+  ],
+  "steps": [
+   {
+    "fixed": "土",
+    "answer": "奇",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "埼",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "埼",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "材",
+  "grade": 4,
+  "yomi": "ざい",
+  "on": [
+   "ザイ"
+  ],
+  "kun": [],
+  "cue": "ざいりょう の ざい",
+  "icon": "🪵",
+  "pattern": "sayuu",
+  "parts": [
+   "木",
+   "才"
+  ],
+  "steps": [
+   {
+    "fixed": "木",
+    "answer": "才",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "材",
+     "strokes": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "answerGlyph": {
+     "source": "材",
+     "strokes": [
+      5,
+      6,
+      7
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "才": {
+    "label": "ざい",
+    "kind": "oto"
+   }
+  }
+ },
+ {
+  "char": "崎",
+  "grade": 4,
+  "yomi": "さき",
+  "on": [],
+  "kun": [
+   "さき"
+  ],
+  "cue": "ながさきけん の さき",
+  "icon": "🗻",
+  "pattern": "sayuu",
+  "parts": [
+   "山",
+   "奇"
+  ],
+  "steps": [
+   {
+    "fixed": "山",
+    "answer": "奇",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "崎",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "崎",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "昨",
+  "grade": 4,
+  "yomi": "さく",
+  "on": [
+   "サク"
+  ],
+  "kun": [],
+  "cue": "さくねん の さく",
+  "icon": "⏮️",
+  "pattern": "sayuu",
+  "parts": [
+   "日",
+   "乍"
+  ],
+  "steps": [
+   {
+    "fixed": "日",
+    "answer": "乍",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "昨",
+     "strokes": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "answerGlyph": {
+     "source": "昨",
+     "strokes": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "札",
+  "grade": 4,
+  "yomi": "ふだ",
+  "on": [
+   "サツ"
+  ],
+  "kun": [
+   "ふだ"
+  ],
+  "cue": "なふだ の ふだ",
+  "icon": "🪧",
+  "pattern": "sayuu",
+  "parts": [
+   "木",
+   "乙"
+  ],
+  "steps": [
+   {
+    "fixed": "木",
+    "answer": "乙",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "札",
+     "strokes": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "answerGlyph": {
+     "source": "札",
+     "strokes": [
+      5
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "乙": {
+    "label": "さつ",
+    "kind": "oto"
+   }
+  }
+ },
+ {
+  "char": "刷",
+  "grade": 4,
+  "yomi": "さつ",
+  "on": [
+   "サツ"
+  ],
+  "kun": [
+   "する"
+  ],
+  "cue": "いんさつ の さつ",
+  "icon": "🖨️",
+  "pattern": "sayuu",
+  "parts": [
+   "刂",
+   "𡰯"
+  ],
+  "steps": [
+   {
+    "fixed": "刂",
+    "answer": "𡰯",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "刷",
+     "strokes": [
+      7,
+      8
+     ]
+    },
+    "answerGlyph": {
+     "source": "刷",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "察",
+  "grade": 4,
+  "yomi": "さつ",
+  "on": [
+   "サツ"
+  ],
+  "kun": [],
+  "cue": "けいさつ の さつ",
+  "icon": "👮",
+  "pattern": "jouge",
+  "parts": [
+   "宀",
+   "祭"
+  ],
+  "steps": [
+   {
+    "fixed": "宀",
+    "answer": "祭",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "察",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "察",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "参",
+  "grade": 4,
+  "yomi": "さん",
+  "on": [
+   "サン"
+  ],
+  "kun": [],
+  "cue": "さんか の さん",
+  "icon": "🙋",
+  "pattern": "tantai",
+  "parts": [],
+  "steps": []
+ },
+ {
+  "char": "産",
+  "grade": 4,
+  "yomi": "うむ",
+  "on": [
+   "サン"
+  ],
+  "kun": [
+   "うむ",
+   "うまれる"
+  ],
+  "cue": "にわとりが たまごを うむ",
+  "icon": "🥚",
+  "pattern": "kakomu",
+  "parts": [
+   "生",
+   "产"
+  ],
+  "steps": [
+   {
+    "fixed": "生",
+    "answer": "产",
+    "layout": "kakomu",
+    "fixedGlyph": {
+     "source": "産",
+     "strokes": [
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    "answerGlyph": {
+     "source": "産",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "产": {
+    "label": "こや",
+    "kind": "imi",
+    "icon": "🛖"
+   }
+  }
+ },
+ {
+  "char": "散",
+  "grade": 4,
+  "yomi": "ちる",
+  "on": [
+   "サン"
+  ],
+  "kun": [
+   "ちる",
+   "ちらす",
+   "ちらかす"
+  ],
+  "cue": "さくらが ちる",
+  "icon": "🌸",
+  "pattern": "sayuu",
+  "parts": [
+   "攵",
+   "𮎟"
+  ],
+  "steps": [
+   {
+    "fixed": "攵",
+    "answer": "𮎟",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "散",
+     "strokes": [
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    "answerGlyph": {
+     "source": "散",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "𮎟": {
+    "label": "さくら",
+    "kind": "imi",
+    "icon": "🌸"
+   }
+  }
+ },
+ {
+  "char": "残",
+  "grade": 4,
+  "yomi": "のこる",
+  "on": [
+   "ザン"
+  ],
+  "kun": [
+   "のこる",
+   "のこす"
+  ],
+  "cue": "ごはんが のこる",
+  "icon": "🦴",
+  "pattern": "sayuu",
+  "parts": [
+   "歹",
+   "戋"
+  ],
+  "steps": [
+   {
+    "fixed": "歹",
+    "answer": "戋",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "残",
+     "strokes": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "answerGlyph": {
+     "source": "残",
+     "strokes": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "戋": {
+    "label": "はし",
+    "kind": "imi",
+    "icon": "🥢"
+   }
+  }
+ },
+ {
+  "char": "氏",
+  "grade": 4,
+  "yomi": "し",
+  "on": [
+   "シ"
+  ],
+  "kun": [],
+  "cue": "テストに かく しめい の し",
+  "icon": "🪪",
+  "pattern": "tantai",
+  "parts": [
+   "氏"
+  ],
+  "steps": []
+ },
+ {
+  "char": "司",
+  "grade": 4,
+  "yomi": "し",
+  "on": [
+   "シ"
+  ],
+  "kun": [],
+  "cue": "しかいしゃ の し",
+  "icon": "🎤",
+  "pattern": "tantai",
+  "parts": [],
+  "steps": []
+ },
+ {
+  "char": "試",
+  "grade": 4,
+  "yomi": "し",
+  "on": [
+   "シ"
+  ],
+  "kun": [
+   "こころみる"
+  ],
+  "cue": "しあい の し",
+  "icon": "📝",
+  "pattern": "sayuu",
+  "parts": [
+   "言",
+   "式"
+  ],
+  "steps": [
+   {
+    "fixed": "言",
+    "answer": "式",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "試",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    "answerGlyph": {
+     "source": "試",
+     "strokes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "児",
+  "grade": 4,
+  "yomi": "じ",
+  "on": [
+   "ジ"
+  ],
+  "kun": [],
+  "cue": "じどうかい の じ",
+  "icon": "🚸",
+  "pattern": "jouge",
+  "parts": [
+   "儿",
+   "旧"
+  ],
+  "steps": [
+   {
+    "fixed": "儿",
+    "answer": "旧",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "児",
+     "strokes": [
+      6,
+      7
+     ]
+    },
+    "answerGlyph": {
+     "source": "児",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "治",
+  "grade": 4,
+  "yomi": "なおる",
+  "on": [
+   "ジ",
+   "チ"
+  ],
+  "kun": [
+   "なおる",
+   "なおす",
+   "おさめる"
+  ],
+  "cue": "かぜが なおる",
+  "icon": "🩹",
+  "pattern": "sayuu",
+  "parts": [
+   "氵",
+   "台"
+  ],
+  "steps": [
+   {
+    "fixed": "氵",
+    "answer": "台",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "治",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "治",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "滋",
+  "grade": 4,
+  "yomi": "し",
+  "on": [
+   "シ",
+   "ジ"
+  ],
+  "kun": [],
+  "cue": "しがけん の し",
+  "icon": "🌿",
+  "pattern": "sayuu",
+  "parts": [
+   "氵",
+   "兹"
+  ],
+  "steps": [
+   {
+    "fixed": "氵",
+    "answer": "兹",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "滋",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "滋",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "辞",
+  "grade": 4,
+  "yomi": "じ",
+  "on": [
+   "ジ"
+  ],
+  "kun": [],
+  "cue": "じしょ の じ",
+  "icon": "📕",
+  "pattern": "sayuu",
+  "parts": [
+   "舌",
+   "辛"
+  ],
+  "steps": [
+   {
+    "fixed": "舌",
+    "answer": "辛",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "辞",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "answerGlyph": {
+     "source": "辞",
+     "strokes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "鹿",
+  "grade": 4,
+  "yomi": "しか",
+  "on": [],
+  "kun": [
+   "しか",
+   "か"
+  ],
+  "cue": "ならこうえんの しか",
+  "icon": "🦌",
+  "pattern": "tantai",
+  "parts": [],
+  "steps": []
+ },
+ {
+  "char": "失",
+  "grade": 4,
+  "yomi": "しつ",
+  "on": [
+   "シツ"
+  ],
+  "kun": [
+   "うしなう"
+  ],
+  "cue": "しつれい の しつ",
+  "icon": "💨",
+  "pattern": "tantai",
+  "parts": [
+   "失"
+  ],
+  "steps": []
+ },
+ {
+  "char": "借",
+  "grade": 4,
+  "yomi": "かりる",
+  "on": [
+   "シャク"
+  ],
+  "kun": [
+   "かりる"
+  ],
+  "cue": "ほんを かりる",
+  "icon": "📚",
+  "pattern": "sayuu",
+  "parts": [
+   "亻",
+   "昔"
+  ],
+  "steps": [
+   {
+    "fixed": "亻",
+    "answer": "昔",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "借",
+     "strokes": [
+      1,
+      2
+     ]
+    },
+    "answerGlyph": {
+     "source": "借",
+     "strokes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "種",
+  "grade": 4,
+  "yomi": "たね",
+  "on": [
+   "シュ"
+  ],
+  "kun": [
+   "たね"
+  ],
+  "cue": "ひまわりの たね",
+  "icon": "🌰",
+  "pattern": "sayuu",
+  "parts": [
+   "禾",
+   "重"
+  ],
+  "steps": [
+   {
+    "fixed": "禾",
+    "answer": "重",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "種",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "answerGlyph": {
+     "source": "種",
+     "strokes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "周",
+  "grade": 4,
+  "yomi": "しゅう",
+  "on": [
+   "シュウ"
+  ],
+  "kun": [
+   "まわり"
+  ],
+  "cue": "こうていを いっしゅう",
+  "icon": "🔄",
+  "pattern": "tantai",
+  "parts": [
+   "周"
+  ],
+  "steps": []
+ },
+ {
+  "char": "祝",
+  "grade": 4,
+  "yomi": "いわう",
+  "on": [
+   "シュク"
+  ],
+  "kun": [
+   "いわう"
+  ],
+  "cue": "たんじょうびを いわう",
+  "icon": "🎉",
+  "pattern": "sayuu",
+  "parts": [
+   "礻",
+   "兄"
+  ],
+  "steps": [
+   {
+    "fixed": "礻",
+    "answer": "兄",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "祝",
+     "strokes": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "answerGlyph": {
+     "source": "祝",
+     "strokes": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "兄": {
+    "label": "いのるひと",
+    "kind": "imi",
+    "icon": "🙏"
+   }
+  }
+ },
+ {
+  "char": "順",
+  "grade": 4,
+  "yomi": "じゅん",
+  "on": [
+   "ジュン"
+  ],
+  "kun": [],
+  "cue": "じゅんばん の じゅん",
+  "icon": "🔢",
+  "pattern": "sayuu",
+  "parts": [
+   "頁",
+   "川"
+  ],
+  "steps": [
+   {
+    "fixed": "頁",
+    "answer": "川",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "順",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    "answerGlyph": {
+     "source": "順",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "初",
+  "grade": 4,
+  "yomi": "はじめ",
+  "on": [
+   "ショ"
+  ],
+  "kun": [
+   "はじめ",
+   "はじめて",
+   "はつ"
+  ],
+  "cue": "はじめまして の はじめ",
+  "icon": "🐣",
+  "pattern": "sayuu",
+  "parts": [
+   "衤",
+   "刀"
+  ],
+  "steps": [
+   {
+    "fixed": "衤",
+    "answer": "刀",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "初",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "answerGlyph": {
+     "source": "初",
+     "strokes": [
+      6,
+      7
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "松",
+  "grade": 4,
+  "yomi": "まつ",
+  "on": [
+   "ショウ"
+  ],
+  "kun": [
+   "まつ"
+  ],
+  "cue": "まつぼっくり の まつ",
+  "icon": "🌲",
+  "pattern": "sayuu",
+  "parts": [
+   "木",
+   "公"
+  ],
+  "steps": [
+   {
+    "fixed": "木",
+    "answer": "公",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "松",
+     "strokes": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "answerGlyph": {
+     "source": "松",
+     "strokes": [
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "笑",
+  "grade": 4,
+  "yomi": "わらう",
+  "on": [
+   "ショウ"
+  ],
+  "kun": [
+   "わらう"
+  ],
+  "cue": "にこにこ わらう",
+  "icon": "😄",
+  "pattern": "jouge",
+  "parts": [
+   "竹",
+   "夭"
+  ],
+  "steps": [
+   {
+    "fixed": "竹",
+    "answer": "夭",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "笑",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "answerGlyph": {
+     "source": "笑",
+     "strokes": [
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "唱",
+  "grade": 4,
+  "yomi": "となえる",
+  "on": [
+   "ショウ"
+  ],
+  "kun": [
+   "となえる"
+  ],
+  "cue": "じゅもんを となえる",
+  "icon": "🪄",
+  "pattern": "sayuu",
+  "parts": [
+   "口",
+   "昌"
+  ],
+  "steps": [
+   {
+    "fixed": "口",
+    "answer": "昌",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "唱",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "唱",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "昌": {
+    "label": "ひかり",
+    "kind": "imi",
+    "icon": "✨"
+   }
+  }
+ },
+ {
+  "char": "焼",
+  "grade": 4,
+  "yomi": "やく",
+  "on": [
+   "ショウ"
+  ],
+  "kun": [
+   "やく",
+   "やける"
+  ],
+  "cue": "さかなを やく",
+  "icon": "🍠",
+  "pattern": "sayuu",
+  "parts": [
+   "火",
+   "尭"
+  ],
+  "steps": [
+   {
+    "fixed": "火",
+    "answer": "尭",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "焼",
+     "strokes": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "answerGlyph": {
+     "source": "焼",
+     "strokes": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "照",
+  "grade": 4,
+  "yomi": "てらす",
+  "on": [
+   "ショウ"
+  ],
+  "kun": [
+   "てらす",
+   "てる"
+  ],
+  "cue": "ライトで てらす",
+  "icon": "🔦",
+  "pattern": "jouge",
+  "parts": [
+   "灬",
+   "昭"
+  ],
+  "steps": [
+   {
+    "fixed": "灬",
+    "answer": "昭",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "照",
+     "strokes": [
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    "answerGlyph": {
+     "source": "照",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "城",
+  "grade": 4,
+  "yomi": "しろ",
+  "on": [
+   "ジョウ"
+  ],
+  "kun": [
+   "しろ"
+  ],
+  "cue": "とのさまの しろ",
+  "icon": "🏯",
+  "pattern": "sayuu",
+  "parts": [
+   "土",
+   "成"
+  ],
+  "steps": [
+   {
+    "fixed": "土",
+    "answer": "成",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "城",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "城",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "成": {
+    "label": "できあがる",
+    "kind": "imi",
+    "icon": "🏗️"
+   }
+  }
+ },
+ {
+  "char": "縄",
+  "grade": 4,
+  "yomi": "なわ",
+  "on": [],
+  "kun": [
+   "なわ"
+  ],
+  "cue": "おきなわ の なわ",
+  "icon": "🪢",
+  "pattern": "sayuu",
+  "parts": [
+   "糸",
+   "电"
+  ],
+  "steps": [
+   {
+    "fixed": "糸",
+    "answer": "电",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "縄",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "answerGlyph": {
+     "source": "縄",
+     "strokes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "电": {
+    "label": "むすびめ",
+    "kind": "imi",
+    "icon": "🪢"
+   }
+  }
+ },
+ {
+  "char": "臣",
+  "grade": 4,
+  "yomi": "じん",
+  "on": [
+   "ジン",
+   "シン"
+  ],
+  "kun": [],
+  "cue": "だいじん の じん",
+  "icon": "🤵",
+  "pattern": "tantai",
+  "parts": [],
+  "steps": []
+ },
+ {
+  "char": "信",
+  "grade": 4,
+  "yomi": "しん",
+  "on": [
+   "シン"
+  ],
+  "kun": [],
+  "cue": "しんごう の しん",
+  "icon": "🤝",
+  "pattern": "sayuu",
+  "parts": [
+   "亻",
+   "言"
+  ],
+  "steps": [
+   {
+    "fixed": "亻",
+    "answer": "言",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "信",
+     "strokes": [
+      1,
+      2
+     ]
+    },
+    "answerGlyph": {
+     "source": "信",
+     "strokes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "井",
+  "grade": 4,
+  "yomi": "い",
+  "on": [],
+  "kun": [
+   "い"
+  ],
+  "cue": "ふくい の い",
+  "icon": "🪣",
+  "pattern": "tantai",
+  "parts": [],
+  "steps": []
+ },
+ {
+  "char": "成",
+  "grade": 4,
+  "yomi": "せい",
+  "on": [
+   "セイ"
+  ],
+  "kun": [
+   "なる"
+  ],
+  "cue": "せいせき の せい",
+  "icon": "🎉",
+  "pattern": "tantai",
+  "parts": [
+   "成"
+  ],
+  "steps": []
+ },
+ {
+  "char": "省",
+  "grade": 4,
+  "yomi": "せい",
+  "on": [
+   "セイ",
+   "ショウ"
+  ],
+  "kun": [
+   "はぶく"
+  ],
+  "cue": "はんせい の せい",
+  "icon": "🪞",
+  "pattern": "jouge",
+  "parts": [
+   "目",
+   "少"
+  ],
+  "steps": [
+   {
+    "fixed": "目",
+    "answer": "少",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "省",
+     "strokes": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    "answerGlyph": {
+     "source": "省",
+     "strokes": [
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "清",
+  "grade": 4,
+  "yomi": "せい",
+  "on": [
+   "セイ"
+  ],
+  "kun": [
+   "きよい"
+  ],
+  "cue": "せいけつ の せい",
+  "icon": "🫧",
+  "pattern": "sayuu",
+  "parts": [
+   "氵",
+   "青"
+  ],
+  "steps": [
+   {
+    "fixed": "氵",
+    "answer": "青",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "清",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "清",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "静",
+  "grade": 4,
+  "yomi": "しずか",
+  "on": [
+   "セイ"
+  ],
+  "kun": [
+   "しずか",
+   "しずまる",
+   "しずめる"
+  ],
+  "cue": "としょかんは しずか",
+  "icon": "🤫",
+  "pattern": "sayuu",
+  "parts": [
+   "青",
+   "争"
+  ],
+  "steps": [
+   {
+    "fixed": "青",
+    "answer": "争",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "静",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    "answerGlyph": {
+     "source": "静",
+     "strokes": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "席",
+  "grade": 4,
+  "yomi": "せき",
+  "on": [
+   "セキ"
+  ],
+  "kun": [],
+  "cue": "しゅっせき の せき",
+  "icon": "💺",
+  "pattern": "kakomu",
+  "parts": [
+   "广",
+   "𫷄"
+  ],
+  "steps": [
+   {
+    "fixed": "广",
+    "answer": "𫷄",
+    "layout": "kakomu",
+    "fixedGlyph": {
+     "source": "席",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "席",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "積",
+  "grade": 4,
+  "yomi": "つむ",
+  "on": [
+   "セキ"
+  ],
+  "kun": [
+   "つむ",
+   "つもる"
+  ],
+  "cue": "つみきを つむ",
+  "icon": "🧱",
+  "pattern": "sayuu",
+  "parts": [
+   "禾",
+   "責"
+  ],
+  "steps": [
+   {
+    "fixed": "禾",
+    "answer": "責",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "積",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "answerGlyph": {
+     "source": "積",
+     "strokes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "折",
+  "grade": 4,
+  "yomi": "おる",
+  "on": [
+   "セツ"
+  ],
+  "kun": [
+   "おる",
+   "おれる"
+  ],
+  "cue": "おりがみを おる",
+  "icon": "🪵",
+  "pattern": "sayuu",
+  "parts": [
+   "扌",
+   "斤"
+  ],
+  "steps": [
+   {
+    "fixed": "扌",
+    "answer": "斤",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "折",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "折",
+     "strokes": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "節",
+  "grade": 4,
+  "yomi": "せつ",
+  "on": [
+   "セツ"
+  ],
+  "kun": [
+   "ふし"
+  ],
+  "cue": "きせつ の せつ",
+  "icon": "🎋",
+  "pattern": "jouge",
+  "parts": [
+   "竹",
+   "即"
+  ],
+  "steps": [
+   {
+    "fixed": "竹",
+    "answer": "即",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "節",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "answerGlyph": {
+     "source": "節",
+     "strokes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "即": {
+    "label": "せつ",
+    "kind": "oto"
+   }
+  }
+ },
+ {
+  "char": "説",
+  "grade": 4,
+  "yomi": "せつ",
+  "on": [
+   "セツ"
+  ],
+  "kun": [
+   "とく"
+  ],
+  "cue": "せつめい の せつ",
+  "icon": "🧑‍🏫",
+  "pattern": "sayuu",
+  "parts": [
+   "言",
+   "兌"
+  ],
+  "steps": [
+   {
+    "fixed": "言",
+    "answer": "兌",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "説",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    "answerGlyph": {
+     "source": "説",
+     "strokes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "兌": {
+    "label": "おにいさん",
+    "kind": "imi",
+    "icon": "👦"
+   }
+  }
+ },
+ {
+  "char": "浅",
+  "grade": 4,
+  "yomi": "あさい",
+  "on": [],
+  "kun": [
+   "あさい"
+  ],
+  "cue": "かわが あさい",
+  "icon": "🏖️",
+  "pattern": "sayuu",
+  "parts": [
+   "氵",
+   "戋"
+  ],
+  "steps": [
+   {
+    "fixed": "氵",
+    "answer": "戋",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "浅",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "浅",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "戋": {
+    "label": "すくない",
+    "kind": "imi",
+    "icon": "🤏"
+   }
+  }
+ },
+ {
+  "char": "戦",
+  "grade": 4,
+  "yomi": "たたかう",
+  "on": [
+   "セン"
+  ],
+  "kun": [
+   "たたかう"
+  ],
+  "cue": "ゲームで たたかう",
+  "icon": "🤺",
+  "pattern": "sayuu",
+  "parts": [
+   "戈",
+   "単"
+  ],
+  "steps": [
+   {
+    "fixed": "戈",
+    "answer": "単",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "戦",
+     "strokes": [
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    "answerGlyph": {
+     "source": "戦",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "単": {
+    "label": "たて",
+    "kind": "imi",
+    "icon": "🛡️"
+   }
+  }
+ },
+ {
+  "char": "選",
+  "grade": 4,
+  "yomi": "えらぶ",
+  "on": [
+   "セン"
+  ],
+  "kun": [
+   "えらぶ"
+  ],
+  "cue": "すきな いろを えらぶ",
+  "icon": "🗳️",
+  "pattern": "kakomu",
+  "parts": [
+   "⻌",
+   "巽"
+  ],
+  "steps": [
+   {
+    "fixed": "⻌",
+    "answer": "巽",
+    "layout": "kakomu",
+    "fixedGlyph": {
+     "source": "選",
+     "strokes": [
+      13,
+      14,
+      15
+     ]
+    },
+    "answerGlyph": {
+     "source": "選",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "然",
+  "grade": 4,
+  "yomi": "ぜん",
+  "on": [
+   "ゼン",
+   "ネン"
+  ],
+  "kun": [],
+  "cue": "しぜん の ぜん",
+  "icon": "🌳",
+  "pattern": "jouge",
+  "parts": [
+   "灬",
+   "肰"
+  ],
+  "steps": [
+   {
+    "fixed": "灬",
+    "answer": "肰",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "然",
+     "strokes": [
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    "answerGlyph": {
+     "source": "然",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "肰": {
+    "label": "つきといぬ",
+    "kind": "imi",
+    "icon": "🐕"
+   }
+  }
+ },
+ {
+  "char": "争",
+  "grade": 4,
+  "yomi": "あらそう",
+  "on": [
+   "ソウ"
+  ],
+  "kun": [
+   "あらそう"
+  ],
+  "cue": "いちばんを あらそう",
+  "icon": "🤼",
+  "pattern": "tantai",
+  "parts": [
+   "争"
+  ],
+  "steps": []
+ },
+ {
+  "char": "倉",
+  "grade": 4,
+  "yomi": "そう",
+  "on": [
+   "ソウ"
+  ],
+  "kun": [
+   "くら"
+  ],
+  "cue": "そうこ の そう",
+  "icon": "🛖",
+  "pattern": "jouge",
+  "parts": [
+   "人",
+   "启"
+  ],
+  "steps": [
+   {
+    "fixed": "人",
+    "answer": "启",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "倉",
+     "strokes": [
+      1,
+      2
+     ]
+    },
+    "answerGlyph": {
+     "source": "倉",
+     "strokes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "人": {
+    "label": "やね",
+    "kind": "imi",
+    "icon": "🔺"
+   }
+  }
+ },
+ {
+  "char": "巣",
+  "grade": 4,
+  "yomi": "す",
+  "on": [],
+  "kun": [
+   "す"
+  ],
+  "cue": "ことりの す",
+  "icon": "🪺",
+  "pattern": "tantai",
+  "parts": [],
+  "steps": []
+ },
+ {
+  "char": "束",
+  "grade": 4,
+  "yomi": "たば",
+  "on": [
+   "ソク"
+  ],
+  "kun": [
+   "たば"
+  ],
+  "cue": "はなたば の たば",
+  "icon": "💐",
+  "pattern": "kakomu",
+  "parts": [
+   "木",
+   "口",
+   "束"
+  ],
+  "steps": [
+   {
+    "fixed": "木",
+    "answer": "口",
+    "layout": "kakomu",
+    "fixedGlyph": {
+     "source": "束",
+     "strokes": [
+      1,
+      5,
+      6,
+      7
+     ]
+    },
+    "answerGlyph": {
+     "source": "束",
+     "strokes": [
+      2,
+      3,
+      4
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "口": {
+    "label": "ひも",
+    "kind": "imi",
+    "icon": "🪢"
+   }
+  }
+ },
+ {
+  "char": "側",
+  "grade": 4,
+  "yomi": "がわ",
+  "on": [
+   "ソク"
+  ],
+  "kun": [
+   "がわ"
+  ],
+  "cue": "みぎがわ の がわ",
+  "icon": "👫",
+  "pattern": "sayuu",
+  "parts": [
+   "亻",
+   "則"
+  ],
+  "steps": [
+   {
+    "fixed": "亻",
+    "answer": "則",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "側",
+     "strokes": [
+      1,
+      2
+     ]
+    },
+    "answerGlyph": {
+     "source": "側",
+     "strokes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "続",
+  "grade": 4,
+  "yomi": "つづく",
+  "on": [
+   "ゾク"
+  ],
+  "kun": [
+   "つづく",
+   "つづける"
+  ],
+  "cue": "あめの ひが つづく",
+  "icon": "🔗",
+  "pattern": "sayuu",
+  "parts": [
+   "糸",
+   "売"
+  ],
+  "steps": [
+   {
+    "fixed": "糸",
+    "answer": "売",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "続",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "answerGlyph": {
+     "source": "続",
+     "strokes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "売": {
+    "label": "ぞく",
+    "kind": "oto"
+   }
+  }
+ },
+ {
+  "char": "卒",
+  "grade": 4,
+  "yomi": "そつ",
+  "on": [
+   "ソツ"
+  ],
+  "kun": [],
+  "cue": "そつぎょう の そつ",
+  "icon": "🎓",
+  "pattern": "tantai",
+  "parts": [],
+  "steps": []
+ },
+ {
+  "char": "孫",
+  "grade": 4,
+  "yomi": "まご",
+  "on": [
+   "ソン"
+  ],
+  "kun": [
+   "まご"
+  ],
+  "cue": "おばあちゃんの まご",
+  "icon": "🧒",
+  "pattern": "sayuu",
+  "parts": [
+   "子",
+   "系"
+  ],
+  "steps": [
+   {
+    "fixed": "子",
+    "answer": "系",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "孫",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "孫",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "帯",
+  "grade": 4,
+  "yomi": "おび",
+  "on": [
+   "タイ"
+  ],
+  "kun": [
+   "おび",
+   "おびる"
+  ],
+  "cue": "ゆかたの おび",
+  "icon": "🥋",
+  "pattern": "tantai",
+  "parts": [],
+  "steps": []
+ },
+ {
+  "char": "隊",
+  "grade": 4,
+  "yomi": "たい",
+  "on": [
+   "タイ"
+  ],
+  "kun": [],
+  "cue": "たんけんたい の たい",
+  "icon": "🚩",
+  "pattern": "sayuu",
+  "parts": [
+   "⻖",
+   "㒸"
+  ],
+  "steps": [
+   {
+    "fixed": "⻖",
+    "answer": "㒸",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "隊",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "隊",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "㒸": {
+    "label": "ぶた",
+    "kind": "imi",
+    "icon": "🐖"
+   }
+  }
+ },
+ {
+  "char": "達",
+  "grade": 4,
+  "yomi": "たつ",
+  "on": [
+   "タツ"
+  ],
+  "kun": [],
+  "cue": "はいたつ の たつ",
+  "icon": "📬",
+  "pattern": "kakomu",
+  "parts": [
+   "⻌",
+   "羍"
+  ],
+  "steps": [
+   {
+    "fixed": "⻌",
+    "answer": "羍",
+    "layout": "kakomu",
+    "fixedGlyph": {
+     "source": "達",
+     "strokes": [
+      10,
+      11,
+      12
+     ]
+    },
+    "answerGlyph": {
+     "source": "達",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "単",
+  "grade": 4,
+  "yomi": "たん",
+  "on": [
+   "タン"
+  ],
+  "kun": [],
+  "cue": "かんたん の たん",
+  "icon": "👌",
+  "pattern": "tantai",
+  "parts": [
+   "単"
+  ],
+  "steps": []
+ },
+ {
+  "char": "置",
+  "grade": 4,
+  "yomi": "おく",
+  "on": [
+   "チ"
+  ],
+  "kun": [
+   "おく"
+  ],
+  "cue": "にもつを おく",
+  "icon": "🫳",
+  "pattern": "jouge",
+  "parts": [
+   "罒",
+   "直"
+  ],
+  "steps": [
+   {
+    "fixed": "罒",
+    "answer": "直",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "置",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "answerGlyph": {
+     "source": "置",
+     "strokes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "直": {
+    "label": "まっすぐ",
+    "kind": "imi",
+    "icon": "📏"
+   }
+  }
+ },
+ {
+  "char": "仲",
+  "grade": 4,
+  "yomi": "なか",
+  "on": [
+   "チュウ"
+  ],
+  "kun": [
+   "なか"
+  ],
+  "cue": "なかよし の なか",
+  "icon": "🫂",
+  "pattern": "sayuu",
+  "parts": [
+   "亻",
+   "中"
+  ],
+  "steps": [
+   {
+    "fixed": "亻",
+    "answer": "中",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "仲",
+     "strokes": [
+      1,
+      2
+     ]
+    },
+    "answerGlyph": {
+     "source": "仲",
+     "strokes": [
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "沖",
+  "grade": 4,
+  "yomi": "おき",
+  "on": [],
+  "kun": [
+   "おき"
+  ],
+  "cue": "おきなわ の おき",
+  "icon": "⛵",
+  "pattern": "sayuu",
+  "parts": [
+   "氵",
+   "中"
+  ],
+  "steps": [
+   {
+    "fixed": "氵",
+    "answer": "中",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "沖",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "沖",
+     "strokes": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "兆",
+  "grade": 4,
+  "yomi": "ちょう",
+  "on": [
+   "チョウ"
+  ],
+  "kun": [],
+  "cue": "おく の つぎ の ちょう",
+  "icon": "🌌",
+  "pattern": "tantai",
+  "parts": [],
+  "steps": []
+ },
+ {
+  "char": "低",
+  "grade": 4,
+  "yomi": "ひくい",
+  "on": [
+   "テイ"
+  ],
+  "kun": [
+   "ひくい",
+   "ひくめる"
+  ],
+  "cue": "せが ひくい",
+  "icon": "🔻",
+  "pattern": "sayuu",
+  "parts": [
+   "亻",
+   "氐"
+  ],
+  "steps": [
+   {
+    "fixed": "亻",
+    "answer": "氐",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "低",
+     "strokes": [
+      1,
+      2
+     ]
+    },
+    "answerGlyph": {
+     "source": "低",
+     "strokes": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "底",
+  "grade": 4,
+  "yomi": "そこ",
+  "on": [
+   "テイ"
+  ],
+  "kun": [
+   "そこ"
+  ],
+  "cue": "うみの そこ",
+  "icon": "⚓",
+  "pattern": "kakomu",
+  "parts": [
+   "广",
+   "氐"
+  ],
+  "steps": [
+   {
+    "fixed": "广",
+    "answer": "氐",
+    "layout": "kakomu",
+    "fixedGlyph": {
+     "source": "底",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "底",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "的",
+  "grade": 4,
+  "yomi": "まと",
+  "on": [
+   "テキ"
+  ],
+  "kun": [
+   "まと"
+  ],
+  "cue": "まとあて の まと",
+  "icon": "🎯",
+  "pattern": "sayuu",
+  "parts": [
+   "白",
+   "勺"
+  ],
+  "steps": [
+   {
+    "fixed": "白",
+    "answer": "勺",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "的",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "answerGlyph": {
+     "source": "的",
+     "strokes": [
+      6,
+      7,
+      8
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "典",
+  "grade": 4,
+  "yomi": "てん",
+  "on": [
+   "テン"
+  ],
+  "kun": [],
+  "cue": "こくごじてん の てん",
+  "icon": "📕",
+  "pattern": "jouge",
+  "parts": [
+   "八",
+   "曲"
+  ],
+  "steps": [
+   {
+    "fixed": "八",
+    "answer": "曲",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "典",
+     "strokes": [
+      7,
+      8
+     ]
+    },
+    "answerGlyph": {
+     "source": "典",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "曲": {
+    "label": "ほん",
+    "kind": "imi",
+    "icon": "📚"
+   },
+   "八": {
+    "label": "だい",
+    "kind": "imi",
+    "icon": "🪑"
+   }
+  }
+ },
+ {
+  "char": "伝",
+  "grade": 4,
+  "yomi": "つたえる",
+  "on": [
+   "デン"
+  ],
+  "kun": [
+   "つたえる",
+   "つたわる"
+  ],
+  "cue": "ことばを つたえる",
+  "icon": "📨",
+  "pattern": "sayuu",
+  "parts": [
+   "亻",
+   "云"
+  ],
+  "steps": [
+   {
+    "fixed": "亻",
+    "answer": "云",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "伝",
+     "strokes": [
+      1,
+      2
+     ]
+    },
+    "answerGlyph": {
+     "source": "伝",
+     "strokes": [
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "云": {
+    "label": "いう",
+    "kind": "imi",
+    "icon": "💬"
+   }
+  }
+ },
+ {
+  "char": "徒",
+  "grade": 4,
+  "yomi": "と",
+  "on": [
+   "ト"
+  ],
+  "kun": [],
+  "cue": "せいと の と",
+  "icon": "🧑‍🎓",
+  "pattern": "sayuu",
+  "parts": [
+   "彳",
+   "走"
+  ],
+  "steps": [
+   {
+    "fixed": "彳",
+    "answer": "走",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "徒",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "徒",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "努",
+  "grade": 4,
+  "yomi": "ど",
+  "on": [
+   "ド"
+  ],
+  "kun": [
+   "つとめる"
+  ],
+  "cue": "どりょく の ど",
+  "icon": "💦",
+  "pattern": "jouge",
+  "parts": [
+   "力",
+   "奴"
+  ],
+  "steps": [
+   {
+    "fixed": "力",
+    "answer": "奴",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "努",
+     "strokes": [
+      6,
+      7
+     ]
+    },
+    "answerGlyph": {
+     "source": "努",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "奴": {
+    "label": "おんなのこ",
+    "kind": "imi",
+    "icon": "👧"
+   }
+  }
+ },
+ {
+  "char": "灯",
+  "grade": 4,
+  "yomi": "とう",
+  "on": [
+   "トウ"
+  ],
+  "kun": [],
+  "cue": "かいちゅうでんとう の とう",
+  "icon": "🔦",
+  "pattern": "sayuu",
+  "parts": [
+   "火",
+   "丁"
+  ],
+  "steps": [
+   {
+    "fixed": "火",
+    "answer": "丁",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "灯",
+     "strokes": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "answerGlyph": {
+     "source": "灯",
+     "strokes": [
+      5,
+      6
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "丁": {
+    "label": "くぎ",
+    "kind": "imi",
+    "icon": "📌"
+   }
+  }
+ },
+ {
+  "char": "働",
+  "grade": 4,
+  "yomi": "はたらく",
+  "on": [
+   "ドウ"
+  ],
+  "kun": [
+   "はたらく"
+  ],
+  "cue": "かいしゃで はたらく",
+  "icon": "👷",
+  "pattern": "sayuu",
+  "parts": [
+   "亻",
+   "動"
+  ],
+  "steps": [
+   {
+    "fixed": "亻",
+    "answer": "動",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "働",
+     "strokes": [
+      1,
+      2
+     ]
+    },
+    "answerGlyph": {
+     "source": "働",
+     "strokes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "特",
+  "grade": 4,
+  "yomi": "とく",
+  "on": [
+   "トク"
+  ],
+  "kun": [],
+  "cue": "とくべつ の とく",
+  "icon": "🌟",
+  "pattern": "sayuu",
+  "parts": [
+   "牛",
+   "寺"
+  ],
+  "steps": [
+   {
+    "fixed": "牛",
+    "answer": "寺",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "特",
+     "strokes": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "answerGlyph": {
+     "source": "特",
+     "strokes": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "徳",
+  "grade": 4,
+  "yomi": "とく",
+  "on": [
+   "トク"
+  ],
+  "kun": [],
+  "cue": "どうとく の とく",
+  "icon": "🫶",
+  "pattern": "sayuu",
+  "parts": [
+   "彳",
+   "悳"
+  ],
+  "steps": [
+   {
+    "fixed": "彳",
+    "answer": "悳",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "徳",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "徳",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "栃",
+  "grade": 4,
+  "yomi": "とち",
+  "on": [],
+  "kun": [
+   "とち"
+  ],
+  "cue": "とちぎ の とち",
+  "icon": "🌰",
+  "pattern": "sayuu",
+  "parts": [
+   "木",
+   "厉"
+  ],
+  "steps": [
+   {
+    "fixed": "木",
+    "answer": "厉",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "栃",
+     "strokes": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "answerGlyph": {
+     "source": "栃",
+     "strokes": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "厉": {
+    "label": "まん",
+    "kind": "imi",
+    "icon": "🌰"
+   }
+  }
+ },
+ {
+  "char": "奈",
+  "grade": 4,
+  "yomi": "な",
+  "on": [
+   "ナ"
+  ],
+  "kun": [],
+  "cue": "ならけん の な",
+  "icon": "🦌",
+  "pattern": "jouge",
+  "parts": [
+   "大",
+   "示"
+  ],
+  "steps": [
+   {
+    "fixed": "大",
+    "answer": "示",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "奈",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "奈",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "梨",
+  "grade": 4,
+  "yomi": "なし",
+  "on": [],
+  "kun": [
+   "なし"
+  ],
+  "cue": "やまなし の なし",
+  "icon": "🍐",
+  "pattern": "jouge",
+  "parts": [
+   "木",
+   "利"
+  ],
+  "steps": [
+   {
+    "fixed": "木",
+    "answer": "利",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "梨",
+     "strokes": [
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    "answerGlyph": {
+     "source": "梨",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "利": {
+    "label": "り",
+    "kind": "oto"
+   }
+  }
+ },
+ {
+  "char": "熱",
+  "grade": 4,
+  "yomi": "あつい",
+  "on": [
+   "ネツ"
+  ],
+  "kun": [
+   "あつい"
+  ],
+  "cue": "やきいもが あつい",
+  "icon": "🍠",
+  "pattern": "jouge",
+  "parts": [
+   "灬",
+   "埶"
+  ],
+  "steps": [
+   {
+    "fixed": "灬",
+    "answer": "埶",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "熱",
+     "strokes": [
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    "answerGlyph": {
+     "source": "熱",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "埶": {
+    "label": "おいも",
+    "kind": "imi",
+    "icon": "🍠"
+   }
+  }
+ },
+ {
+  "char": "念",
+  "grade": 4,
+  "yomi": "ねん",
+  "on": [
+   "ネン"
+  ],
+  "kun": [],
+  "cue": "きねん の ねん",
+  "icon": "🙏",
+  "pattern": "jouge",
+  "parts": [
+   "心",
+   "今"
+  ],
+  "steps": [
+   {
+    "fixed": "心",
+    "answer": "今",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "念",
+     "strokes": [
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    "answerGlyph": {
+     "source": "念",
+     "strokes": [
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "敗",
+  "grade": 4,
+  "yomi": "はい",
+  "on": [
+   "ハイ"
+  ],
+  "kun": [
+   "やぶれる"
+  ],
+  "cue": "しっぱい の はい",
+  "icon": "💥",
+  "pattern": "sayuu",
+  "parts": [
+   "攵",
+   "貝"
+  ],
+  "steps": [
+   {
+    "fixed": "攵",
+    "answer": "貝",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "敗",
+     "strokes": [
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    "answerGlyph": {
+     "source": "敗",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "梅",
+  "grade": 4,
+  "yomi": "うめ",
+  "on": [
+   "バイ"
+  ],
+  "kun": [
+   "うめ"
+  ],
+  "cue": "うめぼし の うめ",
+  "icon": "🌸",
+  "pattern": "sayuu",
+  "parts": [
+   "木",
+   "毎"
+  ],
+  "steps": [
+   {
+    "fixed": "木",
+    "answer": "毎",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "梅",
+     "strokes": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "answerGlyph": {
+     "source": "梅",
+     "strokes": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "毎": {
+    "label": "まいとし",
+    "kind": "imi",
+    "icon": "🔁"
+   }
+  }
+ },
+ {
+  "char": "博",
+  "grade": 4,
+  "yomi": "はく",
+  "on": [
+   "ハク"
+  ],
+  "kun": [],
+  "cue": "はくぶつかん の はく",
+  "icon": "🦕",
+  "pattern": "sayuu",
+  "parts": [
+   "十",
+   "尃"
+  ],
+  "steps": [
+   {
+    "fixed": "十",
+    "answer": "尃",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "博",
+     "strokes": [
+      1,
+      2
+     ]
+    },
+    "answerGlyph": {
+     "source": "博",
+     "strokes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "十": {
+    "label": "たくさん",
+    "kind": "imi",
+    "icon": "🔟"
+   }
+  }
+ },
+ {
+  "char": "阪",
+  "grade": 4,
+  "yomi": "さか",
+  "on": [
+   "ハン"
+  ],
+  "kun": [
+   "さか"
+  ],
+  "cue": "おおさか の さか",
+  "icon": "🏯",
+  "pattern": "sayuu",
+  "parts": [
+   "⻖",
+   "反"
+  ],
+  "steps": [
+   {
+    "fixed": "⻖",
+    "answer": "反",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "阪",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "阪",
+     "strokes": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "飯",
+  "grade": 4,
+  "yomi": "はん",
+  "on": [
+   "ハン"
+  ],
+  "kun": [
+   "めし"
+  ],
+  "cue": "ごはん の はん",
+  "icon": "🍚",
+  "pattern": "sayuu",
+  "parts": [
+   "飠",
+   "反"
+  ],
+  "steps": [
+   {
+    "fixed": "飠",
+    "answer": "反",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "飯",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    "answerGlyph": {
+     "source": "飯",
+     "strokes": [
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "飛",
+  "grade": 4,
+  "yomi": "とぶ",
+  "on": [
+   "ヒ"
+  ],
+  "kun": [
+   "とぶ",
+   "とばす"
+  ],
+  "cue": "とりが そらを とぶ",
+  "icon": "🕊️",
+  "pattern": "tantai",
+  "parts": [],
+  "steps": []
+ },
+ {
+  "char": "必",
+  "grade": 4,
+  "yomi": "かならず",
+  "on": [
+   "ヒツ"
+  ],
+  "kun": [
+   "かならず"
+  ],
+  "cue": "つぎこそ かならず",
+  "icon": "❗",
+  "pattern": "tantai",
+  "parts": [],
+  "steps": []
+ },
+ {
+  "char": "票",
+  "grade": 4,
+  "yomi": "ひょう",
+  "on": [
+   "ヒョウ"
+  ],
+  "kun": [],
+  "cue": "とうひょう の ひょう",
+  "icon": "🗳️",
+  "pattern": "jouge",
+  "parts": [
+   "示",
+   "覀",
+   "票"
+  ],
+  "steps": [
+   {
+    "fixed": "示",
+    "answer": "覀",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "票",
+     "strokes": [
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    "answerGlyph": {
+     "source": "票",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "示": {
+    "label": "だい",
+    "kind": "imi",
+    "icon": "🪑"
+   }
+  }
+ },
+ {
+  "char": "標",
+  "grade": 4,
+  "yomi": "ひょう",
+  "on": [
+   "ヒョウ"
+  ],
+  "kun": [],
+  "cue": "もくひょう の ひょう",
+  "icon": "🪧",
+  "pattern": "sayuu",
+  "parts": [
+   "木",
+   "票"
+  ],
+  "steps": [
+   {
+    "fixed": "木",
+    "answer": "票",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "標",
+     "strokes": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "answerGlyph": {
+     "source": "標",
+     "strokes": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "不",
+  "grade": 4,
+  "yomi": "ふ",
+  "on": [
+   "フ",
+   "ブ"
+  ],
+  "kun": [],
+  "cue": "ふしぎ の ふ",
+  "icon": "🙅",
+  "pattern": "tantai",
+  "parts": [],
+  "steps": []
+ },
+ {
+  "char": "夫",
+  "grade": 4,
+  "yomi": "おっと",
+  "on": [
+   "フ",
+   "フウ"
+  ],
+  "kun": [
+   "おっと"
+  ],
+  "cue": "つまと おっと",
+  "icon": "🤵",
+  "pattern": "tantai",
+  "parts": [],
+  "steps": []
+ },
+ {
+  "char": "付",
+  "grade": 4,
+  "yomi": "つける",
+  "on": [
+   "フ"
+  ],
+  "kun": [
+   "つける",
+   "つく"
+  ],
+  "cue": "なまえを つける",
+  "icon": "📎",
+  "pattern": "sayuu",
+  "parts": [
+   "亻",
+   "寸",
+   "付"
+  ],
+  "steps": [
+   {
+    "fixed": "亻",
+    "answer": "寸",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "付",
+     "strokes": [
+      1,
+      2
+     ]
+    },
+    "answerGlyph": {
+     "source": "付",
+     "strokes": [
+      3,
+      4,
+      5
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "府",
+  "grade": 4,
+  "yomi": "ふ",
+  "on": [
+   "フ"
+  ],
+  "kun": [],
+  "cue": "きょうとふ の ふ",
+  "icon": "🏛️",
+  "pattern": "kakomu",
+  "parts": [
+   "广",
+   "付"
+  ],
+  "steps": [
+   {
+    "fixed": "广",
+    "answer": "付",
+    "layout": "kakomu",
+    "fixedGlyph": {
+     "source": "府",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "府",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "付": {
+    "label": "ふ",
+    "kind": "oto"
+   }
+  }
+ },
+ {
+  "char": "阜",
+  "grade": 4,
+  "yomi": "ふ",
+  "on": [
+   "フ"
+  ],
+  "kun": [],
+  "cue": "ぎふ の ふ",
+  "icon": "⛰️",
+  "pattern": "tantai",
+  "parts": [],
+  "steps": []
+ },
+ {
+  "char": "富",
+  "grade": 4,
+  "yomi": "ふ",
+  "on": [
+   "フ",
+   "フウ"
+  ],
+  "kun": [
+   "とむ",
+   "とみ"
+  ],
+  "cue": "ふじさん の ふ",
+  "icon": "💰",
+  "pattern": "jouge",
+  "parts": [
+   "宀",
+   "畐"
+  ],
+  "steps": [
+   {
+    "fixed": "宀",
+    "answer": "畐",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "富",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "富",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "畐": {
+    "label": "つぼ",
+    "kind": "imi",
+    "icon": "🏺"
+   }
+  }
+ },
+ {
+  "char": "副",
+  "grade": 4,
+  "yomi": "ふく",
+  "on": [
+   "フク"
+  ],
+  "kun": [],
+  "cue": "ふくいいんちょう の ふく",
+  "icon": "🥈",
+  "pattern": "sayuu",
+  "parts": [
+   "刂",
+   "畐"
+  ],
+  "steps": [
+   {
+    "fixed": "刂",
+    "answer": "畐",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "副",
+     "strokes": [
+      10,
+      11
+     ]
+    },
+    "answerGlyph": {
+     "source": "副",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "兵",
+  "grade": 4,
+  "yomi": "へい",
+  "on": [
+   "ヘイ",
+   "ヒョウ"
+  ],
+  "kun": [],
+  "cue": "へいたい の へい",
+  "icon": "💂",
+  "pattern": "jouge",
+  "parts": [
+   "丌",
+   "斤"
+  ],
+  "steps": [
+   {
+    "fixed": "丌",
+    "answer": "斤",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "兵",
+     "strokes": [
+      5,
+      6,
+      7
+     ]
+    },
+    "answerGlyph": {
+     "source": "兵",
+     "strokes": [
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "別",
+  "grade": 4,
+  "yomi": "べつ",
+  "on": [
+   "ベツ"
+  ],
+  "kun": [
+   "わかれる"
+  ],
+  "cue": "とくべつ の べつ",
+  "icon": "👋",
+  "pattern": "sayuu",
+  "parts": [
+   "刂",
+   "另"
+  ],
+  "steps": [
+   {
+    "fixed": "刂",
+    "answer": "另",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "別",
+     "strokes": [
+      6,
+      7
+     ]
+    },
+    "answerGlyph": {
+     "source": "別",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "辺",
+  "grade": 4,
+  "yomi": "へん",
+  "on": [
+   "ヘン"
+  ],
+  "kun": [
+   "あたり",
+   "べ"
+  ],
+  "cue": "さんかくけい の へん",
+  "icon": "📐",
+  "pattern": "kakomu",
+  "parts": [
+   "⻌",
+   "刀"
+  ],
+  "steps": [
+   {
+    "fixed": "⻌",
+    "answer": "刀",
+    "layout": "kakomu",
+    "fixedGlyph": {
+     "source": "辺",
+     "strokes": [
+      3,
+      4,
+      5
+     ]
+    },
+    "answerGlyph": {
+     "source": "辺",
+     "strokes": [
+      1,
+      2
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "変",
+  "grade": 4,
+  "yomi": "へん",
+  "on": [
+   "ヘン"
+  ],
+  "kun": [
+   "かわる",
+   "かえる"
+  ],
+  "cue": "たいへん の へん",
+  "icon": "🦋",
+  "pattern": "jouge",
+  "parts": [
+   "夂",
+   "亦"
+  ],
+  "steps": [
+   {
+    "fixed": "夂",
+    "answer": "亦",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "変",
+     "strokes": [
+      7,
+      8,
+      9
+     ]
+    },
+    "answerGlyph": {
+     "source": "変",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "便",
+  "grade": 4,
+  "yomi": "べん",
+  "on": [
+   "ベン",
+   "ビン"
+  ],
+  "kun": [
+   "たより"
+  ],
+  "cue": "べんり の べん",
+  "icon": "👍",
+  "pattern": "sayuu",
+  "parts": [
+   "亻",
+   "更"
+  ],
+  "steps": [
+   {
+    "fixed": "亻",
+    "answer": "更",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "便",
+     "strokes": [
+      1,
+      2
+     ]
+    },
+    "answerGlyph": {
+     "source": "便",
+     "strokes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "包",
+  "grade": 4,
+  "yomi": "つつむ",
+  "on": [
+   "ホウ"
+  ],
+  "kun": [
+   "つつむ"
+  ],
+  "cue": "プレゼントを つつむ",
+  "icon": "🎁",
+  "pattern": "kakomu",
+  "parts": [
+   "勹",
+   "己"
+  ],
+  "steps": [
+   {
+    "fixed": "勹",
+    "answer": "己",
+    "layout": "kakomu",
+    "fixedGlyph": {
+     "source": "包",
+     "strokes": [
+      1,
+      2
+     ]
+    },
+    "answerGlyph": {
+     "source": "包",
+     "strokes": [
+      3,
+      4,
+      5
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "己": {
+    "label": "あかちゃん",
+    "kind": "imi",
+    "icon": "👶"
+   }
+  }
+ },
+ {
+  "char": "法",
+  "grade": 4,
+  "yomi": "ほう",
+  "on": [
+   "ホウ"
+  ],
+  "kun": [],
+  "cue": "まほう の ほう",
+  "icon": "⚖️",
+  "pattern": "sayuu",
+  "parts": [
+   "氵",
+   "去"
+  ],
+  "steps": [
+   {
+    "fixed": "氵",
+    "answer": "去",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "法",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "法",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "望",
+  "grade": 4,
+  "yomi": "のぞむ",
+  "on": [
+   "ボウ"
+  ],
+  "kun": [
+   "のぞむ"
+  ],
+  "cue": "へいわを のぞむ",
+  "icon": "🌕",
+  "pattern": "tantai",
+  "parts": [],
+  "steps": []
+ },
+ {
+  "char": "牧",
+  "grade": 4,
+  "yomi": "ぼく",
+  "on": [
+   "ボク"
+  ],
+  "kun": [
+   "まき"
+  ],
+  "cue": "ぼくじょう の ぼく",
+  "icon": "🐄",
+  "pattern": "sayuu",
+  "parts": [
+   "牛",
+   "攵"
+  ],
+  "steps": [
+   {
+    "fixed": "牛",
+    "answer": "攵",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "牧",
+     "strokes": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "answerGlyph": {
+     "source": "牧",
+     "strokes": [
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "末",
+  "grade": 4,
+  "yomi": "すえ",
+  "on": [
+   "マツ"
+  ],
+  "kun": [
+   "すえ"
+  ],
+  "cue": "すえっこ の すえ",
+  "icon": "🔚",
+  "pattern": "tantai",
+  "parts": [],
+  "steps": []
+ },
+ {
+  "char": "満",
+  "grade": 4,
+  "yomi": "まん",
+  "on": [
+   "マン"
+  ],
+  "kun": [
+   "みちる",
+   "みたす"
+  ],
+  "cue": "まんげつ の まん",
+  "icon": "🌕",
+  "pattern": "sayuu",
+  "parts": [
+   "氵",
+   "㒼"
+  ],
+  "steps": [
+   {
+    "fixed": "氵",
+    "answer": "㒼",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "満",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "満",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "㒼": {
+    "label": "おけ",
+    "kind": "imi",
+    "icon": "🪣"
+   }
+  }
+ },
+ {
+  "char": "未",
+  "grade": 4,
+  "yomi": "み",
+  "on": [
+   "ミ"
+  ],
+  "kun": [],
+  "cue": "みらい の み",
+  "icon": "🌱",
+  "pattern": "tantai",
+  "parts": [
+   "未"
+  ],
+  "steps": []
+ },
+ {
+  "char": "民",
+  "grade": 4,
+  "yomi": "みん",
+  "on": [
+   "ミン"
+  ],
+  "kun": [
+   "たみ"
+  ],
+  "cue": "こくみん の みん",
+  "icon": "👨‍👩‍👧‍👦",
+  "pattern": "tantai",
+  "parts": [],
+  "steps": []
+ },
+ {
+  "char": "無",
+  "grade": 4,
+  "yomi": "む",
+  "on": [
+   "ム",
+   "ブ"
+  ],
+  "kun": [
+   "ない"
+  ],
+  "cue": "むりょう の む",
+  "icon": "🫙",
+  "pattern": "tantai",
+  "parts": [],
+  "steps": []
+ },
+ {
+  "char": "約",
+  "grade": 4,
+  "yomi": "やく",
+  "on": [
+   "ヤク"
+  ],
+  "kun": [],
+  "cue": "やくそく の やく",
+  "icon": "🤝",
+  "pattern": "sayuu",
+  "parts": [
+   "糸",
+   "勺"
+  ],
+  "steps": [
+   {
+    "fixed": "糸",
+    "answer": "勺",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "約",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "answerGlyph": {
+     "source": "約",
+     "strokes": [
+      7,
+      8,
+      9
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "勺": {
+    "label": "むすびめ",
+    "kind": "imi",
+    "icon": "🪢"
+   }
+  }
+ },
+ {
+  "char": "勇",
+  "grade": 4,
+  "yomi": "ゆう",
+  "on": [
+   "ユウ"
+  ],
+  "kun": [
+   "いさむ"
+  ],
+  "cue": "ゆうき の ゆう",
+  "icon": "🦸",
+  "pattern": "jouge",
+  "parts": [
+   "力",
+   "甬"
+  ],
+  "steps": [
+   {
+    "fixed": "力",
+    "answer": "甬",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "勇",
+     "strokes": [
+      8,
+      9
+     ]
+    },
+    "answerGlyph": {
+     "source": "勇",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "甬": {
+    "label": "わきみず",
+    "kind": "imi",
+    "icon": "⛲"
+   }
+  }
+ },
+ {
+  "char": "要",
+  "grade": 4,
+  "yomi": "よう",
+  "on": [
+   "ヨウ"
+  ],
+  "kun": [
+   "いる"
+  ],
+  "cue": "ひつよう の よう",
+  "icon": "🔑",
+  "pattern": "jouge",
+  "parts": [
+   "覀",
+   "女"
+  ],
+  "steps": [
+   {
+    "fixed": "覀",
+    "answer": "女",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "要",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "answerGlyph": {
+     "source": "要",
+     "strokes": [
+      7,
+      8,
+      9
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "覀": {
+    "label": "りょうて",
+    "kind": "imi",
+    "icon": "🙌"
+   }
+  }
+ },
+ {
+  "char": "養",
+  "grade": 4,
+  "yomi": "よう",
+  "on": [
+   "ヨウ"
+  ],
+  "kun": [
+   "やしなう"
+  ],
+  "cue": "えいよう の よう",
+  "icon": "🥛",
+  "pattern": "jouge",
+  "parts": [
+   "食",
+   "羊"
+  ],
+  "steps": [
+   {
+    "fixed": "食",
+    "answer": "羊",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "養",
+     "strokes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    "answerGlyph": {
+     "source": "養",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "浴",
+  "grade": 4,
+  "yomi": "あびる",
+  "on": [
+   "ヨク"
+  ],
+  "kun": [
+   "あびる",
+   "あびせる"
+  ],
+  "cue": "シャワーを あびる",
+  "icon": "🚿",
+  "pattern": "sayuu",
+  "parts": [
+   "氵",
+   "谷"
+  ],
+  "steps": [
+   {
+    "fixed": "氵",
+    "answer": "谷",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "浴",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "浴",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "利",
+  "grade": 4,
+  "yomi": "り",
+  "on": [
+   "リ"
+  ],
+  "kun": [],
+  "cue": "べんり の り",
+  "icon": "🔪",
+  "pattern": "sayuu",
+  "parts": [
+   "刂",
+   "禾",
+   "利"
+  ],
+  "steps": [
+   {
+    "fixed": "刂",
+    "answer": "禾",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "利",
+     "strokes": [
+      6,
+      7
+     ]
+    },
+    "answerGlyph": {
+     "source": "利",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "刂": {
+    "label": "はもの",
+    "kind": "imi",
+    "icon": "🔪"
+   }
+  }
+ },
+ {
+  "char": "陸",
+  "grade": 4,
+  "yomi": "りく",
+  "on": [
+   "リク"
+  ],
+  "kun": [],
+  "cue": "うみと りく",
+  "icon": "🏜️",
+  "pattern": "sayuu",
+  "parts": [
+   "⻖",
+   "坴"
+  ],
+  "steps": [
+   {
+    "fixed": "⻖",
+    "answer": "坴",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "陸",
+     "strokes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "answerGlyph": {
+     "source": "陸",
+     "strokes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "坴": {
+    "label": "つち",
+    "kind": "imi",
+    "icon": "🟤"
+   }
+  }
+ },
+ {
+  "char": "良",
+  "grade": 4,
+  "yomi": "よい",
+  "on": [
+   "リョウ"
+  ],
+  "kun": [
+   "よい"
+  ],
+  "cue": "なかが よい",
+  "icon": "👍",
+  "pattern": "tantai",
+  "parts": [],
+  "steps": []
+ },
+ {
+  "char": "料",
+  "grade": 4,
+  "yomi": "りょう",
+  "on": [
+   "リョウ"
+  ],
+  "kun": [],
+  "cue": "りょうり の りょう",
+  "icon": "🍳",
+  "pattern": "sayuu",
+  "parts": [
+   "斗",
+   "米"
+  ],
+  "steps": [
+   {
+    "fixed": "斗",
+    "answer": "米",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "料",
+     "strokes": [
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    "answerGlyph": {
+     "source": "料",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "量",
+  "grade": 4,
+  "yomi": "りょう",
+  "on": [
+   "リョウ"
+  ],
+  "kun": [
+   "はかる"
+  ],
+  "cue": "ごはんの りょう",
+  "icon": "⚖️",
+  "pattern": "jouge",
+  "parts": [
+   "里",
+   "旦"
+  ],
+  "steps": [
+   {
+    "fixed": "里",
+    "answer": "旦",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "量",
+     "strokes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    "answerGlyph": {
+     "source": "量",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "輪",
+  "grade": 4,
+  "yomi": "わ",
+  "on": [
+   "リン"
+  ],
+  "kun": [
+   "わ"
+  ],
+  "cue": "ゆびわ の わ",
+  "icon": "🛞",
+  "pattern": "sayuu",
+  "parts": [
+   "車",
+   "侖"
+  ],
+  "steps": [
+   {
+    "fixed": "車",
+    "answer": "侖",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "輪",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    "answerGlyph": {
+     "source": "輪",
+     "strokes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "侖": {
+    "label": "ならぶ",
+    "kind": "imi",
+    "icon": "🛞"
+   }
+  }
+ },
+ {
+  "char": "類",
+  "grade": 4,
+  "yomi": "るい",
+  "on": [
+   "ルイ"
+  ],
+  "kun": [],
+  "cue": "しゅるい の るい",
+  "icon": "🗃️",
+  "pattern": "sayuu",
+  "parts": [
+   "頁",
+   "类"
+  ],
+  "steps": [
+   {
+    "fixed": "頁",
+    "answer": "类",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "類",
+     "strokes": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    "answerGlyph": {
+     "source": "類",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "类": {
+    "label": "こめつぶ",
+    "kind": "imi",
+    "icon": "🍚"
+   }
+  }
+ },
+ {
+  "char": "令",
+  "grade": 4,
+  "yomi": "れい",
+  "on": [
+   "レイ"
+  ],
+  "kun": [],
+  "cue": "れいわ の れい",
+  "icon": "📜",
+  "pattern": "tantai",
+  "parts": [
+   "令"
+  ],
+  "steps": []
+ },
+ {
+  "char": "冷",
+  "grade": 4,
+  "yomi": "つめたい",
+  "on": [
+   "レイ"
+  ],
+  "kun": [
+   "つめたい",
+   "ひやす",
+   "さめる"
+  ],
+  "cue": "こおりは つめたい",
+  "icon": "🧊",
+  "pattern": "sayuu",
+  "parts": [
+   "冫",
+   "令"
+  ],
+  "steps": [
+   {
+    "fixed": "冫",
+    "answer": "令",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "冷",
+     "strokes": [
+      1,
+      2
+     ]
+    },
+    "answerGlyph": {
+     "source": "冷",
+     "strokes": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "例",
+  "grade": 4,
+  "yomi": "れい",
+  "on": [
+   "レイ"
+  ],
+  "kun": [
+   "たとえる"
+  ],
+  "cue": "れいぶん の れい",
+  "icon": "📝",
+  "pattern": "sayuu",
+  "parts": [
+   "亻",
+   "列"
+  ],
+  "steps": [
+   {
+    "fixed": "亻",
+    "answer": "列",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "例",
+     "strokes": [
+      1,
+      2
+     ]
+    },
+    "answerGlyph": {
+     "source": "例",
+     "strokes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "連",
+  "grade": 4,
+  "yomi": "つれる",
+  "on": [
+   "レン"
+  ],
+  "kun": [
+   "つれる",
+   "つらなる",
+   "つらねる"
+  ],
+  "cue": "いぬを つれる",
+  "icon": "🦮",
+  "pattern": "kakomu",
+  "parts": [
+   "⻌",
+   "車"
+  ],
+  "steps": [
+   {
+    "fixed": "⻌",
+    "answer": "車",
+    "layout": "kakomu",
+    "fixedGlyph": {
+     "source": "連",
+     "strokes": [
+      8,
+      9,
+      10
+     ]
+    },
+    "answerGlyph": {
+     "source": "連",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "老",
+  "grade": 4,
+  "yomi": "ろう",
+  "on": [
+   "ロウ"
+  ],
+  "kun": [
+   "おいる"
+  ],
+  "cue": "ろうじん の ろう",
+  "icon": "👴",
+  "pattern": "kakomu",
+  "parts": [
+   "耂",
+   "匕"
+  ],
+  "steps": [
+   {
+    "fixed": "耂",
+    "answer": "匕",
+    "layout": "kakomu",
+    "fixedGlyph": {
+     "source": "老",
+     "strokes": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "answerGlyph": {
+     "source": "老",
+     "strokes": [
+      5,
+      6
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "匕": {
+    "label": "つえ",
+    "kind": "imi",
+    "icon": "🦯"
+   }
+  }
+ },
+ {
+  "char": "労",
+  "grade": 4,
+  "yomi": "ろう",
+  "on": [
+   "ロウ"
+  ],
+  "kun": [],
+  "cue": "くろう の ろう",
+  "icon": "😓",
+  "pattern": "jouge",
+  "parts": [
+   "力",
+   "𤇾"
+  ],
+  "steps": [
+   {
+    "fixed": "力",
+    "answer": "𤇾",
+    "layout": "tate",
+    "fixedGlyph": {
+     "source": "労",
+     "strokes": [
+      6,
+      7
+     ]
+    },
+    "answerGlyph": {
+     "source": "労",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "char": "録",
+  "grade": 4,
+  "yomi": "ろく",
+  "on": [
+   "ロク"
+  ],
+  "kun": [],
+  "cue": "きろく の ろく",
+  "icon": "📹",
+  "pattern": "sayuu",
+  "parts": [
+   "金",
+   "彔"
+  ],
+  "steps": [
+   {
+    "fixed": "金",
+    "answer": "彔",
+    "layout": "yoko",
+    "fixedGlyph": {
+     "source": "録",
+     "strokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    "answerGlyph": {
+     "source": "録",
+     "strokes": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   }
+  ],
+  "partNames": {
+   "彔": {
+    "label": "ほる",
+    "kind": "imi",
+    "icon": "🔨"
+   }
+  }
  }
 ]

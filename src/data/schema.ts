@@ -42,7 +42,7 @@ export const partNameSchema = z.object({
 export const kanjiSchema = z.object({
   char: z.string().min(1),
   /** 習う学年 */
-  grade: z.union([z.literal(1), z.literal(2), z.literal(3)]),
+  grade: z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4)]),
   /** 字の 名前として 使う 読み(1つ)。ずかん・カード・音声の word クリップ など */
   yomi: z.string().min(1),
   /** 音読み(カタカナ)。読みの データが まだ ない字は 空 */

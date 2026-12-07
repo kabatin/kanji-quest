@@ -38,7 +38,7 @@ describe.skipIf(!HAS_KVG)('build-data: 読み と 字ごとの 部位の名前 �
   it('読みの ない字・こわれた字は 今の よみ だけ。音声の cue も つけない', () => {
     expect(byChar.get('社')).toMatchObject({ on: [], kun: ['しゃ'], cue: 'しゃ' })
     expect(narration['社'].cue).toBeUndefined()
-    expect(report.missingReadings).toHaveLength(439)
+    expect(report.missingReadings).toHaveLength(641)
     expect(report.readingProblems.join()).toContain('社')
   })
 

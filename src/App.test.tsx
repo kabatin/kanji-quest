@@ -156,7 +156,7 @@ describe('ホーム', () => {
     const play = screen.getByRole('region', { name: 'あそぶ' })
     expect(within(play).getAllByRole('button').map((b) => b.textContent)).toEqual(['ぼうけん', 'きょうの\nチャレンジ'])
     const collect = screen.getByRole('region', { name: 'あつめる' })
-    expect(within(collect).getByRole('button', { name: /^ずかん/ })).toHaveTextContent('0 / 440')
+    expect(within(collect).getByRole('button', { name: /^ずかん/ })).toHaveTextContent('0 / 642')
     expect(within(collect).getByRole('button', { name: /^パーツ/ })).toBeInTheDocument()
     expect(within(collect).getByRole('button', { name: /^きせかえ/ })).toHaveTextContent('0 / 31')
     // 3D が使えない環境では、絵の森が代わりに出る

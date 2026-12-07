@@ -54,10 +54,32 @@ const AREA_DEFS: readonly { name: string; theme: AreaTheme }[] = [
   { name: 'ふかい もり', theme: 'mori' },
   { name: 'そらの かいだん', theme: 'kumo' },
   { name: 'つきの しろ', theme: 'shiro' },
+  // 4年生(5エリア)
+  { name: 'にじの おか', theme: 'oka' },
+  { name: 'たきの たに', theme: 'mizube' },
+  { name: 'ほたるの もり', theme: 'mori' },
+  { name: 'オーロラの やま', theme: 'hoshi' },
+  { name: 'たいようの しろ', theme: 'shiro' },
 ]
 
 const chunk = <T>(items: readonly T[], size: number): T[][] =>
   Array.from({ length: Math.ceil(items.length / size) }, (_, i) => items.slice(i * size, (i + 1) * size))
+
+/** はんぱ が これより 少ないときは、1つの ステージに せず、前の ステージに 1字ずつ くばる */
+const MIN_STAGE_SIZE = 3
+
+/**
+ * 1学年ぶんの字を、ステージ(5字ずつ)に 分ける。
+ * さいごに 1〜2字だけ のこる とき(4年生の 202字 など)は、さいごの ほうの ステージを 6字に して、はんぱ を なくす。
+ */
+export function stageGroups<T>(items: readonly T[]): T[][] {
+  const rest = items.length % STAGE_SIZE
+  const full = Math.floor(items.length / STAGE_SIZE)
+  if (rest === 0 || rest >= MIN_STAGE_SIZE || full < rest) return chunk(items, STAGE_SIZE)
+  // さいごの rest こ の ステージが、1字ずつ 多くなる
+  const headCount = (full - rest) * STAGE_SIZE
+  return [...chunk(items.slice(0, headCount), STAGE_SIZE), ...chunk(items.slice(headCount), STAGE_SIZE + 1)]
+}
 
 export function gradesOf(kanjiList: readonly Kanji[]): number[] {
   return [...new Set(kanjiList.map((k) => k.grade))].sort((a, b) => a - b)
@@ -87,7 +109,7 @@ export function bossesOf(areaIndex: number, grade: number, stages: readonly Stag
 }
 
 /**
- * 漢字を、ぼうけんのステージ(5字ずつ)とエリア(8ステージずつ)に分ける。
+ * 漢字を、ぼうけんのステージ(5字ずつ。はんぱ が 出る学年は さいごだけ 6字)とエリア(8ステージずつ)に分ける。
  * ステージもエリアも学年ごとに区切る(学年の そつぎょうしけん の範囲が はっきりするように)。
  * 学年の中では、画数の少ない字から並べる。部位になる かんたんな字(木・日・口など)が
  * 先に出てきて、あとからそれを組み合わせた字が出てくるようにするため。
@@ -101,7 +123,7 @@ export function buildAreas(kanjiList: readonly Kanji[]): Area[] {
       .map((k, order) => ({ char: k.char, strokes: strokeCount(k.char), order }))
       .sort((a, b) => a.strokes - b.strokes || a.order - b.order)
       .map((k) => k.char)
-    for (const group of chunk(chunk(ordered, STAGE_SIZE), STAGES_PER_AREA)) {
+    for (const group of chunk(stageGroups(ordered), STAGES_PER_AREA)) {
       const index = areas.length
       const def = AREA_DEFS[index % AREA_DEFS.length]
       const stages = group.map((kanji, i) => ({ id: `s${stageNumber + i + 1}`, number: stageNumber + i + 1, grade, areaIndex: index, kanji }))

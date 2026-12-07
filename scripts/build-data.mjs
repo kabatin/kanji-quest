@@ -10,7 +10,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { basename, dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { strokeData } from './build-strokes.mjs'
-import { ALL, GRADE1, GRADE2 } from './kanji-list.mjs'
+import { ALL, GRADE1, GRADE2, GRADE3 } from './kanji-list.mjs'
 import { COMPOUNDS, KANJI_ROWS, NARRATION_OVERRIDES, PART_ROWS, PICTURE_FIXES } from './kanji-source.mjs'
 import { loadKanjiVG } from './kvg-structure.mjs'
 import { buildPartNames, buildReadings, loadFolder, partNameIn } from './reading-data.mjs'
@@ -236,7 +236,7 @@ export function buildAll(srcDir, sources) {
     const names = partNames.byChar.get(char)
     return {
       char,
-      grade: GRADE1.includes(char) ? 1 : GRADE2.includes(char) ? 2 : 3,
+      grade: GRADE1.includes(char) ? 1 : GRADE2.includes(char) ? 2 : GRADE3.includes(char) ? 3 : 4,
       yomi: row.yomi,
       ...readings.byChar.get(char),
       icon: row.icon,
