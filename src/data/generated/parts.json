@@ -146,7 +146,7 @@
   "kind": "imi",
   "icon": "🕳️",
   "glyph": {
-   "source": "空",
+   "source": "穴",
    "strokes": [
     1,
     2,
@@ -355,11 +355,11 @@
   "kind": "imi",
   "icon": "✋",
   "glyph": {
-   "source": "村",
+   "source": "寸",
    "strokes": [
-    5,
-    6,
-    7
+    1,
+    2,
+    3
    ]
   }
  },
@@ -751,14 +751,14 @@
   "kind": "imi",
   "icon": "👅",
   "glyph": {
-   "source": "活",
+   "source": "舌",
    "strokes": [
+    1,
+    2,
+    3,
     4,
     5,
-    6,
-    7,
-    8,
-    9
+    6
    ]
   }
  },
@@ -900,11 +900,11 @@
   "label": "き",
   "kind": "oto",
   "glyph": {
-   "source": "記",
+   "source": "己",
    "strokes": [
-    8,
-    9,
-    10
+    1,
+    2,
+    3
    ]
   }
  },
@@ -979,7 +979,7 @@
   "label": "こう",
   "kind": "oto",
   "glyph": {
-   "source": "教",
+   "source": "孝",
    "strokes": [
     1,
     2,
@@ -1066,16 +1066,17 @@
   "kind": "imi",
   "icon": "spring",
   "glyph": {
-   "source": "原",
+   "source": "泉",
    "strokes": [
+    1,
+    2,
     3,
     4,
     5,
     6,
     7,
     8,
-    9,
-    10
+    9
    ]
   }
  },
@@ -1405,14 +1406,14 @@
   "label": "しつ",
   "kind": "oto",
   "glyph": {
-   "source": "室",
+   "source": "至",
    "strokes": [
+    1,
+    2,
+    3,
     4,
     5,
-    6,
-    7,
-    8,
-    9
+    6
    ]
   }
  },
@@ -1770,7 +1771,7 @@
   "kind": "imi",
   "icon": "📏",
   "glyph": {
-   "source": "昼",
+   "source": "尺",
    "strokes": [
     1,
     2,
@@ -2761,15 +2762,15 @@
   "kind": "imi",
   "icon": "🪢",
   "glyph": {
-   "source": "係",
+   "source": "系",
    "strokes": [
+    1,
+    2,
     3,
     4,
     5,
     6,
-    7,
-    8,
-    9
+    7
    ]
   }
  },
@@ -3491,14 +3492,14 @@
   "kind": "imi",
   "icon": "🔥",
   "glyph": {
-   "source": "炭",
+   "source": "灰",
    "strokes": [
+    1,
+    2,
+    3,
     4,
     5,
-    6,
-    7,
-    8,
-    9
+    6
    ]
   }
  },
@@ -6315,7 +6316,7 @@
   "label": "かん",
   "kind": "oto",
   "glyph": {
-   "source": "刊",
+   "source": "干",
    "strokes": [
     1,
     2,
@@ -6405,15 +6406,15 @@
   "kind": "imi",
   "icon": "🙋",
   "glyph": {
-   "source": "義",
+   "source": "我",
    "strokes": [
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
    ]
   }
  },
@@ -6862,18 +6863,18 @@
   "label": "しゃ",
   "kind": "oto",
   "glyph": {
-   "source": "謝",
+   "source": "射",
    "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
     8,
     9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17
+    10
    ]
   }
  },
@@ -7511,7 +7512,7 @@
   "kind": "imi",
   "icon": "🪵",
   "glyph": {
-   "source": "版",
+   "source": "片",
    "strokes": [
     1,
     2,
@@ -7858,6 +7859,1708 @@
     8,
     9,
     10
+   ]
+  }
+ },
+ {
+  "id": "共",
+  "label": "きょう",
+  "kind": "imi",
+  "icon": "👫",
+  "glyph": {
+   "source": "共",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ {
+  "id": "貴",
+  "label": "き",
+  "kind": "imi",
+  "icon": "💎",
+  "glyph": {
+   "source": "貴",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  }
+ },
+ {
+  "id": "或",
+  "label": "いき",
+  "kind": "oto",
+  "glyph": {
+   "source": "域",
+   "strokes": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  }
+ },
+ {
+  "id": "于",
+  "label": "う",
+  "kind": "oto",
+  "glyph": {
+   "source": "宇",
+   "strokes": [
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ {
+  "id": "因",
+  "label": "いん",
+  "kind": "imi",
+  "icon": "🔗",
+  "glyph": {
+   "source": "因",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ {
+  "id": "害",
+  "label": "がい",
+  "kind": "imi",
+  "icon": "⚠️",
+  "glyph": {
+   "source": "害",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  }
+ },
+ {
+  "id": "朱",
+  "label": "しゅ",
+  "kind": "oto",
+  "glyph": {
+   "source": "株",
+   "strokes": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  }
+ },
+ {
+  "id": "𠔉",
+  "label": "けん",
+  "kind": "oto",
+  "glyph": {
+   "source": "巻",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ {
+  "id": "間",
+  "label": "あいだ",
+  "kind": "imi",
+  "icon": "between",
+  "glyph": {
+   "source": "間",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  }
+ },
+ {
+  "id": "厄",
+  "label": "がけ",
+  "kind": "imi",
+  "icon": "🧗",
+  "glyph": {
+   "source": "危",
+   "strokes": [
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ {
+  "id": "几",
+  "label": "だい",
+  "kind": "imi",
+  "icon": "🪑",
+  "glyph": {
+   "source": "机",
+   "strokes": [
+    5,
+    6
+   ]
+  }
+ },
+ {
+  "id": "𠀐",
+  "label": "かご",
+  "kind": "imi",
+  "icon": "🧺",
+  "glyph": {
+   "source": "貴",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ {
+  "id": "匈",
+  "label": "きょう",
+  "kind": "oto",
+  "glyph": {
+   "source": "胸",
+   "strokes": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  }
+ },
+ {
+  "id": "卿",
+  "label": "きょう",
+  "kind": "oto",
+  "glyph": {
+   "source": "郷",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  }
+ },
+ {
+  "id": "菫",
+  "label": "きん",
+  "kind": "oto",
+  "glyph": {
+   "source": "勤",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  }
+ },
+ {
+  "id": "肋",
+  "label": "あばら",
+  "kind": "imi",
+  "icon": "🦴",
+  "glyph": {
+   "source": "筋",
+   "strokes": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  }
+ },
+ {
+  "id": "苟",
+  "label": "けい",
+  "kind": "oto",
+  "glyph": {
+   "source": "敬",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  }
+ },
+ {
+  "id": "敬",
+  "label": "うやまう",
+  "kind": "imi",
+  "icon": "🙇‍♀️",
+  "glyph": {
+   "source": "敬",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  }
+ },
+ {
+  "id": "豦",
+  "label": "きょ",
+  "kind": "oto",
+  "glyph": {
+   "source": "劇",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  }
+ },
+ {
+  "id": "敫",
+  "label": "きょう",
+  "kind": "oto",
+  "glyph": {
+   "source": "激",
+   "strokes": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ]
+  }
+ },
+ {
+  "id": "肙",
+  "label": "いもむし",
+  "kind": "imi",
+  "icon": "🐛",
+  "glyph": {
+   "source": "絹",
+   "strokes": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  }
+ },
+ {
+  "id": "𡩜",
+  "label": "けん",
+  "kind": "oto",
+  "glyph": {
+   "source": "憲",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  }
+ },
+ {
+  "id": "喦",
+  "label": "いわやま",
+  "kind": "imi",
+  "icon": "🏔️",
+  "glyph": {
+   "source": "厳",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ {
+  "id": "敢",
+  "label": "かん",
+  "kind": "oto",
+  "glyph": {
+   "source": "厳",
+   "strokes": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ]
+  }
+ },
+ {
+  "id": "乎",
+  "label": "こ",
+  "kind": "oto",
+  "glyph": {
+   "source": "呼",
+   "strokes": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  }
+ },
+ {
+  "id": "呉",
+  "label": "ご",
+  "kind": "oto",
+  "glyph": {
+   "source": "誤",
+   "strokes": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ]
+  }
+ },
+ {
+  "id": "夅",
+  "label": "くだるあし",
+  "kind": "imi",
+  "icon": "👣",
+  "glyph": {
+   "source": "降",
+   "strokes": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  }
+ },
+ {
+  "id": "岡",
+  "label": "おか",
+  "kind": "imi",
+  "icon": "⛰️",
+  "glyph": {
+   "source": "岡",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  }
+ },
+ {
+  "id": "亥",
+  "label": "いのしし",
+  "kind": "imi",
+  "icon": "🐗",
+  "glyph": {
+   "source": "刻",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ {
+  "id": "殻",
+  "label": "から",
+  "kind": "imi",
+  "icon": "🥜",
+  "glyph": {
+   "source": "穀",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    11,
+    12,
+    13,
+    14
+   ]
+  }
+ },
+ {
+  "id": "冎",
+  "label": "ほね",
+  "kind": "imi",
+  "icon": "🦴",
+  "glyph": {
+   "source": "骨",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ {
+  "id": "坐",
+  "label": "すわる",
+  "kind": "imi",
+  "icon": "🧘",
+  "glyph": {
+   "source": "座",
+   "strokes": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  }
+ },
+ {
+  "id": "斉",
+  "label": "そろう",
+  "kind": "imi",
+  "icon": "🍽️",
+  "glyph": {
+   "source": "済",
+   "strokes": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  }
+ },
+ {
+  "id": "𢦏",
+  "label": "きる",
+  "kind": "imi",
+  "icon": "✂️",
+  "glyph": {
+   "source": "裁",
+   "strokes": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+   ]
+  }
+ },
+ {
+  "id": "朿",
+  "label": "とげ",
+  "kind": "imi",
+  "icon": "🌵",
+  "glyph": {
+   "source": "策",
+   "strokes": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  }
+ },
+ {
+  "id": "天",
+  "label": "てん",
+  "kind": "imi",
+  "icon": "🌠",
+  "glyph": {
+   "source": "天",
+   "strokes": [
+    1,
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ {
+  "id": "志",
+  "label": "こころざし",
+  "kind": "imi",
+  "icon": "🚀",
+  "glyph": {
+   "source": "志",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  }
+ },
+ {
+  "id": "身",
+  "label": "み",
+  "kind": "imi",
+  "icon": "🤸",
+  "glyph": {
+   "source": "身",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  }
+ },
+ {
+  "id": "舎",
+  "label": "しゃ",
+  "kind": "imi",
+  "icon": "🏫",
+  "glyph": {
+   "source": "舎",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  }
+ },
+ {
+  "id": "右",
+  "label": "みぎ",
+  "kind": "imi",
+  "icon": "👉",
+  "glyph": {
+   "source": "右",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ {
+  "id": "尌",
+  "label": "うえる",
+  "kind": "imi",
+  "icon": "🪴",
+  "glyph": {
+   "source": "樹",
+   "strokes": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ]
+  }
+ },
+ {
+  "id": "丩",
+  "label": "まとめる",
+  "kind": "imi",
+  "icon": "🪢",
+  "glyph": {
+   "source": "収",
+   "strokes": [
+    1,
+    2
+   ]
+  }
+ },
+ {
+  "id": "尤",
+  "label": "すぐれる",
+  "kind": "imi",
+  "icon": "🏅",
+  "glyph": {
+   "source": "就",
+   "strokes": [
+    9,
+    10,
+    11,
+    12
+   ]
+  }
+ },
+ {
+  "id": "血",
+  "label": "ち",
+  "kind": "imi",
+  "icon": "🩸",
+  "glyph": {
+   "source": "血",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ {
+  "id": "乑",
+  "label": "おおぜい",
+  "kind": "imi",
+  "icon": "🧑‍🤝‍🧑",
+  "glyph": {
+   "source": "衆",
+   "strokes": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  }
+ },
+ {
+  "id": "𰌠",
+  "label": "ついていく",
+  "kind": "imi",
+  "icon": "👣",
+  "glyph": {
+   "source": "従",
+   "strokes": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  }
+ },
+ {
+  "id": "従",
+  "label": "したがう",
+  "kind": "imi",
+  "icon": "🚶",
+  "glyph": {
+   "source": "従",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  }
+ },
+ {
+  "id": "宿",
+  "label": "やど",
+  "kind": "imi",
+  "icon": "🏨",
+  "glyph": {
+   "source": "宿",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  }
+ },
+ {
+  "id": "孰",
+  "label": "にる",
+  "kind": "imi",
+  "icon": "🍲",
+  "glyph": {
+   "source": "熟",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  }
+ },
+ {
+  "id": "屯",
+  "label": "め",
+  "kind": "imi",
+  "icon": "🌱",
+  "glyph": {
+   "source": "純",
+   "strokes": [
+    7,
+    8,
+    9,
+    10
+   ]
+  }
+ },
+ {
+  "id": "余",
+  "label": "あまる",
+  "kind": "imi",
+  "icon": "🥡",
+  "glyph": {
+   "source": "余",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  }
+ },
+ {
+  "id": "寽",
+  "label": "つまむ",
+  "kind": "imi",
+  "icon": "🤏",
+  "glyph": {
+   "source": "将",
+   "strokes": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  }
+ },
+ {
+  "id": "𬀷",
+  "label": "しょう",
+  "kind": "oto",
+  "glyph": {
+   "source": "傷",
+   "strokes": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  }
+ },
+ {
+  "id": "章",
+  "label": "しょう",
+  "kind": "imi",
+  "icon": "📑",
+  "glyph": {
+   "source": "章",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  }
+ },
+ {
+  "id": "烝",
+  "label": "ゆげ",
+  "kind": "imi",
+  "icon": "♨️",
+  "glyph": {
+   "source": "蒸",
+   "strokes": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  }
+ },
+ {
+  "id": "亘",
+  "label": "せん",
+  "kind": "oto",
+  "glyph": {
+   "source": "宣",
+   "strokes": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  }
+ },
+ {
+  "id": "叀",
+  "label": "いとまき",
+  "kind": "imi",
+  "icon": "🧵",
+  "glyph": {
+   "source": "専",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ {
+  "id": "先",
+  "label": "さき",
+  "kind": "imi",
+  "icon": "➡️",
+  "glyph": {
+   "source": "先",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ {
+  "id": "氿",
+  "label": "ひたす",
+  "kind": "imi",
+  "icon": "🫗",
+  "glyph": {
+   "source": "染",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ {
+  "id": "倉",
+  "label": "そう",
+  "kind": "imi",
+  "icon": "🛖",
+  "glyph": {
+   "source": "倉",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  }
+ },
+ {
+  "id": "壮",
+  "label": "そう",
+  "kind": "oto",
+  "glyph": {
+   "source": "装",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ {
+  "id": "喿",
+  "label": "さえずる",
+  "kind": "imi",
+  "icon": "🐦",
+  "glyph": {
+   "source": "操",
+   "strokes": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ]
+  }
+ },
+ {
+  "id": "臧",
+  "label": "ぞう",
+  "kind": "oto",
+  "glyph": {
+   "source": "蔵",
+   "strokes": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ]
+  }
+ },
+ {
+  "id": "蔵",
+  "label": "ぞう",
+  "kind": "imi",
+  "icon": "📦",
+  "glyph": {
+   "source": "蔵",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ]
+  }
+ },
+ {
+  "id": "酋",
+  "label": "つぼ",
+  "kind": "imi",
+  "icon": "🏺",
+  "glyph": {
+   "source": "尊",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  }
+ },
+ {
+  "id": "乇",
+  "label": "たく",
+  "kind": "oto",
+  "glyph": {
+   "source": "宅",
+   "strokes": [
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ {
+  "id": "延",
+  "label": "のびる",
+  "kind": "imi",
+  "icon": "↔️",
+  "glyph": {
+   "source": "延",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  }
+ },
+ {
+  "id": "朝",
+  "label": "あさ",
+  "kind": "imi",
+  "icon": "🌅",
+  "glyph": {
+   "source": "朝",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  }
+ },
+ {
+  "id": "任",
+  "label": "まかせる",
+  "kind": "imi",
+  "icon": "🙋",
+  "glyph": {
+   "source": "任",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ {
+  "id": "唐",
+  "label": "とう",
+  "kind": "oto",
+  "glyph": {
+   "source": "糖",
+   "strokes": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ]
+  }
+ },
+ {
+  "id": "忍",
+  "label": "にん",
+  "kind": "oto",
+  "glyph": {
+   "source": "認",
+   "strokes": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ]
+  }
+ },
+ {
+  "id": "内",
+  "label": "うち",
+  "kind": "imi",
+  "icon": "📦",
+  "glyph": {
+   "source": "内",
+   "strokes": [
+    1,
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ {
+  "id": "𡿺",
+  "label": "のう",
+  "kind": "oto",
+  "glyph": {
+   "source": "脳",
+   "strokes": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  }
+ },
+ {
+  "id": "𠦪",
+  "label": "はい",
+  "kind": "oto",
+  "glyph": {
+   "source": "拝",
+   "strokes": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  }
+ },
+ {
+  "id": "北",
+  "label": "きた",
+  "kind": "imi",
+  "icon": "🐧",
+  "glyph": {
+   "source": "北",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ {
+  "id": "玨",
+  "label": "ふたつのたま",
+  "kind": "imi",
+  "icon": "💎",
+  "glyph": {
+   "source": "班",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8,
+    9,
+    10
+   ]
+  }
+ },
+ {
+  "id": "不",
+  "label": "ふ",
+  "kind": "imi",
+  "icon": "🙅",
+  "glyph": {
+   "source": "不",
+   "strokes": [
+    1,
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ {
+  "id": "比",
+  "label": "くらべる",
+  "kind": "imi",
+  "icon": "👬",
+  "glyph": {
+   "source": "比",
+   "strokes": [
+    1,
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ {
+  "id": "必",
+  "label": "かならず",
+  "kind": "imi",
+  "icon": "❗",
+  "glyph": {
+   "source": "必",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ {
+  "id": "表",
+  "label": "おもて",
+  "kind": "imi",
+  "icon": "🧥",
+  "glyph": {
+   "source": "表",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  }
+ },
+ {
+  "id": "奞",
+  "label": "はばたく",
+  "kind": "imi",
+  "icon": "🕊️",
+  "glyph": {
+   "source": "奮",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  }
+ },
+ {
+  "id": "坒",
+  "label": "へい",
+  "kind": "oto",
+  "glyph": {
+   "source": "陛",
+   "strokes": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  }
+ },
+ {
+  "id": "甫",
+  "label": "ほ",
+  "kind": "oto",
+  "glyph": {
+   "source": "補",
+   "strokes": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  }
+ },
+ {
+  "id": "亡",
+  "label": "ぼう",
+  "kind": "imi",
+  "icon": "🫥",
+  "glyph": {
+   "source": "亡",
+   "strokes": [
+    1,
+    2,
+    3
+   ]
+  }
+ },
+ {
+  "id": "奉",
+  "label": "もちあげる",
+  "kind": "imi",
+  "icon": "🙌",
+  "glyph": {
+   "source": "棒",
+   "strokes": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  }
+ },
+ {
+  "id": "宓",
+  "label": "かくれが",
+  "kind": "imi",
+  "icon": "🛖",
+  "glyph": {
+   "source": "密",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  }
+ },
+ {
+  "id": "明",
+  "label": "あかるい",
+  "kind": "imi",
+  "icon": "sparkle",
+  "glyph": {
+   "source": "明",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  }
+ },
+ {
+  "id": "垂",
+  "label": "たれる",
+  "kind": "imi",
+  "icon": "💧",
+  "glyph": {
+   "source": "垂",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  }
+ },
+ {
+  "id": "憂",
+  "label": "しんぱい",
+  "kind": "imi",
+  "icon": "😟",
+  "glyph": {
+   "source": "優",
+   "strokes": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ]
+  }
+ },
+ {
+  "id": "幺",
+  "label": "ちいさい",
+  "kind": "imi",
+  "icon": "🧵",
+  "glyph": {
+   "source": "幼",
+   "strokes": [
+    1,
+    2,
+    3
+   ]
+  }
+ },
+ {
+  "id": "臥",
+  "label": "のぞきこむ",
+  "kind": "imi",
+  "icon": "🙇",
+  "glyph": {
+   "source": "臨",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  }
+ },
+ {
+  "id": "品",
+  "label": "しな",
+  "kind": "imi",
+  "icon": "🛍️",
+  "glyph": {
+   "source": "品",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  }
+ },
+ {
+  "id": "良",
+  "label": "よい",
+  "kind": "imi",
+  "icon": "👍",
+  "glyph": {
+   "source": "良",
+   "strokes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
    ]
   }
  }

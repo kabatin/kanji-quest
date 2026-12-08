@@ -15701,6 +15701,3721 @@
    "kana": "レ'キオ,/ツクロ'オ.",
    "skipped": false,
    "diffs": []
+  },
+  "word-80c3": {
+   "kana": "イ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-80c3": {
+   "kana": "イブ'クロノ,/イ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-80c3": {
+   "kana": "ゴ'ハンオ/パ'クパク./カラダノナ'カノ/フクロ'ニ,/ゴ'ハンガ/タマル'ヨ./イブ'クロノ,/イ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-80c3-0": {
+   "kana": "イオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-7570": {
+   "kana": "コトナ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-7570": {
+   "kana": "イ'ケンガ/コトナ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-7570": {
+   "kana": "セツブンノ'ヒ./オ'ニノ/オメンオ'/カブ'ッテ,/リョオテオ'/アゲル'./イ'ツモト/ス'ガタガ/コトナ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-7570-0": {
+   "kana": "コトナルオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-907a": {
+   "kana": "イ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-907a": {
+   "kana": "セカイイ'サンノ,/イ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-907a": {
+   "kana": "コドモガ',/ムカシノ'/ミチオ'/タド'ルト,/ダレ'カガ/ノコ'シタ/タカラガア'ッタ./セカイイ'サンノ,/イ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-907a-0": {
+   "kana": "イ'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-57df": {
+   "kana": "イ'キ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-57df": {
+   "kana": "チ'イキノ,/イキ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-57df": {
+   "kana": "ミンナ'デ,/ツチ'ニナワオ/ハッテ',/バショオ'/クギ'ル./コ'コカラ/コ'コマデ./チ'イキノ,/イ'キ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-57df-0": {
+   "kana": "イ'キオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5b87": {
+   "kana": "ウ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5b87": {
+   "kana": "ウ'チュウノ,/ウ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5b87": {
+   "kana": "ヤ'ネノ/ハシッコ',/ノキノ'/シタ'カラ,/ヨ'ゾラオ/ミアゲル'./ホシガ'/イッパイ'./ウ'チュウノ,/ウ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5b87-0": {
+   "kana": "ウオ,'/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-6620": {
+   "kana": "ウツ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-6620": {
+   "kana": "カガミ'ニ/ウツ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-6620": {
+   "kana": "ア'サヒガ,/マ'ドカラ/サシコ'ム./カガミ'ノ/マンナカニ',/ジブンノ'/カオガ'/クッキ'リ/ウツ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-6620-0": {
+   "kana": "ウツルオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5ef6": {
+   "kana": "ノビ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5ef6": {
+   "kana": "シアイガ'/ノビ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5ef6": {
+   "kana": "タビビトガ',/アシ'デ/テ'クテク/アル'ク./ナガ'イ/ミチガ',/ド'コマデモ/ノビ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5ef6-0": {
+   "kana": "ノビルオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-6cbf": {
+   "kana": "ソ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-6cbf": {
+   "kana": "カワ'ニ/ソ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-6cbf": {
+   "kana": "カワ'ノ/ミズガ'/ナガ'レテイク./カ'ヌウガ,/ナガレ'ニ/ソ'ッテ/ス'イスイ/ススム'./カワ'ニ/ソ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-6cbf-0": {
+   "kana": "ソウオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-6069": {
+   "kana": "オ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-6069": {
+   "kana": "オンガ'エシノ,/オ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-6069": {
+   "kana": "ネムル'/コドモニ',/フトンオカ'ケテクレタ,/ヤサシイ'/ココロ'./アリ'ガトオ./オンガ'エシノ,/オ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-6069-0": {
+   "kana": "オ'ンオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-6211": {
+   "kana": "ワ'レ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-6211": {
+   "kana": "ワレワレノ',/ワ'レ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-6211": {
+   "kana": "ギザギザノハ'ノ,/ノコギ'リノ/カタチ'./ソノジ'オ/カリテ',/ジブンノコ'トオ/イウ'./ワ'レ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-7070": {
+   "kana": "ハイ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-7070": {
+   "kana": "ハイイロノ',/ハ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-7070": {
+   "kana": "キャ'ン/プ'ノ/タキビガ',/モエツ'キタ./ヒ'エタ/モエカスオ',/テ'デ/ソット'/スクウ'./ハイイロノ',/ハイ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-7070-0": {
+   "kana": "ハイオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-62e1": {
+   "kana": "カ'ク.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-62e1": {
+   "kana": "カクダイノ',/カ'ク.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-62e1": {
+   "kana": "コドモガ',/タタンダチ'ズオ,/テ'デバ/サ'ット/ヒロゲル'./オ'オキク/ヒロガッタ'./カクダイノ',/カ'ク.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-62e1-0": {
+   "kana": "カ'クオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-9769": {
+   "kana": "カワ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-9769": {
+   "kana": "カワグツノ',/カワ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-9769": {
+   "kana": "ドオブツノ'/カワ'オ,/ピント'/ヒロゲテホ'ス./ナメ'シテ,/クツ'ヤ/カバンニスル'ヨ./カワ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-95a3": {
+   "kana": "カク'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-95a3": {
+   "kana": "キ'ンカクジノ,/カ'ク.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-95a3": {
+   "kana": "オ'オキナ/モ'ンオ/クグ'ルト,/オクニキ'ンイロノ/タテ'モノ./キ'ンカクジノ,/カク'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-95a3-0": {
+   "kana": "カク'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5272": {
+   "kana": "ワル'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5272": {
+   "kana": "ス'イカオ/ワル'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5272": {
+   "kana": "ナツヤ'スミ./シマモ'ヨオノ/ス'イカオ,/ホオチョオデ'/パカ'ット/フタツニ'/ワル'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5272-0": {
+   "kana": "ワ'ルオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-682a": {
+   "kana": "カブ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-682a": {
+   "kana": "キリカブノ',/カブ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-682a": {
+   "kana": "キコリガ',/キ'オ/キ'ッタ./ノコ'ッタ/ネモト'ニ,/ウサギガ'/チョコ'ント/スワル'./キリカブノ',/カブ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-682a-0": {
+   "kana": "カブオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5e72": {
+   "kana": "ホ'ス.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5e72": {
+   "kana": "センタクモノオホ'ス.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5e72": {
+   "kana": "ニワニボ'ウオ/タ'テテ,/ヨコニサオ'オ/ワタス'./センタクモノオ',/オヒ'サマデ/ホ'ス.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5dfb": {
+   "kana": "マク'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5dfb": {
+   "kana": "マ'フラアオ/マク'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5dfb": {
+   "kana": "リョオテデ',/ゴ'ハント/ノリ'オ/ク'ルクル./ウズ'マキノ/マキ'ズシガ/デ'キタ./ク'ルクル/マク'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5dfb-0": {
+   "kana": "マクオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-770b": {
+   "kana": "カ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-770b": {
+   "kana": "カンバンノ',/カ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-770b": {
+   "kana": "マブシ'イナ./テ'オ/メ'ノウエニ/カザシテ',/トオク'ノ/カンバンオ'/ジットミ'ル./カンバンノ',/カ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-770b-0": {
+   "kana": "カ'ンオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-7c21": {
+   "kana": "カ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-7c21": {
+   "kana": "カンタンノ',/カ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-7c21": {
+   "kana": "ムカシワ',/カミ'ガ/ナ'カッタ./ホソ'イ/タケノフ'ダニ,/ミジカ'ク/ジ'オ/カ'イタ./カンタンノ',/カ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-7c21-0": {
+   "kana": "カ'ンオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5371": {
+   "kana": "アブナイ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5371": {
+   "kana": "ガケノウエ'ワ/アブナイ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5371": {
+   "kana": "コドモガ',/タカ'イ/ガケノウエ'ニ/ノボッタ'./オ'リテオイデ,/アブナイ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5371-0": {
+   "kana": "アブナイオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-673a": {
+   "kana": "ツクエ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-673a": {
+   "kana": "ガッコオノ'/ツクエ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-673a": {
+   "kana": "キ'ノ/イ'タニ,/ア'シオ/ツ'ケタ/ダ'イ./イスニ'/スワッテ',/ベンキョオスル'ヨ./ツクエ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-673a-0": {
+   "kana": "ツクエオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-63ee": {
+   "kana": "キ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-63ee": {
+   "kana": "シキ'シャノ,/キ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-63ee": {
+   "kana": "シキ'シャガ,/テ'デ/タ'クトオ/フ'ル./オオゼ'エノ/エンソオガ',/ヒト'ツニ/ナ'ル./シキ'シャノ,/キ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-63ee-0": {
+   "kana": "キオ,'/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-8cb4": {
+   "kana": "キ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-8cb4": {
+   "kana": "キチョ'オヒンノ,/キ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-8cb4": {
+   "kana": "カイワ'/ムカシノ'/オカネ'./カゴニ'/イッパイノ'カイワ,/トテモ'/タイセツ'./キチョ'オヒンノ,/キ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-8cb4-0": {
+   "kana": "キ'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-7591": {
+   "kana": "ウタガウ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-7591": {
+   "kana": "ホントオカナト'/ウタガウ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-7591": {
+   "kana": "ツ'エオ/ツ'イタ/タビビトガ',/ワカレ'ミチデ/タチドマ'ル./コッチ'デ/イ'イノカナ./ウタガウ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5438": {
+   "kana": "スウ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5438": {
+   "kana": "イ'キオ/スウ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5438": {
+   "kana": "スト'ロオオ/クチニ'/クワエテ',/ツメタイジュ'ウスオ,/キュ'ウット/スウ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5438-0": {
+   "kana": "スウオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-4f9b": {
+   "kana": "ソナエ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-4f9b": {
+   "kana": "オハナオ'/ソナエ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-4f9b": {
+   "kana": "オツキミノヨル'./オトコ'ノコガ,/リョオテデ'/オダンゴオ'/サシダ'シテ,/ソナエ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-4f9b-0": {
+   "kana": "ソナエルオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-80f8": {
+   "kana": "ムネ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-80f8": {
+   "kana": "ド'キドキスル/ムネ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-80f8": {
+   "kana": "カケ'ッコデ/ゴ'オル./カラダノマ'エオ,/リョオテデ'/ソット'/ツツ'ムト,/ド'キドキ./ムネ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-80f8-0": {
+   "kana": "ムネ'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-90f7": {
+   "kana": "キョ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-90f7": {
+   "kana": "コ'キョオノ,/キョ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-90f7": {
+   "kana": "ナツヤ'スミ,/フル'サトノ/マチ'ニ/カ'エッテ,/ミンナ'デ/ゴチソオオ'/カコム'./コ'キョオノ,/キョ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-90f7-0": {
+   "kana": "キョ'オオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-52e4": {
+   "kana": "ツトメ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-52e4": {
+   "kana": "カイシャニ'/ツトメ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-52e4": {
+   "kana": "オネエサンワ',/ハナ'ヤサンデ,/スミレノ'/ハチ'オ,/チカライ'ッパイ/ハコブ'./オミセニ'/ツトメ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-52e4-0": {
+   "kana": "ツトメルオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-7b4b": {
+   "kana": "ス'ジ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-7b4b": {
+   "kana": "セスジノ',/ス'ジ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-7b4b": {
+   "kana": "タケニ'ワ,/マッス'グ/ナ'スジ./ウデ'ニ/チカラ'オ/イレル'ト,/ウデ'ニモ/ス'ジ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-7b4b-0": {
+   "kana": "ス'ジオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-7cfb": {
+   "kana": "ケ'エ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-7cfb": {
+   "kana": "タイヨオケエノ',/ケ'エ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-7cfb": {
+   "kana": "テンジョオノフ'ックカラ,/イ'トデ/ホシオ'/ツナイデ',/ツルス'./タイヨオケエノ',/ケ'エ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-7cfb-0": {
+   "kana": "ケ'エオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-656c": {
+   "kana": "ウヤマ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-656c": {
+   "kana": "オトシヨリオ'/ウヤマ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-656c": {
+   "kana": "ケエロオノ'ヒ./オバ'アチャンノ/マ'エニ/カシコマ'ッテ,/カタ'オ/ト'ントン./ウヤマ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-656c-0": {
+   "kana": "ウヤマウオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-8b66": {
+   "kana": "ケエ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-8b66": {
+   "kana": "ケエサツノ',/ケ'エ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-8b66": {
+   "kana": "オマ'ワリサンガ,/コトバ'デ,/アブナイヨト'/シラセル'./ミンナ'/キオ'/ツケ'ル./ケエサツノ',/ケエ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-8b66-0": {
+   "kana": "ケエ'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5287": {
+   "kana": "ゲ'キ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5287": {
+   "kana": "ガクゲ'エカイノ,/ゲ'キ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5287": {
+   "kana": "ガクゲ'エカイデ,/トラト'/ブタノ'/オメ'ンオ/カブ'リ,/カミ'ノ/カタナデ'/チャンバラ'./ゲ'キ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5287-0": {
+   "kana": "ゲ'キオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-6fc0": {
+   "kana": "ハゲシ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-6fc0": {
+   "kana": "ア'メガ/ハゲシ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-6fc0": {
+   "kana": "カワ'クダリノ/ボ'オト./イワニ'/ブツカッタ'/ミズガ',/シロ'イ/シブキ'オバ/シャアン'./ハゲシ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-6fc0-0": {
+   "kana": "ハゲシ'イオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-7a74": {
+   "kana": "アナ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-7a74": {
+   "kana": "モグラノ'/アナ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-7a74": {
+   "kana": "ヤマ'ノ/ドオクツニ',/クマ'ガ/ノ'ソノソ/ハ'イッテ,/トオミン'./イリグチノ'/カタチカラ',/ア'ナ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5238": {
+   "kana": "ケ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5238": {
+   "kana": "ニュウジョ'オケンノ,/ケ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5238": {
+   "kana": "ムカシワ',/キ'ノ/フ'ダニ/カタナデ'/キザミオ'/イレテ',/ヤクソクノ'/シルシ'./ニュウジョ'オケンノ,/ケ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5238-0": {
+   "kana": "ケ'ンオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-7d79": {
+   "kana": "キ'ヌ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-7d79": {
+   "kana": "カ'イコガ/ツク'ル/キ'ヌ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-7d79": {
+   "kana": "カ'イコガ,/クチカラ'/ホソ'イ/イ'トオ/ハク'./ソノイ'トデ/オ'ッタ,/ツ'ヤツヤ/ノヌ'ノ./キ'ヌ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-7d79-0": {
+   "kana": "キ'ヌオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-6a29": {
+   "kana": "ケ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-6a29": {
+   "kana": "ケ'ンリノ,/ケ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-6a29": {
+   "kana": "モリノ'/キノ'ウエデ,/トリ'タチガ/ハネオア'ゲテ/セ'ンキョ./ミンナ'ガ/モ'ツ,/ケ'ンリノ,/ケ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-6a29-0": {
+   "kana": "ケ'ンオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-61b2": {
+   "kana": "ケン'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-61b2": {
+   "kana": "ケンポオキネ'ンビノ,/ケ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-61b2": {
+   "kana": "オ'オキナ/ヤ'ネノ/シタニ'/アツマ'ッテ,/ココロ'オ/コ'メテ/キメタ',/クニノ'/キマリ'./ケ'ンポオノ,/ケン'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-61b2-0": {
+   "kana": "ケンオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-6e90": {
+   "kana": "ミナモト'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-6e90": {
+   "kana": "カワ'ノ/ミナモト'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-6e90": {
+   "kana": "タンケンタイガ'/ヤマ'オ/ノボル'ト,/ガケノ'/シタカラ'/ミズガ'/ワキ'デテイタ./カワ'ノ,/ミナモト'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-6e90-0": {
+   "kana": "ミナモトオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-53b3": {
+   "kana": "キビシ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-53b3": {
+   "kana": "サ'ムサガ/キビシ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-53b3": {
+   "kana": "ヤマノ'ボリノ/オニ'イサンガ,/イワ'ノ/ガケオ'/ユウカンニ'/ノボル'./フユ'ノ/サ'ムサガ,/キビシ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-53b3-0": {
+   "kana": "キビシ'イオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5df1": {
+   "kana": "コ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5df1": {
+   "kana": "ジコショ'オカイノ,/コ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5df1": {
+   "kana": "ボ'クノ/ナフダニ',/ヒモオ'/クネ'ット/ハッテ',/ジブンノ'/シルシ'./ジコショ'オカイノ,/コ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-547c": {
+   "kana": "ヨブ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-547c": {
+   "kana": "ナマエオ'/ヨブ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-547c": {
+   "kana": "コオエンノ'/ムコ'オニ/トモダチ'./クチニテ'オ/アテテ',/オ'オイト/オ'オキナ/コ'エデ,/ヨブ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-547c-0": {
+   "kana": "ヨブオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-8aa4": {
+   "kana": "アヤマ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-8aa4": {
+   "kana": "ツカイカタオ'/アヤマ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-8aa4": {
+   "kana": "デンゴンゲ'エム./コトバ'ガ/クネ'ット/マガッテ',/ミンナ'/クビオ'/カシゲ'ル./コタ'エオ,/アヤマ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-8aa4-0": {
+   "kana": "アヤマルオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-540e": {
+   "kana": "コオ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-540e": {
+   "kana": "オキ'サキノ,/コオ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-540e": {
+   "kana": "オシロノマ'ドカラ,/オキ'サキサマガ,/クチオ'/ヒラ'イテ/ゴア'イサツ./オキ'サキノ,/コオ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5b5d": {
+   "kana": "コ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5b5d": {
+   "kana": "オヤコ'オコオノ,/コオ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5b5d": {
+   "kana": "コドモガ',/オジ'イチャンオ/シタカラ'/ササ'エテ,/イッショニ'/アル'ク./オヤコ'オコオノ,/コ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5b5d-0": {
+   "kana": "コ'オオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-7687": {
+   "kana": "コ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-7687": {
+   "kana": "コ'オキョノ,/コオ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-7687": {
+   "kana": "オオサマガ',/ハ'ネノ/カザリガツ'イタ,/カガヤ'ク/カンムリオ'/カブ'ル./コオテエノ',/コ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-7687-0": {
+   "kana": "コ'オオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-7d05": {
+   "kana": "コオ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-7d05": {
+   "kana": "コ'オハクノ,/コオ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-7d05": {
+   "kana": "コオサクノ'/ジカン'./アカイイ'トト/シロ'イ/イ'トデ,/ヒモオア'ム./コ'オハクノ,/コオ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-7d05-0": {
+   "kana": "コオオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-964d": {
+   "kana": "オリ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-964d": {
+   "kana": "デンシャオ'/オリ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-964d": {
+   "kana": "ハ'イキングノ/カエリ'./コドモガ',/ア'シオシタニ/ムケテ',/オカオト'コトコ/オリ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-964d-0": {
+   "kana": "オリルオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-92fc": {
+   "kana": "ハガネ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-92fc": {
+   "kana": "カタイ'/ハガネ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-92fc": {
+   "kana": "カ'ジヤ/サ'ンガ,/マッカ'ナ/カネオ',/ト'ン/カ'ン/タタ'ク./オカ'ノ/イワヨリ'/カタクナッタ'./ハガネ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-92fc-0": {
+   "kana": "ハガネオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-523b": {
+   "kana": "キザム'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-523b": {
+   "kana": "ヤサイオ'/キザム'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-523b": {
+   "kana": "ネンガ'ジョオノ/ハンガ'./チョオコクトオデ',/イ'タニ/イノシ'シノ/エ'オ,/コ'リコリ/キザム'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-523b-0": {
+   "kana": "キザムオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-7a40": {
+   "kana": "コ'ク.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-7a40": {
+   "kana": "コク'モツノ,/コ'ク.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-7a40": {
+   "kana": "コドモガ',/イ'ネノ/ホ'オ/ボオデ'/タタ'ク./カラ'ガ/ワレテ',/ツ'ブガ/ポロポロ'./コク'モツノ,/コ'ク.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-7a40-0": {
+   "kana": "コ'クオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-9aa8": {
+   "kana": "ホネ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-9aa8": {
+   "kana": "サカナノ'/ホネ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-9aa8": {
+   "kana": "ギュウニュウオ',/ゴ'クゴク/ノモ'オ./カラダノナ'カノ/ホネ'ガ,/ジョオブニナ'ルヨ./ホネ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-9aa8-0": {
+   "kana": "ホネ'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-56f0": {
+   "kana": "コマ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-56f0": {
+   "kana": "カ'サガ/ナ'クテ/コマ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-56f0": {
+   "kana": "セマ'イ/カコイノナ'カノキ./グ'ングン/ノ'ビテ,/エダ'ガ/カベニ'/ゴツ'ン./コマ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-56f0-0": {
+   "kana": "コマルオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-7802": {
+   "kana": "スナ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-7802": {
+   "kana": "スナハマノ',/ス'ナ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-7802": {
+   "kana": "オ'オキナ/イ'シガ,/スコシズ'ツ/クダ'ケテ,/チ'イサナ/ツ'ブニ./スナハマデ'/オシロオ'/ツクロ'オ./スナ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-7802-0": {
+   "kana": "スナオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5ea7": {
+   "kana": "スワル'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5ea7": {
+   "kana": "イスニ'/スワル'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5ea7": {
+   "kana": "オマツリノテ'ントノ/シタデ',/フタリガ'/ナランデ',/ジ'メンニ/スワル'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5ea7-0": {
+   "kana": "スワルオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-6e08": {
+   "kana": "ス'ム.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-6e08": {
+   "kana": "ヨオジガス'ム.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-6e08": {
+   "kana": "オサラオミ'ズデ/アラッテ',/キ'レエニ/ソロ'エテ/ナラベル'./コレデ'/オテ'ツダイガ/ス'ム.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-6e08-0": {
+   "kana": "スムオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-88c1": {
+   "kana": "サ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-88c1": {
+   "kana": "サイホオセ'ットノ,/サ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-88c1": {
+   "kana": "カテエカノ'/ジカン'./フク'オ/ツクル'ヌノオ,/ハサミ'デ/チョ'キチョキ./サイホオノ',/サ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-88c1-0": {
+   "kana": "サ'イオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-7b56": {
+   "kana": "サ'ク.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-7b56": {
+   "kana": "カイケ'ツサクノ,/サク'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-7b56": {
+   "kana": "コドモガ',/タケノ'フダニ,/トゲ'ノヨオナ/ペ'ンデ,/イ'イ/ア'イデアオ/カ'ク./カイケ'ツサクノ,/サ'ク.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-7b56-0": {
+   "kana": "サ'クオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-518a": {
+   "kana": "サツ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-518a": {
+   "kana": "イッサツノ'、サ'ツ",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-518a": {
+   "kana": "ムカシノ'/ヒト'ワ,/タケノ'フダオ/ヒモデア'ンデ,/ホ'ンニシタ./イッサツ',/ニ'サツ./サツ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-8695": {
+   "kana": "カ'イコ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-8695": {
+   "kana": "マ'ユオ/ツク'ル/カ'イコ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-8695": {
+   "kana": "クワノハ'オ/タ'ベテ,/キ'ラキラノ/イトオハ'ク/ム'シ./テ'ンカラノ/オクリモノ',/カ'イコ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-8695-0": {
+   "kana": "カ'イコオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-81f3": {
+   "kana": "イタ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-81f3": {
+   "kana": "チョオジョ'オニ/イタ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-81f3": {
+   "kana": "コドモガ',/ヤ'オ/エ'イット/ハナ'ツ./ヒュウット'/トンデ',/メ'アテノ/バショマ'デ/トド'イタ./イタ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-79c1": {
+   "kana": "ワタシ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-79c1": {
+   "kana": "ア'ナタト/ワタシ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-79c1": {
+   "kana": "コドモガ',/ジブンデ'/ソダ'テタ/イ'ネオ,/ギュット'/カカエル'./コレワ',/ワタシノ'./ワタシ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-79c1-0": {
+   "kana": "ワタシオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-59ff": {
+   "kana": "ス'ガタ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-59ff": {
+   "kana": "ウシロス'ガタ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-59ff": {
+   "kana": "オンナ'ノコガ,/フク'オ/ツギ'ツギ/キガ'エテ,/カガミ'ノ/マエデ'/クル'リ./ステキナス'ガタ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-59ff-0": {
+   "kana": "ス'ガタオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-8996": {
+   "kana": "シ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-8996": {
+   "kana": "シ'リョクノ,/シ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-8996": {
+   "kana": "シリョクケ'ンサ./センセ'エガ/ボオデ'/シメ'ス./ワ'ノ/ア'イタホオオ,/ジットミ'ル./シ'リョクノ,/シ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-8996-0": {
+   "kana": "シ'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-8a5e": {
+   "kana": "シ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-8a5e": {
+   "kana": "サクシノ',/シ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-8a5e": {
+   "kana": "オンガク'カイデ,/コドモガマ'イクオ/モ'ッテ,/ウタ'ノ/コトバ'オ/ハッキ'リ/ウタウ'./カ'シノ,/シ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-8a5e-0": {
+   "kana": "シ'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-8a8c": {
+   "kana": "シ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-8a8c": {
+   "kana": "ザッシノ',/シ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-8a8c": {
+   "kana": "ウチュウヒコ'オシノ/ユメ'オ,/コトバ'デ/カ'イタラ,/ザッシニ'/ノッタ'ヨ./ザッシノ',/シ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-8a8c-0": {
+   "kana": "シ'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-78c1": {
+   "kana": "ジ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-78c1": {
+   "kana": "ジ'シャクノ,/ジ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-78c1": {
+   "kana": "フシギナイ'シオ/チカズケ'ルト,/クギガ'/クッツ'イテ,/クサ'ノヨオニ/フ'サフサ./ジ'シャクノ,/ジ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-78c1-0": {
+   "kana": "ジ'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5c04": {
+   "kana": "シャ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5c04": {
+   "kana": "ハンシャノ',/シャ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5c04": {
+   "kana": "キュ'ウドオノ/オネエサン'./カラダオ'/マッス'グニシテ,/テデヤオ'/ハナ'ツ./ハッシャノ',/シャ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5c04-0": {
+   "kana": "シャ'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-6368": {
+   "kana": "ステル'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-6368": {
+   "kana": "ゴミ'オ/ステル'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-6368": {
+   "kana": "ミンナ'デ/コ'オシャノ/ソオジ'./ロオカノ'/ゴミ'オ/テ'デ/ヒロッテ',/ゴミ'バコニ/ステル'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-6368-0": {
+   "kana": "ステルオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5c3a": {
+   "kana": "シャク'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5c3a": {
+   "kana": "シュクシャクノ',/シャ'ク.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5c3a": {
+   "kana": "シャクトリ'ムシガ,/ユビ'デ/ナガ'サオ/ハカ'ルミタイニ,/ノ'ビタリ/チジンダ'リ./シャク'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-82e5": {
+   "kana": "ワカ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-82e5": {
+   "kana": "トシ'ガ/ワカ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-82e5": {
+   "kana": "ハ'ルノ/ノ'ハラ./メ'オ/ダ'シタバカリノ/クサ'オ,/ミギテデ'/ソット'/ツム'./ヤワラカ'クテ,/ワカ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-82e5-0": {
+   "kana": "ワカ'イオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-6a39": {
+   "kana": "ジュ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-6a39": {
+   "kana": "ジュ'モクノ,/ジュ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-6a39": {
+   "kana": "コドモガ',/テ'デ/ナエギオタ'テテ,/ツチ'ニ/ウエル'./イ'ツカ/オ'オキク/ソダ'ツ,/ジュ'モクノ,/ジュ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-6a39-0": {
+   "kana": "ジュ'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-53ce": {
+   "kana": "シュ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-53ce": {
+   "kana": "シュウカクノ',/シュ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-53ce": {
+   "kana": "ア'キノ/タンボ'./カ'ッタ/イ'ネオ,/テ'デ/ヒト'マトメニシテ,/クラ'ニ/シマウ'./シュウカクノ',/シュ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-53ce-0": {
+   "kana": "シュ'ウオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5b97": {
+   "kana": "シュ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5b97": {
+   "kana": "シュ'ウキョオノ,/シュ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5b97": {
+   "kana": "ヤ'ネノ/シタニ',/カ'ミサマオ/マツ'ル/ダ'イ./ミンナ'デ/テ'オ/アワセ'ル./シュ'ウキョオノ,/シュ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5b97-0": {
+   "kana": "シュ'ウオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5c31": {
+   "kana": "シュウ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5c31": {
+   "kana": "シュウニンノ',/シュ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5c31": {
+   "kana": "エラバレタ'/コガ',/タカ'イ/ダ'イノウエニ/タ'ツ./キョ'オカラ/カイチョオ'./シュウニンノ',/シュウ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5c31-0": {
+   "kana": "シュウ'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-8846": {
+   "kana": "シュ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-8846": {
+   "kana": "シュウギ'インノ,/シュ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-8846": {
+   "kana": "ウンド'オカイ./オヒサ'マノ/シタニ',/オオエンノ'/ヒトガ'/オオゼ'エ./カンシュウノ',/シュ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-8846-0": {
+   "kana": "シュ'ウオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5f93": {
+   "kana": "シタガウ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5f93": {
+   "kana": "ル'ウルニ/シタガウ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5f93": {
+   "kana": "エンソクノ'/ミチ'./センセ'エノ/ウシロニツ'イテ,/ミンナ'デ/ナランデ'/アル'ク./シタガウ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5f93-0": {
+   "kana": "シタガウオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-7e26": {
+   "kana": "タ'テ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-7e26": {
+   "kana": "ヨコトタ'テ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-7e26": {
+   "kana": "ク'モガ,/ホソ'イ/イ'トニ/ブラサガッテ',/ス'ウット/マッス'グ/シタエ'./ウエ'カラ/シタエ'ノ,/タ'テ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-7e26-0": {
+   "kana": "タ'テオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-7e2e": {
+   "kana": "チジム'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-7e2e": {
+   "kana": "セ'エタアガ/チジム'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-7e2e": {
+   "kana": "リョコオノヤ'ドデ,/ケイトノセ'エタアオ/アラッタ'ラ,/コンナニ'/チイサクナッチャッタ'./チジム'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-7e2e-0": {
+   "kana": "チジムオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-719f": {
+   "kana": "ジュク'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-719f": {
+   "kana": "ハンジュクノ',/ジュ'ク.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-719f": {
+   "kana": "タマ'ゴオ/ナ'ベニ/イレテ',/シタ'カラ/ヒ'デ/コ'トコト/ニル'./キミガ'/トロ'リ,/ハンジュクノ',/ジュク'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-719f-0": {
+   "kana": "ジュク'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-7d14": {
+   "kana": "ジュ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-7d14": {
+   "kana": "タンジュンノ',/ジュ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-7d14": {
+   "kana": "マルマッタカ'イコガ,/マッシ'ロナ/イ'トオ/ハク'./ホカノ'/イロ'ワ/マザラ'ナイ./ジュンスイノ',/ジュ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-7d14-0": {
+   "kana": "ジュ'ンオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-51e6": {
+   "kana": "ショ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-51e6": {
+   "kana": "ショ'リノ,/ショ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-51e6": {
+   "kana": "アル'イテキテ,/ツクエニ'/ムカウ'./タマッタ'/シゴトオ',/テ'キパキ/カタズケ'ル./ショ'リノ,/ショ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-51e6-0": {
+   "kana": "ショオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-7f72": {
+   "kana": "ショ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-7f72": {
+   "kana": "ショオボオショノ',/ショ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-7f72": {
+   "kana": "アミ'ノ/メ'ノヨオニ/マチ'オ/ワ'ケテ,/ヒトガ'/ソレ'ゾレ/マモ'ル./ショオボオショノ',/ショ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-7f72-0": {
+   "kana": "ショ'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-8af8": {
+   "kana": "ショ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-8af8": {
+   "kana": "オガサワラショ'トオノ,/ショ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-8af8": {
+   "kana": "センセ'エガ,/ク'ラスノ/ミンナ'ニ/ムカッテ'/イウ'./ショ'クン,/ヨ'ク/キイテ'./ショ'クンノ,/ショ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-8af8-0": {
+   "kana": "ショオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-9664": {
+   "kana": "ノゾク'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-9664": {
+   "kana": "ゴミ'オ/トリノゾク'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-9664": {
+   "kana": "オカ'ノ/カイダンニ',/アマ'ッタ/ユキ'ガ/ドッサ'リ./スコ'ップデ,/ジャ'/マナ'ユキオ/ノゾク'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-9664-0": {
+   "kana": "ノゾクオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-627f": {
+   "kana": "ショ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-627f": {
+   "kana": "ショオチシマ'シタノ,/ショ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-627f": {
+   "kana": "オカ'アサンカラ,/オツカイノメ'モオ/リョオテデ'/ウケト'ル./ワカリマ'シタ./ショオチノ',/ショ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5c06": {
+   "kana": "ショ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5c06": {
+   "kana": "ショ'オライノ,/ショ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5c06": {
+   "kana": "オジ'イチャント/ショオギ'./イ'タノ/バ'ンデ,/コ'マオ/ツマンデ'/パチ'ン./ショオギノ',/ショ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5c06-0": {
+   "kana": "ショ'オオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-50b7": {
+   "kana": "キズ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-50b7": {
+   "kana": "ヒザノ'/スリ'キズ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-50b7": {
+   "kana": "ヒ'ナタノ/グラウンドデ'/カケ'ッコ./コロンデ',/ヒザニ'/スリ'キズ./バンソオコオオ'/ペタ'リ./キズ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-50b7-0": {
+   "kana": "キズオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-969c": {
+   "kana": "ショ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-969c": {
+   "kana": "ショオガ'イブツノ,/ショ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-969c": {
+   "kana": "スナバデ',/ツチ'ノ/オカオ'/ツク'ッテ,/コ'コデ/クギ'リ./ミズオ'/トオセ'ンボ./ショオガ'イブツノ,/ショ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-969c-0": {
+   "kana": "ショ'オオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-84b8": {
+   "kana": "ム'ス.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-84b8": {
+   "kana": "オマンジュウオム'ス.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-84b8": {
+   "kana": "オバ'アチャンガ,/ハッパオシ'イタ/セエロ'ニ/オマンジュウ'./シタカラユ'ゲガ/モクモク'./ム'ス.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-84b8-0": {
+   "kana": "ムスオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-91dd": {
+   "kana": "ハ'リ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-91dd": {
+   "kana": "トケエノハ'リ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-91dd": {
+   "kana": "オカ'アサンガ,/キ'ンゾクノ/ホソ'イ/ハ'リニ,/イ'トオ/スットト'オシテ,/チ'クチク/ヌ'ウ./ハ'リ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-91dd-0": {
+   "kana": "ハ'リオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-4ec1": {
+   "kana": "ジ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-4ec1": {
+   "kana": "オモイヤリノ',/ジ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-4ec1": {
+   "kana": "オモイニ'モツオ/モ'ッタ/トモダチニ',/テ'オ/カ'シテ,/フタリデ'/ハコブ'./オモイヤリノ',/ジ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-4ec1-0": {
+   "kana": "ジ'ンオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5782": {
+   "kana": "タレ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5782": {
+   "kana": "シズク'ガ/タレ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5782": {
+   "kana": "イケ'ノ/ソ'バノ/ヤナギ'./ホソ'イ/エダガ',/ツチ'ノウエマデ,/タラ'アント/ナガ'ク/タレ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-63a8": {
+   "kana": "スイ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-63a8": {
+   "kana": "ス'イリノ,/ス'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-63a8": {
+   "kana": "ユカニ',/トリノハ'ネガ/イチ'マイ./テ'ニ/ト'ッテ,/ダレ'ガ/オト'シタノカ/カンガ'エル./ス'イリノ,/スイ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-63a8-0": {
+   "kana": "スイ'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5bf8": {
+   "kana": "ス'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5bf8": {
+   "kana": "イッスンボ'オシノ,/ス'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5bf8": {
+   "kana": "テ'クビノ/スグ'シタニ,/ユビ'オ/ピタ'ット/アテル'./ソノチ'イサナ/ナガ'サ,/イッスンボ'オシノ,/ス'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-76db": {
+   "kana": "モル'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-76db": {
+   "kana": "ゴ'ハンオ/モル'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-76db": {
+   "kana": "オナカガ'/ペコペコ'./オサラニ',/ゴ'ハンオ/タカ'ク/タカ'ク,/ヤマモリニ'/モル'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-76db-0": {
+   "kana": "モルオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-8056": {
+   "kana": "セ'エ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-8056": {
+   "kana": "セエカラ'ンナアノ,/セ'エ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-8056": {
+   "kana": "セノ'/タカ'イ/ヒトガ',/ミミ'オ/スマ'シテ,/チ'イサナ/コ'エモ/キキト'ル./セ'エナル/ヒトノ',/セ'エ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-8056-0": {
+   "kana": "セ'エオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-8aa0": {
+   "kana": "セ'エ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-8aa0": {
+   "kana": "セエジツノ',/セ'エ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-8aa0": {
+   "kana": "アサ'ガオニ/ミズオ'/アゲル'ヨ,/ト'/イッタ'./マイニチ',/サ'イゴマデ/ヤリト'ゲタ./セエジツノ',/セ'エ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-8aa0-0": {
+   "kana": "セ'エオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-820c": {
+   "kana": "シタ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-820c": {
+   "kana": "ネコジタノ',/シタ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-820c": {
+   "kana": "コイヌガ',/クチカラ'/ペロ'ット/ダ'シタ./ナガ'イ/ベ'ロノ/カタチ'./シタ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5ba3": {
+   "kana": "セ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5ba3": {
+   "kana": "センゲ'ンノ,/セン'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5ba3": {
+   "kana": "ウンド'オカイノ/ア'サ./テ'ントノ/シタデ',/ア'サヒオ/アビテ',/ガンバリマ'スト/イウ'./センゲ'ンノ,/セ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5ba3-0": {
+   "kana": "セ'ンオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5c02": {
+   "kana": "セ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5c02": {
+   "kana": "センモンカノ',/セン'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5c02": {
+   "kana": "テ'デ,/イトマキオク'ルクル/マワス'./ホカノコ'トワ/シナイデ',/ソレ'/ヒト'スジ./センモンノ',/セ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5c02-0": {
+   "kana": "セ'ンオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-6cc9": {
+   "kana": "イズミ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-6cc9": {
+   "kana": "モリノ'/イズミ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-6cc9": {
+   "kana": "ヤマ'ノ/イワ'ノ/アナ'カラ,/ツメタイ'/ミズガ',/コンコント'/ワキデ'ル./イズミ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-6cc9-0": {
+   "kana": "イズミオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-6d17": {
+   "kana": "アラウ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-6d17": {
+   "kana": "テ'オ/アラウ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-6d17": {
+   "kana": "ドロンコノ'/アシ'デ,/カワ'ニ/ハ'イル./ツメタイ'/ミズデ',/アシ'ノ/サキオジャ'ブジャブ,/アラウ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-6d17-0": {
+   "kana": "アラウオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-67d3": {
+   "kana": "ソメル'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-67d3": {
+   "kana": "ヌノオ'/ソメル'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-67d3": {
+   "kana": "キノ'ミヤ/カワ'オ/ニテ',/イロ'ノ/シ'ルオ/ツク'ル./ヌ'ノオ/ナンドモ'/ヒタ'シテ,/ソメ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-67d3-0": {
+   "kana": "ソメルオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-92ad": {
+   "kana": "セ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-92ad": {
+   "kana": "オサイセンノ',/セン'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-92ad": {
+   "kana": "ハツモ'オデニ/イッタ'./チ'イサナ/キ'ンゾクノ/オカネオ',/チャリ'ント/イレル'./オサイセンノ',/セ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-92ad-0": {
+   "kana": "セ'ンオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5584": {
+   "kana": "ゼ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5584": {
+   "kana": "ゼ'ンイノ,/ゼ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5584": {
+   "kana": "マキバノ'/リッパナ'/ヒツジ'./ミンナ'ガ/クチ'グチニ,/イ'イネ,/イ'イネト/ホメ'ル./ヨ'イコトノ,/ゼ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5584-0": {
+   "kana": "ゼ'ンオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-594f": {
+   "kana": "ソ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-594f": {
+   "kana": "ガッソオノ',/ソオ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-594f": {
+   "kana": "オマツリノ'ヒ./ス'ズノ/ツ'イタ/ボ'ウオ/フ'ッテ,/シャ'ンシャン/オドル'./エンソオノ',/ソ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-7a93": {
+   "kana": "マ'ド.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-7a93": {
+   "kana": "キョオシツノマ'ド.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-7a93": {
+   "kana": "カベニ'/アケタ'/アナ'カラ,/ソ'トオ/ノゾク'./アオ'イ/ソ'ラニ,/ココロ'ガ/ワ'クワク./マ'ド.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-7a93-0": {
+   "kana": "マ'ドオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5275": {
+   "kana": "ソ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5275": {
+   "kana": "ソオリツキネ'ンビノ,/ソオ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5275": {
+   "kana": "ズコオノ'/ジカン'./チョオコクトオデ',/キ'オ/ケズッテ',/クラノモ'ケエオ/ツク'ル./ソオサクノ',/ソ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5275-0": {
+   "kana": "ソ'オオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-88c5": {
+   "kana": "ソ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-88c5": {
+   "kana": "フクソオノ',/ソオ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-88c5": {
+   "kana": "ハッピョ'オカイノヒ./ワカモノガ',/リッパナイ'ショオオ/キテ',/ビシ'ット/キマッタ'./フクソオノ',/ソ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-88c5-0": {
+   "kana": "ソ'オオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5c64": {
+   "kana": "ソ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5c64": {
+   "kana": "チソオノ',/ソオ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5c64": {
+   "kana": "ヤ'ネノ/シタニ',/ヘヤ'ガ/ヒト'ツ,/フタツ',/ミッツト'/カサナッテイク'./コオソオビ'ルノ,/ソ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5c64-0": {
+   "kana": "ソ'オオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-64cd": {
+   "kana": "ソオ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-64cd": {
+   "kana": "ラジオタ'イソオノ,/ソオ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-64cd": {
+   "kana": "ア'サ./キ'ノウエデ/コトリガチュ'ンチュン./テ'オ/グ'ルグル/マワス'./ラジオタ'イソオノ,/ソオ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-64cd-0": {
+   "kana": "ソオオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-8535": {
+   "kana": "ゾ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-8535": {
+   "kana": "レエゾ'オコノ,/ゾ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-8535": {
+   "kana": "ト'レタ/ヤサイオ',/クサ'デ/オオッテ',/スズシ'イトコロニ/シマウ'./レエゾ'オコノ,/ゾ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-8535-0": {
+   "kana": "ゾ'ウオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-81d3": {
+   "kana": "ゾ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-81d3": {
+   "kana": "シンゾオノ',/ゾ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-81d3": {
+   "kana": "カラダノナ'カニ,/ダイジ'ニ/シマワレテイル'./ド'キドキ/ウゴ'ク,/シンゾオノ',/ゾ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-81d3-0": {
+   "kana": "ゾ'オオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5b58": {
+   "kana": "ソン'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5b58": {
+   "kana": "ソンザイノ',/ソ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5b58": {
+   "kana": "カクレ'ンボ./クサ'ノ/メ'ノ/カ'ゲカラ,/コドモガ'/ヒョッコ'リ./コ'コニ/イル'ヨ./ソンザイノ',/ソン'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5b58-0": {
+   "kana": "ソンオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5c0a": {
+   "kana": "トオト'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5c0a": {
+   "kana": "イ'ノチワ/トオト'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5c0a": {
+   "kana": "オマツリノ'ヒ./カ'ミサマニ,/ダイジ'ナ/ツボオ',/テ'デ/ソット'/ササゲル'./トオト'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5c0a-0": {
+   "kana": "トオト'イオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-9000": {
+   "kana": "シリゾ'ク.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-9000": {
+   "kana": "イ'ッポ/シリゾ'ク.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-9000": {
+   "kana": "ゴチソオサマ'./タベオワッタ'/オワンオモ'ッテ,/イ'ッポ/ウシロエサガ'ル./シリゾ'ク.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-9000-0": {
+   "kana": "シリゾクオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5b85": {
+   "kana": "タク'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5b85": {
+   "kana": "タクハ'イビンノ,/タク'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5b85": {
+   "kana": "ヒッコシタイ'エノ/ニワニ',/ナ'エオ/ウエタ'./コ'コデ/ネ'オ/ハッテ'/クラソ'オ./ジタクノ',/タク'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5b85-0": {
+   "kana": "タクオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-62c5": {
+   "kana": "タ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-62c5": {
+   "kana": "タンニンノ',/タン.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-62c5": {
+   "kana": "ア'サヒガ/ノボル'./ボ'クワ/キ'ンギョノ/カカ'リ./テ'デ/エサ'オ/アゲル'./タントオノ',/タ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-62c5-0": {
+   "kana": "タ'ンオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-63a2": {
+   "kana": "サガス'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-63a2": {
+   "kana": "タカラ'オ/サガス'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-63a2": {
+   "kana": "リ'スガ/カク'シタ/ド'ングリワ/ド'コカナ./キ'ノ/ア'ナニテオ/イレテ',/ゴ'ソゴソ/サガス'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-63a2-0": {
+   "kana": "サガスオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-8a95": {
+   "kana": "タ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-8a95": {
+   "kana": "タンジョ'オビノ,/タン.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-8a95": {
+   "kana": "タンジョ'オビ./ミンナ'ガ/オメデトオ'ト/イウ'./セ'モ/グントノ'ビタ./タンジョ'オビノ,/タ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-8a95-0": {
+   "kana": "タ'ンオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-6bb5": {
+   "kana": "ダ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-6bb5": {
+   "kana": "ダンボ'オルノ,/ダ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-6bb5": {
+   "kana": "ヤマ'ミチノ/イワ'オ,/ドオグ'デ/コ'ツコツ/ケズッテ',/ノボル'/カイダンオ'/ツク'ル./カイダンノ',/ダ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-6bb5-0": {
+   "kana": "ダ'ンオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-6696": {
+   "kana": "アタタカ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-6696": {
+   "kana": "ハ'ルワ/アタタカ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-6696": {
+   "kana": "フユ'ノ/ヒナタボ'ッコ./オヒサ'マノ/シタデ',/トモダチトテ'オ/ツナグ'./ポ'カポカ,/アタタカ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-6696-0": {
+   "kana": "アタタカ'イオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5024": {
+   "kana": "ネ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5024": {
+   "kana": "ネダンノ',/ネ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5024": {
+   "kana": "オミセノ'/ヒト'ガ,/シナモノオ'/マッス'グ/ヨ'ク/ミ'テ,/ネフダオ'/ハル'./ネダンノ',/ネ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5024-0": {
+   "kana": "ネオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5b99": {
+   "kana": "チュ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5b99": {
+   "kana": "ウ'チュウノ,/チュ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5b99": {
+   "kana": "ソ'ラノ/オ'オキナ/ヤ'ネノ/ムコ'オエ,/ロケ'ットガ/トンデイク'./ウ'チュウノ,/チュ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5b99-0": {
+   "kana": "チュ'ウオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5fe0": {
+   "kana": "チュ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5fe0": {
+   "kana": "チュウケン'/ハチコ'オノ,/チュ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5fe0": {
+   "kana": "ポ'チワ/マ'イニチ,/ゲ'ンカンデ/マ'ツ./ココ'ロノ/マンナカニ',/ダ'イスキナ/ヒト'./チュウケンノ',/チュ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5fe0-0": {
+   "kana": "チュ'ウオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-8457": {
+   "kana": "チョ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-8457": {
+   "kana": "チョ'シャノ,/チョ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-8457": {
+   "kana": "クサ'バナガ/ダ'イスキナ/ヒト'ガ,/クサ'バナノ/ズカンオカ'イタ./チョ'シャノ,/チョ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-8457-0": {
+   "kana": "チョ'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5e81": {
+   "kana": "チョ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5e81": {
+   "kana": "ケ'ンチョオノ,/チョ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5e81": {
+   "kana": "オ'オキナ/ヤ'ネノ/シタデ',/ミンナ'ノタメニ/ハタラク'/ヒト'タチ./ケ'ンチョオノ,/チョ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5e81-0": {
+   "kana": "チョ'オオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-9802": {
+   "kana": "チョ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-9802": {
+   "kana": "チョオジョ'オノ,/チョ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-9802": {
+   "kana": "ヤマノ'/イチ'バンウエデ,/ハタオタ'テテ,/カオオ'/アゲテ'/バンザ'イ./チョオジョ'オノ,/チョ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-9802-0": {
+   "kana": "チョ'オオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-8178": {
+   "kana": "チョ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-8178": {
+   "kana": "ダ'イチョオノ,/チョ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-8178": {
+   "kana": "ゴハンノ'アト,/カラダノナ'カデ,/ナガ'イ/チョ'オガ/ク'ネクネ/ウゴ'イテ,/コナス'ヨ./チョ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-8178-0": {
+   "kana": "チョ'オオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-6f6e": {
+   "kana": "シオ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-6f6e": {
+   "kana": "シオヒ'ガリノ,/シオ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-6f6e": {
+   "kana": "ア'サ,/ハマベニ'/イク'ト,/ウ'ミノ/ミズガ'ザ/ザアットミ'チテクル./ミチシオノ',/シオ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-6f6e-0": {
+   "kana": "シオ'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-8cc3": {
+   "kana": "チ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-8cc3": {
+   "kana": "デンシャ'チンノ,/チン.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-8cc3": {
+   "kana": "オカ'アサンニ,/オツカイオ'/マカサレタ'./チャントデ'キタラ,/オレエニ'/オダ'チン./オダ'チンノ,/チ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-8cc3-0": {
+   "kana": "チ'ンオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-75db": {
+   "kana": "イタ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-75db": {
+   "kana": "アタマ'ガ/イタ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-75db": {
+   "kana": "カゼオ'/ヒイテ',/フトンデ'/ネテイル'./ズツウデ',/アタマ'ガ/ズ'キズキ./イタ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-75db-0": {
+   "kana": "イタ'イオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-6575": {
+   "kana": "テキ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-6575": {
+   "kana": "ミカタト',/テ'キ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-6575": {
+   "kana": "ケ'ンドオノ/シアイ'./タケノ'ボオオ/カマ'エテ,/マッス'グ/ムキア'ウ/アイテ'ガ,/テキ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-6575-0": {
+   "kana": "テキオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5c55": {
+   "kana": "テン'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5c55": {
+   "kana": "テンラ'ンカイノ,/テ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5c55": {
+   "kana": "オ'オキナヌノオ,/ピント'/ノバ'シテ/ヒロゲル'./ミンナ'ノ/エ'オ/ハッテ',/テンラ'ンカイノ,/テン.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-8a0e": {
+   "kana": "ト'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-8a0e": {
+   "kana": "ト'オロンノ,/ト'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-8a0e": {
+   "kana": "ガッキュ'ウカイデ,/ハ'イト/テ'オ/アゲル'./ミンナ'デ/イ'ケンオ/イイア'ウ./ト'オロンノ,/ト'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-8a0e-0": {
+   "kana": "ト'オオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-515a": {
+   "kana": "ト'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-515a": {
+   "kana": "ヤ'トオト/ヨ'トオノ,/ト'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-515a": {
+   "kana": "オナジ'/カンガ'エノ/ナカマ'ガ,/タテ'モノニ/アツマ'ッテクル./ヨ'トオト/ヤ'トオノ,/ト'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-515a-0": {
+   "kana": "ト'オオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-7cd6": {
+   "kana": "ト'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-7cd6": {
+   "kana": "サト'オノ,/ト'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-7cd6": {
+   "kana": "オバ'アチャント,/オコメオコ'トコト/ニル'./トロ'リト/アマイ'/ミズアメガデ'キタ./サト'オノ,/ト'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-7cd6-0": {
+   "kana": "ト'オオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5c4a": {
+   "kana": "トドケ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5c4a": {
+   "kana": "テガミオ'/トドケ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5c4a": {
+   "kana": "ピ'ンポオン./ユウビンヤサンガ',/ヤ'ネノ/アルイエ'マデ,/ニ'モツオ/トドケ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5c4a-0": {
+   "kana": "トドケルオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-96e3": {
+   "kana": "ムズカシ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-96e3": {
+   "kana": "モンダイガ'/ムズカシ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-96e3": {
+   "kana": "コトリガ',/カ'チカチノ/ツチ'オ/ツ'ンツン./ム'シオ/ト'ルノワ,/ナカナカ'/ムズカシ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-96e3-0": {
+   "kana": "ムズカシ'イオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-4e73": {
+   "kana": "ニュウ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-4e73": {
+   "kana": "ギュウニュウノ',/ニュウ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-4e73": {
+   "kana": "オカ'アサンガ,/ア'カチャンオ/ダ'ッコシテ,/オチチオ'/ノマセ'ル./ギュウニュウノ',/ニュウ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-8a8d": {
+   "kana": "ミトメル'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-8a8d": {
+   "kana": "マケオ'/ミトメル'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-8a8d": {
+   "kana": "カクレ'ンボデ/ミツカッタニ'ンジャ./マ'イッタト/イッテ',/マケオ'/ミトメル'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-8a8d-0": {
+   "kana": "ミトメルオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-7d0d": {
+   "kana": "オサメ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-7d0d": {
+   "kana": "ゼエキンオ'/オサメ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-7d0d": {
+   "kana": "イ'トデ/オ'ッタ/ダイジナ'ヌノ./ク'ラノナカエ/ハコンデ',/キチ'ント/オサメ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-7d0d-0": {
+   "kana": "オサメルオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-8133": {
+   "kana": "ノ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-8133": {
+   "kana": "ノオミ'ソノ,/ノ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-8133": {
+   "kana": "ナゾナゾオ'/カンガ'エル./カミノ'ケノシタ,/アタマノ'ナカデ,/ノ'オガ/ピカ'ット/ハタラク'./ノ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-8133-0": {
+   "kana": "ノ'オオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-6d3e": {
+   "kana": "ハ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-6d3e": {
+   "kana": "ハデ'ノ、ハ'",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-6d3e": {
+   "kana": "ヤマ'カラ/キ'タ/オ'オキナ/カワ'ガ,/エダノヨオニ'/ワカ'レテ/ナガレ'ル./ハデ'ノ,/ハ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-6d3e-0": {
+   "kana": "ハ'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-62dd": {
+   "kana": "オガ'ム.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-62dd": {
+   "kana": "テ'オ/アワ'セテ/オガ'ム.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-62dd": {
+   "kana": "オマイリニキ'タヨ./リョ'オテノヒラオ,/ムネ'ノ/マ'エデ/ピタ'ット/アワ'セテ,/オガ'ム.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-62dd-0": {
+   "kana": "オガムオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-80cc": {
+   "kana": "セ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-80cc": {
+   "kana": "セナカノ',/セ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-80cc": {
+   "kana": "フタリガ',/セナカト'/セナカオ'/ピッタ'リ/クッツケ'ル./カラダノ'/ウシロガワ',/セナカノ',/セ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-80cc-0": {
+   "kana": "セ'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-80ba": {
+   "kana": "ハイ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-80ba": {
+   "kana": "シンゾオト'/ハイ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-80ba": {
+   "kana": "オ'オキク/イ'キオ/スッテ',/シンコ'キュウ./ムネ'ノナカデ,/ミ'ギト/ヒダリニ'/フクラム'./ハイ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-80ba-0": {
+   "kana": "ハイオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-4ff3": {
+   "kana": "ハイ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-4ff3": {
+   "kana": "ハイクノ',/ハ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-4ff3": {
+   "kana": "ブ'タイノ/マクガ',/ミ'ギト/ヒダリニ'/ヒラ'ク./ヒト'ガ/デ'テキテ,/オドケテミセル'./ハイユウノ',/ハイ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-4ff3-0": {
+   "kana": "ハイ'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-73ed": {
+   "kana": "ハ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-73ed": {
+   "kana": "ハ'ンチョオノ,/ハン.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-73ed": {
+   "kana": "キ'ラキラノ/タマオ',/カタナデ'ス/パット'/フタツニ'/ワケ'ル./ワ'ケタ/グル'ウプガ,/ハ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-73ed-0": {
+   "kana": "ハ'ンオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-6669": {
+   "kana": "バン'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-6669": {
+   "kana": "バンゴ'ハンノ,/バ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-6669": {
+   "kana": "オヒサ'マガ/ヤマ'ニ/シズム'./アソンデ'/イタコガ',/イエ'ニ/カ'エル./バンゴ'ハンノ,/バン'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-6669-0": {
+   "kana": "バンオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5426": {
+   "kana": "ヒ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5426": {
+   "kana": "ヒテエノ',/ヒ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5426": {
+   "kana": "ク'イズノ/コタ'エガ/マチガ'ッテイタ./クチオ'/トガラセテ',/ブ'ブウ,/チガウ'ヨ./ヒテエノ',/ヒ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5426-0": {
+   "kana": "ヒ'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-6279": {
+   "kana": "ヒ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-6279": {
+   "kana": "ヒハンノ',/ヒ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-6279": {
+   "kana": "ズ'コオノ/ジカン'./フタツノエ'オ/テ'ニ/モ'ッテ,/ナラベテ'/クラベル'./ヒヒョオノ',/ヒ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-6279-0": {
+   "kana": "ヒオ,'/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-79d8": {
+   "kana": "ヒ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-79d8": {
+   "kana": "ヒミツノ',/ヒ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-79d8": {
+   "kana": "イ'ネノタバノ/カ'ゲデ,/フタリデ'/ユビキ'リ./カナラズ'/ナイショダ'ヨ./ヒミツノ',/ヒ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-79d8-0": {
+   "kana": "ヒ'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-4ff5": {
+   "kana": "タワラ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-4ff5": {
+   "kana": "オコメオ'/イレル',/タワラ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-4ff5": {
+   "kana": "オコメオ'/イレテ',/ソトガワオワ'ラデ/ツツ'ンダ/フクロ'./ヒト'ガ/ヨ'イ/ショト'/カツ'グ./タワラ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-4ff5-0": {
+   "kana": "タワラ'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-8179": {
+   "kana": "ハラ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-8179": {
+   "kana": "ハラペコノ',/ハラ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-8179": {
+   "kana": "オベントオオ'/タクサ'ン/タ'ベタ./カラダノ'/マンナカガ',/ポッコ'リ/フクランダ',/ハラ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-8179-0": {
+   "kana": "ハラ'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-596e": {
+   "kana": "フン'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-596e": {
+   "kana": "コオフンノ',/フン'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-596e": {
+   "kana": "タンボニオ'リタ/トリガ',/ツバサオオ'オキク/ヒロゲテ',/バ'サバサ/トビタ'ツ./コオフンノ',/フン'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-596e-0": {
+   "kana": "フ'ンオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-4e26": {
+   "kana": "ナラブ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-4e26": {
+   "kana": "イチ'レツニ/ナラブ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-4e26": {
+   "kana": "ヒト'リガ/ジ'メンニ/タ'ツ./トナリニ'/モオ'/ヒト'リガ/タ'ツ./ヨコニ'/ピッタ'リ,/ナラブ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-965b": {
+   "kana": "ヘ'エ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-965b": {
+   "kana": "テンノオヘ'エカノ,/ヘ'エ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-965b": {
+   "kana": "オカ'ノウエノ/オシ'ロエ,/ツチ'オ/ナラベテ'/ツンダ',/タカ'イカイダンオ/ノボル'./ヘ'イカノ,/ヘ'エ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-965b-0": {
+   "kana": "ヘ'エオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-9589": {
+   "kana": "シメ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-9589": {
+   "kana": "ド'アオ/シメ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-9589": {
+   "kana": "ヨ'ルニ/ナ'ッタ./モ'ンノ/トビラオ'/ギイ'ット/シ'メテ,/カンヌ'キオ/サ'ス./シッカ'リ/シメ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-9589-0": {
+   "kana": "シメルオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-7247": {
+   "kana": "カタ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-7247": {
+   "kana": "カタ'ホオノ,/カタ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-7247": {
+   "kana": "マルタオ',/タテニ'/マップ'タツ./ワカ'レタ/ミギガワノ',/カタ'ホオノ/カタチ'./カタ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-88dc": {
+   "kana": "オギナ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-88dc": {
+   "kana": "タリナ'イブンオ/オギナ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-88dc": {
+   "kana": "ズボ'ンニ/アナ'ガ/アイチャッタ'./ヌ'ノオ/アテテ',/チ'クチク/ヌ'ウ./タリナイトコロ'オ,/オギナ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-88dc-0": {
+   "kana": "オギナウオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-66ae": {
+   "kana": "クレル'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-66ae": {
+   "kana": "ヒガ'/クレル'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-66ae": {
+   "kana": "ユウグレノ'/クサハラ'./オヒサ'マガ,/クサ'ノ/ムコ'オエ/シズンデイク'./ヒ'ガ/クレル'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-66ae-0": {
+   "kana": "クレルオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5b9d": {
+   "kana": "タカラ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5b9d": {
+   "kana": "タカラ'バコノ,/タカラ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5b9d": {
+   "kana": "ヤ'ネノ/シタノ'/ハコニ',/キ'ラキラ/ヒカ'ル/タマオ',/ダイジ'ニ/シマッテオク'./タカラ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5b9d-0": {
+   "kana": "タカラ'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-8a2a": {
+   "kana": "タズネ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-8a2a": {
+   "kana": "トモダチノ'/イエ'オ/タズネ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-8a2a": {
+   "kana": "コンニチワ',/トア'イサツ./アッチ'ノホオ,/コッチ'ノホオノ/イエオ',/ジュンバンニ'/タズネ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-8a2a-0": {
+   "kana": "タズネルオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-4ea1": {
+   "kana": "ボ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-4ea1": {
+   "kana": "トオボオノ',/ボ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-4ea1": {
+   "kana": "ハ'ムスタアガ,/ケエジカラ'/ニゲダ'シタ./カベノ'/ウシロニ'/カク'レテ,/ミエ'ナイ./トオボオノ',/ボ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5fd8": {
+   "kana": "ワスレル'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5fd8": {
+   "kana": "シュクダイオ'/ワスレル'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5fd8": {
+   "kana": "ア'メノ/ア'サ./ココロ'カラ,/カサ'ノコトガ/スウット'/キエテ'/ナクナッタ'./ワスレル'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5fd8-0": {
+   "kana": "ワスレルオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-68d2": {
+   "kana": "ボオ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-68d2": {
+   "kana": "テツボオノ',/ボ'ウ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-68d2": {
+   "kana": "ウンド'オカイノ/ボオタ'イソオ./ナガ'イ/キ'ノ/ボオオ',/リョオテデ'/グット'/モチアゲル'./ボオ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-68d2-0": {
+   "kana": "ボオオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-679a": {
+   "kana": "マ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-679a": {
+   "kana": "イチ'マイノ,/マイ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-679a": {
+   "kana": "コドモガ',/ボオデキ'オ/ツ'ンツン./ハッパガ'/イチ'マイ,/ニ'マイト/オ'チテキタ./マ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-679a-0": {
+   "kana": "マ'イオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5e55": {
+   "kana": "マク'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5e55": {
+   "kana": "ブ'タイノ,/マク'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5e55": {
+   "kana": "ガクゲ'エカイノ/オワリ'./ユウヒガ'/シズムヨ'オニ,/ヌノノ'/マク'ガ/スウット'/オリ'ル./マク'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5e55-0": {
+   "kana": "マク'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5bc6": {
+   "kana": "ミ'ツ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5bc6": {
+   "kana": "ヒミツノ',/ミ'ツ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5bc6": {
+   "kana": "ヤマ'ノ/オク'ノ,/ヒッソ'リシタ/バショニ',/ミンナ'デ/ヒミツキ'チオ/ツク'ッタ./ヒミツノ',/ミ'ツ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5bc6-0": {
+   "kana": "ミ'ツオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-76df": {
+   "kana": "メ'エ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-76df": {
+   "kana": "ニ'チ/エエド'オメエノ,/メエ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-76df": {
+   "kana": "アカル'イ/オヒサ'マノ/シタ'./オサラオ'/カコンデ',/ズット'/ナカマ'ダヨト/チカウ'./ドオメエノ',/メ'エ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-76df-0": {
+   "kana": "メ'エオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-6a21": {
+   "kana": "モ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-6a21": {
+   "kana": "モヨオノ',/モ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-6a21": {
+   "kana": "キ'ノ/イ'タニ,/クサ'ハラニ/シズム'/ユウヒノ'/モヨオオ',/コ'ツコツ/ホ'ル./モヨオノ',/モ.'",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-6a21-0": {
+   "kana": "モ'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-8a33": {
+   "kana": "ヤ'ク.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-8a33": {
+   "kana": "ホンヤクノ',/ヤ'ク.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-8a33": {
+   "kana": "エエゴノ'/コトバ'オ,/モノサ'シデ/ハカ'ッテ,/ピッタ'リノ/ニホンゴニ'./ホンヤクノ',/ヤ'ク.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-8a33-0": {
+   "kana": "ヤ'クオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-90f5": {
+   "kana": "ユウ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-90f5": {
+   "kana": "ユウビンノ',/ユウ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-90f5": {
+   "kana": "ユウビンヤサンガ',/クニノ'/ハシッコノ'/マチ'マデ,/テガミオ'/ツギ'ツギ/トドケ'ル./ユウビンノ',/ユウ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-90f5-0": {
+   "kana": "ユウ'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-512a": {
+   "kana": "ヤサシイ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-512a": {
+   "kana": "トモダチニ'/ヤサシイ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-512a": {
+   "kana": "コロンデ'/シンパイソ'オナ/トモダチ'./ソット'/ヨリソ'ッテ,/コ'エオ/カケ'ル./ヤサシイ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-512a-0": {
+   "kana": "ヤサシイオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-9810": {
+   "kana": "アズケ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-9810": {
+   "kana": "オカネオ'/アズケ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-9810": {
+   "kana": "リョコオニ'/イク'/ヨテエ'./トナリノ'/オバサンニ'/アタマ'オ/サ'ゲテ,/イヌ'オ/アズケ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-9810-0": {
+   "kana": "アズケルオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5e7c": {
+   "kana": "オサナ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5e7c": {
+   "kana": "オトオト'ワ/マ'ダ/オサナ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5e7c": {
+   "kana": "チ'イサナ/オトオト'ガ,/タ'コノ/イ'トオ/ヒッパ'ル./チカラ'ワ/マ'ダ/チイサ'イ./オサナ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5e7c-0": {
+   "kana": "オサナ'イオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-6b32": {
+   "kana": "ホシ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-6b32": {
+   "kana": "オモ'チャガ/ホシ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-6b32": {
+   "kana": "タニ'ノ/ムコ'オニ,/オイシソ'オナ/リンゴ'./クチオア'アント/アケテ',/ジットミ'ル./ホシ'イ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-6b32-0": {
+   "kana": "ホシ'イオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-7fcc": {
+   "kana": "ヨク'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-7fcc": {
+   "kana": "ヨクジツノ',/ヨ'ク.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-7fcc": {
+   "kana": "ヒナ'ドリガ,/ハネオ'/ヒロゲテタ'ッタ./ツギノ'ヒノ/ア'サ,/トビタ'ツヨ./ヨクジツノ',/ヨク'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-7fcc-0": {
+   "kana": "ヨクオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-4e71": {
+   "kana": "ミダレ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-4e71": {
+   "kana": "レ'ツガ/ミダレ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-4e71": {
+   "kana": "コイヌガ',/シタ'オ/ペロ'ット/ダ'シテ/カケコ'ンダ./マッス'グナ/レ'ツガ,/ク'ネクネ/ミダレ'ル.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-4e71-0": {
+   "kana": "ミダレルオ',/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5375": {
+   "kana": "タマ'ゴ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5375": {
+   "kana": "ニワトリノ',/タマ'ゴ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5375": {
+   "kana": "イケ'ニ,/プ'ルプルノ/フクロ'ガ/フタツ'./ナ'カニ/クロ'イ/ツ'ブガ/ポツ'ン./カエルノ'/タマ'ゴ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-89a7": {
+   "kana": "ラ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-89a7": {
+   "kana": "カンラ'ンシャノ,/ラ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-89a7": {
+   "kana": "カンラ'ンシャノ/テッペ'ン./ウエカラ'/ミオロス'ト,/マチ'ガ/ゼ'ンブ/ミエ'ル./カンラ'ンシャノ,/ラ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-89a7-0": {
+   "kana": "ラ'ンオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-88cf": {
+   "kana": "ウラ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-88cf": {
+   "kana": "オモテ'ト/ウラ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-88cf": {
+   "kana": "オジ'イチャンノ/キモノオ',/ウラガ'エシテミタ./フル'サトノ/サトノエ'ガ,/カク'レテイタ./ウラ'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-88cf-0": {
+   "kana": "ウラ'オ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-5f8b": {
+   "kana": "リ'ツ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-5f8b": {
+   "kana": "ホオリツノ',/リ'ツ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-5f8b": {
+   "kana": "ロオカノ'/キマリ'./ハシラ'ナイト,/フデデオ'オキク/カ'イテハル./ホオリツノ',/リ'ツ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-5f8b-0": {
+   "kana": "リ'ツオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-81e8": {
+   "kana": "リ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-81e8": {
+   "kana": "リンジノ',/リン'.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-81e8": {
+   "kana": "オマツリノ'/リンジノ'/オミセ'./ナランダ'/シナモノオ',/ウエカラ'/ノゾキコ'ム./リンジノ',/リ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-81e8-0": {
+   "kana": "リ'ンオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-6717": {
+   "kana": "ロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-6717": {
+   "kana": "ロオドクノ',/ロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-6717": {
+   "kana": "マンマルノ'/ツキ'ガ/アカル'イ/ヨ'ル./ヨ'ク/ト'オル/ヨ'イ/コ'エデ,/シオヨ'ム./ロオドクノ',/ロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-6717-0": {
+   "kana": "ロ'オオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
+  },
+  "word-8ad6": {
+   "kana": "ロ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "cue-8ad6": {
+   "kana": "ギ'ロンノ,/ロ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "explain-8ad6": {
+   "kana": "ガッキュ'ウカイデ,/ミンナ'ノ/イ'ケンオ/フダニカ'イテ,/ジュンバンニ'/ナラベル'./ギ'ロンノ,/ロ'ン.",
+   "skipped": false,
+   "diffs": []
+  },
+  "goal-8ad6-0": {
+   "kana": "ロ'ンオ,/ツクロ'オ.",
+   "skipped": false,
+   "diffs": []
   }
  }
 }

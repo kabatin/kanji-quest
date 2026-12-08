@@ -159,6 +159,7 @@ describe('保護者向けの集計', () => {
       { grade: 3, learned: 0, total: 200 },
       { grade: 4, learned: 0, total: 202 },
       { grade: 5, learned: 0, total: 193 },
+      { grade: 6, learned: 0, total: 191 },
     ])
     expect(reviewStats({ 木: { due: DAY, step: 5 }, 山: { due: '2026-12-01', step: 1 } }, DAY)).toEqual({ due: 1, mastered: 1, scheduled: 2 })
   })

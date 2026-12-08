@@ -87,10 +87,10 @@ describe('level', () => {
 })
 
 describe('stages', () => {
-  it('835字を5字ずつ(4年生の最後の2ステージだけ6字、5年生の最後のステージだけ3字)167ステージ、8ステージずつ21エリアに分ける', () => {
-    expect(AREAS).toHaveLength(21)
-    expect(ALL_STAGES).toHaveLength(167)
-    const expectedSize = (i: number) => (i === 126 || i === 127 ? STAGE_SIZE + 1 : i === 166 ? 3 : STAGE_SIZE)
+  it('1026字を5字ずつ(4年生の最後の2ステージだけ6字、5年生の最後のステージだけ3字、6年生の最後のステージだけ6字)205ステージ、8ステージずつ26エリアに分ける', () => {
+    expect(AREAS).toHaveLength(26)
+    expect(ALL_STAGES).toHaveLength(205)
+    const expectedSize = (i: number) => (i === 126 || i === 127 ? STAGE_SIZE + 1 : i === 166 ? 3 : i === 204 ? STAGE_SIZE + 1 : STAGE_SIZE)
     ALL_STAGES.forEach((stage, i) => expect(stage.kanji).toHaveLength(expectedSize(i)))
     expect(new Set(ALL_STAGES.flatMap((s) => s.kanji)).size).toBe(KANJI.length)
   })
@@ -103,6 +103,8 @@ describe('stages', () => {
     expect(sizes(202)).toEqual([...Array.from({ length: 38 }, () => 5), 6, 6])
     // 5年生の 193字: 38ステージは 5字、さいごの 1ステージだけ 3字(39ステージ = 5エリア。さいごの エリアは 7ステージ)
     expect(sizes(193)).toEqual([...Array.from({ length: 38 }, () => 5), 3])
+    // 6年生の 191字: 37ステージは 5字、さいごの 1ステージだけ 6字(38ステージ = 5エリア。さいごの エリアは 6ステージ)
+    expect(sizes(191)).toEqual([...Array.from({ length: 37 }, () => 5), 6])
     expect(sizes(11)).toEqual([5, 6])
     // 3字より多い はんぱ は、そのまま 1つの ステージ
     expect(sizes(13)).toEqual([5, 5, 3])
@@ -118,7 +120,8 @@ describe('stages', () => {
     expect(ALL_STAGES.slice(16, 48).every((s) => s.kanji.every((c) => grade(c) === 2))).toBe(true)
     expect(ALL_STAGES.slice(48, 88).every((s) => s.kanji.every((c) => grade(c) === 3))).toBe(true)
     expect(ALL_STAGES.slice(88, 128).every((s) => s.kanji.every((c) => grade(c) === 4))).toBe(true)
-    expect(ALL_STAGES.slice(128).every((s) => s.kanji.every((c) => grade(c) === 5))).toBe(true)
+    expect(ALL_STAGES.slice(128, 167).every((s) => s.kanji.every((c) => grade(c) === 5))).toBe(true)
+    expect(ALL_STAGES.slice(167).every((s) => s.kanji.every((c) => grade(c) === 6))).toBe(true)
     expect(ALL_STAGES[0].kanji).toContain('一')
     const strokesOf = (char: string) => fullGlyph(char).strokes.length
     const first = ALL_STAGES.slice(0, 16).flatMap((s) => s.kanji).map(strokesOf)
@@ -171,7 +174,7 @@ describe('stages', () => {
   })
 
   it('ステージもエリアも学年ごとに分かれている', () => {
-    expect(AREAS.map((a) => a.grade)).toEqual([1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5])
+    expect(AREAS.map((a) => a.grade)).toEqual([1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 6, 6, 6, 6, 6])
     expect(stagesOfGrade(AREAS, 1)).toHaveLength(16)
     expect(stagesOfGrade(AREAS, 2).every((s) => s.grade === 2)).toBe(true)
     expect(stagesOfGrade(AREAS, 3)).toHaveLength(40)
@@ -180,6 +183,8 @@ describe('stages', () => {
     expect(stagesOfGrade(AREAS, 4).every((s) => s.grade === 4)).toBe(true)
     expect(stagesOfGrade(AREAS, 5)).toHaveLength(39)
     expect(stagesOfGrade(AREAS, 5).every((s) => s.grade === 5)).toBe(true)
+    expect(stagesOfGrade(AREAS, 6)).toHaveLength(38)
+    expect(stagesOfGrade(AREAS, 6).every((s) => s.grade === 6)).toBe(true)
   })
 
   it('そつぎょうしけん は、学年の字を全部学び、ボスを全部たおすと開く', () => {
@@ -217,7 +222,7 @@ describe('stages', () => {
     expect(nextStep(AREAS, grade1Kanji, grade1)).toEqual({ kind: 'exam', grade: 1, areaIndex: 1 })
     expect(nextStep(AREAS, grade1Kanji, { ...grade1, [examId(1)]: 'd' })).toMatchObject({ kind: 'learn', stage: ALL_STAGES[16] })
     const everything = ALL_STAGES.flatMap((s) => s.kanji)
-    const allCleared = Object.fromEntries([...AREAS.flatMap((a) => a.bosses.map((b) => b.id)), examId(1), examId(2), examId(3), examId(4), examId(5)].map((id) => [id, 'd']))
+    const allCleared = Object.fromEntries([...AREAS.flatMap((a) => a.bosses.map((b) => b.id)), examId(1), examId(2), examId(3), examId(4), examId(5), examId(6)].map((id) => [id, 'd']))
     expect(nextStep(AREAS, everything, allCleared)).toEqual({ kind: 'done' })
   })
 

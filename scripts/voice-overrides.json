@@ -11491,6 +11491,2726 @@
   "explain-5c5e": {
    "kind": "text",
    "value": "いもむしが、屋根の 下に 入って きた。今日から、この チームの 仲間。所属の、ぞく。"
+  },
+  "word-80c3": {
+   "kind": "text",
+   "value": "胃。"
+  },
+  "cue-80c3": {
+   "kind": "text",
+   "value": "胃袋の、い。"
+  },
+  "explain-80c3": {
+   "kind": "text",
+   "value": "ご飯を ぱくぱく。からだの 中の ふくろに、ご飯が たまるよ。胃袋の、胃。"
+  },
+  "goal-80c3-0": {
+   "kind": "text",
+   "value": "胃を、つくろう。"
+  },
+  "word-7570": {
+   "kind": "text",
+   "value": "異なる。"
+  },
+  "cue-7570": {
+   "kind": "text",
+   "value": "意見が異なる。"
+  },
+  "explain-7570": {
+   "kind": "text",
+   "value": "節分の ひ。おにの お面を かぶって、両手を 上げる。いつもと 姿が 異なる。"
+  },
+  "goal-7570-0": {
+   "kind": "text",
+   "value": "異なるを、つくろう。"
+  },
+  "cue-907a": {
+   "kind": "text",
+   "value": "世界遺産の、い。"
+  },
+  "explain-907a": {
+   "kind": "text",
+   "value": "子どもが、昔の 道を たどると、だれかが 残した たからが あった。世界遺産の、い。"
+  },
+  "word-57df": {
+   "kind": "text",
+   "value": "域。"
+  },
+  "cue-57df": {
+   "kind": "text",
+   "value": "地域の、いき。"
+  },
+  "explain-57df": {
+   "kind": "text",
+   "value": "みんなで、つちに なわを はって、場所を くぎる。ここから ここまで。地域の、域。"
+  },
+  "goal-57df-0": {
+   "kind": "text",
+   "value": "域を、つくろう。"
+  },
+  "cue-5b87": {
+   "kind": "text",
+   "value": "宇宙の、う。"
+  },
+  "explain-5b87": {
+   "kind": "text",
+   "value": "屋根の はしっこ、のきの したから、夜空を 見上げる。星が いっぱい。宇宙の、う。"
+  },
+  "word-6620": {
+   "kind": "text",
+   "value": "映る。"
+  },
+  "cue-6620": {
+   "kind": "text",
+   "value": "鏡に映る。"
+  },
+  "explain-6620": {
+   "kind": "text",
+   "value": "朝日が、窓から さしこむ。鏡の 真ん中に、自分の 顔が くっきり 映る。"
+  },
+  "goal-6620-0": {
+   "kind": "text",
+   "value": "映るを、つくろう。"
+  },
+  "word-5ef6": {
+   "kind": "text",
+   "value": "延びる。"
+  },
+  "cue-5ef6": {
+   "kind": "text",
+   "value": "試合が延びる。"
+  },
+  "explain-5ef6": {
+   "kind": "text",
+   "value": "旅人が、足で てくてく 歩く。長い 道が、どこまでも 延びる。"
+  },
+  "goal-5ef6-0": {
+   "kind": "text",
+   "value": "延びるを、つくろう。"
+  },
+  "word-6cbf": {
+   "kind": "text",
+   "value": "沿う。"
+  },
+  "cue-6cbf": {
+   "kind": "text",
+   "value": "川に沿う。"
+  },
+  "explain-6cbf": {
+   "kind": "text",
+   "value": "川の 水が 流れて いく。カヌーが、流れに 沿って すいすい 進む。川に 沿う。"
+  },
+  "goal-6cbf-0": {
+   "kind": "text",
+   "value": "沿うを、つくろう。"
+  },
+  "word-6069": {
+   "kind": "text",
+   "value": "恩。"
+  },
+  "cue-6069": {
+   "kind": "text",
+   "value": "恩返しの、おん。"
+  },
+  "explain-6069": {
+   "kind": "text",
+   "value": "ねむる 子どもに、ふとんを かけて くれた、やさしい 心。ありがとう。恩返しの、恩。"
+  },
+  "goal-6069-0": {
+   "kind": "text",
+   "value": "恩を、つくろう。"
+  },
+  "word-6211": {
+   "kind": "text",
+   "value": "我。"
+  },
+  "cue-6211": {
+   "kind": "text",
+   "value": "我々の、われ。"
+  },
+  "explain-6211": {
+   "kind": "text",
+   "value": "ぎざぎざの 歯の、のこぎりの 形。その 字を 借りて、自分の ことを 言う。我。"
+  },
+  "word-7070": {
+   "kind": "text",
+   "value": "灰。"
+  },
+  "cue-7070": {
+   "kind": "text",
+   "value": "灰色の、はい。"
+  },
+  "explain-7070": {
+   "kind": "text",
+   "value": "キャンプの たき火が、燃えつきた。冷えた 燃えかすを、手で そっと すくう。灰色の、灰。"
+  },
+  "goal-7070-0": {
+   "kind": "text",
+   "value": "灰を、つくろう。"
+  },
+  "cue-62e1": {
+   "kind": "text",
+   "value": "拡大の、かく。"
+  },
+  "explain-62e1": {
+   "kind": "text",
+   "value": "子どもが、たたんだ 地図を、手で ばさっと 広げる。大きく 広がった。拡大の、かく。"
+  },
+  "word-9769": {
+   "kind": "text",
+   "value": "革。"
+  },
+  "cue-9769": {
+   "kind": "text",
+   "value": "革靴の、かわ。"
+  },
+  "explain-9769": {
+   "kind": "text",
+   "value": "動物の 皮を、ぴんと 広げて ほす。なめして、くつや かばんに するよ。革。"
+  },
+  "word-95a3": {
+   "kind": "text",
+   "value": "閣。"
+  },
+  "cue-95a3": {
+   "kind": "text",
+   "value": "金閣寺の、かく。"
+  },
+  "explain-95a3": {
+   "kind": "text",
+   "value": "大きな 門を くぐると、おくに きんいろの 建物。金閣寺の、閣。"
+  },
+  "goal-95a3-0": {
+   "kind": "text",
+   "value": "閣を、つくろう。"
+  },
+  "word-5272": {
+   "kind": "text",
+   "value": "割る。"
+  },
+  "cue-5272": {
+   "kind": "text",
+   "value": "スイカを割る。"
+  },
+  "explain-5272": {
+   "kind": "text",
+   "value": "夏休み。しま模様の スイカを、包丁で ぱかっと 二つに 割る。"
+  },
+  "word-682a": {
+   "kind": "text",
+   "value": "株。"
+  },
+  "cue-682a": {
+   "kind": "text",
+   "value": "切り株の、かぶ。"
+  },
+  "explain-682a": {
+   "kind": "text",
+   "value": "きこりが、きを 切った。残った 根元に、うさぎが ちょこんと すわる。切り株の、株。"
+  },
+  "goal-682a-0": {
+   "kind": "text",
+   "value": "株を、つくろう。"
+  },
+  "word-5e72": {
+   "kind": "text",
+   "value": "干す。"
+  },
+  "cue-5e72": {
+   "kind": "text",
+   "value": "洗濯物を干す。"
+  },
+  "explain-5e72": {
+   "kind": "text",
+   "value": "庭に ぼうを 立てて、横に さおを わたす。洗濯物を、お日さまで 干す。"
+  },
+  "word-5dfb": {
+   "kind": "text",
+   "value": "巻く。"
+  },
+  "cue-5dfb": {
+   "kind": "text",
+   "value": "マフラーを巻く。"
+  },
+  "explain-5dfb": {
+   "kind": "text",
+   "value": "両手で、ご飯と のりを くるくる。うずまきの 巻きずしが できた。くるくる 巻く。"
+  },
+  "goal-5dfb-0": {
+   "kind": "text",
+   "value": "巻くを、つくろう。"
+  },
+  "cue-770b": {
+   "kind": "text",
+   "value": "看板の、かん。"
+  },
+  "explain-770b": {
+   "kind": "text",
+   "value": "まぶしいな。手を 目の 上に かざして、遠くの 看板を じっと 見る。看板の、かん。"
+  },
+  "word-7c21": {
+   "kind": "text",
+   "value": "簡。"
+  },
+  "cue-7c21": {
+   "kind": "text",
+   "value": "簡単の、かん。"
+  },
+  "explain-7c21": {
+   "kind": "text",
+   "value": "昔は、紙が なかった。細い 竹の ふだに、短く 字を 書いた。簡単の、簡。"
+  },
+  "goal-7c21-0": {
+   "kind": "text",
+   "value": "簡を、つくろう。"
+  },
+  "word-5371": {
+   "kind": "text",
+   "value": "危ない。"
+  },
+  "cue-5371": {
+   "kind": "text",
+   "value": "がけの上は危ない。"
+  },
+  "explain-5371": {
+   "kind": "text",
+   "value": "子どもが、高い がけの 上に 登った。おりて おいで、危ない。"
+  },
+  "goal-5371-0": {
+   "kind": "text",
+   "value": "危ないを、つくろう。"
+  },
+  "word-673a": {
+   "kind": "text",
+   "value": "机。"
+  },
+  "cue-673a": {
+   "kind": "text",
+   "value": "学校の机。"
+  },
+  "explain-673a": {
+   "kind": "text",
+   "value": "きの 板に、あしを つけた 台。いすに すわって、勉強するよ。机。"
+  },
+  "goal-673a-0": {
+   "kind": "text",
+   "value": "机を、つくろう。"
+  },
+  "word-63ee": {
+   "kind": "text",
+   "value": "揮。"
+  },
+  "cue-63ee": {
+   "kind": "text",
+   "value": "指揮者の、き。"
+  },
+  "explain-63ee": {
+   "kind": "text",
+   "value": "指揮者が、手で タクトを ふる。大勢の 演奏が、一つに なる。指揮者の、揮。"
+  },
+  "goal-63ee-0": {
+   "kind": "text",
+   "value": "揮を、つくろう。"
+  },
+  "cue-8cb4": {
+   "kind": "text",
+   "value": "貴重品の、き。"
+  },
+  "explain-8cb4": {
+   "kind": "text",
+   "value": "かいは 昔の お金。かごに いっぱいの かいは、とても 大切。貴重品の、き。"
+  },
+  "word-7591": {
+   "kind": "text",
+   "value": "疑う。"
+  },
+  "cue-7591": {
+   "kind": "text",
+   "value": "本当かなと疑う。"
+  },
+  "explain-7591": {
+   "kind": "text",
+   "value": "つえを ついた 旅人が、分かれ道で 立ち止まる。こっちで いいのかな。疑う。"
+  },
+  "word-5438": {
+   "kind": "text",
+   "value": "吸う。"
+  },
+  "cue-5438": {
+   "kind": "text",
+   "value": "息を吸う。"
+  },
+  "explain-5438": {
+   "kind": "text",
+   "value": "ストローを 口に くわえて、冷たい ジュースを、きゅーっと 吸う。"
+  },
+  "goal-5438-0": {
+   "kind": "text",
+   "value": "吸うを、つくろう。"
+  },
+  "word-4f9b": {
+   "kind": "text",
+   "value": "供える。"
+  },
+  "cue-4f9b": {
+   "kind": "text",
+   "value": "お花を供える。"
+  },
+  "explain-4f9b": {
+   "kind": "text",
+   "value": "お月見の よる。男の 子が、両手で おだんごを 差し出して、供える。"
+  },
+  "goal-4f9b-0": {
+   "kind": "text",
+   "value": "供えるを、つくろう。"
+  },
+  "word-80f8": {
+   "kind": "text",
+   "value": "胸。"
+  },
+  "cue-80f8": {
+   "kind": "text",
+   "value": "どきどきする胸。"
+  },
+  "explain-80f8": {
+   "kind": "text",
+   "value": "かけっこで ゴール。体の 前を、両手で そっと つつむと、どきどき。胸。"
+  },
+  "goal-80f8-0": {
+   "kind": "text",
+   "value": "胸を、つくろう。"
+  },
+  "cue-90f7": {
+   "kind": "text",
+   "value": "故郷の、きょう。"
+  },
+  "explain-90f7": {
+   "kind": "text",
+   "value": "夏休み、ふるさとの 町に 帰って、みんなで ごちそうを かこむ。故郷の、きょう。"
+  },
+  "word-52e4": {
+   "kind": "text",
+   "value": "勤める。"
+  },
+  "cue-52e4": {
+   "kind": "text",
+   "value": "会社に勤める。"
+  },
+  "explain-52e4": {
+   "kind": "text",
+   "value": "お姉さんは、花屋さんで、すみれの はちを、力いっぱい 運ぶ。お店に 勤める。"
+  },
+  "goal-52e4-0": {
+   "kind": "text",
+   "value": "勤めるを、つくろう。"
+  },
+  "word-7b4b": {
+   "kind": "text",
+   "value": "筋。"
+  },
+  "explain-7b4b": {
+   "kind": "text",
+   "value": "竹には、まっすぐな すじ。うでに 力を 入れると、うでにも 筋。"
+  },
+  "goal-7b4b-0": {
+   "kind": "text",
+   "value": "筋を、つくろう。"
+  },
+  "word-7cfb": {
+   "kind": "text",
+   "value": "系。"
+  },
+  "cue-7cfb": {
+   "kind": "text",
+   "value": "太陽系の、けい。"
+  },
+  "explain-7cfb": {
+   "kind": "text",
+   "value": "天井の フックから、糸で 星を つないで、つるす。太陽系の、系。"
+  },
+  "goal-7cfb-0": {
+   "kind": "text",
+   "value": "系を、つくろう。"
+  },
+  "word-656c": {
+   "kind": "text",
+   "value": "敬う。"
+  },
+  "cue-656c": {
+   "kind": "text",
+   "value": "お年寄りを敬う。"
+  },
+  "explain-656c": {
+   "kind": "text",
+   "value": "敬老の ひ。おばあちゃんの 前に かしこまって、かたを とんとん。敬う。"
+  },
+  "goal-656c-0": {
+   "kind": "text",
+   "value": "敬うを、つくろう。"
+  },
+  "word-8b66": {
+   "kind": "text",
+   "value": "警。"
+  },
+  "cue-8b66": {
+   "kind": "text",
+   "value": "警察の、けい。"
+  },
+  "explain-8b66": {
+   "kind": "text",
+   "value": "おまわりさんが、言葉で、危ないよと 知らせる。みんな 気を つける。警察の、警。"
+  },
+  "goal-8b66-0": {
+   "kind": "text",
+   "value": "警を、つくろう。"
+  },
+  "word-5287": {
+   "kind": "text",
+   "value": "劇。"
+  },
+  "cue-5287": {
+   "kind": "text",
+   "value": "学芸会の、げき。"
+  },
+  "explain-5287": {
+   "kind": "text",
+   "value": "学芸会で、とらと ぶたの おめんを かぶり、紙の かたなで ちゃんばら。劇。"
+  },
+  "goal-5287-0": {
+   "kind": "text",
+   "value": "劇を、つくろう。"
+  },
+  "word-6fc0": {
+   "kind": "text",
+   "value": "激しい。"
+  },
+  "cue-6fc0": {
+   "kind": "text",
+   "value": "雨が激しい。"
+  },
+  "goal-6fc0-0": {
+   "kind": "text",
+   "value": "激しいを、つくろう。"
+  },
+  "word-7a74": {
+   "kind": "text",
+   "value": "穴。"
+  },
+  "cue-7a74": {
+   "kind": "text",
+   "value": "もぐらの穴。"
+  },
+  "word-5238": {
+   "kind": "text",
+   "value": "券。"
+  },
+  "cue-5238": {
+   "kind": "text",
+   "value": "入場券の、けん。"
+  },
+  "explain-5238": {
+   "kind": "text",
+   "value": "昔は、木の ふだに かたなで きざみを 入れて、約束の しるし。入場券の、券。"
+  },
+  "goal-5238-0": {
+   "kind": "text",
+   "value": "券を、つくろう。"
+  },
+  "word-7d79": {
+   "kind": "text",
+   "value": "絹。"
+  },
+  "cue-7d79": {
+   "kind": "text",
+   "value": "蚕が作る絹。"
+  },
+  "explain-7d79": {
+   "kind": "text",
+   "value": "蚕が、口から 細い 糸を はく。その 糸で 織った、つやつやの ぬの。絹。"
+  },
+  "goal-7d79-0": {
+   "kind": "text",
+   "value": "絹を、つくろう。"
+  },
+  "word-6a29": {
+   "kind": "text",
+   "value": "権。"
+  },
+  "cue-6a29": {
+   "kind": "text",
+   "value": "権利の、けん。"
+  },
+  "explain-6a29": {
+   "kind": "text",
+   "value": "森の 木の 上で、鳥たちが 羽を あげて 選挙。みんなが 持つ、権利の、権。"
+  },
+  "goal-6a29-0": {
+   "kind": "text",
+   "value": "権を、つくろう。"
+  },
+  "word-61b2": {
+   "kind": "text",
+   "value": "憲。"
+  },
+  "cue-61b2": {
+   "kind": "text",
+   "value": "憲法記念日の、けん。"
+  },
+  "explain-61b2": {
+   "kind": "text",
+   "value": "大きな 屋根の 下に 集まって、心を こめて 決めた、国の きまり。憲法の、憲。"
+  },
+  "goal-61b2-0": {
+   "kind": "text",
+   "value": "憲を、つくろう。"
+  },
+  "word-6e90": {
+   "kind": "text",
+   "value": "源。"
+  },
+  "cue-6e90": {
+   "kind": "text",
+   "value": "川の源。"
+  },
+  "explain-6e90": {
+   "kind": "text",
+   "value": "探検隊が 山を 登ると、がけの 下から 水が わき出て いた。川の、源。"
+  },
+  "goal-6e90-0": {
+   "kind": "text",
+   "value": "源を、つくろう。"
+  },
+  "word-53b3": {
+   "kind": "text",
+   "value": "厳しい。"
+  },
+  "cue-53b3": {
+   "kind": "text",
+   "value": "寒さが厳しい。"
+  },
+  "explain-53b3": {
+   "kind": "text",
+   "value": "山登りの お兄さんが、岩の がけを 勇敢に 登る。冬の 寒さが、厳しい。"
+  },
+  "goal-53b3-0": {
+   "kind": "text",
+   "value": "厳しいを、つくろう。"
+  },
+  "cue-5df1": {
+   "kind": "text",
+   "value": "自己紹介の、こ。"
+  },
+  "word-547c": {
+   "kind": "text",
+   "value": "呼ぶ。"
+  },
+  "cue-547c": {
+   "kind": "text",
+   "value": "名前を呼ぶ。"
+  },
+  "explain-547c": {
+   "kind": "text",
+   "value": "公園の むこうに 友だち。口に 手を 当てて、おーいと 大きな 声で、呼ぶ。"
+  },
+  "goal-547c-0": {
+   "kind": "text",
+   "value": "呼ぶを、つくろう。"
+  },
+  "word-8aa4": {
+   "kind": "text",
+   "value": "誤る。"
+  },
+  "cue-8aa4": {
+   "kind": "text",
+   "value": "使い方を誤る。"
+  },
+  "goal-8aa4-0": {
+   "kind": "text",
+   "value": "誤るを、つくろう。"
+  },
+  "explain-540e": {
+   "kind": "text",
+   "value": "お城の 窓から、おきさきさまが、口を ひらいて ごあいさつ。おきさきの、こう。"
+  },
+  "word-5b5d": {
+   "kind": "text",
+   "value": "孝。"
+  },
+  "cue-5b5d": {
+   "kind": "text",
+   "value": "親孝行の、こう。"
+  },
+  "explain-5b5d": {
+   "kind": "text",
+   "value": "子どもが、おじいちゃんを 下から 支えて、いっしょに 歩く。親孝行の、孝。"
+  },
+  "goal-5b5d-0": {
+   "kind": "text",
+   "value": "孝を、つくろう。"
+  },
+  "word-7687": {
+   "kind": "text",
+   "value": "皇。"
+  },
+  "cue-7687": {
+   "kind": "text",
+   "value": "皇居の、こう。"
+  },
+  "explain-7687": {
+   "kind": "text",
+   "value": "王様が、はねの かざりが ついた、輝く かんむりを かぶる。皇帝の、皇。"
+  },
+  "goal-7687-0": {
+   "kind": "text",
+   "value": "皇を、つくろう。"
+  },
+  "cue-7d05": {
+   "kind": "text",
+   "value": "紅白の、こう。"
+  },
+  "explain-7d05": {
+   "kind": "text",
+   "value": "工作の 時間。赤い いとと 白い いとで、ひもを 編む。紅白の、こう。"
+  },
+  "word-964d": {
+   "kind": "text",
+   "value": "降りる。"
+  },
+  "cue-964d": {
+   "kind": "text",
+   "value": "電車を降りる。"
+  },
+  "explain-964d": {
+   "kind": "text",
+   "value": "ハイキングの 帰り。子どもが、あしを したに 向けて、おかを とことこ 降りる。"
+  },
+  "goal-964d-0": {
+   "kind": "text",
+   "value": "降りるを、つくろう。"
+  },
+  "word-92fc": {
+   "kind": "text",
+   "value": "鋼。"
+  },
+  "cue-92fc": {
+   "kind": "text",
+   "value": "硬い鋼。"
+  },
+  "explain-92fc": {
+   "kind": "text",
+   "value": "かじやさんが、真っ赤な かねを、とんかん たたく。おかの いわより 硬く なった。鋼。"
+  },
+  "goal-92fc-0": {
+   "kind": "text",
+   "value": "鋼を、つくろう。"
+  },
+  "word-523b": {
+   "kind": "text",
+   "value": "刻む。"
+  },
+  "cue-523b": {
+   "kind": "text",
+   "value": "野菜を刻む。"
+  },
+  "explain-523b": {
+   "kind": "text",
+   "value": "年賀状の 版画。彫刻刀で、いたに いのししの えを、こりこり 刻む。"
+  },
+  "goal-523b-0": {
+   "kind": "text",
+   "value": "刻むを、つくろう。"
+  },
+  "word-7a40": {
+   "kind": "text",
+   "value": "穀。"
+  },
+  "cue-7a40": {
+   "kind": "text",
+   "value": "穀物の、こく。"
+  },
+  "explain-7a40": {
+   "kind": "text",
+   "value": "子どもが、いねの ほを 棒で たたく。からが 割れて、つぶが ぽろぽろ。穀物の、穀。"
+  },
+  "goal-7a40-0": {
+   "kind": "text",
+   "value": "穀を、つくろう。"
+  },
+  "word-9aa8": {
+   "kind": "text",
+   "value": "骨。"
+  },
+  "cue-9aa8": {
+   "kind": "text",
+   "value": "魚の骨。"
+  },
+  "explain-9aa8": {
+   "kind": "text",
+   "value": "牛乳を、ごくごく 飲もう。からだの なかの ほねが、丈夫に なるよ。骨。"
+  },
+  "goal-9aa8-0": {
+   "kind": "text",
+   "value": "骨を、つくろう。"
+  },
+  "word-56f0": {
+   "kind": "text",
+   "value": "困る。"
+  },
+  "cue-56f0": {
+   "kind": "text",
+   "value": "傘がなくて困る。"
+  },
+  "goal-56f0-0": {
+   "kind": "text",
+   "value": "困るを、つくろう。"
+  },
+  "word-7802": {
+   "kind": "text",
+   "value": "砂。"
+  },
+  "cue-7802": {
+   "kind": "text",
+   "value": "砂浜の、すな。"
+  },
+  "explain-7802": {
+   "kind": "text",
+   "value": "大きな いしが、少しずつ くだけて、小さな つぶに。砂浜で お城を 作ろう。砂。"
+  },
+  "goal-7802-0": {
+   "kind": "text",
+   "value": "砂を、つくろう。"
+  },
+  "word-5ea7": {
+   "kind": "text",
+   "value": "座る。"
+  },
+  "cue-5ea7": {
+   "kind": "text",
+   "value": "椅子に座る。"
+  },
+  "explain-5ea7": {
+   "kind": "text",
+   "value": "お祭りの テントの したで、二人が 並んで、地面に 座る。"
+  },
+  "goal-5ea7-0": {
+   "kind": "text",
+   "value": "座るを、つくろう。"
+  },
+  "word-6e08": {
+   "kind": "text",
+   "value": "済む。"
+  },
+  "cue-6e08": {
+   "kind": "text",
+   "value": "用事が済む。"
+  },
+  "explain-6e08": {
+   "kind": "text",
+   "value": "お皿を みずで 洗って、きれいに そろえて 並べる。これで お手伝いが 済む。"
+  },
+  "goal-6e08-0": {
+   "kind": "text",
+   "value": "済むを、つくろう。"
+  },
+  "cue-88c1": {
+   "kind": "text",
+   "value": "裁縫セットの、さい。"
+  },
+  "explain-88c1": {
+   "kind": "text",
+   "value": "家庭科の 時間。服を 作る ぬのを、はさみで ちょきちょき。裁縫の、さい。"
+  },
+  "word-7b56": {
+   "kind": "text",
+   "value": "策。"
+  },
+  "cue-7b56": {
+   "kind": "text",
+   "value": "解決策の、さく。"
+  },
+  "explain-7b56": {
+   "kind": "text",
+   "value": "子どもが、たけの ふだに、とげの ような ペンで、いい アイデアを 書く。解決策の、策。"
+  },
+  "goal-7b56-0": {
+   "kind": "text",
+   "value": "策を、つくろう。"
+  },
+  "word-518a": {
+   "kind": "text",
+   "value": "冊。"
+  },
+  "explain-518a": {
+   "kind": "text",
+   "value": "昔の ひとは、たけの ふだを ひもで 編んで、ほんに した。一冊、二冊。冊。"
+  },
+  "word-8695": {
+   "kind": "text",
+   "value": "蚕。"
+  },
+  "cue-8695": {
+   "kind": "text",
+   "value": "繭を作る蚕。"
+  },
+  "explain-8695": {
+   "kind": "text",
+   "value": "くわの はを 食べて、きらきらの いとを はく むし。天からの 贈り物、蚕。"
+  },
+  "goal-8695-0": {
+   "kind": "text",
+   "value": "蚕を、つくろう。"
+  },
+  "word-81f3": {
+   "kind": "text",
+   "value": "至る。"
+  },
+  "cue-81f3": {
+   "kind": "text",
+   "value": "頂上に至る。"
+  },
+  "explain-81f3": {
+   "kind": "text",
+   "value": "子どもが、やを えいっと 放つ。ひゅうっと 飛んで、目当ての 場所まで 届いた。至る。"
+  },
+  "word-79c1": {
+   "kind": "text",
+   "value": "私。"
+  },
+  "cue-79c1": {
+   "kind": "text",
+   "value": "あなたと私。"
+  },
+  "explain-79c1": {
+   "kind": "text",
+   "value": "子どもが、自分で 育てた いねを、ぎゅっと かかえる。これは、私の。私。"
+  },
+  "goal-79c1-0": {
+   "kind": "text",
+   "value": "私を、つくろう。"
+  },
+  "word-59ff": {
+   "kind": "text",
+   "value": "姿。"
+  },
+  "cue-59ff": {
+   "kind": "text",
+   "value": "後ろ姿。"
+  },
+  "explain-59ff": {
+   "kind": "text",
+   "value": "女の 子が、服を 次々 着がえて、かがみの まえで くるり。すてきな 姿。"
+  },
+  "goal-59ff-0": {
+   "kind": "text",
+   "value": "姿を、つくろう。"
+  },
+  "word-8996": {
+   "kind": "text",
+   "value": "視。"
+  },
+  "cue-8996": {
+   "kind": "text",
+   "value": "視力の、し。"
+  },
+  "explain-8996": {
+   "kind": "text",
+   "value": "視力検査。先生が 棒で 示す。わの あいた ほうを、じっと 見る。視力の、視。"
+  },
+  "goal-8996-0": {
+   "kind": "text",
+   "value": "視を、つくろう。"
+  },
+  "word-8a5e": {
+   "kind": "text",
+   "value": "詞。"
+  },
+  "cue-8a5e": {
+   "kind": "text",
+   "value": "作詞の、し。"
+  },
+  "explain-8a5e": {
+   "kind": "text",
+   "value": "音楽会で、子どもが マイクを 持って、うたの 言葉を はっきり 歌う。歌詞の、詞。"
+  },
+  "goal-8a5e-0": {
+   "kind": "text",
+   "value": "詞を、つくろう。"
+  },
+  "word-8a8c": {
+   "kind": "text",
+   "value": "誌。"
+  },
+  "cue-8a8c": {
+   "kind": "text",
+   "value": "雑誌の、し。"
+  },
+  "explain-8a8c": {
+   "kind": "text",
+   "value": "宇宙飛行士の 夢を、言葉で 書いたら、雑誌に 載ったよ。雑誌の、誌。"
+  },
+  "goal-8a8c-0": {
+   "kind": "text",
+   "value": "誌を、つくろう。"
+  },
+  "word-78c1": {
+   "kind": "text",
+   "value": "磁。"
+  },
+  "cue-78c1": {
+   "kind": "text",
+   "value": "磁石の、じ。"
+  },
+  "explain-78c1": {
+   "kind": "text",
+   "value": "ふしぎな いしを 近づけると、くぎが くっついて、くさの ように ふさふさ。磁石の、磁。"
+  },
+  "goal-78c1-0": {
+   "kind": "text",
+   "value": "磁を、つくろう。"
+  },
+  "cue-5c04": {
+   "kind": "text",
+   "value": "反射の、しゃ。"
+  },
+  "explain-5c04": {
+   "kind": "text",
+   "value": "弓道の お姉さん。からだを まっすぐに して、てで やを 放つ。発射の、射。"
+  },
+  "word-6368": {
+   "kind": "text",
+   "value": "捨てる。"
+  },
+  "cue-6368": {
+   "kind": "text",
+   "value": "ゴミを捨てる。"
+  },
+  "explain-6368": {
+   "kind": "text",
+   "value": "みんなで 校舎の 掃除。廊下の ゴミを てで 拾って、ゴミ箱に 捨てる。"
+  },
+  "goal-6368-0": {
+   "kind": "text",
+   "value": "捨てるを、つくろう。"
+  },
+  "word-5c3a": {
+   "kind": "text",
+   "value": "尺。"
+  },
+  "cue-5c3a": {
+   "kind": "text",
+   "value": "縮尺の、しゃく。"
+  },
+  "explain-5c3a": {
+   "kind": "text",
+   "value": "尺取り虫が、指で 長さを はかる みたいに、のびたり ちぢんだり。尺。"
+  },
+  "word-82e5": {
+   "kind": "text",
+   "value": "若い。"
+  },
+  "cue-82e5": {
+   "kind": "text",
+   "value": "年が若い。"
+  },
+  "explain-82e5": {
+   "kind": "text",
+   "value": "春の 野原。めを 出した ばかりの 草を、右手で そっと つむ。やわらかくて、若い。"
+  },
+  "goal-82e5-0": {
+   "kind": "text",
+   "value": "若いを、つくろう。"
+  },
+  "cue-6a39": {
+   "kind": "text",
+   "value": "樹木の、じゅ。"
+  },
+  "explain-6a39": {
+   "kind": "text",
+   "value": "子どもが、手で なえぎを 立てて、つちに 植える。いつか 大きく 育つ、樹木の、じゅ。"
+  },
+  "cue-53ce": {
+   "kind": "text",
+   "value": "収穫の、しゅう。"
+  },
+  "explain-53ce": {
+   "kind": "text",
+   "value": "秋の たんぼ。かった いねを、手で ひとまとめに して、くらに しまう。収穫の、しゅう。"
+  },
+  "cue-5b97": {
+   "kind": "text",
+   "value": "宗教の、しゅう。"
+  },
+  "explain-5b97": {
+   "kind": "text",
+   "value": "屋根の 下に、神様を まつる 台。みんなで 手を 合わせる。宗教の、しゅう。"
+  },
+  "word-5c31": {
+   "kind": "text",
+   "value": "就。"
+  },
+  "cue-5c31": {
+   "kind": "text",
+   "value": "就任の、しゅう。"
+  },
+  "explain-5c31": {
+   "kind": "text",
+   "value": "選ばれた 子が、高い 台の 上に 立つ。今日から 会長。就任の、就。"
+  },
+  "goal-5c31-0": {
+   "kind": "text",
+   "value": "就を、つくろう。"
+  },
+  "word-8846": {
+   "kind": "text",
+   "value": "衆。"
+  },
+  "cue-8846": {
+   "kind": "text",
+   "value": "衆議院の、しゅう。"
+  },
+  "explain-8846": {
+   "kind": "text",
+   "value": "運動会。お日さまの 下に、応援の 人が 大勢。観衆の、衆。"
+  },
+  "goal-8846-0": {
+   "kind": "text",
+   "value": "衆を、つくろう。"
+  },
+  "word-5f93": {
+   "kind": "text",
+   "value": "従う。"
+  },
+  "cue-5f93": {
+   "kind": "text",
+   "value": "ルールに従う。"
+  },
+  "explain-5f93": {
+   "kind": "text",
+   "value": "遠足の 道。先生の 後ろに ついて、みんなで ならんで 歩く。従う。"
+  },
+  "goal-5f93-0": {
+   "kind": "text",
+   "value": "従うを、つくろう。"
+  },
+  "word-7e26": {
+   "kind": "text",
+   "value": "縦。"
+  },
+  "cue-7e26": {
+   "kind": "text",
+   "value": "横と縦。"
+  },
+  "explain-7e26": {
+   "kind": "text",
+   "value": "くもが、細い 糸に ぶらさがって、すーっと まっすぐ したへ。うえから したへの、縦。"
+  },
+  "goal-7e26-0": {
+   "kind": "text",
+   "value": "縦を、つくろう。"
+  },
+  "word-7e2e": {
+   "kind": "text",
+   "value": "縮む。"
+  },
+  "cue-7e2e": {
+   "kind": "text",
+   "value": "セーターが縮む。"
+  },
+  "explain-7e2e": {
+   "kind": "text",
+   "value": "旅行の 宿で、毛糸の セーターを 洗ったら、こんなに 小さく なっちゃった。縮む。"
+  },
+  "goal-7e2e-0": {
+   "kind": "text",
+   "value": "縮むを、つくろう。"
+  },
+  "word-719f": {
+   "kind": "text",
+   "value": "熟。"
+  },
+  "cue-719f": {
+   "kind": "text",
+   "value": "半熟の、じゅく。"
+  },
+  "explain-719f": {
+   "kind": "text",
+   "value": "卵を なべに 入れて、したから 火で ことこと 煮る。黄身が とろり、半熟の、熟。"
+  },
+  "goal-719f-0": {
+   "kind": "text",
+   "value": "熟を、つくろう。"
+  },
+  "word-7d14": {
+   "kind": "text",
+   "value": "純。"
+  },
+  "cue-7d14": {
+   "kind": "text",
+   "value": "単純の、じゅん。"
+  },
+  "explain-7d14": {
+   "kind": "text",
+   "value": "丸まった かいこが、真っ白な 糸を はく。ほかの 色は まざらない。純粋の、純。"
+  },
+  "goal-7d14-0": {
+   "kind": "text",
+   "value": "純を、つくろう。"
+  },
+  "word-51e6": {
+   "kind": "text",
+   "value": "処。"
+  },
+  "cue-51e6": {
+   "kind": "text",
+   "value": "処理の、しょ。"
+  },
+  "explain-51e6": {
+   "kind": "text",
+   "value": "歩いて きて、机に 向かう。たまった 仕事を、てきぱき 片づける。処理の、処。"
+  },
+  "goal-51e6-0": {
+   "kind": "text",
+   "value": "処を、つくろう。"
+  },
+  "word-7f72": {
+   "kind": "text",
+   "value": "署。"
+  },
+  "cue-7f72": {
+   "kind": "text",
+   "value": "消防署の、しょ。"
+  },
+  "explain-7f72": {
+   "kind": "text",
+   "value": "あみの 目の ように 町を 分けて、人が それぞれ 守る。消防署の、署。"
+  },
+  "goal-7f72-0": {
+   "kind": "text",
+   "value": "署を、つくろう。"
+  },
+  "word-8af8": {
+   "kind": "text",
+   "value": "諸。"
+  },
+  "cue-8af8": {
+   "kind": "text",
+   "value": "小笠原諸島の、しょ。"
+  },
+  "explain-8af8": {
+   "kind": "text",
+   "value": "先生が、クラスの みんなに 向かって 言う。諸君、よく 聞いて。諸君の、諸。"
+  },
+  "word-9664": {
+   "kind": "text",
+   "value": "除く。"
+  },
+  "cue-9664": {
+   "kind": "text",
+   "value": "ごみを取り除く。"
+  },
+  "explain-9664": {
+   "kind": "text",
+   "value": "おかの 階段に、余った 雪が どっさり。スコップで、じゃまな 雪を 除く。"
+  },
+  "goal-9664-0": {
+   "kind": "text",
+   "value": "除くを、つくろう。"
+  },
+  "cue-627f": {
+   "kind": "text",
+   "value": "承知しましたの、しょう。"
+  },
+  "explain-627f": {
+   "kind": "text",
+   "value": "お母さんから、おつかいの メモを 両手で 受け取る。わかりました。承知の、承。"
+  },
+  "cue-5c06": {
+   "kind": "text",
+   "value": "将来の、しょう。"
+  },
+  "explain-5c06": {
+   "kind": "text",
+   "value": "おじいちゃんと 将棋。板の 盤で、こまを つまんで ぱちん。将棋の、しょう。"
+  },
+  "goal-5c06-0": {
+   "kind": "text",
+   "value": "将を、つくろう。"
+  },
+  "word-50b7": {
+   "kind": "text",
+   "value": "傷。"
+  },
+  "cue-50b7": {
+   "kind": "text",
+   "value": "ひざのすり傷。"
+  },
+  "explain-50b7": {
+   "kind": "text",
+   "value": "ひなたの グラウンドで かけっこ。転んで、ひざに すり傷。ばんそうこうを ぺたり。傷。"
+  },
+  "goal-50b7-0": {
+   "kind": "text",
+   "value": "傷を、つくろう。"
+  },
+  "cue-969c": {
+   "kind": "text",
+   "value": "障害物の、しょう。"
+  },
+  "explain-969c": {
+   "kind": "text",
+   "value": "砂場で、つちの おかを つくって、ここで くぎり。水を 通せんぼ。障害物の、しょう。"
+  },
+  "word-84b8": {
+   "kind": "text",
+   "value": "蒸す。"
+  },
+  "cue-84b8": {
+   "kind": "text",
+   "value": "おまんじゅうを蒸す。"
+  },
+  "explain-84b8": {
+   "kind": "text",
+   "value": "おばあちゃんが、葉っぱを しいた せいろに おまんじゅう。したから 湯気が もくもく。蒸す。"
+  },
+  "goal-84b8-0": {
+   "kind": "text",
+   "value": "蒸すを、つくろう。"
+  },
+  "word-91dd": {
+   "kind": "text",
+   "value": "針。"
+  },
+  "cue-91dd": {
+   "kind": "text",
+   "value": "時計の針。"
+  },
+  "explain-91dd": {
+   "kind": "text",
+   "value": "お母さんが、金属の 細い 針に、糸を すっと 通して、ちくちく ぬう。針。"
+  },
+  "goal-91dd-0": {
+   "kind": "text",
+   "value": "針を、つくろう。"
+  },
+  "word-4ec1": {
+   "kind": "text",
+   "value": "仁。"
+  },
+  "cue-4ec1": {
+   "kind": "text",
+   "value": "思いやりの、じん。"
+  },
+  "explain-4ec1": {
+   "kind": "text",
+   "value": "重い 荷物を 持った 友だちに、手を かして、二人で 運ぶ。思いやりの、仁。"
+  },
+  "goal-4ec1-0": {
+   "kind": "text",
+   "value": "仁を、つくろう。"
+  },
+  "word-5782": {
+   "kind": "text",
+   "value": "垂れる。"
+  },
+  "cue-5782": {
+   "kind": "text",
+   "value": "しずくが垂れる。"
+  },
+  "explain-5782": {
+   "kind": "text",
+   "value": "池の そばの やなぎ。細い 枝が、つちの うえまで、たらーんと 長く 垂れる。"
+  },
+  "word-63a8": {
+   "kind": "text",
+   "value": "推。"
+  },
+  "cue-63a8": {
+   "kind": "text",
+   "value": "推理の、すい。"
+  },
+  "explain-63a8": {
+   "kind": "text",
+   "value": "ゆかに、鳥の はねが 一枚。手に とって、だれが 落としたのか 考える。推理の、推。"
+  },
+  "goal-63a8-0": {
+   "kind": "text",
+   "value": "推を、つくろう。"
+  },
+  "word-5bf8": {
+   "kind": "text",
+   "value": "寸。"
+  },
+  "cue-5bf8": {
+   "kind": "text",
+   "value": "一寸法師の、すん。"
+  },
+  "explain-5bf8": {
+   "kind": "text",
+   "value": "手首の すぐ したに、指を ぴたっと あてる。その 小さな 長さ、一寸法師の、寸。"
+  },
+  "word-76db": {
+   "kind": "text",
+   "value": "盛る。"
+  },
+  "cue-76db": {
+   "kind": "text",
+   "value": "ご飯を盛る。"
+  },
+  "explain-76db": {
+   "kind": "text",
+   "value": "おなかが ぺこぺこ。お皿に、ご飯を 高く 高く、山盛りに 盛る。"
+  },
+  "goal-76db-0": {
+   "kind": "text",
+   "value": "盛るを、つくろう。"
+  },
+  "cue-8056": {
+   "kind": "text",
+   "value": "聖火ランナーの、せい。"
+  },
+  "explain-8056": {
+   "kind": "text",
+   "value": "せの 高い 人が、耳を すまして、小さな 声も 聞き取る。聖なる 人の、せい。"
+  },
+  "cue-8aa0": {
+   "kind": "text",
+   "value": "誠実の、せい。"
+  },
+  "explain-8aa0": {
+   "kind": "text",
+   "value": "朝顔に 水を あげるよ、と 言った。毎日、最後まで やりとげた。誠実の、せい。"
+  },
+  "word-820c": {
+   "kind": "text",
+   "value": "舌。"
+  },
+  "cue-820c": {
+   "kind": "text",
+   "value": "猫舌の、した。"
+  },
+  "explain-820c": {
+   "kind": "text",
+   "value": "子犬が、口から ぺろっと 出した。長い べろの かたち。舌。"
+  },
+  "word-5ba3": {
+   "kind": "text",
+   "value": "宣。"
+  },
+  "cue-5ba3": {
+   "kind": "text",
+   "value": "宣言の、せん。"
+  },
+  "explain-5ba3": {
+   "kind": "text",
+   "value": "運動会の 朝。テントの したで、朝日を あびて、がんばりますと 言う。宣言の、宣。"
+  },
+  "goal-5ba3-0": {
+   "kind": "text",
+   "value": "宣を、つくろう。"
+  },
+  "word-5c02": {
+   "kind": "text",
+   "value": "専。"
+  },
+  "cue-5c02": {
+   "kind": "text",
+   "value": "専門家の、せん。"
+  },
+  "explain-5c02": {
+   "kind": "text",
+   "value": "手で、糸巻きを くるくる 回す。ほかの ことは しないで、それ ひとすじ。専門の、専。"
+  },
+  "goal-5c02-0": {
+   "kind": "text",
+   "value": "専を、つくろう。"
+  },
+  "word-6cc9": {
+   "kind": "text",
+   "value": "泉。"
+  },
+  "cue-6cc9": {
+   "kind": "text",
+   "value": "森の泉。"
+  },
+  "explain-6cc9": {
+   "kind": "text",
+   "value": "山の 岩の 穴から、冷たい 水が、こんこんと わき出る。泉。"
+  },
+  "goal-6cc9-0": {
+   "kind": "text",
+   "value": "泉を、つくろう。"
+  },
+  "word-6d17": {
+   "kind": "text",
+   "value": "洗う。"
+  },
+  "cue-6d17": {
+   "kind": "text",
+   "value": "手を洗う。"
+  },
+  "explain-6d17": {
+   "kind": "text",
+   "value": "どろんこの 足で、川に 入る。冷たい 水で、足の 先を じゃぶじゃぶ、洗う。"
+  },
+  "goal-6d17-0": {
+   "kind": "text",
+   "value": "洗うを、つくろう。"
+  },
+  "word-67d3": {
+   "kind": "text",
+   "value": "染める。"
+  },
+  "cue-67d3": {
+   "kind": "text",
+   "value": "布を染める。"
+  },
+  "goal-67d3-0": {
+   "kind": "text",
+   "value": "染めるを、つくろう。"
+  },
+  "word-92ad": {
+   "kind": "text",
+   "value": "銭。"
+  },
+  "cue-92ad": {
+   "kind": "text",
+   "value": "お賽銭の、せん。"
+  },
+  "explain-92ad": {
+   "kind": "text",
+   "value": "初もうでに いった。小さな 金属の お金を、ちゃりんと 入れる。お賽銭の、銭。"
+  },
+  "goal-92ad-0": {
+   "kind": "text",
+   "value": "銭を、つくろう。"
+  },
+  "word-5584": {
+   "kind": "text",
+   "value": "善。"
+  },
+  "cue-5584": {
+   "kind": "text",
+   "value": "善意の、ぜん。"
+  },
+  "explain-5584": {
+   "kind": "text",
+   "value": "まきばの 立派な 羊。みんなが 口々に、いいね、いいねと ほめる。よい ことの、善。"
+  },
+  "goal-5584-0": {
+   "kind": "text",
+   "value": "善を、つくろう。"
+  },
+  "word-594f": {
+   "kind": "text",
+   "value": "奏。"
+  },
+  "cue-594f": {
+   "kind": "text",
+   "value": "合奏の、そう。"
+  },
+  "explain-594f": {
+   "kind": "text",
+   "value": "お祭りの ひ。すずの ついた ぼうを ふって、しゃんしゃん おどる。演奏の、奏。"
+  },
+  "word-7a93": {
+   "kind": "text",
+   "value": "窓。"
+  },
+  "cue-7a93": {
+   "kind": "text",
+   "value": "教室の窓。"
+  },
+  "explain-7a93": {
+   "kind": "text",
+   "value": "かべに あけた 穴から、外を のぞく。青い 空に、心が わくわく。窓。"
+  },
+  "goal-7a93-0": {
+   "kind": "text",
+   "value": "窓を、つくろう。"
+  },
+  "word-5275": {
+   "kind": "text",
+   "value": "創。"
+  },
+  "cue-5275": {
+   "kind": "text",
+   "value": "創立記念日の、そう。"
+  },
+  "explain-5275": {
+   "kind": "text",
+   "value": "図工の 時間。彫刻刀で、木を けずって、くらの 模型を 作る。創作の、創。"
+  },
+  "goal-5275-0": {
+   "kind": "text",
+   "value": "創を、つくろう。"
+  },
+  "word-88c5": {
+   "kind": "text",
+   "value": "装。"
+  },
+  "cue-88c5": {
+   "kind": "text",
+   "value": "服装の、そう。"
+  },
+  "explain-88c5": {
+   "kind": "text",
+   "value": "発表会の ひ。若者が、立派な 衣装を 着て、びしっと きまった。服装の、装。"
+  },
+  "goal-88c5-0": {
+   "kind": "text",
+   "value": "装を、つくろう。"
+  },
+  "word-5c64": {
+   "kind": "text",
+   "value": "層。"
+  },
+  "cue-5c64": {
+   "kind": "text",
+   "value": "地層の、そう。"
+  },
+  "explain-5c64": {
+   "kind": "text",
+   "value": "屋根の したに、部屋が 一つ、二つ、三つと 重なって いく。高層ビルの、層。"
+  },
+  "goal-5c64-0": {
+   "kind": "text",
+   "value": "層を、つくろう。"
+  },
+  "cue-64cd": {
+   "kind": "text",
+   "value": "ラジオ体操の、そう。"
+  },
+  "explain-64cd": {
+   "kind": "text",
+   "value": "朝。木の うえで 小鳥が ちゅんちゅん。手を ぐるぐる 回す。ラジオ体操の、そう。"
+  },
+  "cue-8535": {
+   "kind": "text",
+   "value": "冷蔵庫の、ぞう。"
+  },
+  "explain-8535": {
+   "kind": "text",
+   "value": "とれた 野菜を、草で おおって、すずしい ところに しまう。冷蔵庫の、ぞう。"
+  },
+  "word-81d3": {
+   "kind": "text",
+   "value": "臓。"
+  },
+  "cue-81d3": {
+   "kind": "text",
+   "value": "心臓の、ぞう。"
+  },
+  "explain-81d3": {
+   "kind": "text",
+   "value": "体の 中に、大事に しまわれて いる。どきどき 動く、心臓の、臓。"
+  },
+  "goal-81d3-0": {
+   "kind": "text",
+   "value": "臓を、つくろう。"
+  },
+  "word-5b58": {
+   "kind": "text",
+   "value": "存。"
+  },
+  "cue-5b58": {
+   "kind": "text",
+   "value": "存在の、そん。"
+  },
+  "explain-5b58": {
+   "kind": "text",
+   "value": "かくれんぼ。草の めの かげから、子どもが ひょっこり。ここに いるよ。存在の、存。"
+  },
+  "goal-5b58-0": {
+   "kind": "text",
+   "value": "存を、つくろう。"
+  },
+  "word-5c0a": {
+   "kind": "text",
+   "value": "尊い。"
+  },
+  "cue-5c0a": {
+   "kind": "text",
+   "value": "命は尊い。"
+  },
+  "explain-5c0a": {
+   "kind": "text",
+   "value": "お祭りの ひ。神様に、大事な つぼを、手で そっと ささげる。尊い。"
+  },
+  "goal-5c0a-0": {
+   "kind": "text",
+   "value": "尊いを、つくろう。"
+  },
+  "word-9000": {
+   "kind": "text",
+   "value": "退く。"
+  },
+  "goal-9000-0": {
+   "kind": "text",
+   "value": "退くを、つくろう。"
+  },
+  "word-5b85": {
+   "kind": "text",
+   "value": "宅。"
+  },
+  "cue-5b85": {
+   "kind": "text",
+   "value": "宅配便の、たく。"
+  },
+  "explain-5b85": {
+   "kind": "text",
+   "value": "引っ越した いえの 庭に、なえを 植えた。ここで ねを はって くらそう。自宅の、宅。"
+  },
+  "goal-5b85-0": {
+   "kind": "text",
+   "value": "宅を、つくろう。"
+  },
+  "word-62c5": {
+   "kind": "text",
+   "value": "担。"
+  },
+  "cue-62c5": {
+   "kind": "text",
+   "value": "担任の、たん。"
+  },
+  "explain-62c5": {
+   "kind": "text",
+   "value": "朝日が のぼる。ぼくは 金魚の かかり。てで えさを あげる。担当の、担。"
+  },
+  "goal-62c5-0": {
+   "kind": "text",
+   "value": "担を、つくろう。"
+  },
+  "word-63a2": {
+   "kind": "text",
+   "value": "探す。"
+  },
+  "cue-63a2": {
+   "kind": "text",
+   "value": "宝を探す。"
+  },
+  "explain-63a2": {
+   "kind": "text",
+   "value": "りすが かくした どんぐりは どこかな。きの あなに てを 入れて、ごそごそ 探す。"
+  },
+  "goal-63a2-0": {
+   "kind": "text",
+   "value": "探すを、つくろう。"
+  },
+  "word-8a95": {
+   "kind": "text",
+   "value": "誕。"
+  },
+  "cue-8a95": {
+   "kind": "text",
+   "value": "誕生日の、たん。"
+  },
+  "explain-8a95": {
+   "kind": "text",
+   "value": "誕生日。みんなが おめでとうと 言う。せも ぐんと のびた。誕生日の、誕。"
+  },
+  "goal-8a95-0": {
+   "kind": "text",
+   "value": "誕を、つくろう。"
+  },
+  "word-6bb5": {
+   "kind": "text",
+   "value": "段。"
+  },
+  "cue-6bb5": {
+   "kind": "text",
+   "value": "段ボールの、だん。"
+  },
+  "explain-6bb5": {
+   "kind": "text",
+   "value": "山道の いわを、道具で こつこつ けずって、登る 階段を 作る。階段の、段。"
+  },
+  "goal-6bb5-0": {
+   "kind": "text",
+   "value": "段を、つくろう。"
+  },
+  "word-6696": {
+   "kind": "text",
+   "value": "暖かい。"
+  },
+  "cue-6696": {
+   "kind": "text",
+   "value": "春は暖かい。"
+  },
+  "explain-6696": {
+   "kind": "text",
+   "value": "冬の ひなたぼっこ。お日さまの したで、友だちと 手を つなぐ。ぽかぽか、暖かい。"
+  },
+  "goal-6696-0": {
+   "kind": "text",
+   "value": "暖かいを、つくろう。"
+  },
+  "cue-5024": {
+   "kind": "text",
+   "value": "値段の、ね。"
+  },
+  "explain-5024": {
+   "kind": "text",
+   "value": "お店の ひとが、品物を まっすぐ よく 見て、値札を はる。値段の、ね。"
+  },
+  "goal-5024-0": {
+   "kind": "text",
+   "value": "値を、つくろう。"
+  },
+  "word-5b99": {
+   "kind": "text",
+   "value": "宙。"
+  },
+  "cue-5b99": {
+   "kind": "text",
+   "value": "宇宙の、ちゅう。"
+  },
+  "explain-5b99": {
+   "kind": "text",
+   "value": "そらの 大きな 屋根の 向こうへ、ロケットが 飛んで いく。宇宙の、宙。"
+  },
+  "goal-5b99-0": {
+   "kind": "text",
+   "value": "宙を、つくろう。"
+  },
+  "word-5fe0": {
+   "kind": "text",
+   "value": "忠。"
+  },
+  "cue-5fe0": {
+   "kind": "text",
+   "value": "忠犬ハチ公の、ちゅう。"
+  },
+  "explain-5fe0": {
+   "kind": "text",
+   "value": "ポチは 毎日、玄関で 待つ。こころの 真ん中に、大好きな ひと。忠犬の、忠。"
+  },
+  "goal-5fe0-0": {
+   "kind": "text",
+   "value": "忠を、つくろう。"
+  },
+  "word-8457": {
+   "kind": "text",
+   "value": "著。"
+  },
+  "cue-8457": {
+   "kind": "text",
+   "value": "著者の、ちょ。"
+  },
+  "explain-8457": {
+   "kind": "text",
+   "value": "草花が 大好きな ひとが、草花の 図鑑を 書いた。著者の、著。"
+  },
+  "goal-8457-0": {
+   "kind": "text",
+   "value": "著を、つくろう。"
+  },
+  "word-5e81": {
+   "kind": "text",
+   "value": "庁。"
+  },
+  "cue-5e81": {
+   "kind": "text",
+   "value": "県庁の、ちょう。"
+  },
+  "explain-5e81": {
+   "kind": "text",
+   "value": "大きな 屋根の したで、みんなの ために 働く 人たち。県庁の、庁。"
+  },
+  "goal-5e81-0": {
+   "kind": "text",
+   "value": "庁を、つくろう。"
+  },
+  "cue-9802": {
+   "kind": "text",
+   "value": "頂上の、ちょう。"
+  },
+  "explain-9802": {
+   "kind": "text",
+   "value": "やまの 一番 うえで、はたを 立てて、顔を 上げて ばんざい。頂上の、ちょう。"
+  },
+  "word-8178": {
+   "kind": "text",
+   "value": "腸。"
+  },
+  "cue-8178": {
+   "kind": "text",
+   "value": "大腸の、ちょう。"
+  },
+  "explain-8178": {
+   "kind": "text",
+   "value": "ご飯の あと、からだの なかで、長い 腸が くねくね 動いて、こなすよ。腸。"
+  },
+  "goal-8178-0": {
+   "kind": "text",
+   "value": "腸を、つくろう。"
+  },
+  "word-6f6e": {
+   "kind": "text",
+   "value": "潮。"
+  },
+  "cue-6f6e": {
+   "kind": "text",
+   "value": "潮干狩りの、しお。"
+  },
+  "explain-6f6e": {
+   "kind": "text",
+   "value": "あさ、浜辺に 行くと、海の 水が ざざーっと 満ちて くる。満ち潮の、潮。"
+  },
+  "goal-6f6e-0": {
+   "kind": "text",
+   "value": "潮を、つくろう。"
+  },
+  "word-8cc3": {
+   "kind": "text",
+   "value": "賃。"
+  },
+  "cue-8cc3": {
+   "kind": "text",
+   "value": "電車賃の、ちん。"
+  },
+  "explain-8cc3": {
+   "kind": "text",
+   "value": "お母さんに、おつかいを 任された。ちゃんと できたら、お礼に お駄賃。お駄賃の、賃。"
+  },
+  "goal-8cc3-0": {
+   "kind": "text",
+   "value": "賃を、つくろう。"
+  },
+  "word-75db": {
+   "kind": "text",
+   "value": "痛い。"
+  },
+  "cue-75db": {
+   "kind": "text",
+   "value": "頭が痛い。"
+  },
+  "explain-75db": {
+   "kind": "text",
+   "value": "かぜを ひいて、布団で 寝て いる。頭痛で、頭が ずきずき。痛い。"
+  },
+  "goal-75db-0": {
+   "kind": "text",
+   "value": "痛いを、つくろう。"
+  },
+  "word-6575": {
+   "kind": "text",
+   "value": "敵。"
+  },
+  "cue-6575": {
+   "kind": "text",
+   "value": "味方と、てき。"
+  },
+  "explain-6575": {
+   "kind": "text",
+   "value": "剣道の 試合。たけの 棒を かまえて、まっすぐ 向き合う 相手が、敵。"
+  },
+  "goal-6575-0": {
+   "kind": "text",
+   "value": "敵を、つくろう。"
+  },
+  "word-5c55": {
+   "kind": "text",
+   "value": "展。"
+  },
+  "cue-5c55": {
+   "kind": "text",
+   "value": "展覧会の、てん。"
+  },
+  "explain-5c55": {
+   "kind": "text",
+   "value": "大きな ぬのを、ぴんと のばして 広げる。みんなの えを はって、展覧会の、展。"
+  },
+  "cue-8a0e": {
+   "kind": "text",
+   "value": "討論の、とう。"
+  },
+  "explain-8a0e": {
+   "kind": "text",
+   "value": "学級会で、はいと てを 上げる。みんなで 意見を 言い合う。討論の、とう。"
+  },
+  "word-515a": {
+   "kind": "text",
+   "value": "党。"
+  },
+  "cue-515a": {
+   "kind": "text",
+   "value": "野党と与党の、とう。"
+  },
+  "explain-515a": {
+   "kind": "text",
+   "value": "同じ 考えの 仲間が、建物に 集まって くる。与党と 野党の、党。"
+  },
+  "goal-515a-0": {
+   "kind": "text",
+   "value": "党を、つくろう。"
+  },
+  "word-7cd6": {
+   "kind": "text",
+   "value": "糖。"
+  },
+  "cue-7cd6": {
+   "kind": "text",
+   "value": "砂糖の、とう。"
+  },
+  "explain-7cd6": {
+   "kind": "text",
+   "value": "おばあちゃんと、お米を ことこと 煮る。とろりと 甘い 水あめが できた。砂糖の、糖。"
+  },
+  "goal-7cd6-0": {
+   "kind": "text",
+   "value": "糖を、つくろう。"
+  },
+  "word-5c4a": {
+   "kind": "text",
+   "value": "届ける。"
+  },
+  "cue-5c4a": {
+   "kind": "text",
+   "value": "手紙を届ける。"
+  },
+  "explain-5c4a": {
+   "kind": "text",
+   "value": "ピンポーン。郵便屋さんが、屋根の ある いえまで、荷物を 届ける。"
+  },
+  "goal-5c4a-0": {
+   "kind": "text",
+   "value": "届けるを、つくろう。"
+  },
+  "word-96e3": {
+   "kind": "text",
+   "value": "難しい。"
+  },
+  "cue-96e3": {
+   "kind": "text",
+   "value": "問題が難しい。"
+  },
+  "explain-96e3": {
+   "kind": "text",
+   "value": "小鳥が、かちかちの つちを つんつん。むしを とるのは、なかなか 難しい。"
+  },
+  "goal-96e3-0": {
+   "kind": "text",
+   "value": "難しいを、つくろう。"
+  },
+  "cue-4e73": {
+   "kind": "text",
+   "value": "牛乳の、にゅう。"
+  },
+  "explain-4e73": {
+   "kind": "text",
+   "value": "お母さんが、赤ちゃんを だっこして、お乳を 飲ませる。牛乳の、にゅう。"
+  },
+  "word-8a8d": {
+   "kind": "text",
+   "value": "認める。"
+  },
+  "cue-8a8d": {
+   "kind": "text",
+   "value": "負けを認める。"
+  },
+  "explain-8a8d": {
+   "kind": "text",
+   "value": "かくれんぼで 見つかった 忍者。まいったと 言って、負けを 認める。"
+  },
+  "goal-8a8d-0": {
+   "kind": "text",
+   "value": "認めるを、つくろう。"
+  },
+  "word-7d0d": {
+   "kind": "text",
+   "value": "納める。"
+  },
+  "cue-7d0d": {
+   "kind": "text",
+   "value": "税金を納める。"
+  },
+  "explain-7d0d": {
+   "kind": "text",
+   "value": "いとで 織った 大事な ぬの。くらの 中へ 運んで、きちんと 納める。"
+  },
+  "goal-7d0d-0": {
+   "kind": "text",
+   "value": "納めるを、つくろう。"
+  },
+  "word-8133": {
+   "kind": "text",
+   "value": "脳。"
+  },
+  "cue-8133": {
+   "kind": "text",
+   "value": "脳みその、のう。"
+  },
+  "explain-8133": {
+   "kind": "text",
+   "value": "なぞなぞを 考える。髪の毛の した、頭の 中で、脳が ぴかっと 働く。脳。"
+  },
+  "goal-8133-0": {
+   "kind": "text",
+   "value": "脳を、つくろう。"
+  },
+  "word-6d3e": {
+   "kind": "text",
+   "value": "派。"
+  },
+  "explain-6d3e": {
+   "kind": "text",
+   "value": "山から 来た 大きな 川が、枝の ように 分かれて 流れる。派手の、派。"
+  },
+  "goal-6d3e-0": {
+   "kind": "text",
+   "value": "派を、つくろう。"
+  },
+  "word-62dd": {
+   "kind": "text",
+   "value": "拝む。"
+  },
+  "cue-62dd": {
+   "kind": "text",
+   "value": "手を合わせて拝む。"
+  },
+  "explain-62dd": {
+   "kind": "text",
+   "value": "お参りに 来たよ。両手の ひらを、むねの 前で ぴたっと 合わせて、拝む。"
+  },
+  "goal-62dd-0": {
+   "kind": "text",
+   "value": "拝むを、つくろう。"
+  },
+  "word-80cc": {
+   "kind": "text",
+   "value": "背。"
+  },
+  "cue-80cc": {
+   "kind": "text",
+   "value": "背中の、せ。"
+  },
+  "explain-80cc": {
+   "kind": "text",
+   "value": "二人が、背中と 背中を ぴったり くっつける。からだの 後ろ側、背中の、背。"
+  },
+  "goal-80cc-0": {
+   "kind": "text",
+   "value": "背を、つくろう。"
+  },
+  "word-80ba": {
+   "kind": "text",
+   "value": "肺。"
+  },
+  "cue-80ba": {
+   "kind": "text",
+   "value": "心臓と肺。"
+  },
+  "explain-80ba": {
+   "kind": "text",
+   "value": "大きく 息を 吸って、深呼吸。むねの 中で、みぎと ひだりに ふくらむ。肺。"
+  },
+  "goal-80ba-0": {
+   "kind": "text",
+   "value": "肺を、つくろう。"
+  },
+  "word-4ff3": {
+   "kind": "text",
+   "value": "俳。"
+  },
+  "cue-4ff3": {
+   "kind": "text",
+   "value": "俳句の、はい。"
+  },
+  "explain-4ff3": {
+   "kind": "text",
+   "value": "舞台の まくが、みぎと ひだりに ひらく。ひとが 出て 来て、おどけて みせる。俳優の、俳。"
+  },
+  "goal-4ff3-0": {
+   "kind": "text",
+   "value": "俳を、つくろう。"
+  },
+  "word-73ed": {
+   "kind": "text",
+   "value": "班。"
+  },
+  "cue-73ed": {
+   "kind": "text",
+   "value": "班長の、はん。"
+  },
+  "explain-73ed": {
+   "kind": "text",
+   "value": "きらきらの たまを、かたなで すぱっと 二つに 分ける。分けた グループが、班。"
+  },
+  "goal-73ed-0": {
+   "kind": "text",
+   "value": "班を、つくろう。"
+  },
+  "word-6669": {
+   "kind": "text",
+   "value": "晩。"
+  },
+  "cue-6669": {
+   "kind": "text",
+   "value": "晩ご飯の、ばん。"
+  },
+  "explain-6669": {
+   "kind": "text",
+   "value": "お日さまが 山に しずむ。遊んで いた こが、いえに 帰る。晩ご飯の、晩。"
+  },
+  "goal-6669-0": {
+   "kind": "text",
+   "value": "晩を、つくろう。"
+  },
+  "cue-5426": {
+   "kind": "text",
+   "value": "否定の、ひ。"
+  },
+  "explain-5426": {
+   "kind": "text",
+   "value": "クイズの 答えが まちがって いた。くちを とがらせて、ブブー、ちがうよ。否定の、ひ。"
+  },
+  "goal-5426-0": {
+   "kind": "text",
+   "value": "否を、つくろう。"
+  },
+  "word-6279": {
+   "kind": "text",
+   "value": "批。"
+  },
+  "cue-6279": {
+   "kind": "text",
+   "value": "批判の、ひ。"
+  },
+  "goal-6279-0": {
+   "kind": "text",
+   "value": "批を、つくろう。"
+  },
+  "word-79d8": {
+   "kind": "text",
+   "value": "秘。"
+  },
+  "cue-79d8": {
+   "kind": "text",
+   "value": "秘密の、ひ。"
+  },
+  "explain-79d8": {
+   "kind": "text",
+   "value": "いねの たばの かげで、二人で 指切り。必ず ないしょだよ。秘密の、秘。"
+  },
+  "goal-79d8-0": {
+   "kind": "text",
+   "value": "秘を、つくろう。"
+  },
+  "word-4ff5": {
+   "kind": "text",
+   "value": "俵。"
+  },
+  "cue-4ff5": {
+   "kind": "text",
+   "value": "お米を入れる、たわら。"
+  },
+  "explain-4ff5": {
+   "kind": "text",
+   "value": "お米を 入れて、外側を わらで 包んだ ふくろ。ひとが よいしょと かつぐ。俵。"
+  },
+  "goal-4ff5-0": {
+   "kind": "text",
+   "value": "俵を、つくろう。"
+  },
+  "word-8179": {
+   "kind": "text",
+   "value": "腹。"
+  },
+  "cue-8179": {
+   "kind": "text",
+   "value": "腹ぺこの、はら。"
+  },
+  "explain-8179": {
+   "kind": "text",
+   "value": "お弁当を たくさん 食べた。からだの 真ん中が、ぽっこり ふくらんだ、腹。"
+  },
+  "goal-8179-0": {
+   "kind": "text",
+   "value": "腹を、つくろう。"
+  },
+  "cue-596e": {
+   "kind": "text",
+   "value": "興奮の、ふん。"
+  },
+  "explain-596e": {
+   "kind": "text",
+   "value": "田んぼに おりた とりが、つばさを 大きく 広げて、ばさばさ 飛び立つ。興奮の、ふん。"
+  },
+  "word-4e26": {
+   "kind": "text",
+   "value": "並ぶ。"
+  },
+  "cue-4e26": {
+   "kind": "text",
+   "value": "一列に並ぶ。"
+  },
+  "explain-4e26": {
+   "kind": "text",
+   "value": "一人が 地面に 立つ。となりに もう一人が 立つ。よこに ぴったり、並ぶ。"
+  },
+  "word-965b": {
+   "kind": "text",
+   "value": "陛。"
+  },
+  "cue-965b": {
+   "kind": "text",
+   "value": "天皇陛下の、へい。"
+  },
+  "goal-965b-0": {
+   "kind": "text",
+   "value": "陛を、つくろう。"
+  },
+  "word-9589": {
+   "kind": "text",
+   "value": "閉める。"
+  },
+  "cue-9589": {
+   "kind": "text",
+   "value": "ドアを閉める。"
+  },
+  "explain-9589": {
+   "kind": "text",
+   "value": "よるに なった。門の とびらを ぎいっと 閉めて、かんぬきを さす。しっかり 閉める。"
+  },
+  "goal-9589-0": {
+   "kind": "text",
+   "value": "閉めるを、つくろう。"
+  },
+  "cue-7247": {
+   "kind": "text",
+   "value": "片方の、かた。"
+  },
+  "explain-7247": {
+   "kind": "text",
+   "value": "丸太を、たてに まっぷたつ。分かれた 右側の、片方の かたち。かた。"
+  },
+  "word-88dc": {
+   "kind": "text",
+   "value": "補う。"
+  },
+  "cue-88dc": {
+   "kind": "text",
+   "value": "足りない分を補う。"
+  },
+  "explain-88dc": {
+   "kind": "text",
+   "value": "ズボンに 穴が あいちゃった。ぬのを 当てて、ちくちく ぬう。足りない ところを、補う。"
+  },
+  "goal-88dc-0": {
+   "kind": "text",
+   "value": "補うを、つくろう。"
+  },
+  "word-66ae": {
+   "kind": "text",
+   "value": "暮れる。"
+  },
+  "cue-66ae": {
+   "kind": "text",
+   "value": "日が暮れる。"
+  },
+  "explain-66ae": {
+   "kind": "text",
+   "value": "夕暮れの くさはら。お日さまが、くさの 向こうへ しずんで いく。ひが 暮れる。"
+  },
+  "goal-66ae-0": {
+   "kind": "text",
+   "value": "暮れるを、つくろう。"
+  },
+  "word-5b9d": {
+   "kind": "text",
+   "value": "宝。"
+  },
+  "cue-5b9d": {
+   "kind": "text",
+   "value": "宝箱の、たから。"
+  },
+  "explain-5b9d": {
+   "kind": "text",
+   "value": "屋根の したの 箱に、きらきら 光る たまを、大事に しまって おく。宝。"
+  },
+  "goal-5b9d-0": {
+   "kind": "text",
+   "value": "宝を、つくろう。"
+  },
+  "word-8a2a": {
+   "kind": "text",
+   "value": "訪ねる。"
+  },
+  "cue-8a2a": {
+   "kind": "text",
+   "value": "友達の家を訪ねる。"
+  },
+  "explain-8a2a": {
+   "kind": "text",
+   "value": "こんにちは、と あいさつ。あっちの ほう、こっちの ほうの いえを、順番に 訪ねる。"
+  },
+  "goal-8a2a-0": {
+   "kind": "text",
+   "value": "訪ねるを、つくろう。"
+  },
+  "cue-4ea1": {
+   "kind": "text",
+   "value": "逃亡の、ぼう。"
+  },
+  "explain-4ea1": {
+   "kind": "text",
+   "value": "ハムスターが、ケージから 逃げだした。かべの 後ろに 隠れて、見えない。逃亡の、ぼう。"
+  },
+  "word-5fd8": {
+   "kind": "text",
+   "value": "忘れる。"
+  },
+  "cue-5fd8": {
+   "kind": "text",
+   "value": "宿題を忘れる。"
+  },
+  "explain-5fd8": {
+   "kind": "text",
+   "value": "雨の 朝。心から、かさの ことが すうっと 消えて なくなった。忘れる。"
+  },
+  "goal-5fd8-0": {
+   "kind": "text",
+   "value": "忘れるを、つくろう。"
+  },
+  "word-68d2": {
+   "kind": "text",
+   "value": "棒。"
+  },
+  "cue-68d2": {
+   "kind": "text",
+   "value": "鉄棒の、ぼう。"
+  },
+  "explain-68d2": {
+   "kind": "text",
+   "value": "運動会の 棒体操。長い 木の 棒を、両手で ぐっと 持ちあげる。棒。"
+  },
+  "goal-68d2-0": {
+   "kind": "text",
+   "value": "棒を、つくろう。"
+  },
+  "word-679a": {
+   "kind": "text",
+   "value": "枚。"
+  },
+  "cue-679a": {
+   "kind": "text",
+   "value": "一枚の、まい。"
+  },
+  "explain-679a": {
+   "kind": "text",
+   "value": "子どもが、棒で 木を つんつん。葉っぱが 一枚、二枚と 落ちて きた。枚。"
+  },
+  "goal-679a-0": {
+   "kind": "text",
+   "value": "枚を、つくろう。"
+  },
+  "word-5e55": {
+   "kind": "text",
+   "value": "幕。"
+  },
+  "cue-5e55": {
+   "kind": "text",
+   "value": "舞台の、まく。"
+  },
+  "explain-5e55": {
+   "kind": "text",
+   "value": "学芸会の 終わり。夕日が しずむ ように、布の 幕が すうっと おりる。幕。"
+  },
+  "goal-5e55-0": {
+   "kind": "text",
+   "value": "幕を、つくろう。"
+  },
+  "word-5bc6": {
+   "kind": "text",
+   "value": "密。"
+  },
+  "cue-5bc6": {
+   "kind": "text",
+   "value": "秘密の、みつ。"
+  },
+  "explain-5bc6": {
+   "kind": "text",
+   "value": "山の おくの、ひっそりした 場所に、みんなで 秘密基地を 作った。秘密の、密。"
+  },
+  "goal-5bc6-0": {
+   "kind": "text",
+   "value": "密を、つくろう。"
+  },
+  "word-76df": {
+   "kind": "text",
+   "value": "盟。"
+  },
+  "cue-76df": {
+   "kind": "text",
+   "value": "日英同盟の、めい。"
+  },
+  "explain-76df": {
+   "kind": "text",
+   "value": "明るい お日さまの 下。お皿を かこんで、ずっと 仲間だよと ちかう。同盟の、盟。"
+  },
+  "goal-76df-0": {
+   "kind": "text",
+   "value": "盟を、つくろう。"
+  },
+  "word-6a21": {
+   "kind": "text",
+   "value": "模。"
+  },
+  "cue-6a21": {
+   "kind": "text",
+   "value": "模様の、も。"
+  },
+  "explain-6a21": {
+   "kind": "text",
+   "value": "木の 板に、草はらに しずむ 夕日の 模様を、こつこつ ほる。模様の、模。"
+  },
+  "word-8a33": {
+   "kind": "text",
+   "value": "訳。"
+  },
+  "cue-8a33": {
+   "kind": "text",
+   "value": "翻訳の、やく。"
+  },
+  "explain-8a33": {
+   "kind": "text",
+   "value": "英語の 言葉を、ものさしで 測って、ぴったりの 日本語に。翻訳の、訳。"
+  },
+  "word-90f5": {
+   "kind": "text",
+   "value": "郵。"
+  },
+  "cue-90f5": {
+   "kind": "text",
+   "value": "郵便の、ゆう。"
+  },
+  "explain-90f5": {
+   "kind": "text",
+   "value": "郵便屋さんが、国の はしっこの 町まで、手紙を つぎつぎ 届ける。郵便の、郵。"
+  },
+  "goal-90f5-0": {
+   "kind": "text",
+   "value": "郵を、つくろう。"
+  },
+  "word-512a": {
+   "kind": "text",
+   "value": "優しい。"
+  },
+  "cue-512a": {
+   "kind": "text",
+   "value": "友達に優しい。"
+  },
+  "explain-512a": {
+   "kind": "text",
+   "value": "転んで 心配そうな 友だち。そっと よりそって、声を かける。優しい。"
+  },
+  "goal-512a-0": {
+   "kind": "text",
+   "value": "優しいを、つくろう。"
+  },
+  "word-9810": {
+   "kind": "text",
+   "value": "預ける。"
+  },
+  "cue-9810": {
+   "kind": "text",
+   "value": "お金を預ける。"
+  },
+  "explain-9810": {
+   "kind": "text",
+   "value": "旅行に 行く 予定。となりの おばさんに 頭を 下げて、犬を 預ける。"
+  },
+  "goal-9810-0": {
+   "kind": "text",
+   "value": "預けるを、つくろう。"
+  },
+  "word-5e7c": {
+   "kind": "text",
+   "value": "幼い。"
+  },
+  "cue-5e7c": {
+   "kind": "text",
+   "value": "弟はまだ幼い。"
+  },
+  "explain-5e7c": {
+   "kind": "text",
+   "value": "小さな 弟が、たこの 糸を 引っぱる。力は まだ 小さい。幼い。"
+  },
+  "goal-5e7c-0": {
+   "kind": "text",
+   "value": "幼いを、つくろう。"
+  },
+  "word-6b32": {
+   "kind": "text",
+   "value": "欲しい。"
+  },
+  "cue-6b32": {
+   "kind": "text",
+   "value": "おもちゃが欲しい。"
+  },
+  "explain-6b32": {
+   "kind": "text",
+   "value": "谷の 向こうに、おいしそうな りんご。口を あーんと 開けて、じっと 見る。欲しい。"
+  },
+  "goal-6b32-0": {
+   "kind": "text",
+   "value": "欲しいを、つくろう。"
+  },
+  "word-7fcc": {
+   "kind": "text",
+   "value": "翌。"
+  },
+  "cue-7fcc": {
+   "kind": "text",
+   "value": "翌日の、よく。"
+  },
+  "explain-7fcc": {
+   "kind": "text",
+   "value": "ひな鳥が、羽を 広げて 立った。次の 日の 朝、飛び立つよ。翌日の、翌。"
+  },
+  "goal-7fcc-0": {
+   "kind": "text",
+   "value": "翌を、つくろう。"
+  },
+  "word-4e71": {
+   "kind": "text",
+   "value": "乱れる。"
+  },
+  "cue-4e71": {
+   "kind": "text",
+   "value": "列が乱れる。"
+  },
+  "explain-4e71": {
+   "kind": "text",
+   "value": "子犬が、舌を ぺろっと 出して かけこんだ。まっすぐな 列が、くねくね 乱れる。"
+  },
+  "goal-4e71-0": {
+   "kind": "text",
+   "value": "乱れるを、つくろう。"
+  },
+  "word-5375": {
+   "kind": "text",
+   "value": "卵。"
+  },
+  "cue-5375": {
+   "kind": "text",
+   "value": "ニワトリの、たまご。"
+  },
+  "explain-5375": {
+   "kind": "text",
+   "value": "池に、ぷるぷるの ふくろが 二つ。中に 黒い つぶが ぽつん。かえるの 卵。"
+  },
+  "word-89a7": {
+   "kind": "text",
+   "value": "覧。"
+  },
+  "cue-89a7": {
+   "kind": "text",
+   "value": "観覧車の、らん。"
+  },
+  "explain-89a7": {
+   "kind": "text",
+   "value": "観覧車の てっぺん。上から 見おろすと、町が 全部 見える。観覧車の、覧。"
+  },
+  "goal-89a7-0": {
+   "kind": "text",
+   "value": "覧を、つくろう。"
+  },
+  "word-88cf": {
+   "kind": "text",
+   "value": "裏。"
+  },
+  "cue-88cf": {
+   "kind": "text",
+   "value": "表と裏。"
+  },
+  "explain-88cf": {
+   "kind": "text",
+   "value": "おじいちゃんの 着物を、裏返して みた。ふるさとの 里の 絵が、かくれて いた。裏。"
+  },
+  "goal-88cf-0": {
+   "kind": "text",
+   "value": "裏を、つくろう。"
+  },
+  "word-5f8b": {
+   "kind": "text",
+   "value": "律。"
+  },
+  "cue-5f8b": {
+   "kind": "text",
+   "value": "法律の、りつ。"
+  },
+  "explain-5f8b": {
+   "kind": "text",
+   "value": "廊下の 決まり。走らない と、筆で 大きく 書いて はる。法律の、律。"
+  },
+  "goal-5f8b-0": {
+   "kind": "text",
+   "value": "律を、つくろう。"
+  },
+  "word-81e8": {
+   "kind": "text",
+   "value": "臨。"
+  },
+  "cue-81e8": {
+   "kind": "text",
+   "value": "臨時の、りん。"
+  },
+  "explain-81e8": {
+   "kind": "text",
+   "value": "お祭りの 臨時の お店。並んだ 品物を、上から のぞきこむ。臨時の、臨。"
+  },
+  "goal-81e8-0": {
+   "kind": "text",
+   "value": "臨を、つくろう。"
+  },
+  "word-6717": {
+   "kind": "text",
+   "value": "朗。"
+  },
+  "cue-6717": {
+   "kind": "text",
+   "value": "朗読の、ろう。"
+  },
+  "explain-6717": {
+   "kind": "text",
+   "value": "まんまるの 月が 明るい 夜。よく 通る 良い 声で、しを 読む。朗読の、朗。"
+  },
+  "goal-6717-0": {
+   "kind": "text",
+   "value": "朗を、つくろう。"
+  },
+  "word-8ad6": {
+   "kind": "text",
+   "value": "論。"
+  },
+  "cue-8ad6": {
+   "kind": "text",
+   "value": "議論の、ろん。"
+  },
+  "explain-8ad6": {
+   "kind": "text",
+   "value": "学級会で、みんなの 意見を 札に 書いて、順番に 並べる。議論の、論。"
+  },
+  "goal-8ad6-0": {
+   "kind": "text",
+   "value": "論を、つくろう。"
+  },
+  "cue-518a": {
+   "kind": "kana",
+   "value": "イッサツノ'、サ'ツ"
+  },
+  "cue-6d3e": {
+   "kind": "kana",
+   "value": "ハデ'ノ、ハ'"
+  },
+  "explain-7a74": {
+   "kind": "text",
+   "value": "山の どうくつに、くまが のそのそ 入って、冬眠。入り口の 形から、あな。"
+  },
+  "explain-5df1": {
+   "kind": "text",
+   "value": "ぼくの 名札に、ひもを くねっと 貼って、自分の しるし。自己紹介の、こ。"
   }
  },
  "words": {}

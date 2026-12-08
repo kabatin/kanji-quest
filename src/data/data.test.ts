@@ -10,7 +10,8 @@ describe('漢字データ', () => {
     expect(kanjiOfGrade(3)).toHaveLength(200)
     expect(kanjiOfGrade(4)).toHaveLength(202)
     expect(kanjiOfGrade(5)).toHaveLength(193)
-    expect(new Set(KANJI.map((k) => k.char)).size).toBe(835)
+    expect(kanjiOfGrade(6)).toHaveLength(191)
+    expect(new Set(KANJI.map((k) => k.char)).size).toBe(1026)
   })
 
   it('すべての構造パターンを含む', () => {
