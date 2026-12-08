@@ -210,6 +210,8 @@ test('ボス: とちゅうで やめても1回つかい、3回使いきると �
 })
 
 test('もようがえ: かざり を指で ひっぱると 場所が変わり、読み込みなおしても残る', async ({ page }) => {
+  // ふつうでも 25秒ほど かかる。ほかの テストと 重なると 30秒を こえるので、長めに 待つ
+  test.setTimeout(60_000)
   await page.goto('/')
   await skipIntro(page)
   await page.getByRole('dialog', { name: 'ログインボーナス' }).getByRole('button').click()
