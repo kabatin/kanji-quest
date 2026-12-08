@@ -1,0 +1,491 @@
+{
+ "完": {
+  "kind": "oboekata",
+  "caption": "さいごに やねを のせて、いえが かんせい。",
+  "speech": "だいくさんが、さいごに やねを のせた。いえが、ぜんぶ できあがり。かんせいの、かん。",
+  "actors": [
+   {
+    "part": "宀",
+    "picture": "🏠",
+    "motion": "drop"
+   },
+   {
+    "part": "元",
+    "picture": "👷",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/完",
+  "note": "形声文字。宀(家)が意味、元が音(ゲン→カン)で、欠けたところがない・まったいことを表す(Wiktionary)。漢字源は元に「まるい」意味をもたせ、垣でまるく囲った欠けめのない家とする(会意兼形声)。元(頭の大きな人の形)を大工さんに見立て、最後に屋根を乗せて家が完成する場面にしたのは形からの覚え方。"
+ },
+ "官": {
+  "kind": "naritachi",
+  "caption": "やねの したに おまわりさんの なかまが あつまる。",
+  "speech": "おおきな やねの したに、おまわりさんたちが あつまって、まちを まもる。けいさつかんの、かん。",
+  "actors": [
+   {
+    "part": "宀",
+    "picture": "🏢",
+    "motion": "still"
+   },
+   {
+    "part": "𠂤",
+    "picture": "👮",
+    "motion": "enter"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/官",
+  "note": "会意文字。宀(屋根・建物)+𠂤(軍団=おおぜいの人)で、役所・役人を表す(Wiktionary)。軍団を子ども向けに「仲間(おおぜいの人)」とやわらげ、部位名も追と同じ「なかま」のままにした。役所で働く人の身近な例として、警察官が集まる場面にした。"
+ },
+ "管": {
+  "kind": "naritachi",
+  "caption": "たけの なかは からっぽ。いきが とおる くだ。",
+  "speech": "たけの なかは、からっぽ。ふうっと ふくと、いきが とおる。かんの おとが つくよ。くだ。",
+  "actors": [
+   {
+    "part": "竹",
+    "picture": "🎋",
+    "motion": "still"
+   },
+   {
+    "part": "官",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/管",
+  "note": "形声文字。竹が意味、官が音(カン)。もとは竹で作った管楽器・くだを表す字(Wiktionary)。のちに音を借りて「つかさどる」(管理)の意味にも使う。"
+ },
+ "関": {
+  "kind": "oboekata",
+  "caption": "もんに かんぬきの ぼうを かけて しっかり しめる。",
+  "speech": "よるに なったら、もんを しめて、かんぬきを がちゃん。げんかんの、かん。",
+  "actors": [
+   {
+    "part": "門",
+    "picture": "🚪",
+    "motion": "still"
+   },
+   {
+    "part": "关",
+    "picture": "🔒",
+    "motion": "enter"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/關",
+  "note": "「関」は旧字「關」の略体。關は形声文字で、門が意味、𢇇が音(カン)。字義のもとは門をとざす横木「かんぬき」(Wiktionary)。会意形声とする説明は誤りとされる。中の关を、門にかける横棒(かんぬき)に見立てたのは形からの覚え方。"
+ },
+ "観": {
+  "kind": "oboekata",
+  "caption": "とりの ようすを じっくり みる。かんさつの かん。",
+  "speech": "こどもが、とりの ようすを、じっくり みる。ノートに かく。かんさつの、かん。",
+  "actors": [
+   {
+    "part": "見",
+    "picture": "👀",
+    "motion": "still"
+   },
+   {
+    "part": "雚",
+    "picture": "🐦",
+    "motion": "sway"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/觀",
+  "note": "「観」は旧字「觀」の略体。觀は形声文字で、見が意味、雚が音(カン)で、「よく見る」を表す(Wiktionary)。雚はもとコウノトリの類の鳥を表す字で、漢字源は「目を見はる鳥」の意味もあわせもつ会意兼形声とする。子どもが鳥をじっくり観察する場面は、雚の「鳥」を生かした覚え方。"
+ },
+ "願": {
+  "kind": "oboekata",
+  "caption": "はらっぱで あたまを さげて、ほしに ねがう。",
+  "speech": "よるの はらっぱ。ながれぼしに、あたまを さげて、てを あわせる。ねがう。",
+  "actors": [
+   {
+    "part": "頁",
+    "picture": "🙇",
+    "motion": "lean-left"
+   },
+   {
+    "part": "原",
+    "picture": "🌿",
+    "motion": "sway"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/願",
+  "note": "形声文字。頁(あたま)が意味。もとは「あたま」を表す字で、のちに音を借りて「ねがう」に使った(仮借)。音符は古くは別の字で、漢代前後に原の形になった。『説文解字』の「原が音符」という分析は誤りとされる(Wiktionary)。原を「はらっぱ」に見立て、頭を下げて流れ星に願う場面にしたのは形からの覚え方。"
+ },
+ "岐": {
+  "kind": "oboekata",
+  "caption": "やまみちが えだの ように ふたつに わかれる。",
+  "speech": "やまの みちが、えだの ように、ふたつに わかれる。ぎふけんの、ぎ。",
+  "actors": [
+   {
+    "part": "山",
+    "picture": "⛰️",
+    "motion": "still"
+   },
+   {
+    "part": "支",
+    "picture": "🌿",
+    "motion": "grow"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/岐",
+  "note": "形声文字。山が意味、支が音(キ)。もとは山の名で、のちに音を借りて「わかれみち」の意味に使った(Wiktionary)。漢字源は支に「枝分かれ」の意味をもたせる(会意兼形声)。山道が枝のように分かれる場面は、この説明にそった覚え方。読みは、県名の岐阜(ぎふ)で使う「ぎ」にした(常用漢字表の音はキ)。"
+ },
+ "希": {
+  "kind": "oboekata",
+  "caption": "ぬのの すきまから ひかりが さす。きぼうの き。",
+  "speech": "いとを ばってんに おった、ぬの。すきまから、ひかりが さしこむ。きぼうの、き。",
+  "actors": [
+   {
+    "part": "布",
+    "picture": "🧣",
+    "motion": "still"
+   },
+   {
+    "part": "乂",
+    "picture": "🧵",
+    "motion": "grow"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/希",
+  "note": "もとは糸がまばらに折り重なった形の象形文字で、のちに巾(布)が加わった。「まばら・まれ」を表す字を、音を借りて「のぞむ」にも使った(Wiktionary)。目のあらい布のすき間から光がさす=希望、は字源の「まばら」と「のぞむ」をつないだ覚え方。上の乂は、交わる糸として描く。"
+ },
+ "季": {
+  "kind": "oboekata",
+  "caption": "いねが みのり、こどもが いねかり。きせつの き。",
+  "speech": "あきに なると、いねが みのる。こどもも、いねかりを てつだうよ。きせつの、き。",
+  "actors": [
+   {
+    "part": "禾",
+    "picture": "🌾",
+    "motion": "sway"
+   },
+   {
+    "part": "子",
+    "picture": "🧒",
+    "motion": "walk"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/季",
+  "note": "字源は未詳(Wiktionary。穂の表意字を声符とする形声字という一説がある)。もとの意味は兄弟の末っ子で、のちに季節(一年を区切った時期)の意味に使う。禾(いね)と子に分け、稲が実る季節に子どもが稲刈りを手伝う場面にしたのは形からの覚え方。"
+ },
+ "旗": {
+  "kind": "naritachi",
+  "caption": "うんどうかいで はたが ぱたぱた。キの おと。",
+  "speech": "うんどうかいで、かぜに ふかれて、はたが ぱたぱた。きの おとが つくよ。はた。",
+  "actors": [
+   {
+    "part": "㫃",
+    "picture": "🚩",
+    "motion": "sway"
+   },
+   {
+    "part": "其",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/旗",
+  "note": "形声文字。㫃(はためく旗の形)が意味、其が音(キ)で、「はた」を表す(Wiktionary)。"
+ },
+ "器": {
+  "kind": "oboekata",
+  "caption": "いぬが 4つの おさらを まもる。だいじな うつわ。",
+  "speech": "おさらや おちゃわんが よっつ。いぬが、まんなかで、じっと まもる。うつわ。",
+  "actors": [
+   {
+    "part": "㗊",
+    "picture": "🍽️",
+    "motion": "still"
+   },
+   {
+    "part": "大",
+    "picture": "🐕",
+    "motion": "shake"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/器",
+  "note": "犬と四つの口を合わせた形だが字源は未詳で、「うつわ」の意味は音を借りたものとされる(Wiktionary)。『説文解字』は口を器とみて、犬が器を守る形とする(定説ではない)。今の字体では犬が大になっている。説文の説明を覚え方として使い、まん中の大は犬として描く。"
+ },
+ "機": {
+  "kind": "naritachi",
+  "caption": "きで くんだ はたおりき。キの おとが つく。",
+  "speech": "きで くんだ、はたおりき。ぬのを おる しかけだよ。きの おとが つくよ。ひこうきの、き。",
+  "actors": [
+   {
+    "part": "木",
+    "picture": "🪵",
+    "motion": "still"
+   },
+   {
+    "part": "幾",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/機",
+  "note": "形声文字。木が意味、幾が音(キ)。もとは木で組んだ布を織る道具「はた」や、しかけを表す(Wiktionary)。そこから機械・飛行機の「き」に使う。"
+ },
+ "議": {
+  "kind": "naritachi",
+  "caption": "みんなで はなしあう、かいぎ。ギの おと。",
+  "speech": "クラスの みんなで、ことばを だしあって、はなしあう。ぎの おとが つくよ。かいぎの、ぎ。",
+  "actors": [
+   {
+    "part": "言",
+    "picture": "💬",
+    "motion": "shake"
+   },
+   {
+    "part": "義",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/議",
+  "note": "形声文字。言が意味、義が音(ギ)で、「話し合う」を表す(Wiktionary)。"
+ },
+ "求": {
+  "kind": "oboekata",
+  "caption": "さむい ふゆ。あたたかい けがわを もとめる。",
+  "speech": "さむい ふゆ。あたたかい けがわが ほしいなあ。てを のばして、もとめる。",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🧥",
+    "motion": "sway"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/求",
+  "note": "Wiktionaryは、多くの足をもつ虫の形の象形文字で、音を借りて「もとめる」に使った(仮借)とする。『説文解字』は毛皮の衣「裘」の原字(毛皮をつるした形)とし、教材でもよく使われるが、甲骨文字・金文には別に裘の原字があるので誤りとされる。寒い冬に毛皮をほしがる場面は、説文の説明を使った覚え方。"
+ },
+ "泣": {
+  "kind": "oboekata",
+  "caption": "たった まま なみだが ぽろぽろ。しくしく なく。",
+  "speech": "ころんだ こどもが、たちあがって、なみだを ぽろぽろ。しくしく なく。",
+  "actors": [
+   {
+    "part": "氵",
+    "picture": "💧",
+    "motion": "drop"
+   },
+   {
+    "part": "立",
+    "picture": "🧍",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/泣",
+  "note": "形声文字。水(氵)が意味、立が音で、声を出さずに涙を流して泣くことを表す(Wiktionary)。立を立っている子どもに、氵を涙に見立てたのは形からの覚え方。"
+ },
+ "給": {
+  "kind": "oboekata",
+  "caption": "ひもを むすび おなべを あける。きゅうしょくの きゅう。",
+  "speech": "エプロンの ひもを むすぶ。おなべを あけて、みんなに くばる。きゅうしょくの、きゅう。",
+  "actors": [
+   {
+    "part": "糸",
+    "picture": "🎀",
+    "motion": "shake"
+   },
+   {
+    "part": "合",
+    "picture": "🍲",
+    "motion": "rise"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/給",
+  "note": "形声文字。糸が意味、合が音(キュウ)で、「足りる・あたえる」を表す(Wiktionary)。漢字源は、糸をつぎ合わせて足りない所をおぎなう意味とする(会意兼形声)。給食当番がエプロンのひも(糸)を結び、ふたつきの鍋(合)を開けて配る場面は、形からの覚え方。"
+ },
+ "挙": {
+  "kind": "oboekata",
+  "caption": "しつもんに こたえたい。みんなが てを あげる。",
+  "speech": "わかる ひと。はい、はい。みんなが、いっせいに てを あげる。",
+  "actors": [
+   {
+    "part": "手",
+    "picture": "✋",
+    "motion": "rise"
+   },
+   {
+    "part": "與",
+    "picture": "🙌",
+    "motion": "rise"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/擧",
+  "note": "「挙」は旧字「擧」の略体。擧は形声文字で、手が意味、與が音(キョ)で、「あげる」を表す(Wiktionary)。漢字源は與に「みんなで手をそろえて持ち上げる」意味をもたせる(会意兼形声)。上の部分を、いっせいに上がるみんなの手に見立てたのは形からの覚え方。"
+ },
+ "漁": {
+  "kind": "naritachi",
+  "caption": "うみで りょうしさんが さかなを とる。",
+  "speech": "りょうしさんが、うみに あみを なげる。さかなが いっぱい。りょうしの、りょう。",
+  "actors": [
+   {
+    "part": "氵",
+    "picture": "🌊",
+    "motion": "sway"
+   },
+   {
+    "part": "魚",
+    "picture": "🐟",
+    "motion": "shake"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/漁",
+  "note": "形声文字。水(氵)が意味、魚が音(ギョ)で、魚をとることを表す(Wiktionary)。魚は音だけでなく、とる物そのものでもある。「リョウ」は日本で「猟」の音を当てた慣用音。"
+ },
+ "共": {
+  "kind": "oboekata",
+  "caption": "ふたりで にもつを もちあげる。きょうどうの きょう。",
+  "speech": "おおきな にもつを、ふたりで いっしょに もちあげる。せーの。きょうどうの、きょう。",
+  "actors": [
+   {
+    "part": "八",
+    "picture": "🙌",
+    "motion": "rise"
+   },
+   {
+    "part": "龷",
+    "picture": "📦",
+    "motion": "rise"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/共",
+  "note": "物を両手でささげ持つさまをかたどった会意文字で、もとは「そなえる・すすめる」(供)を表し、音を借りて「ともに・いっしょに」に使った(Wiktionary)。下の八が両手、上が持ち上げる物にあたる。二人で荷物を持ち上げる場面は「いっしょに」の意味とつないだ覚え方。"
+ },
+ "協": {
+  "kind": "oboekata",
+  "caption": "10にんで ちからを あわせて つなを ひく。",
+  "speech": "うんどうかいの つなひき。じゅうにんで、ちからを あわせて、よいしょ。きょうりょくの、きょう。",
+  "actors": [
+   {
+    "part": "十",
+    "picture": "🔟",
+    "motion": "still"
+   },
+   {
+    "part": "劦",
+    "picture": "💪",
+    "motion": "shake"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/協",
+  "note": "力を三つ合わせた「劦」(力を合わせる)に、音符の十を加えた字(Wiktionary)。会意形声とする説明は誤りとされる。十を「十人」に見立て、十人で力を合わせて綱を引く場面は形からの覚え方。"
+ },
+ "鏡": {
+  "kind": "naritachi",
+  "caption": "きんぞくを みがいて ぴかぴかの かがみ。",
+  "speech": "きんぞくを、ぴかぴかに みがくと、かおが うつる。きょうの おとが つくよ。かがみ。",
+  "actors": [
+   {
+    "part": "金",
+    "picture": "🪙",
+    "motion": "shine"
+   },
+   {
+    "part": "竟",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/鏡",
+  "note": "形声文字。金(金属)が意味、竟が音(キョウ)で、「かがみ」を表す(Wiktionary)。昔の鏡は銅などの金属をみがいて作った。"
+ },
+ "競": {
+  "kind": "oboekata",
+  "caption": "ふたりが ならんで かけっこ。ゴールを きそう。",
+  "speech": "よーい、どん。ふたりが、ならんで はしる。どっちが はやいかな。きそう。",
+  "actors": [
+   {
+    "part": "竞",
+    "picture": "🏃",
+    "motion": "walk"
+   },
+   {
+    "part": "竞",
+    "picture": "🏃‍♀️",
+    "motion": "walk"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/競",
+  "note": "Wiktionaryは、音符の竟を二つ並べた形声文字とする。漢字源などは、二人の人が並んで言い争う・せり合う形の会意文字とする。二人が並んで駆けっこで競う場面は、後者にそった覚え方。"
+ },
+ "極": {
+  "kind": "naritachi",
+  "caption": "やねの いちばん うえの き。ほっきょくの きょく。",
+  "speech": "やねの いちばん たかい ところに、きを わたす。これより うえは ない。ほっきょくの、きょく。",
+  "actors": [
+   {
+    "part": "木",
+    "picture": "🪵",
+    "motion": "rise"
+   },
+   {
+    "part": "亟",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/極",
+  "note": "形声文字。木が意味、亟が音(キョク)。もとは屋根のいちばん高い所にわたす棟木(むなぎ)を表し、のちに「きわみ・はて」の意味に使う(Wiktionaryは仮借とし、漢字源は棟木から意味が広がったとする)。いちばん上・いちばん端から、北極・南極の「きょく」につないだ。"
+ },
+ "熊": {
+  "kind": "oboekata",
+  "caption": "おおきな くまが 4ほんの あしで のっしのっし。",
+  "speech": "もりの なかを、おおきな くまが、よっつの あしで、のっし のっし。くま。",
+  "actors": [
+   {
+    "part": "灬",
+    "picture": "🐾",
+    "motion": "walk"
+   },
+   {
+    "part": "能",
+    "picture": "🐻",
+    "motion": "walk"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/熊",
+  "note": "能はもと動物(熊)の形の象形文字。戦国時代に、能の形に火を加えた字が「熊」を表すようになった。火(灬)は、もとの字が「炎がさかんなさま」を表したことによる(Wiktionary)。下の灬を熊の四本の足に見立てたのは形からの覚え方(教材でもよく見られる)。"
+ },
+ "訓": {
+  "kind": "oboekata",
+  "caption": "かわの じを「かわ」と よむ。くんよみの くん。",
+  "speech": "せんせいが、かわの じを、かわ、と よむ。いみが わかる よみかた。くんよみの、くん。",
+  "actors": [
+   {
+    "part": "言",
+    "picture": "💬",
+    "motion": "shake"
+   },
+   {
+    "part": "川",
+    "picture": "🏞️",
+    "motion": "sway"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/訓",
+  "note": "形声文字。言が意味、川が音で、「おしえる」を表す(Wiktionary)。漢字源は川に「すじみちに従う」意味をもたせる(会意兼形声)。日本では、漢字に和語の意味を当てて読むこと(訓読み)にも使う。右側の川を、音のセンでなく「かわ」と読む訓読みの例にしたのは形からの覚え方。"
+ },
+ "軍": {
+  "kind": "oboekata",
+  "caption": "おもちゃの へいたいが くるまで パレード。",
+  "speech": "やねの ついた くるまで、おもちゃの へいたいが パレード。ぐんたいの、ぐん。",
+  "actors": [
+   {
+    "part": "冖",
+    "picture": "⛺",
+    "motion": "drop"
+   },
+   {
+    "part": "車",
+    "picture": "🚙",
+    "motion": "walk"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/軍",
+  "note": "Wiktionaryは、勹(めぐる)+車の会意文字(車は音符の崩れた形で、形声文字の可能性もある)とし、「めぐる・かこむ」から兵の集団を表すとする。漢字源は、戦車でまるく囲んだ陣とする。上の冖を車の屋根(ほろ)に見立て、こわくないように「おもちゃの兵隊のパレード」にしたのは形からの覚え方。"
+ }
+}

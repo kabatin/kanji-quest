@@ -42,6 +42,19 @@ function candidateFor(clip, ctx) {
   return body ? explainText(clip, body, word, reading) : undefined
 }
 
+/**
+ * ためす 文の 候補(よい順)。説明の文は、さいごの 語(1字だけの 漢字)が 読みまちがえ られやすいので、
+ * 合わなければ、さいごの 語だけ ひらがなに した文も ためす(のこりの 漢字で、アクセントが よくなる)。
+ */
+function candidatesFor(clip, ctx) {
+  const first = candidateFor(clip, ctx)
+  if (!first || ctx.fix[clip.id] || clip.kind !== 'explain') return first ? [first] : []
+  const body = ctx.explain[clip.char]
+  const reading = ctx.narration[clip.char].word
+  const kanaEnd = body?.endsWith('@') ? `${body.slice(0, -1)}${reading}。` : undefined
+  return kanaEnd && kanaEnd !== first ? [first, kanaEnd] : [first]
+}
+
 async function main() {
   const dry = process.argv.includes('--dry')
   const kanaOut = process.argv.includes('--kana') ? process.argv[process.argv.indexOf('--kana') + 1] : undefined
@@ -62,15 +75,22 @@ async function main() {
   let same = 0
   for (const clip of clips) {
     if (overrides.clips[clip.id]) continue
-    const value = candidateFor(clip, ctx)
-    if (!value) { failed.push([clip.id, clip.text, '(候補なし)', '', '']); continue }
-    if (value === clip.text) { same += 1; continue }
-    if (skeleton(value) !== skeleton(clip.text)) { failed.push([clip.id, clip.text, value, '', '区切りがちがう']); continue }
-    const kana = kanaOf(await queryFor({ kind: 'text', value }, styleId))
-    kanas[clip.id] = { text: value, kana }
-    const result = compareReading(clip.text, kana)
-    if (result.ok) accepted[clip.id] = { kind: 'text', value }
-    else failed.push([clip.id, clip.text, value, kana, `${result.expected} / ${result.actual}`])
+    const values = candidatesFor(clip, ctx)
+    if (values.length === 0) { failed.push([clip.id, clip.text, '(候補なし)', '', '']); continue }
+    if (values[0] === clip.text) { same += 1; continue }
+    let failure
+    for (const value of values) {
+      if (skeleton(value) !== skeleton(clip.text)) { failure ??= [clip.id, clip.text, value, '', '区切りがちがう']; continue }
+      const kana = kanaOf(await queryFor({ kind: 'text', value }, styleId))
+      const result = compareReading(clip.text, kana)
+      if (result.ok) {
+        kanas[clip.id] = { text: value, kana }
+        accepted[clip.id] = { kind: 'text', value }
+        break
+      }
+      failure ??= [clip.id, clip.text, value, kana, `${result.expected} / ${result.actual}`]
+    }
+    if (!accepted[clip.id] && failure) failed.push(failure)
   }
   if (kanaOut) writeFileSync(kanaOut, JSON.stringify(kanas, null, 1))
   if (!dry) saveOverrides({ ...overrides, clips: { ...overrides.clips, ...accepted } })

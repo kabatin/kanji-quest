@@ -1,0 +1,457 @@
+{
+ "卒": {
+  "kind": "naritachi",
+  "caption": "さいごの ひとはりで ふくが できあがり。そつぎょう。",
+  "speech": "おかあさんが、さいごの ひとはりを ぬって、ふくが できあがり。おしまい。そつぎょうの、そつ。",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "👘",
+    "motion": "grow"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/卒",
+  "note": "象形。縫い終えた衣服を象り、もと「おわる」を意味する語を表した。のち仮借で「兵卒」「にわか」の意にも用いた。甲骨文・金文では「衣」と区別しにくい(Wiktionary)。衣+十(十人一組の兵)とする藤堂説、死者の衣を結ぶとする白川説もあるが、Wiktionaryは根拠が乏しいとする。縫い終えた服=おわる→卒業、として描いた。"
+ },
+ "孫": {
+  "kind": "naritachi",
+  "caption": "こどもの こどもへ いとが つながる。まご。",
+  "speech": "おじいちゃんから こどもへ、こどもから その こどもへ。いとの ように つながる、まご。",
+  "actors": [
+   {
+    "part": "子",
+    "picture": "👶",
+    "motion": "rise"
+   },
+   {
+    "part": "系",
+    "picture": "🧵",
+    "motion": "sway"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/孫",
+  "note": "会意文字(Wiktionary)。子+系(糸・つながり)で、子に続く血筋、子の子を表す。系を「つながる糸」として描いた。"
+ },
+ "帯": {
+  "kind": "naritachi",
+  "caption": "ゆかたの おびを きゅっと むすんだ かたち。",
+  "speech": "おまつりの ひ。ゆかたの おびを、うしろで きゅっと むすぶ。たれた ところも みえるよ。おび。",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🎀",
+    "motion": "sway"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/帶",
+  "note": "「帯」は「帶」の略体。帶は象形で、結んだ帯を象る(Wiktionary)。上の部分が帯の結び目と垂れた飾り、下の巾が布にあたる。"
+ },
+ "隊": {
+  "kind": "oboekata",
+  "caption": "おかを こぶたたちが いちれつで のぼる。",
+  "speech": "こぶたたちが、いちれつに ならんで、おかを のぼる。いち、に、いち、に。たんけんたいの、たい。",
+  "actors": [
+   {
+    "part": "⻖",
+    "picture": "⛰️",
+    "motion": "still"
+   },
+   {
+    "part": "㒸",
+    "picture": "🐖",
+    "motion": "walk"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/隊",
+  "note": "形声。阜(⻖)+音符㒸。もとは「おちる」(墜)を表し、仮借で「くみ・むれ(チーム・軍団)」の意に用いた(Wiktionary)。字源からは場面を作れないので、右側の豕(ぶた)の形から、丘を一列で登る子豚の隊列とした覚え方。軍隊の場面はさけた。"
+ },
+ "達": {
+  "kind": "oboekata",
+  "caption": "こひつじが みちを とおって てがみを とどける。",
+  "speech": "ゆうびんやさんの こひつじが、みちを とことこ。てがみを、ちゃんと とどけたよ。はいたつの、たつ。",
+  "actors": [
+   {
+    "part": "⻌",
+    "picture": "🛣️",
+    "motion": "still"
+   },
+   {
+    "part": "羍",
+    "picture": "🐑",
+    "motion": "walk"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/達",
+  "note": "Wiktionary は、原字は矢がある地点に届くさまの象形で、のちに辵が加わったとする説を挙げ、『説文解字』の「羍(小羊)を音符とする」説は信頼できないとする。今の字形の右上が羊に見えるので、子羊が道を通って届ける(配達・到達)、という覚え方にした。"
+ },
+ "単": {
+  "kind": "oboekata",
+  "caption": "むしとりあみで ちょうちょを いっぴき。かんたん。",
+  "speech": "こどもが、むしとりあみを ふって、ちょうちょを いっぴき つかまえた。かんたんの、たん。",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🦋",
+    "motion": "drop"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/單",
+  "note": "「単」は「單」の行書からの略体。單は象形で、狩猟用具の一種を象るとされ、原義ははっきりしない。のち仮借で「ひとつ・ひとえ」の意に用いた(Wiktionary)。はたきの形とする説(漢字源)もある。狩りの道具から、虫とり網で一匹(ひとつ)を簡単につかまえる、という覚え方にした。"
+ },
+ "置": {
+  "kind": "naritachi",
+  "caption": "ゴールの あみを まっすぐ たてて おく。",
+  "speech": "こどもたちが、サッカーの ゴールを はこぶ。あみを まっすぐ たてて、ここに おく。",
+  "actors": [
+   {
+    "part": "罒",
+    "picture": "🥅",
+    "motion": "drop"
+   },
+   {
+    "part": "直",
+    "picture": "📏",
+    "motion": "rise"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/置",
+  "note": "形声。网(罒)+音符直(Wiktionary)。『漢字源』は直に「まっすぐ立てる」意味も持たせ、網をまっすぐに立てて据えておく意の会意兼形声文字とする。物語はこの説によった(3年の「植」と同じ扱い)。"
+ },
+ "仲": {
+  "kind": "oboekata",
+  "caption": "ふたりの まんなかに はいって てを つなぐ。",
+  "speech": "ふたりの まんなかに、ともだちが はいる。みんなで てを つないで、なかよしの、なか。",
+  "actors": [
+   {
+    "part": "亻",
+    "picture": "🧍",
+    "motion": "still"
+   },
+   {
+    "part": "中",
+    "picture": "🤝",
+    "motion": "enter"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/仲",
+  "note": "形声。人+音符中(Wiktionary)。もとは兄弟の真ん中(次兄)を表し、『漢字源』は中に「まんなか」の意味も持たせる会意兼形声文字とする。日本語の「なか(間柄)」は人と人のあいだの意から。人の真ん中に入って手をつなぐ、は形からの覚え方。"
+ },
+ "沖": {
+  "kind": "oboekata",
+  "caption": "きしから はなれた うみの まんなかへ。おき。",
+  "speech": "ふねが、きしから どんどん はなれて、ひろい うみの まんなかへ。ここは、おき。",
+  "actors": [
+   {
+    "part": "氵",
+    "picture": "🌊",
+    "motion": "sway"
+   },
+   {
+    "part": "中",
+    "picture": "⛵",
+    "motion": "enter"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/沖",
+  "note": "形声。水+音符中(Wiktionary)。漢語では「水がわき上がる」意。「おき(岸から遠くはなれた水の上)」は日本独自の意味(国訓)。会意形声とする説は誤りとされる。中を「海の真ん中」と見た覚え方。"
+ },
+ "兆": {
+  "kind": "oboekata",
+  "caption": "かめの こうらに ひびが ぴしぴし。かぞえきれない。",
+  "speech": "ふるい かめの こうらに、ひびが ぴしぴし。かぞえきれない ほど たくさん。おおきな かず、ちょう。",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🐢",
+    "motion": "shake"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/兆",
+  "note": "Wiktionary は象形とし、二つの止(足形)が境界で分けられたさまを象って、もと「境界」を表したとする。のち仮借で「きざし」の意に用いた。『説文解字』は占いに使った亀の甲の割れ目の形とするが、甲骨文字から誤りとされる。広く知られる亀甲のひびの形を、数えきれない多さ(数の兆)につなげた覚え方にした。"
+ },
+ "低": {
+  "kind": "naritachi",
+  "caption": "ちいさな こに あわせて ひくく しゃがむ。",
+  "speech": "おにいさんが、ちいさな こに あわせて、ひくく しゃがむ。ていの おとが つくよ。ひくい。",
+  "actors": [
+   {
+    "part": "亻",
+    "picture": "🧎",
+    "motion": "drop"
+   },
+   {
+    "part": "氐",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/低",
+  "note": "形声。人+音符氐(テイ)で「ひくい」を表す(Wiktionary)。氐は低・底・抵などに共通する音のしるし。"
+ },
+ "底": {
+  "kind": "naritachi",
+  "caption": "くらの いちばん したに たからばこが ある。",
+  "speech": "やねの ある くらの、いちばん したに、たからばこ。ていの おとが つくよ。そこ。",
+  "actors": [
+   {
+    "part": "广",
+    "picture": "🛖",
+    "motion": "still"
+   },
+   {
+    "part": "氐",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/底",
+  "note": "形声。广+音符氐(テイ)で「そこ」を表す(Wiktionary)。广は建物を表すので、蔵のいちばん下として描いた。"
+ },
+ "的": {
+  "kind": "oboekata",
+  "caption": "しろい まとに ひしゃくで みずを えいっ。",
+  "speech": "しろい まとに むかって、ひしゃくで みずを えいっ。ぴちゃっと あたった。まと。",
+  "actors": [
+   {
+    "part": "白",
+    "picture": "🎯",
+    "motion": "still"
+   },
+   {
+    "part": "勺",
+    "picture": "🥄",
+    "motion": "shake"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/的",
+  "note": "形声。本字は「旳」で、日+音符勺。もと「明るい」の意で、「まと」の意は仮借(Wiktionary)。日は東漢の隷書で白に変わった。『漢字源』は白地に一点だけ目立つしるしとする。白い的と、ひしゃく(勺のもとの意味)を組み合わせた覚え方。"
+ },
+ "典": {
+  "kind": "oboekata",
+  "caption": "だいの うえに ぶあつい じてんを どすん。",
+  "speech": "せんせいが、だいの うえに、ぶあつい じてんを どすんと おく。たいせつな ほん。じてんの、てん。",
+  "actors": [
+   {
+    "part": "八",
+    "picture": "🪑",
+    "motion": "still"
+   },
+   {
+    "part": "曲",
+    "picture": "📚",
+    "motion": "drop"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/典",
+  "note": "Wiktionary は象形とし、竹簡(冊)を置くさまを象って「書物を置く」意、転じて「ふみ(書物)」とする。『説文解字』の「書物が台(丌)の上にある」は誤った分析とされる。上を本(冊)、下を台と見る、形からの覚え方にした。"
+ },
+ "伝": {
+  "kind": "oboekata",
+  "caption": "ひとから ひとへ ないしょばなしで つたえる。",
+  "speech": "でんごんゲーム。ひとが、となりの ひとに、こっそり いう。どんどん、ことばを つたえる。",
+  "actors": [
+   {
+    "part": "亻",
+    "picture": "🧍",
+    "motion": "still"
+   },
+   {
+    "part": "云",
+    "picture": "💬",
+    "motion": "enter"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/伝",
+  "note": "日本の「伝」は「傳」の略体(轉→転と同じ略し方)で、傳は人+音符專(Wiktionary)。右の云は專を略した形だが、云に「いう」の意味があるので、人が言って伝える、という覚え方にした。"
+ },
+ "徒": {
+  "kind": "oboekata",
+  "caption": "せいとが みちを はしって がっこうへ。",
+  "speech": "ランドセルの せいとが、のりものに のらず、じぶんの あしで みちを はしる。せいとの、と。",
+  "actors": [
+   {
+    "part": "彳",
+    "picture": "🛣️",
+    "motion": "still"
+   },
+   {
+    "part": "走",
+    "picture": "🏃",
+    "motion": "walk"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/徒",
+  "note": "形声。辵+音符土で「あるく」を表す(Wiktionary)。今の字形は彳と走に見えるが、走の上の土が音符、下が止(足)。乗り物を使わず自分の足で行く(徒歩)意味を、道を走る生徒として描いた。"
+ },
+ "努": {
+  "kind": "oboekata",
+  "caption": "おんなの こが てを にぎって ちからいっぱい。",
+  "speech": "おんなの こが、てを ぐっと にぎって、ちからいっぱい がんばる。どりょくの、ど。",
+  "actors": [
+   {
+    "part": "力",
+    "picture": "💪",
+    "motion": "shake"
+   },
+   {
+    "part": "奴",
+    "picture": "👧",
+    "motion": "enter"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/努",
+  "note": "形声。力+音符奴(Wiktionary)。奴はもと召使いを表す字なので、そのまま説明せず、形(女+又=手)から、女の子が手をにぎってがんばる、という覚え方にした。"
+ },
+ "灯": {
+  "kind": "oboekata",
+  "caption": "かべの くぎに ランプを かけて ひを ともす。",
+  "speech": "くらい よる。かべの くぎに ランプを かけて、ひを ともす。ぱっと あかるい。とう。",
+  "actors": [
+   {
+    "part": "火",
+    "picture": "🔥",
+    "motion": "shine"
+   },
+   {
+    "part": "丁",
+    "picture": "📌",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/灯",
+  "note": "形声。火+音符丁(Wiktionary)。日本では主に「燈」の略字として使う。丁はもと釘の形とされるので、壁の釘にランプをかけて火をともす、という覚え方にした(ここでの丁は音のしるしで、釘の意味はない)。"
+ },
+ "働": {
+  "kind": "oboekata",
+  "caption": "ひとが からだを うごかして せっせと はたらく。",
+  "speech": "パンやさんが、あさから からだを うごかして、パンを こねる。せっせと、はたらく。",
+  "actors": [
+   {
+    "part": "亻",
+    "picture": "🧑‍🍳",
+    "motion": "still"
+   },
+   {
+    "part": "動",
+    "picture": "🤸",
+    "motion": "shake"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/働",
+  "note": "日本で作られた国字。もと「動」に「はたらく」の訓があり、「うごく」と区別するために「人」を加えた(Wiktionary)。人+動の会意とする説明は誤りとされるので oboekata にしたが、人が体を動かして働く、という場面は成り立ちの経緯にもおおむね沿う。"
+ },
+ "特": {
+  "kind": "oboekata",
+  "caption": "おてらの にわに ひときわ りっぱな うし。",
+  "speech": "おてらの にわに、ひときわ りっぱな おうしが いる。とくべつな うし。とく。",
+  "actors": [
+   {
+    "part": "牛",
+    "picture": "🐂",
+    "motion": "shine"
+   },
+   {
+    "part": "寺",
+    "picture": "🛕",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/特",
+  "note": "形声。牛+音符寺で、もと「おうし(雄牛)」を表した(Wiktionary)。古くは音符に戠を用いた。立派な雄牛→ほかとちがう「特別」。寺は音のしるしで寺院の意味はないが、形から「お寺の立派な牛」という覚え方にした。"
+ },
+ "徳": {
+  "kind": "oboekata",
+  "caption": "まっすぐな こころで こまった ひとを たすける。",
+  "speech": "みちで ころんだ こに、まっすぐな こころで てを かす。どうとくの、とく。",
+  "actors": [
+   {
+    "part": "彳",
+    "picture": "🛣️",
+    "motion": "still"
+   },
+   {
+    "part": "悳",
+    "picture": "💗",
+    "motion": "shine"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/德",
+  "note": "「德」の異体字。Wiktionary は心+音符徝(彳+直)の形声文字とし、もと「よい性質」を表すとする。右側の「直+心」(古字の悳)を「まっすぐな心」と見て、まっすぐな心で行う、という覚え方にした。今の字形では直の下の一画がない。"
+ },
+ "栃": {
+  "kind": "oboekata",
+  "caption": "がけの そばの とちの き。みが いちまん つぶ。",
+  "speech": "がけの そばに、おおきな とちの き。みが、いちまん つぶも なったよ。とち。",
+  "actors": [
+   {
+    "part": "木",
+    "picture": "🌳",
+    "motion": "grow"
+   },
+   {
+    "part": "厉",
+    "picture": "🌰",
+    "motion": "drop"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/栃",
+  "note": "古くは「杤」と書き、トチを「十(と)×千(ち)=万」とする言葉遊びで作られた国字とされる。今の「栃」は中国の「櫔」(木+厲)の略形(木+厉)に由来し、「萬→万」の略し方の影響も指摘される(Wiktionary)。右側の厂(がけ)と万から、崖のそばで実が一万つぶなる木、という覚え方にした。"
+ },
+ "奈": {
+  "kind": "oboekata",
+  "caption": "ならの しかが かみさまの だいに ぺこり。",
+  "speech": "おおきな しかが、かみさまの おそなえの だいの まえで、ぺこり。ならの、な。",
+  "actors": [
+   {
+    "part": "大",
+    "picture": "🦌",
+    "motion": "enter"
+   },
+   {
+    "part": "示",
+    "picture": "⛩️",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/奈",
+  "note": "Wiktionary は「祟」の分化字とし、仮借で「いかん(せん)」の意に用いたとする。日本では主に「な」の音を表す字(奈良・神奈川)。字源からは場面を作りにくいので、大(大きな鹿)と示(神へのそなえの台)の形から、奈良の鹿が神さまの台におじぎする、という覚え方にした。"
+ },
+ "梨": {
+  "kind": "naritachi",
+  "caption": "きに なった なしを もいで しゃりっと かじる。",
+  "speech": "きに なった おおきな なしを もいで、しゃりっと かじる。りの おとが つくよ。なし。",
+  "actors": [
+   {
+    "part": "木",
+    "picture": "🌳",
+    "motion": "still"
+   },
+   {
+    "part": "利",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/梨",
+  "note": "形声。木+音符利(リ)で、果物の「なし」を表す(Wiktionary)。『漢字源』は利に「するどく切れる」意味も持たせ、歯切れのよい果実とする会意兼形声文字とする。"
+ },
+ "熱": {
+  "kind": "oboekata",
+  "caption": "つちの なかの おいもを ひで やく。あつあつ。",
+  "speech": "たきびの したの つちに、まるい おいもを うめる。ひで やいたら、ほかほか。あつい。",
+  "actors": [
+   {
+    "part": "灬",
+    "picture": "🔥",
+    "motion": "shine"
+   },
+   {
+    "part": "埶",
+    "picture": "🍠",
+    "motion": "drop"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/熱",
+  "note": "形声。火(灬)+音符埶で「あつい」を表す(Wiktionary)。埶はもと植物を土に植えるさまの象形(藝の原字)。埶の形(土・丸)から、土にうめた丸いおいもを火で焼く、という覚え方にした。"
+ }
+}

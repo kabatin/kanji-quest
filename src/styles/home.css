@@ -482,7 +482,8 @@
   flex: 1;
   min-height: 0;
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  /* 字の数は ふつう 5。学年の さいごの ステージだけ 6(--stage-cols は StageScreen が 入れる) */
+  grid-template-columns: repeat(var(--stage-cols, 5), minmax(0, 1fr));
   gap: 14px;
   align-items: center;
 }

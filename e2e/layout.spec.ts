@@ -4,7 +4,7 @@ import { openApp, SIZES } from './auditSetup.js'
 import { writeStrokes } from './learnFlow.js'
 
 // 主要な画面で「文字の はみ出し」「部品の かさなり」「画面の外」「キツキツ」が 0件であること。
-// 中身が いちばん長くなる記録(なまえ8もじ・コイン 99999・レベル 80・れんぞく 365・440字)で見る。
+// 中身が いちばん長くなる記録(なまえ8もじ・コイン 99999・レベル 80・れんぞく 365・642字)で見る。
 async function clean(page: Page, label: string): Promise<void> {
   expect(formatIssues(await auditLayout(page)), label).toEqual([])
 }
@@ -79,6 +79,27 @@ for (const [name, size] of [['スマホ 844x390', SIZES.phone], ['iPad 1024x768'
       await page.locator('.boss-run').waitFor()
       await page.waitForTimeout(900)
       await clean(page, 'ボス たたかい')
+    })
+  })
+}
+
+// 4年生は 202字なので、さいごの 2ステージ(127・128)だけ 6字に なる。地図と ステージの画面に 収まること
+for (const [name, size] of [['スマホ 844x390', SIZES.phone], ['小さい スマホ 568x320', SIZES.phoneSmall], ['iPad 1024x768', SIZES.tablet]] as const) {
+  test.describe(`6字の ステージ ${name}`, () => {
+    test.use({ viewport: { width: size.width, height: size.height }, isMobile: 'isMobile' in size, hasTouch: true })
+    test.describe.configure({ timeout: 60_000 })
+
+    test('さいごの エリアの 地図と、6字の ステージ', async ({ page }) => {
+      await openApp(page, 'rich')
+      await page.getByRole('button', { name: 'ぼうけん' }).first().click()
+      const next = page.getByRole('button', { name: 'つぎの エリア' })
+      for (let i = 0; i < 20 && (await next.isEnabled()); i += 1) await next.click()
+      await page.waitForTimeout(1200)
+      await clean(page, 'さいごの エリアの 地図')
+      await page.getByRole('button', { name: /^ステージ 128/ }).click()
+      await expect(page.locator('.stage-card')).toHaveCount(6)
+      await page.waitForTimeout(800)
+      await clean(page, '6字の ステージ')
     })
   })
 }

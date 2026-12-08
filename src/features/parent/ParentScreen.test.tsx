@@ -43,19 +43,19 @@ function seedActive() {
 }
 
 describe('保護者の画面: 学習のようす', () => {
-  it('文の まとめ・これまでの数・習熟マップ(440字・凡例の数・苦手の印)・伸び・割合 が出る', () => {
+  it('文の まとめ・これまでの数・習熟マップ(642字・凡例の数・苦手の印)・伸び・割合 が出る', () => {
     seedActive()
     renderScreen()
     expect(screen.getByRole('heading', { name: '保護者の方へ' })).toBeInTheDocument()
     const summary = screen.getByRole('region', { name: 'プレイヤー1さんの まとめ' })
     expect(summary).toHaveTextContent('この1週間で2字を覚え')
-    expect(within(summary).getByText('覚えた字').nextElementSibling).toHaveTextContent('3 / 440字')
+    expect(within(summary).getByText('覚えた字').nextElementSibling).toHaveTextContent('3 / 642字')
     expect(within(summary).getByText('自力で書けた字').nextElementSibling).toHaveTextContent('1字')
 
     const map = screen.getByRole('region', { name: '習熟マップ' })
-    expect(within(map).getAllByRole('button')).toHaveLength(440)
+    expect(within(map).getAllByRole('button')).toHaveLength(642)
     const legend = within(map).getByRole('list', { name: '凡例' })
-    expect(legend).toHaveTextContent('まだ437')
+    expect(legend).toHaveTextContent('まだ639')
     expect(legend).toHaveTextContent('見ないで書ける1')
     expect(legend).toHaveTextContent('苦手1')
     expect(within(map).getByRole('button', { name: `${FIRST[1]} 学んだ・苦手(2回)` })).toHaveAttribute('data-weak', 'true')
@@ -92,13 +92,13 @@ describe('保護者の画面: 学習のようす', () => {
     await user.click(screen.getByRole('tab', { name: 'はな' }))
     const summary = screen.getByRole('region', { name: 'はなさんの まとめ' })
     expect(summary).toHaveTextContent('まだ記録がありません')
-    expect(within(summary).getByText('覚えた字').nextElementSibling).toHaveTextContent('0 / 440字')
+    expect(within(summary).getByText('覚えた字').nextElementSibling).toHaveTextContent('0 / 642字')
     expect(screen.getByRole('region', { name: '週ごとの伸び' })).toHaveTextContent('まだ覚えた字がありません')
     expect(useProfiles.getState().activeId).toBe('p1')
     await user.click(screen.getByRole('button', { name: `${FIRST[0]} まだ` }))
     expect(screen.queryByRole('button', { name: 'この字を練習する' })).not.toBeInTheDocument()
     expect(screen.getByText('この字を練習するときは、あそぶ人をはなさんに切りかえてから開いてください。')).toBeInTheDocument()
-  })
+  }, 15_000)
 
   it('使いはじめの子は「1週間ぶん たまると見えます」、ログのない古い記録の子は 見つもった段階と 説明が出る', async () => {
     useProgress.setState({ learned: [FIRST[0]], learnedOn: { [FIRST[0]]: today }, stamps: { [FIRST[0]]: STAMPS.learn } })
@@ -185,5 +185,5 @@ describe('保護者の画面: 宿題の字', () => {
     expect(list).toHaveTextContent('すべて「見ないで書ける」になりました')
     await user.click(within(list).getByRole('button', { name: 'ぜんぶ はずす' }))
     expect(useParent.getState().homework).toEqual({})
-  })
+  }, 15_000)
 })

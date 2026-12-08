@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'react'
 import { TopBar } from '../../components/Hud'
 import { KText } from '../../components/KText'
 import { KanjiGlyph } from '../../components/KanjiGlyph'
@@ -36,7 +37,7 @@ export function StageScreen({ stageId, onBack, onLearn, next }: Props) {
       <TopBar onBack={onBack} backLabel="ぼうけん" title={`ステージ ${stage.number}`}>
         {rest === 0 && <span className="stage__cleared">クリア！</span>}
       </TopBar>
-      <ul className="stage__cards">
+      <ul className="stage__cards" style={{ '--stage-cols': stage.kanji.length } as CSSProperties}>
         {stage.kanji.map((char) => {
           const kanji = getKanji(char)
           const isLearned = learned.includes(char)

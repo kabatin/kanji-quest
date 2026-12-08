@@ -32,6 +32,11 @@
     font-size: 1.35rem;
   }
 
+  /* 3けたの 番号(100〜)は、丸い わく の ふちに 近づくので 少し 小さく */
+  .map-node--stage.is-wide-number .map-node__disc {
+    font-size: 1.1rem;
+  }
+
   .map-node.is-locked .map-node__disc {
     box-shadow: 0 5px 0 #8d99a8;
   }
