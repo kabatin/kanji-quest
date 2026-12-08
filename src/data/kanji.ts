@@ -5,7 +5,7 @@ import { kanjiSchema, type Grade, type Kanji } from './schema'
 // 中身は scripts/build-data.mjs が scripts/kanji-source.mjs から作る
 export const KANJI: readonly Kanji[] = z.array(kanjiSchema).parse(raw)
 
-export const GRADES: readonly Grade[] = [1, 2, 3, 4]
+export const GRADES: readonly Grade[] = [1, 2, 3, 4, 5]
 
 const KANJI_BY_CHAR = new Map(KANJI.map((k) => [k.char, k]))
 

@@ -203,7 +203,7 @@ describe('保護者の方へ', () => {
     await user.click(screen.getByRole('button', { name: 'ひらく' }))
 
     const summary = screen.getByRole('region', { name: 'プレイヤー1さんの まとめ' })
-    expect(within(summary).getByText('覚えた字').nextElementSibling).toHaveTextContent('2 / 642字')
+    expect(within(summary).getByText('覚えた字').nextElementSibling).toHaveTextContent('2 / 835字')
     expect(screen.getByRole('button', { name: '山 学んだ・苦手(2回)' })).toBeInTheDocument()
   })
 
@@ -232,27 +232,27 @@ describe('保護者の方へ', () => {
     const answer = await openParent(user)
     await user.type(screen.getByRole('textbox', { name: '答え' }), String(answer))
     await user.click(screen.getByRole('button', { name: 'ひらく' }))
-    expect(screen.getByRole('region', { name: 'プレイヤー1さんの まとめ' })).toHaveTextContent('1 / 642')
+    expect(screen.getByRole('region', { name: 'プレイヤー1さんの まとめ' })).toHaveTextContent('1 / 835')
     await user.click(screen.getByRole('tab', { name: 'はな' }))
-    expect(screen.getByRole('region', { name: 'はなさんの まとめ' })).toHaveTextContent('0 / 642')
+    expect(screen.getByRole('region', { name: 'はなさんの まとめ' })).toHaveTextContent('0 / 835')
     expect(useProfiles.getState().activeId).toBe('p1')
   })
 })
 
 describe('パーツ クエスト', () => {
   it('コンプリートに近い パーツが出て、「さがしに いく」で その字を学べる', async () => {
-    useProgress.setState({ learned: ['右', '左'] })
+    useProgress.setState({ learned: ['右', '左', '有'] })
     const user = userEvent.setup()
     render(<App />)
     await user.click(screen.getByRole('button', { name: /^パーツ/ }))
     const quest = screen.getByRole('region', { name: 'パーツ クエスト' })
     expect(quest).toHaveTextContent('「て」の かんじを あと 1つ みつけよう')
     await user.click(within(quest).getByRole('button', { name: /さがしに いく/ }))
-    expect(screen.getByRole('img', { name: '有 の ものがたり' })).toBeInTheDocument()
+    expect(screen.getByRole('img', { name: '布 の ものがたり' })).toBeInTheDocument()
   })
 
   it('コンプリートすると ホームに しるしが出て、パーツずかん で ごほうびを1回 受け取れる', async () => {
-    useProgress.setState({ learned: ['右', '左', '有'], coins: 0 })
+    useProgress.setState({ learned: ['右', '左', '有', '布'], coins: 0 })
     const user = userEvent.setup()
     render(<App />)
     expect(screen.getByLabelText(/^ごほうび \d+こ$/)).toBeInTheDocument()

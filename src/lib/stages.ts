@@ -60,6 +60,12 @@ const AREA_DEFS: readonly { name: string; theme: AreaTheme }[] = [
   { name: 'ほたるの もり', theme: 'mori' },
   { name: 'オーロラの やま', theme: 'hoshi' },
   { name: 'たいようの しろ', theme: 'shiro' },
+  // 5年生(5エリア)
+  { name: 'さくらの みち', theme: 'oka' },
+  { name: 'うみの そこ', theme: 'mizube' },
+  { name: 'きりの もり', theme: 'mori' },
+  { name: 'かみなりの くも', theme: 'kumo' },
+  { name: 'ぎんがの しろ', theme: 'shiro' },
 ]
 
 const chunk = <T>(items: readonly T[], size: number): T[][] =>

@@ -64,7 +64,7 @@ test('「つづきから」で学び、指で書くと はんこ が押されて
   await expect(page.locator('.result__stamps .stamp.is-on')).toHaveCount(2)
 
   await page.reload()
-  await expect(page.getByRole('button', { name: /^ずかん/ })).toContainText('1 / 642')
+  await expect(page.getByRole('button', { name: /^ずかん/ })).toContainText('1 / 835')
   await expect(page.getByRole('dialog')).toHaveCount(0)
 })
 

@@ -1,0 +1,453 @@
+{
+ "絶": {
+  "kind": "oboekata",
+  "caption": "いろとりどりの いとを ちょきん。ぷっつり とぎれる。",
+  "speech": "おばあちゃんが、いろとりどりの いとを、はさみで ちょきん。ぷっつり たちきる、ぜつ。",
+  "actors": [
+   {
+    "part": "糸",
+    "picture": "🧵",
+    "motion": "shake"
+   },
+   {
+    "part": "色",
+    "picture": "🌈",
+    "motion": "shine"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/絕",
+  "note": "「絶」は「絕」の異体字。絕は会意で、もと「糸」+「刀」で糸を刀で断ち切るさまを表し、のちに「卩」が加わった。「断ち切る」を意味する(Wiktionary)。右側の刀+卩がくずれて「色」に似た形になったもので、「色」の意味とは関係がない。色とりどりの糸をはさみで切る、は今の形からの覚え方。"
+ },
+ "祖": {
+  "kind": "naritachi",
+  "caption": "おそなえして てを あわせる。むかしの ごせんぞさま。",
+  "speech": "おそなえを して、てを あわせる。おじいちゃんの、おじいちゃんの、もっと むかし。そせんの、そ。",
+  "actors": [
+   {
+    "part": "礻",
+    "picture": "⛩️",
+    "motion": "still"
+   },
+   {
+    "part": "且",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/祖",
+  "note": "形声。「示」(神やご先祖をまつる台)+音符「且」(ソ)。「前の世代の人」を意味する(Wiktionary)。甲骨文では「且」だけで祖先を表し、のちに示が加わったとされる。まつりの台の前で手を合わせる場面にした。右の且は音(そ)をあらわす。"
+ },
+ "素": {
+  "kind": "oboekata",
+  "caption": "そめる まえの しろい いとを たらして ほす。",
+  "speech": "そめる まえの、まっしろな いと。さおに たらして、ほして おく。そのままの いろ。そざいの、そ。",
+  "actors": [
+   {
+    "part": "糸",
+    "picture": "🧶",
+    "motion": "sway"
+   },
+   {
+    "part": "龶",
+    "picture": "🎐",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/素",
+  "note": "Wiktionaryは「もと『索』(なわ)の異体字で、『もと』の意味に借りた」とする。『説文解字』や漢字源は、上部を「垂」(たれさがる)の略とし、染める前の白い生糸がたれさがるさま(会意)と説明する。後者を、白い糸をたらして干す場面の覚え方にした。上部の形(龶)は責・毒などの上部と同じ形なので、部位の名前は「め」のままにし、この字では「たれる」と呼ぶ。"
+ },
+ "総": {
+  "kind": "naritachi",
+  "caption": "たくさんの いとを ぜんぶ たばねて ふさに する。",
+  "speech": "たくさんの いとを、ねもとで ぜんぶ たばねて、ふさに する。みんな まとめる、そうごうの、そう。",
+  "actors": [
+   {
+    "part": "糸",
+    "picture": "🧵",
+    "motion": "sway"
+   },
+   {
+    "part": "忩",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/總",
+  "note": "旧字は「總」。形声で、「糸」+音符「悤(怱)」(ソウ)。「まとめる・たばねる」を意味する(Wiktionary)。訓の「ふさ」も、糸をたばねたもの。右側の「忩」は悤の異体で、音(そう)をあらわす。"
+ },
+ "造": {
+  "kind": "oboekata",
+  "caption": "もーと なく うしが ざいもくを はこんで いえを つくる。",
+  "speech": "うしが、もーと ないて、みちを すすむ。ざいもくを はこんで、いえを つくるよ。もくぞうの、ぞう。",
+  "actors": [
+   {
+    "part": "⻌",
+    "picture": "🛣️",
+    "motion": "still"
+   },
+   {
+    "part": "告",
+    "picture": "🐂",
+    "motion": "walk"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/造",
+  "note": "形声。「辵」(⻌)+音符「告」。もと「いたる」を意味し、のちに「つくる」の意味に借りて使った(Wiktionary)。告の上を牛、下の口を鳴き声に見立てて、牛が道を進んで材木を運び、家をつくる、という形からの覚え方にした。"
+ },
+ "像": {
+  "kind": "oboekata",
+  "caption": "ひとが ぞうの すがたを まねて そっくりに つくる。",
+  "speech": "ひとが、ぞうの すがたを よく みて、そっくりに つくる。ひろばに たつ、ぞうの どうぞう。",
+  "actors": [
+   {
+    "part": "亻",
+    "picture": "🧑‍🎨",
+    "motion": "still"
+   },
+   {
+    "part": "象",
+    "picture": "🐘",
+    "motion": "grow"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/像",
+  "note": "形声。「人」+音符「象」(ゾウ)(Wiktionary)。漢字源は、象に「すがた・かたち」の意味をもたせ、人の姿に似せたかたち(会意兼形声)とする。人が象(ぞう)の姿をまねて像をつくる、は形と音からの覚え方。"
+ },
+ "増": {
+  "kind": "oboekata",
+  "caption": "つちを どんどん かさねて、やまが おおきく なる。",
+  "speech": "こどもが、すなばで つちを どんどん かさねる。やまが おおきく なって、つちが ふえる。",
+  "actors": [
+   {
+    "part": "土",
+    "picture": "⛰️",
+    "motion": "grow"
+   },
+   {
+    "part": "曽",
+    "picture": "🥞",
+    "motion": "drop"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/增",
+  "note": "旧字は「增」。形声で、「土」+音符「曾(曽)」。「ふえる」を意味する(Wiktionary)。漢字源は、曾を「重ねて蒸すこしき(蒸し器)」とし、土を重ねてふやす意(会意兼形声)とする。これを、砂場で土を重ねる場面の覚え方にした。曽は層(6年生)でも「かさなる」の意味で出てくる。"
+ },
+ "則": {
+  "kind": "naritachi",
+  "caption": "なべの かたを かたなで ていねいに けずる。おてほん。",
+  "speech": "しょくにんが、なべの かたを、かたなで ていねいに けずる。みんなの おてほん。きそくの、そく。",
+  "actors": [
+   {
+    "part": "刂",
+    "picture": "🗡️",
+    "motion": "shake"
+   },
+   {
+    "part": "貝",
+    "picture": "🍲",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/則",
+  "note": "会意。「鼎」+「刀」。鋳型を作るさまを表し、「手本・模範」を意味する(Wiktionary)。左の「貝」は、もと鼎(かなえ=青銅の大きななべ)の形が変わったもので、貝がらではない。子ども向けに、鼎を「おおきな なべ」、鋳型を「かた」と言いかえた。"
+ },
+ "測": {
+  "kind": "naritachi",
+  "caption": "かわに ものさしを いれて ふかさを はかる。",
+  "speech": "こどもが、かわに ものさしを いれて、みずの ふかさを しらべる。そくの おとが つくよ。はかる。",
+  "actors": [
+   {
+    "part": "氵",
+    "picture": "🌊",
+    "motion": "sway"
+   },
+   {
+    "part": "則",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/測",
+  "note": "形声。「水」+音符「則」(ソク)(Wiktionary)。水の深さをはかることから「はかる」の意味になったとされる。右の則は音(そく)をあらわす。"
+ },
+ "属": {
+  "kind": "oboekata",
+  "caption": "やねの したに いもむしが はいって なかまいり。",
+  "speech": "いもむしが、やねの したに はいって きた。きょうから、この チームの なかま。しょぞくの、ぞく。",
+  "actors": [
+   {
+    "part": "尸",
+    "picture": "⛺",
+    "motion": "still"
+   },
+   {
+    "part": "禹",
+    "picture": "🐛",
+    "motion": "enter"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/屬",
+  "note": "「屬」の略体。屬は形声で、「尾」+音符「蜀」(ショク→ゾク)。「つづく・したがう」を意味する(Wiktionary)。蜀は目の大きないもむしの形とされる。略体の下の部分は「禹」に似た形になっている。尸(やね)の下にいもむし(虫の形)が入って仲間になる、は形からの覚え方。"
+ },
+ "率": {
+  "kind": "naritachi",
+  "caption": "おおきな つなで つなひき。5かいで 3かい かった。",
+  "speech": "おおきな つなを、みんなで ひっぱる。ごかいで さんかい かったよ。しょうりつの、りつ。",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🪢",
+    "motion": "sway"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/率",
+  "note": "象形。大きな縄の形で、のちに上下に飾りの筆画が加わって今の形になった(Wiktionary)。のちに「ひきいる」「わりあい」の意味に借りて使う。縄(つな)の形から、つなひきの勝ち負けの割合(勝率)につなげた。"
+ },
+ "損": {
+  "kind": "oboekata",
+  "caption": "てから かいが ころころ。かずが へって しまった。",
+  "speech": "こどもが、てに もった かいを かぞえる。ころころ おちて、かずが へった。そんとくの、そん。",
+  "actors": [
+   {
+    "part": "扌",
+    "picture": "✋",
+    "motion": "shake"
+   },
+   {
+    "part": "員",
+    "picture": "🔢",
+    "motion": "drop"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/損",
+  "note": "形声。「手」+音符「員」。「そこなう・へらす」を意味する(Wiktionary。会意とする説は誤りとする)。員を「かず」(人員の員)と見て、手から数がへる、という形からの覚え方にした。こわくない場面として、数えていた貝が手からこぼれる場面にした。"
+ },
+ "貸": {
+  "kind": "oboekata",
+  "caption": "たからものの かいを かす。もちぬしが かわるよ。",
+  "speech": "ぼくの たからものの かいがら。ともだちに わたして、もちぬしが かわる。あとで かえしてね。かす。",
+  "actors": [
+   {
+    "part": "貝",
+    "picture": "🐚",
+    "motion": "still"
+   },
+   {
+    "part": "代",
+    "picture": "🔃",
+    "motion": "enter"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/貸",
+  "note": "形声。「貝」+音符「代」。「かす」を意味する(Wiktionary)。漢字源は、代(入れかわる)に貝(財貨)をあわせ、財貨の持ち主が入れかわる、つまり「かす」とする(会意兼形声)。これを覚え方として使った。"
+ },
+ "態": {
+  "kind": "oboekata",
+  "caption": "くまの きもちが ようすに でる。うれしいと おどる。",
+  "speech": "くまの こころは、すぐ ようすに でる。うれしいと おどって、おこると ぷんぷん。たいどの、たい。",
+  "actors": [
+   {
+    "part": "心",
+    "picture": "💗",
+    "motion": "shake"
+   },
+   {
+    "part": "能",
+    "picture": "🐻",
+    "motion": "sway"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/態",
+  "note": "形声。「心」+音符「能」。「ようす」を意味する(Wiktionary)。能はもと熊の形(象形)なので、くまの心がようすに出る、という形からの覚え方にした。"
+ },
+ "団": {
+  "kind": "oboekata",
+  "caption": "うんどうかいの おうえんだん。わに なって てを あげる。",
+  "speech": "うんどうかい。みんなで まるい わに なって、てを あげる。フレー、フレー。おうえんだんの、だん。",
+  "actors": [
+   {
+    "part": "囗",
+    "picture": "⭕",
+    "motion": "still"
+   },
+   {
+    "part": "寸",
+    "picture": "✋",
+    "motion": "rise"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/團",
+  "note": "「團」の略体。團は形声で、「囗」+音符「專」(セン→ダン)。「まるい・まるいもの」を意味する(Wiktionary)。略体の「寸」は專の下の部分。まるい輪になって手をあげる応援団、は形からの覚え方。"
+ },
+ "断": {
+  "kind": "naritachi",
+  "caption": "おので いとの たばを すぱっと たちきる。",
+  "speech": "おじいさんが、おのを ふりおろす。いとの たばを、すぱっと たちきる。おうだんの、だん。",
+  "actors": [
+   {
+    "part": "斤",
+    "picture": "🪓",
+    "motion": "shake"
+   },
+   {
+    "part": "㡭",
+    "picture": "🧶",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/斷",
+  "note": "「斷」の略体。斷は形声で、「斤」(おの)+音符「㡭」。もと㡭(糸を断ち切ったさま。絶の古い字)が「たつ」を表す字で、のちに斤を加えた(Wiktionary・説文解字)。今の左側は米とL字の形になっている。この形には決まった1文字がないので、部位の文字は旧字の左側「㡭」を使った。"
+ },
+ "築": {
+  "kind": "naritachi",
+  "caption": "きを くみあわせて おおきな たてものを きずく。",
+  "speech": "だいくさんが、きを くみあわせて、おおきな たてものを きずく。けんちくの、ちく。",
+  "actors": [
+   {
+    "part": "木",
+    "picture": "🪵",
+    "motion": "still"
+   },
+   {
+    "part": "筑",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/築",
+  "note": "形声。「木」+音符「筑」(チク)。もと「筑」が「きずく」を表す字で、のちに木を加えた(Wiktionary)。上の筑は音(ちく)をあらわす。"
+ },
+ "貯": {
+  "kind": "naritachi",
+  "caption": "かいがらを はこに いれて こつこつ ためる。",
+  "speech": "むかしは、かいが おかね。だいじな かいを、はこに しまって、こつこつ ためる。ちょきんの、ちょ。",
+  "actors": [
+   {
+    "part": "貝",
+    "picture": "🐚",
+    "motion": "drop"
+   },
+   {
+    "part": "宁",
+    "picture": "🗃️",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/貯",
+  "note": "形声。「貝」+音符「宁」(チョ)。「たくわえる」を意味する(Wiktionary)。宁は物をたくわえる箱(戸棚)の象形で、貯のもとの字とされる(英語版Wiktionary「宁」)。貝(お金)を箱にためる場面にした。"
+ },
+ "張": {
+  "kind": "oboekata",
+  "caption": "ゆみに ながい つるを ぴんと はる。",
+  "speech": "おにいさんが、ゆみの はしから はしまで、ながい つるを、ぴーんと ひっぱって はる。",
+  "actors": [
+   {
+    "part": "弓",
+    "picture": "🏹",
+    "motion": "still"
+   },
+   {
+    "part": "長",
+    "picture": "🧵",
+    "motion": "lean-left"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/張",
+  "note": "形声。「弓」+音符「長」(チョウ)。「はる・ひっぱる」を意味する(Wiktionary。会意形声とする説は誤りとする)。長いつる(弦)を弓にぴんと張る、は長の意味を使った形からの覚え方。"
+ },
+ "停": {
+  "kind": "oboekata",
+  "caption": "バスていの こやで ひとが とまって まつ。",
+  "speech": "あめの ひ。おばあさんが、バスていの こやに たちどまって、バスを まつ。バスていの、てい。",
+  "actors": [
+   {
+    "part": "亻",
+    "picture": "🧓",
+    "motion": "walk"
+   },
+   {
+    "part": "亭",
+    "picture": "🛖",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/停",
+  "note": "形声。「人」+音符「亭」(テイ)。「とまる」を意味する(Wiktionary)。亭はもと見はらし台や宿場の休み小屋をあらわす字。人が小屋で立ちどまる、は亭の意味を使った覚え方。"
+ },
+ "提": {
+  "kind": "naritachi",
+  "caption": "てに しゅくだいを もって、せんせいに わたす。",
+  "speech": "あさの きょうしつ。てに しゅくだいを もって、せんせいに さしだす。ていしゅつの、てい。",
+  "actors": [
+   {
+    "part": "扌",
+    "picture": "✋",
+    "motion": "rise"
+   },
+   {
+    "part": "是",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/提",
+  "note": "形声。「手」+音符「是」。もと「ひっさげる(手にさげて持つ)」を意味する(Wiktionary)。手で持って差し出す「提出」の場面にした。右の是は音をあらわす(題では「だい」、この字では「てい」)。"
+ },
+ "程": {
+  "kind": "naritachi",
+  "caption": "とれた いねを ますで はかる。どれほど とれたかな。",
+  "speech": "のうかの ひとが、とれた いねを ますで はかる。どれほど とれたかな。ていどの、てい。",
+  "actors": [
+   {
+    "part": "禾",
+    "picture": "🌾",
+    "motion": "still"
+   },
+   {
+    "part": "呈",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/程",
+  "note": "形声。「禾」(いね)+音符「呈」(テイ)。「はかる」を意味する(Wiktionary)。ほど・度合い・きまり の意味は、はかることから広がったもの。とれた稲の量をはかる場面にした。右の呈は音(てい)をあらわす。"
+ },
+ "適": {
+  "kind": "naritachi",
+  "caption": "みちを すすんで ちょうど いい ばしょを みつけた。",
+  "speech": "キャンプの ひ。みちを すすんで、テントに ちょうど いい ばしょを みつけた。かいてきの、てき。",
+  "actors": [
+   {
+    "part": "⻌",
+    "picture": "🛣️",
+    "motion": "walk"
+   },
+   {
+    "part": "啇",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/適",
+  "note": "形声。「辵」(⻌)+音符「啇」(テキ)。もと「ゆく」を意味し、のちに「かなう(ぴったり合う)」の意味に借りた(Wiktionary)。道を進んで、ちょうどよい場所を見つける場面にした。啇は敵(6年生)でも「てき」の音で出てくる。"
+ },
+ "統": {
+  "kind": "oboekata",
+  "caption": "たくさんの いとを まとめて にんぎょうを うごかす。",
+  "speech": "にんぎょうつかいが、たくさんの いとを、ひとつに まとめる。そろって おどるよ。とういつの、とう。",
+  "actors": [
+   {
+    "part": "糸",
+    "picture": "🧵",
+    "motion": "sway"
+   },
+   {
+    "part": "充",
+    "picture": "🧑",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/統",
+  "note": "形声。「糸」+音符「充」(Wiktionary)。漢字源は、糸口をまとめて一本の筋に通すこと(すべる・まとめる)とする。充の下の「儿」は人の足で、充を人に見立てて、たくさんの糸をまとめて操る人形つかい、という覚え方にした。"
+ }
+}

@@ -10,23 +10,27 @@ import { EMPTY_REPORT_INPUT, type ReportInput } from './reportInput'
 const TODAY = '2026-11-15'
 
 describe('習熟マップの まとまり', () => {
-  it('学年 → エリア → ステージ(5字。4年生の最後の2つだけ6字)の順に分け、学年ごとの数を出す', () => {
+  it('学年 → エリア → ステージ(5字。4年生の最後の2つだけ6字、5年生の最後の1つだけ3字)の順に分け、学年ごとの数を出す', () => {
     const first = ALL_STAGES[0].kanji
     const cells = masteryMap(ALL_STAGES, { ...EMPTY_REPORT_INPUT, learned: [first[0], first[1]] })
     const groups = mapGroups(cells)
-    expect(groups.map((g) => g.grade)).toEqual([1, 2, 3, 4])
-    expect(groups.map((g) => g.total)).toEqual([80, 160, 200, 202])
+    expect(groups.map((g) => g.grade)).toEqual([1, 2, 3, 4, 5])
+    expect(groups.map((g) => g.total)).toEqual([80, 160, 200, 202, 193])
     expect(groups[0].areas.map((a) => a.areaIndex)).toEqual([0, 1])
     expect(groups[1].areas).toHaveLength(4)
     expect(groups[2].areas).toHaveLength(5)
     expect(groups[3].areas).toHaveLength(5)
     expect(groups[3].areas.flatMap((a) => a.stages).map((s) => s.length)).toEqual([...Array.from({ length: 38 }, () => 5), 6, 6])
+    expect(groups[4].areas).toHaveLength(5)
+    expect(groups[4].areas.map((a) => a.stages.length)).toEqual([8, 8, 8, 8, 7])
+    expect(groups[4].areas.flatMap((a) => a.stages).map((s) => s.length)).toEqual([...Array.from({ length: 38 }, () => 5), 3])
     expect(groups[0].areas[0].stages).toHaveLength(8)
     expect(groups[0].areas[0].stages[0].map((c) => c.char)).toEqual(first)
     expect(groups[0].counts).toMatchObject({ none: 78, learned: 2 })
     expect(groups[1].counts.none).toBe(160)
     expect(groups[2].counts.none).toBe(200)
     expect(groups[3].counts.none).toBe(202)
+    expect(groups[4].counts.none).toBe(193)
     expect(groups.flatMap((g) => g.areas.flatMap((a) => a.stages.flat()))).toHaveLength(KANJI.length)
   })
 })
