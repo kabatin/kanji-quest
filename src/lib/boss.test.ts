@@ -26,6 +26,7 @@ import { SHOP_ITEMS, itemName } from './shop'
 import { buildReviewQuestion } from './review'
 import { buildWeakQuestions, weakChars, weakOutcome } from './weak'
 import { playVoice, stopVoice, VOICE_FADE_MS, voiceId } from './voice'
+import { plainText } from './kanjiText'
 
 /** いつも同じ並びになる乱数 */
 function seededRng(seed = 1): () => number {
@@ -102,17 +103,17 @@ describe('ボスの問題', () => {
 
   it('たたかい の あとの ひとこと: かてば ほめて、まければ はげまして 次に やることを 言う', () => {
     expect(cheerLine({ cleared: true, won: true, practice: false, missed: 0 })).toContain('たおしたね')
-    expect(cheerLine({ cleared: false, won: false, practice: false, missed: 2, canRevive: true })).toContain('ふっかつ')
+    expect(plainText(cheerLine({ cleared: false, won: false, practice: false, missed: 2, canRevive: true }))).toContain('ふっかつ')
     // ふっかつ できるのは、ほんばんで 3問まで まちがえたとき。1回だけ
     expect(canRevive({ practice: false, revived: false, missedQuestions: REVIVE_MAX_MISSES })).toBe(true)
     expect(canRevive({ practice: false, revived: false, missedQuestions: REVIVE_MAX_MISSES + 1 })).toBe(false)
     expect(canRevive({ practice: false, revived: false, missedQuestions: 0 })).toBe(false)
     expect(canRevive({ practice: true, revived: false, missedQuestions: 1 })).toBe(false)
     expect(canRevive({ practice: false, revived: true, missedQuestions: 1 })).toBe(false)
-    expect(cheerLine({ cleared: false, won: true, practice: true, missed: 0 })).toContain('ほんばんも')
-    expect(cheerLine({ cleared: false, won: false, practice: false, missed: 1 })).toBe('おしい！ あと 1{字|じ}。れんしゅう すれば たおせるよ')
+    expect(plainText(cheerLine({ cleared: false, won: true, practice: true, missed: 0 }))).toContain('ほんばんも')
+    expect(cheerLine({ cleared: false, won: false, practice: false, missed: 1 })).toBe('おしい！ あと 1{字|じ}。{練習|れんしゅう} すれば たおせるよ')
     expect(cheerLine({ cleared: false, won: false, practice: false, missed: 5 })).toContain('また ちょうせん')
-    expect(cheerLine({ cleared: false, won: false, practice: true, missed: 5 })).toContain('れんしゅう してみよう')
+    expect(plainText(cheerLine({ cleared: false, won: false, practice: true, missed: 5 }))).toContain('れんしゅう してみよう')
   })
 
   it('まちがいの わく: ふっかつ できる数(REVIVE_MAX_MISSES)に 合わせて、のこりと ひとことを 出す', () => {
@@ -124,10 +125,10 @@ describe('ボスの問題', () => {
     for (let n = 0; n <= 6; n++) expect(n <= REVIVE_MAX_MISSES).toBe(n === 0 || canRevive({ practice: false, revived: false, missedQuestions: n }))
     expect(missNotice(0)).toBeNull()
     expect(missNotice(1)).toContain('だいじょうぶ')
-    expect(missNotice(1)).toContain(`${REVIVE_MAX_MISSES}もん`)
-    expect(missNotice(2)).toContain('あと 1もん')
-    expect(missNotice(REVIVE_MAX_MISSES)).toContain('ふっかつ できるよ')
-    const over = missNotice(REVIVE_MAX_MISSES + 1)
+    expect(plainText(missNotice(1) ?? '')).toContain(`${REVIVE_MAX_MISSES}もん`)
+    expect(plainText(missNotice(2) ?? '')).toContain('あと 1もん')
+    expect(plainText(missNotice(REVIVE_MAX_MISSES) ?? '')).toContain('ふっかつ できるよ')
+    const over = plainText(missNotice(REVIVE_MAX_MISSES + 1) ?? '')
     expect(over).toContain('さいごまで')
     expect(over).not.toMatch(/だめ|ざんねん|しっぱい/)
   })
@@ -185,9 +186,9 @@ describe('ボスの問題', () => {
     expect(bossName(9)).toBe('とめきち')
     expect(bossName(2)).not.toBe(bossName(1))
     const [mid, last] = AREAS[0].bosses
-    expect(areaBoss(mid, AREAS[0])).toMatchObject({ id: 'a1-mid', kind: 'mid', title: 'はじまりの もりの ちゅうボス', name: 'とめきち', seed: 1, triesPerDay: 3 })
+    expect(areaBoss(mid, AREAS[0])).toMatchObject({ id: 'a1-mid', kind: 'mid', title: '{始|はじ}まりの {森|もり}の {中|ちゅう}ボス', name: 'とめきち', seed: 1, triesPerDay: 3 })
     expect(areaBoss(mid, AREAS[0]).kanji).toHaveLength(20)
-    expect(areaBoss(last, AREAS[0])).toMatchObject({ id: 'a1-last', kind: 'last', title: 'はじまりの もりの ラスボス', name: 'はねぼう', seed: 2 })
+    expect(areaBoss(last, AREAS[0])).toMatchObject({ id: 'a1-last', kind: 'last', title: '{始|はじ}まりの {森|もり}の ラスボス', name: 'はねぼう', seed: 2 })
     expect(areaBoss(last, AREAS[0]).kanji).toHaveLength(40)
     expect(areaBoss(mid, AREAS[0], { plan: { select: 5, model: 2, blind: 3 }, triesPerDay: 5 })).toMatchObject({ triesPerDay: 5, plan: { select: 5 } })
   })

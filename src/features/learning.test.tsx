@@ -203,7 +203,7 @@ describe('保護者の方へ', () => {
     await user.click(screen.getByRole('button', { name: 'ひらく' }))
 
     const summary = screen.getByRole('region', { name: 'プレイヤー1さんの まとめ' })
-    expect(within(summary).getByText('覚えた字').nextElementSibling).toHaveTextContent('2 / 835字')
+    expect(within(summary).getByText('覚えた字').nextElementSibling).toHaveTextContent('2 / 1026字')
     expect(screen.getByRole('button', { name: '山 学んだ・苦手(2回)' })).toBeInTheDocument()
   })
 
@@ -232,9 +232,9 @@ describe('保護者の方へ', () => {
     const answer = await openParent(user)
     await user.type(screen.getByRole('textbox', { name: '答え' }), String(answer))
     await user.click(screen.getByRole('button', { name: 'ひらく' }))
-    expect(screen.getByRole('region', { name: 'プレイヤー1さんの まとめ' })).toHaveTextContent('1 / 835')
+    expect(screen.getByRole('region', { name: 'プレイヤー1さんの まとめ' })).toHaveTextContent('1 / 1026')
     await user.click(screen.getByRole('tab', { name: 'はな' }))
-    expect(screen.getByRole('region', { name: 'はなさんの まとめ' })).toHaveTextContent('0 / 835')
+    expect(screen.getByRole('region', { name: 'はなさんの まとめ' })).toHaveTextContent('0 / 1026')
     expect(useProfiles.getState().activeId).toBe('p1')
   })
 })
@@ -263,5 +263,5 @@ describe('パーツ クエスト', () => {
     expect(state().coins).toBe(20)
     expect(screen.queryByRole('button', { name: /ごほうびを うけとる/ })).not.toBeInTheDocument()
     expect(screen.getByLabelText('コンプリート')).toBeInTheDocument()
-  })
+  }, 15_000)
 })

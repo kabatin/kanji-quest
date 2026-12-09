@@ -154,9 +154,9 @@ export function buildReviewQuestion(kanji: Kanji, card: ReviewCard | undefined, 
   return buildSelect(kanji, SELECT_TYPES[Math.floor(rng() * SELECT_TYPES.length)], all, rng)
 }
 
-/** 次に出る日を、子ども向けの ことばにする。 */
+/** 次に出る日を、子ども向けの ことばにする({漢字|よみ} 印つき)。 */
 export function nextReviewLabel(card: ReviewCard, today: string): string {
   const days = daysBetween(today, card.due)
   if (days <= 1) return 'あした'
-  return `${days}にち ご`
+  return `${days}{日|にち} {後|ご}`
 }

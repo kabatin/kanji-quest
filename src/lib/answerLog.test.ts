@@ -160,6 +160,6 @@ describe('大きさの 見つもり', () => {
     const withDays: AnswerBook = { ...full, answerDays: Object.fromEntries(Array.from({ length: ANSWER_DAYS_KEPT }, (_, i) => [addDays(DAY, -i), [99, 99, 99, 99, 99, 99]])) }
     const size = JSON.stringify(withDays).length
     expect(size).toBeLessThan(200_000)
-    expect(KANJI.length).toBe(835)
+    expect(KANJI.length).toBe(1026)
   })
 })

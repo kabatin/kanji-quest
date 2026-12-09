@@ -38,10 +38,10 @@ export function MissionPanel() {
   const allDone = claimed.length === missions.length
 
   return (
-    <section className={`missions ${allDone && fresh ? 'is-complete' : ''}`} aria-label="きょうの ミッション">
+    <section className={`missions ${allDone && fresh ? 'is-complete' : ''}`} aria-label={kt('{今日|きょう}の ミッション')}>
       <h2 className="missions__title">
         <KText text="{今日|きょう}の ミッション" />
-        <span className="missions__done" aria-label={`${claimed.length} / ${missions.length} おわった`}>
+        <span className="missions__done" aria-label={`${claimed.length} / ${missions.length} ${kt('{終|お}わった')}`}>
           {missions.map((mission) => (
             <span key={mission.id} className={claimed.includes(mission.id) ? 'is-on' : ''} aria-hidden="true">
               ★
@@ -71,7 +71,7 @@ export function MissionPanel() {
                 </span>
               </span>
               {isClaimed ? (
-                <span className="mission__seal" aria-label="うけとった">
+                <span className="mission__seal" aria-label={kt('{受|う}け{取|と}った')}>
                   済
                 </span>
               ) : (
@@ -85,7 +85,7 @@ export function MissionPanel() {
                     // 3つ ぜんぶ 受け取ったら、おいわいの音
                     play(claimed.length + 1 === missions.length ? 'fanfare' : 'coin')
                   }}
-                  aria-label={`${kt(mission.label)} の ごほうびを うけとる`}
+                  aria-label={kt(`${mission.label} の ごほうびを {受|う}け{取|と}る`)}
                 >
                   <span className="coin" aria-hidden="true" />
                   {mission.reward}

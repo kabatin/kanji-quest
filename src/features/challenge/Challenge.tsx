@@ -12,6 +12,7 @@ import { useProfiles } from '../../store/profiles'
 import { useProgress, type QuizGain } from '../../store/progress'
 import { QuizResult } from '../quiz/QuizResult'
 import { QuizRun } from '../quiz/QuizRun'
+import { useKanjiText } from '../../lib/useKanjiText'
 
 /** むずかしさが上がるほどヒントが減る: 絵あり → 絵なし → カードの枠もなし */
 const LEVEL_LABEL: Record<Level, string> = { 1: '{絵|え} あり', 2: '{絵|え} なし', 3: '{形|かたち} だけ' }
@@ -35,6 +36,7 @@ export function Challenge({ onHome }: Props) {
   const startChallenge = useProgress((s) => s.startChallenge)
   const finishQuiz = useProgress((s) => s.finishQuiz)
   const { play } = useFeedback()
+  const kt = useKanjiText()
 
   const level = challengeLevel(challengeDay, today)
   const done = isChallengeDone(challengeDay, today)
@@ -69,8 +71,10 @@ export function Challenge({ onHome }: Props) {
   if (phase.name === 'result') {
     return (
       <QuizResult summary={phase.summary} gain={phase.gain}>
-        {!phase.firstOfDay && <p className="daily__tomorrow">2かいめからは ごほうびは ないよ。ベストに ちょうせんしよう！</p>}
-        <p className="daily__tomorrow">あしたも あたらしい チャレンジが あるよ</p>
+        {!phase.firstOfDay && <p className="daily__tomorrow"><KText text="{2回目|2かいめ}からは ごほうびは ないよ。ベストに ちょうせんしよう！" /></p>}
+        <p className="daily__tomorrow">
+          <KText text="あしたも {新|あたら}しい チャレンジが あるよ" />
+        </p>
         <button type="button" className="btn btn--primary btn--big" onClick={onHome}>
           ホームへ
         </button>
@@ -86,30 +90,39 @@ export function Challenge({ onHome }: Props) {
 
   return (
     <div className="screen challenge">
-      <TopBar onBack={onHome} backLabel="ホーム" title="きょうの チャレンジ" />
+      <TopBar onBack={onHome} backLabel="ホーム" title="{今日|きょう}の チャレンジ" />
       <div className="daily">
         {learnedCount < MIN_LEARNED_FOR_CHALLENGE ? (
           <p className="daily__note">
-            <KText text="まず かんじを 1つ おぼえると、チャレンジが できるよ" />
+            <KText text="まず {漢字|かんじ}を 1つ {覚|おぼ}えると、チャレンジが できるよ" />
           </p>
         ) : (
           <>
             <div className="daily__card">
-              <span className="daily__stars" aria-label={`むずかしさ ${level}`}>
+              <span className="daily__stars" aria-label={kt(`{難|むずか}しさ ${level}`)}>
                 {'★'.repeat(level)}
               </span>
               <span className="daily__label">
                 <KText text={LEVEL_LABEL[level]} />
               </span>
-              <span className="daily__count">{count}もん</span>
-              <span className="daily__best">{best ? `ベスト ${best.score}てん ${formatTime(best.timeMs)}` : 'まだ やってないよ'}</span>
-              {done && <span className="daily__done">きょうは できたよ！</span>}
+              <span className="daily__count">
+                {count}
+                <KText text="{問|もん}" />
+              </span>
+              <span className="daily__best">
+                <KText text={best ? `ベスト ${best.score}{点|てん} ${formatTime(best.timeMs)}` : 'まだ やってないよ'} />
+              </span>
+              {done && (
+                <span className="daily__done">
+                  <KText text="{今日|きょう}は できたよ！" />
+                </span>
+              )}
             </div>
             <button type="button" className="btn btn--primary btn--big" onClick={start}>
-              {done ? 'もういちど ベストに ちょうせん' : 'はじめる'}
+              <KText text={done ? 'もう{一度|いちど} ベストに ちょうせん' : '{始|はじ}める'} />
             </button>
             <p className="daily__note">
-              <KText text={level >= 2 ? '1かいで せいかいすると「とく」の はんこ が もらえるよ' : '★★ に なると、1かいで せいかいして「とく」の はんこ が もらえるよ'} />
+              <KText text={level >= 2 ? '{1回|1かい}で {正解|せいかい}すると「{解|と}く」の はんこ が もらえるよ' : '★★ に なると、{1回|1かい}で {正解|せいかい}して「{解|と}く」の はんこ が もらえるよ'} />
             </p>
           </>
         )}

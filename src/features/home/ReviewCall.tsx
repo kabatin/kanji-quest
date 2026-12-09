@@ -5,6 +5,7 @@ import { todaysReview } from '../../lib/review'
 import { useReviewQueue } from '../../lib/useReviewQueue'
 import { useParent } from '../../store/parent'
 import { useProgress } from '../../store/progress'
+import { useKanjiText } from '../../lib/useKanjiText'
 
 type Props = { readonly onOpen: () => void }
 
@@ -14,13 +15,16 @@ export function ReviewCall({ onOpen }: Props) {
   const done = useProgress((s) => s.reviewDone)
   const limit = useParent((s) => s.reviewPerDay)
   const today = dayKey()
+  const kt = useKanjiText()
   const count = todaysReview(queue.length, done, today, limit).left
   if (count === 0) return null
   return (
-    <button type="button" className="review-call" onClick={onOpen} aria-label={`きょうの ふくしゅう ${count}じ`}>
+    <button type="button" className="review-call" onClick={onOpen} aria-label={kt(`{今日|きょう}の {復習|ふくしゅう} ${count}{字|じ}`)}>
       <MiniIcon name="kurikaeshi" className="review-call__icon" />
       <span className="review-call__text">
-        <small>きょうの ふくしゅう</small>
+        <small>
+          <KText text="{今日|きょう}の {復習|ふくしゅう}" />
+        </small>
         <span>
           <strong>{count}</strong>
           <KText text="{字|じ}" />

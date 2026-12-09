@@ -1,0 +1,443 @@
+{
+ "胃": {
+  "kind": "naritachi",
+  "caption": "からだの なかの ふくろに ごはんが たまる。",
+  "speech": "ごはんを ぱくぱく。からだの なかの ふくろに、ごはんが たまるよ。いぶくろの、い。",
+  "actors": [
+   {
+    "part": "月",
+    "picture": "🧍",
+    "motion": "still"
+   },
+   {
+    "part": "田",
+    "picture": "🍙",
+    "motion": "drop"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/胃",
+  "note": "原字(楷書で田と書かれる部分)は、胃の中に食物が入ったさまを象る象形文字で、のちに肉(月=にくづき)を加えて胃の字体となった(Wiktionary)。上の田は田んぼではなく、食べ物の入った胃袋。下の月は「つき」ではなく、からだを表す「にくづき」。"
+ },
+ "異": {
+  "kind": "naritachi",
+  "caption": "おにの おめんで りょうてを あげる。いつもと ことなる。",
+  "speech": "せつぶんの ひ。おにの おめんを かぶって、りょうてを あげる。いつもと すがたが ことなる。",
+  "actors": [
+   {
+    "part": "田",
+    "picture": "👹",
+    "motion": "shake"
+   },
+   {
+    "part": "共",
+    "picture": "🙌",
+    "motion": "rise"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/異",
+  "note": "象形。「鬼」と同じく、鬼神・怪異的な霊のすがたを象る(Wiktionary)。大きな頭(田の形)と、両手を挙げた体(共の形)に見える。こわくないように、節分で鬼の面をかぶって両手を挙げる人として描いた。異を「戴」の初文とする説は、Wiktionaryでは形の似た別の字との混同による誤りとされる。"
+ },
+ "遺": {
+  "kind": "oboekata",
+  "caption": "むかしの みちに のこされた たから。せかいいさんの い。",
+  "speech": "こどもが、むかしの みちを たどると、だれかが のこした たからが あった。せかいいさんの、い。",
+  "actors": [
+   {
+    "part": "⻌",
+    "picture": "🛣️",
+    "motion": "grow"
+   },
+   {
+    "part": "貴",
+    "picture": "💎",
+    "motion": "shine"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/遺",
+  "note": "形声。原字は砂を両手で持ったさまを象る象形文字で、貴重の「貴」とは別字。のちに辵(⻌)を加えて遺の字形となり、「おとす」を表す(Wiktionary)。今の形の「貴(たいせつな物)」を道にのこす、は形からの覚え方。「おとす・のこす」の意味から、遺産・遺跡・遺失物などに使う。"
+ },
+ "域": {
+  "kind": "naritachi",
+  "caption": "つちに なわを はって くぎった ばしょ。ちいきの いき。",
+  "speech": "みんなで、つちに なわを はって、ばしょを くぎる。ここから ここまで。ちいきの、いき。",
+  "actors": [
+   {
+    "part": "土",
+    "picture": "🟫",
+    "motion": "still"
+   },
+   {
+    "part": "或",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/域",
+  "note": "形声。土が意味、或が音で、「区切られた土地」を表す(Wiktionary)。或は、もと丸い刃のまさかりの象形で、のちに「ある」の意味に借りた字。『説文解字』の「戈で囗(土地)を守る」という分析は、Wiktionaryでは甲骨文・金文から誤りとされるので、或は音の部位として扱った。"
+ },
+ "宇": {
+  "kind": "naritachi",
+  "caption": "やねの はしの のきの した。みあげると ほしぞら。",
+  "speech": "やねの はしっこ、のきの したから、よぞらを みあげる。ほしが いっぱい。うちゅうの、う。",
+  "actors": [
+   {
+    "part": "宀",
+    "picture": "🏠",
+    "motion": "still"
+   },
+   {
+    "part": "于",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/宇",
+  "note": "形声。宀(やね)が意味、于が音で、もとは「のき(屋根のはし)」を表す(Wiktionary)。のちに天地をおおう大きな空間を表し、宇宙に使う(『淮南子』の「上下四方、これを宇という」)。軒下から夜空を見上げる場面で、屋根と宇宙をつないだ。"
+ },
+ "映": {
+  "kind": "oboekata",
+  "caption": "あさひが さして かがみの まんなかに かおが うつる。",
+  "speech": "あさひが、まどから さしこむ。かがみの まんなかに、じぶんの かおが くっきり うつる。",
+  "actors": [
+   {
+    "part": "日",
+    "picture": "☀️",
+    "motion": "rise"
+   },
+   {
+    "part": "央",
+    "picture": "🪞",
+    "motion": "shine"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/映",
+  "note": "形声。日が意味、央が音で、「照る」「うつる」を表す(Wiktionary)。日の光で、鏡の真ん中(央)に顔がうつる、は形からの覚え方。漢字源は央に「くっきりと区切る」意味をもたせ、光で明暗がくっきりすることとする(会意兼形声)。"
+ },
+ "延": {
+  "kind": "naritachi",
+  "caption": "あしで あるく みちが どこまでも のびる。",
+  "speech": "たびびとが、あしで てくてく あるく。ながい みちが、どこまでも のびる。",
+  "actors": [
+   {
+    "part": "廴",
+    "picture": "🛣️",
+    "motion": "grow"
+   },
+   {
+    "part": "正",
+    "picture": "🦶",
+    "motion": "walk"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/延",
+  "note": "会意。彳(道路。いまの廴の形)と止(人の足)で、長い道のりを思わせ、「のびる」を表す(Wiktionary)。中の部分は KanjiVG では正とされるが、上の画は丿で、もとは足(止)の形。"
+ },
+ "沿": {
+  "kind": "naritachi",
+  "caption": "かわの ながれに そって カヌーが すすむ。",
+  "speech": "かわの みずが ながれて いく。カヌーが、ながれに そって すいすい すすむ。かわに そう。",
+  "actors": [
+   {
+    "part": "氵",
+    "picture": "🌊",
+    "motion": "sway"
+   },
+   {
+    "part": "㕣",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/沿",
+  "note": "形声。水(氵)が意味、㕣が音で、「そう」を表す(Wiktionary)。㕣は船・鉛にも入る音の部位で、沿では「えん」と読む。"
+ },
+ "恩": {
+  "kind": "oboekata",
+  "caption": "ふとんを かけて くれた やさしい こころに ありがとう。",
+  "speech": "ねむる こどもに、ふとんを かけて くれた、やさしい こころ。ありがとう。おんがえしの、おん。",
+  "actors": [
+   {
+    "part": "心",
+    "picture": "💗",
+    "motion": "shine"
+   },
+   {
+    "part": "因",
+    "picture": "🛌",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/恩",
+  "note": "形声。心が意味、因が音で、「いつくしむ」を表す(Wiktionary)。因は、もと敷物(しきもの)の形とされ、漢字源は「ふとんの上に人が大の字に寝るさま」とする。ふとんで眠る子と、ふとんをかけてくれたやさしい心、は形からの覚え方。"
+ },
+ "我": {
+  "kind": "naritachi",
+  "caption": "ぎざぎざの のこぎりの かたち。かりて じぶんの ことに。",
+  "speech": "ぎざぎざの はの、のこぎりの かたち。その じを かりて、じぶんの ことを いう。われ。",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "🪚",
+    "motion": "shake"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/我",
+  "note": "象形。刃がぎざぎざになった戈、またはのこぎりを象る。のちに音を借りて(仮借)、「われ」を表す一人称に使う(Wiktionary)。こわくないように、のこぎりの形として描いた。"
+ },
+ "灰": {
+  "kind": "oboekata",
+  "caption": "たきびの あと。ひえた もえかすを てで すくう。",
+  "speech": "キャンプの たきびが、もえつきた。ひえた もえかすを、てで そっと すくう。はいいろの、はい。",
+  "actors": [
+   {
+    "part": "火",
+    "picture": "🔥",
+    "motion": "drop"
+   },
+   {
+    "part": "厂",
+    "picture": "✋",
+    "motion": "enter"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/灰",
+  "note": "形声。火が意味、又(て)が音で、「燃えがら」を表す(Wiktionary)。上の厂のような形は、もと又(手)の形。『説文解字』は「手でさわれるほど冷えた火」とする会意で説明するが、Wiktionaryでは誤った分析とされるので、覚え方とした。"
+ },
+ "拡": {
+  "kind": "naritachi",
+  "caption": "たたんだ ちずを てで ばさっと ひろげる。",
+  "speech": "こどもが、たたんだ ちずを、てで ばさっと ひろげる。おおきく ひろがった。かくだいの、かく。",
+  "actors": [
+   {
+    "part": "扌",
+    "picture": "✋",
+    "motion": "lean-left"
+   },
+   {
+    "part": "広",
+    "picture": "🗺️",
+    "motion": "grow"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/擴",
+  "note": "拡は擴の略字。形声。手(扌)が意味、廣(広)が音で、「ひろげる」「はる」を表す(Wiktionary)。漢字源は廣に「ひろい」の意味ももたせる会意兼形声とし、手で広げることとする。その説明にそった。"
+ },
+ "革": {
+  "kind": "naritachi",
+  "caption": "どうぶつの かわを ぴんと ひろげた かたち。",
+  "speech": "どうぶつの かわを、ぴんと ひろげて ほす。なめして、くつや かばんに するよ。かわ。",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "👞",
+    "motion": "grow"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/革",
+  "note": "象形。動物の皮を開いて広げたさまを象り、なめした「かわ」を表す。のちに音を借りて「あらためる」(改革)にも使う(Wiktionary)。皮(毛のついたかわ)に対して、革は毛を取ってなめしたかわ。"
+ },
+ "閣": {
+  "kind": "naritachi",
+  "caption": "おおきな もんの おくに たつ、りっぱな たてもの。",
+  "speech": "おおきな もんを くぐると、おくに きんいろの たてもの。きんかくじの、かく。",
+  "actors": [
+   {
+    "part": "門",
+    "picture": "🚪",
+    "motion": "still"
+   },
+   {
+    "part": "各",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/閣",
+  "note": "形声。門が意味、各が音(カク)(Wiktionary)。『説文解字』は門の扉を止める杭とし、のちに高い建物(たかどの)を表す。金閣・天守閣・内閣などに使う。"
+ },
+ "割": {
+  "kind": "oboekata",
+  "caption": "しまもようの すいかを ほうちょうで ぱかっと わる。",
+  "speech": "なつやすみ。しまもようの すいかを、ほうちょうで ぱかっと ふたつに わる。",
+  "actors": [
+   {
+    "part": "刂",
+    "picture": "🔪",
+    "motion": "drop"
+   },
+   {
+    "part": "害",
+    "picture": "🍉",
+    "motion": "shake"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/割",
+  "note": "形声。刀(刂)が意味、害が音で、「わる」を表す(Wiktionary)。害の形(上の宀・まん中の横線・下の口)を、しま模様のすいかに見立てたのは形からの覚え方。"
+ },
+ "株": {
+  "kind": "oboekata",
+  "caption": "きを きった あとの ねもと。うさぎが ひとやすみ。",
+  "speech": "きこりが、きを きった。のこった ねもとに、うさぎが ちょこんと すわる。きりかぶの、かぶ。",
+  "actors": [
+   {
+    "part": "木",
+    "picture": "🌳",
+    "motion": "still"
+   },
+   {
+    "part": "朱",
+    "picture": "🪵",
+    "motion": "drop"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/株",
+  "note": "形声。木が意味、朱が音で、「きりかぶ」を表す(Wiktionary)。朱は、木の幹の中ほどに印をつけた形で、木のしんの赤い色を表すとされる。その印を切り口に見立て、朱を切り株として描いたのは形からの覚え方。"
+ },
+ "干": {
+  "kind": "oboekata",
+  "caption": "ぼうを たてて さおを わたし せんたくものを ほす。",
+  "speech": "にわに ぼうを たてて、よこに さおを わたす。せんたくものを、おひさまで ほす。",
+  "actors": [
+   {
+    "part": "whole",
+    "picture": "👚",
+    "motion": "sway"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/干",
+  "note": "象形。盾(たて)を象る字(Wiktionary。先がふたまたの武器とする説もある)。のちに音を借りて(仮借)、水気の少ない意味の「乾」に使い、「ほす」となった。縦の棒に横のさおをわたした物干しに見立てたのは、形からの覚え方。"
+ },
+ "巻": {
+  "kind": "oboekata",
+  "caption": "りょうてで のりを くるくる まいて まきずし。",
+  "speech": "りょうてで、ごはんと のりを くるくる。うずまきの まきずしが できた。くるくる まく。",
+  "actors": [
+   {
+    "part": "己",
+    "picture": "🍥",
+    "motion": "grow"
+   },
+   {
+    "part": "𠔉",
+    "picture": "🙌",
+    "motion": "drop"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/卷",
+  "note": "巻は卷の異体字。形声。卩(ひざまずいて体を丸めた人。いまの己の形)が意味、上の部分が音(ケン)(Wiktionary)。漢字源は、上の部分を「両手で丸める」とし、体を丸める→まく とする。上を両手、下の己をうずまきに見立てて、のり巻きをまく場面にしたのは形からの覚え方。"
+ },
+ "看": {
+  "kind": "oboekata",
+  "caption": "てを めの うえに かざして とおくの かんばんを みる。",
+  "speech": "まぶしいな。てを めの うえに かざして、とおくの かんばんを じっと みる。かんばんの、かん。",
+  "actors": [
+   {
+    "part": "目",
+    "picture": "👀",
+    "motion": "still"
+   },
+   {
+    "part": "手",
+    "picture": "✋",
+    "motion": "drop"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/看",
+  "note": "形声。目が意味で、左上は㫃(カン)の変形した音符。「みる」「みまもる」を表す(Wiktionary)。『説文解字』の「手+目=手を目の上にかざして見る」という分析は誤りとされるが、今の形にそのまま見えて広く教えられているので、覚え方として使った。"
+ },
+ "簡": {
+  "kind": "naritachi",
+  "caption": "むかしは ほそい たけの ふだに じを かいた。",
+  "speech": "むかしは、かみが なかった。ほそい たけの ふだに、みじかく じを かいた。かんたんの、かん。",
+  "actors": [
+   {
+    "part": "竹",
+    "picture": "🎋",
+    "motion": "still"
+   },
+   {
+    "part": "間",
+    "picture": "♪",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/簡",
+  "note": "形声。竹が意味、間が音(カン)で、「ふだ(竹簡)」を表す(Wiktionary)。紙のない時代、細い竹の札に字を書き、ひもで綴じた。間を「札と札のあいだ」とする説明はこじつけとされるので、間は音の部位とした。簡単・簡素の「てがる・おおまか」の意味は、のちに広がったもの。"
+ },
+ "危": {
+  "kind": "oboekata",
+  "caption": "たかい がけの うえに こどもが。おりて おいで。",
+  "speech": "こどもが、たかい がけの うえに のぼった。おりて おいで、あぶない。",
+  "actors": [
+   {
+    "part": "厄",
+    "picture": "🪨",
+    "motion": "still"
+   },
+   {
+    "part": "𠂊",
+    "picture": "🧒",
+    "motion": "rise"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/危",
+  "note": "形声。卩(ひざまずく人)が意味、厃が音で、もとは「ひざまずく」を表す字。のちに音を借りて(仮借)「あやうい」「あぶない」に使う(Wiktionary)。『説文解字』は厃を「がけ(厂)の上に人がいる」さまとし、教材でも広く使われる。がけの上の子ども、は形からの覚え方。"
+ },
+ "机": {
+  "kind": "naritachi",
+  "caption": "きで つくった あしの ある だい。ここで べんきょう。",
+  "speech": "きの いたに、あしを つけた だい。いすに すわって、べんきょうするよ。つくえ。",
+  "actors": [
+   {
+    "part": "木",
+    "picture": "🪵",
+    "motion": "still"
+   },
+   {
+    "part": "几",
+    "picture": "🪑",
+    "motion": "rise"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/机",
+  "note": "形声。木が意味、几が音(Wiktionary)。もとは几だけで「つくえ」を表し、のちに木へんを加えた。几は、あしのついた小さな台の形。"
+ },
+ "揮": {
+  "kind": "oboekata",
+  "caption": "てを ふって おおぜいの がくたいを うごかす。",
+  "speech": "しきしゃが、てで タクトを ふる。おおぜいの えんそうが、ひとつに なる。しきしゃの、き。",
+  "actors": [
+   {
+    "part": "扌",
+    "picture": "✋",
+    "motion": "sway"
+   },
+   {
+    "part": "軍",
+    "picture": "👥",
+    "motion": "enter"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/揮",
+  "note": "形声。手(扌)が意味、軍が音で、「ふる」「ふるう」を表し、指揮・発揮に使う(Wiktionary)。指揮は、もと軍隊をさしずすること。軍を「おおぜいの人のならび」に見立て、手をふっておおぜいをまとめる、は形からの覚え方。"
+ },
+ "貴": {
+  "kind": "oboekata",
+  "caption": "かごに いっぱいの かい。むかしの おかねで たからもの。",
+  "speech": "かいは むかしの おかね。かごに いっぱいの かいは、とても たいせつ。きちょうひんの、き。",
+  "actors": [
+   {
+    "part": "貝",
+    "picture": "🐚",
+    "motion": "drop"
+   },
+   {
+    "part": "𠀐",
+    "picture": "🧺",
+    "motion": "still"
+   }
+  ],
+  "source": "https://ja.wiktionary.org/wiki/貴",
+  "note": "形声。貝(お金・たから)が意味、上の部分(㬰)が音で、「ねだんが高い」を表す(Wiktionary)。音の部分の㬰は、もと籠(かご)を象った字。『説文解字』の「貝+臾」は誤った分析とされる。かごにいっぱいの貝、は形からの覚え方。"
+ }
+}

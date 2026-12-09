@@ -3,6 +3,7 @@ import { restLine, todayDone } from '../../lib/playGate'
 import { useProgress } from '../../store/progress'
 import { dayKey } from '../../lib/date'
 import './limit.css'
+import { KText } from '../../components/KText'
 
 type Props = {
   /** おうちの かた向けの入り口(かけ算)へ */
@@ -20,17 +21,21 @@ export function LimitScreen({ onParent, onSwitch }: Props) {
   return (
     <div className="screen limit" data-limit>
       <div className="limit__card">
-        <h1 className="limit__title">きょうは ここまで</h1>
+        <h1 className="limit__title">
+          <KText text="{今日|きょう}は ここまで" />
+        </h1>
         <MascotSays text={restLine(done)} className="limit__says" />
-        <p className="limit__tomorrow">あしたも また あそべるよ。ゆっくり やすんでね。</p>
+        <p className="limit__tomorrow">
+          <KText text="あしたも また {遊|あそ}べるよ。ゆっくり {休|やす}んでね。" />
+        </p>
         <div className="limit__actions">
           {onSwitch && (
             <button type="button" className="btn" onClick={onSwitch}>
-              ほかの ひとに かわる
+              <KText text="ほかの {人|ひと}に {代|か}わる" />
             </button>
           )}
           <button type="button" className="btn limit__parent" onClick={onParent}>
-            おうちの かたへ
+            <KText text="おうちの {方|かた}へ" />
           </button>
         </div>
       </div>

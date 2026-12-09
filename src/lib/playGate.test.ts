@@ -69,7 +69,7 @@ describe('きょう やったこと', () => {
   })
   it('やったことで ひとこと が かわる。何もなくても やさしい', () => {
     expect(restLine({ newKanji: 2, answers: 9 })).toContain('2{字|じ}')
-    expect(restLine({ newKanji: 0, answers: 9 })).toContain('9もん')
+    expect(restLine({ newKanji: 0, answers: 9 })).toContain('9{問|もん}')
     expect(restLine({ newKanji: 0, answers: 0 })).toContain('おつかれさま')
   })
 })

@@ -137,6 +137,8 @@ a:focus-visible {
   font-weight: 400;
   font-size: 1.55rem;
   letter-spacing: 0.04em;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .bar__spacer {
@@ -478,6 +480,21 @@ a:focus-visible {
 /* 覚えたので漢字で表示されるようになった ことば */
 .ktext__kanji {
   color: var(--wakaba-dark);
+}
+
+/* 色のついた地(黄色い ボタン・見出しの帯・えらんだ ボタン)の上では、緑が 読みにくい。まわりの文字と 同じ色で出す */
+.btn--primary .ktext__kanji,
+.btn--danger .ktext__kanji,
+.cta .ktext__kanji,
+.grow__name .ktext__kanji,
+.dock__title .ktext__kanji,
+.boss-run__round .ktext__kanji,
+.story__kind .ktext__kanji,
+.shop-item__state .ktext__kanji,
+.settings__group-title .ktext__kanji,
+.choice__item.is-on .ktext__kanji,
+.grade-tabs__tab.is-selected .ktext__kanji {
+  color: inherit;
 }
 
 .chip.is-selected .ktext__kanji,

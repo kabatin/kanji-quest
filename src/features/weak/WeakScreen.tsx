@@ -13,6 +13,7 @@ import { useFeedback } from '../../lib/useFeedback'
 import { buildWeakQuestions, WEAK_SIZE, weakChars, weakOutcome } from '../../lib/weak'
 import { useProgress, type Gain } from '../../store/progress'
 import { QuestionView } from '../boss/QuestionView'
+import { useKanjiText } from '../../lib/useKanjiText'
 
 type Phase =
   | { readonly name: 'intro' }
@@ -25,7 +26,7 @@ type Props = {
   readonly onOpen: (char: string) => void
 }
 
-const ROUND_LABEL = { model: 'みて かく', blind: 'みないで かく' } as const
+const ROUND_LABEL = { model: '{見|み}て {書|か}く', blind: '{見|み}ないで {書|か}く' } as const
 
 /**
  * にがて れんしゅう。ボスや ふくしゅう で まちがえた字を、見て書く → 見ないで書く の順に れんしゅう する。
@@ -36,6 +37,7 @@ export function WeakScreen({ onBack, onOpen }: Props) {
   const learned = useProgress((s) => s.learned)
   const finishWeak = useProgress((s) => s.finishWeak)
   const { play } = useFeedback()
+  const kt = useKanjiText()
   const [phase, setPhase] = useState<Phase>({ name: 'intro' })
   const weak = weakChars(misses, learned)
 
@@ -72,14 +74,18 @@ export function WeakScreen({ onBack, onOpen }: Props) {
           <button type="button" className="btn btn--back" onClick={() => setPhase({ name: 'intro' })}>
             ← やめる
           </button>
-          <h1 className="bar__title">にがて れんしゅう</h1>
+          <h1 className="bar__title">
+            <KText text="{苦手|にがて} {練習|れんしゅう}" />
+          </h1>
           <span className="quiz__pips" role="img" aria-label={`${index + 1} / ${phase.questions.length}`}>
             {phase.questions.map((_, i) => (
               <span key={i} className={i < index ? (phase.mistakes[i] === 0 ? 'is-done' : 'is-miss') : i === index ? 'is-now' : ''} />
             ))}
           </span>
           <span className="bar__spacer" />
-          <span className="boss-run__round">{ROUND_LABEL[round]}</span>
+          <span className="boss-run__round">
+            <KText text={ROUND_LABEL[round]} />
+          </span>
           <span className="bar__step">
             {index + 1} / {phase.questions.length}
           </span>
@@ -96,10 +102,14 @@ export function WeakScreen({ onBack, onOpen }: Props) {
       <div className="screen review-result">
         {perfect && <Burst />}
         <div className="review-result__main">
-          <MascotSays text={perfect ? 'ぜんぶ {書|か}けたね！ すごい！' : 'がんばったね！ もう いちど やれば きっと {書|か}けるよ'} className="review-result__cheer" />
-          <h1 className="review-result__title">{perfect ? 'にがてを やっつけた！' : 'れんしゅう おしまい！'}</h1>
+          <MascotSays text={perfect ? '{全部|ぜんぶ} {書|か}けたね！ すごい！' : 'がんばったね！ もう {一度|いちど} やれば きっと {書|か}けるよ'} className="review-result__cheer" />
+          <h1 className="review-result__title">
+            <KText text={perfect ? '{苦手|にがて}を やっつけた！' : '{練習|れんしゅう} おしまい！'} />
+          </h1>
           <ul className="gains">
-            <li className="gains__xp">けいけんち ＋{phase.gain.xp}</li>
+            <li className="gains__xp">
+              <KText text="{経験値|けいけんち}" /> ＋{phase.gain.xp}
+            </li>
             {phase.gain.coins > 0 && (
               <li className="gains__coin">
                 <span className="coin" aria-hidden="true" /> ＋{phase.gain.coins}
@@ -109,18 +119,20 @@ export function WeakScreen({ onBack, onOpen }: Props) {
           </ul>
         </div>
         <div className="review-result__side">
-          <ul className="review-list" aria-label="けっか">
+          <ul className="review-list" aria-label={kt('{結果|けっか}')}>
             {[...phase.right, ...phase.wrong].map((char) => {
               const ok = phase.right.includes(char)
               return (
                 <li key={char} className={`review-item ${ok ? 'is-ok' : 'is-miss'}`}>
-                  <button type="button" className="review-item__char" onClick={() => onOpen(char)} aria-label={`${char} を みなおす`}>
+                  <button type="button" className="review-item__char" onClick={() => onOpen(char)} aria-label={`${char} ${kt('を {見直|みなお}す')}`}>
                     {char}
                   </button>
-                  <span className="review-item__mark" aria-label={ok ? 'できた' : 'もういちど'}>
+                  <span className="review-item__mark" aria-label={kt(ok ? 'できた' : 'もう{一度|いちど}')}>
                     {ok ? '◯' : '△'}
                   </span>
-                  <span className="review-item__next">{ok ? ((misses[char] ?? 0) > 0 ? 'あと すこし！' : 'もう にがて じゃない！') : 'また れんしゅう しよう'}</span>
+                  <span className="review-item__next">
+                    <KText text={ok ? ((misses[char] ?? 0) > 0 ? 'あと {少|すこ}し！' : 'もう {苦手|にがて} じゃない！') : 'また {練習|れんしゅう} しよう'} />
+                  </span>
                 </li>
               )
             })}
@@ -128,7 +140,7 @@ export function WeakScreen({ onBack, onOpen }: Props) {
           <div className="review-result__actions">
             {rest > 0 && (
               <button type="button" className="btn btn--primary btn--big" onClick={() => setPhase({ name: 'intro' })}>
-                つづけて れんしゅう
+                <KText text="{続|つづ}けて {練習|れんしゅう}" />
               </button>
             )}
             <button type="button" className={rest > 0 ? 'btn' : 'btn btn--primary btn--big'} onClick={onBack}>
@@ -142,7 +154,7 @@ export function WeakScreen({ onBack, onOpen }: Props) {
 
   return (
     <div className="screen review weak">
-      <TopBar onBack={onBack} backLabel="もどる" title="にがて れんしゅう" />
+      <TopBar onBack={onBack} backLabel="もどる" title="{苦手|にがて} {練習|れんしゅう}" />
       <div className="review__body">
         <div className="review__hero">
           <MiniIcon name="mato" className="review__icon" />
@@ -151,31 +163,37 @@ export function WeakScreen({ onBack, onOpen }: Props) {
               <p className="review__count">
                 <strong>{weak.length}</strong> <KText text="{字|じ}" />
               </p>
-              <p className="review__lead">まちがえた かんじを、ここで れんしゅう しよう。なんかい やっても だいじょうぶ！</p>
-              <div className="review__chars weak__chars" aria-label="れんしゅう する かんじ">
+              <p className="review__lead">
+                <KText text="まちがえた {漢字|かんじ}を、ここで {練習|れんしゅう} しよう。{何回|なんかい} やっても だいじょうぶ！" />
+              </p>
+              <div className="review__chars weak__chars" aria-label={kt('{練習|れんしゅう} する {漢字|かんじ}')}>
                 {weak.slice(0, WEAK_SIZE).map((char) => (
                   <span key={char}>{char}</span>
                 ))}
               </div>
               <button type="button" className="btn btn--primary btn--big" onClick={start}>
-                はじめる（{Math.min(weak.length, WEAK_SIZE)}じ）
+                <KText text={`{始|はじ}める（${Math.min(weak.length, WEAK_SIZE)}{字|じ}）`} />
               </button>
             </>
           ) : (
             <>
-              <p className="review__done">にがてな かんじは ないよ！</p>
-              <p className="review__lead">ボスや ふくしゅう で まちがえた かんじが、ここに でてくるよ</p>
+              <p className="review__done">
+                <KText text="{苦手|にがて}な {漢字|かんじ}は ないよ！" />
+              </p>
+              <p className="review__lead">
+                <KText text="ボスや {復習|ふくしゅう} で まちがえた {漢字|かんじ}が、ここに {出|で}てくるよ" />
+              </p>
             </>
           )}
         </div>
         <ul className="review__how">
           <li>
-            <span className="review__how-step">1</span>みほんを みて かく
+            <span className="review__how-step">1</span><KText text="{見本|みほん}を {見|み}て {書|か}く" />
           </li>
           <li>
-            <span className="review__how-step">2</span>みほん なしで かく
+            <span className="review__how-step">2</span><KText text="{見本|みほん} なしで {書|か}く" />
           </li>
-          <li className="review__how-goal">2かい とも かけたら、にがてが 1つ へるよ</li>
+          <li className="review__how-goal"><KText text="{2回|2かい} とも {書|か}けたら、{苦手|にがて}が 1つ {減|へ}るよ" /></li>
         </ul>
       </div>
     </div>

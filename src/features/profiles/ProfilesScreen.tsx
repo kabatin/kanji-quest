@@ -6,6 +6,8 @@ import { MAX_PROFILES, NAME_MAX, readSummary, type Profile } from '../../lib/pro
 import { itemName } from '../../lib/shop'
 import { useFeedback } from '../../lib/useFeedback'
 import { useProfiles } from '../../store/profiles'
+import { KText } from '../../components/KText'
+import { useKanjiText } from '../../lib/useKanjiText'
 
 type Props = {
   /** あそぶ人が決まったとき */
@@ -29,15 +31,17 @@ function NameForm({ label, initial, submitLabel, onSubmit, onCancel }: NameFormP
   return (
     <form className="name-form" onSubmit={handleSubmit}>
       <label>
-        <span>{label}</span>
+        <span>
+          <KText text={label} />
+        </span>
         <input type="text" value={name} maxLength={NAME_MAX} autoComplete="off" onChange={(event) => setName(event.target.value)} />
       </label>
       <p className="name-form__note" role="status">
-        {failed ? `なまえを 1〜${NAME_MAX}もじで いれてね` : `${NAME_MAX}もじまで`}
+        <KText text={failed ? `{名前|なまえ}を 1〜${NAME_MAX}{文字|もじ}で {入|い}れてね` : `${NAME_MAX}{文字|もじ}まで`} />
       </p>
       <div className="name-form__actions">
         <button type="submit" className="btn btn--primary">
-          {submitLabel}
+          <KText text={submitLabel} />
         </button>
         <button type="button" className="btn" onClick={onCancel}>
           やめる
@@ -56,6 +60,7 @@ export function ProfilesScreen({ onDone, canGoBack }: Props) {
   const rename = useProfiles((s) => s.rename)
   const remove = useProfiles((s) => s.remove)
   const { play } = useFeedback()
+  const kt = useKanjiText()
   const [mode, setMode] = useState<Mode>('pick')
   const [adding, setAdding] = useState(false)
   const [renaming, setRenaming] = useState<string | null>(null)
@@ -83,10 +88,12 @@ export function ProfilesScreen({ onDone, canGoBack }: Props) {
             ← ホーム
           </button>
         )}
-        <h1 className="bar__title">だれが あそぶ？</h1>
+        <h1 className="bar__title">
+          <KText text="だれが {遊|あそ}ぶ？" />
+        </h1>
         <span className="bar__spacer" />
         <button type="button" className={`btn ${mode === 'edit' ? 'chip is-selected' : ''}`} aria-pressed={mode === 'edit'} onClick={() => setMode(mode === 'edit' ? 'pick' : 'edit')}>
-          {mode === 'edit' ? 'おわる' : 'なおす'}
+          <KText text={mode === 'edit' ? '{終|お}わる' : '{直|なお}す'} />
         </button>
       </header>
       <AppLogo className="profiles__logo" />
@@ -97,9 +104,9 @@ export function ProfilesScreen({ onDone, canGoBack }: Props) {
             <li key={profile.id} className={`profile-card ${profile.id === activeId ? 'is-active' : ''}`}>
               {renaming === profile.id ? (
                 <NameForm
-                  label="あたらしい なまえ"
+                  label="{新|あたら}しい {名前|なまえ}"
                   initial={profile.name}
-                  submitLabel="きめる"
+                  submitLabel="{決|き}める"
                   onSubmit={(name) => {
                     const ok = rename(profile.id, name)
                     if (ok) setRenaming(null)
@@ -109,20 +116,20 @@ export function ProfilesScreen({ onDone, canGoBack }: Props) {
                 />
               ) : (
                 <>
-                  <button type="button" className="profile-card__pick" onClick={() => choose(profile.id)} aria-label={`${profile.name} で あそぶ`}>
+                  <button type="button" className="profile-card__pick" onClick={() => choose(profile.id)} aria-label={`${profile.name} ${kt('で {遊|あそ}ぶ')}`}>
                     <Mascot stage={mascotStage(summary.level)} hat={itemName(summary.hat)} className="profile-card__mascot" />
                     <span className="profile-card__name">{profile.name}</span>
                     <span className="profile-card__facts">
-                      レベル {summary.level}　かんじ {summary.learned}
+                      レベル {summary.level}　<KText text="{漢字|かんじ}" /> {summary.learned}
                     </span>
                   </button>
                   {mode === 'edit' && (
                     <div className="profile-card__edit">
-                      <button type="button" className="btn" onClick={() => setRenaming(profile.id)} aria-label={`${profile.name} の なまえを かえる`}>
-                        なまえ
+                      <button type="button" className="btn" onClick={() => setRenaming(profile.id)} aria-label={`${profile.name} ${kt('の {名前|なまえ}を {変|か}える')}`}>
+                        <KText text="{名前|なまえ}" />
                       </button>
-                      <button type="button" className="btn btn--danger" disabled={profiles.length <= 1} onClick={() => setDeleting(profile)} aria-label={`${profile.name} を けす`}>
-                        けす
+                      <button type="button" className="btn btn--danger" disabled={profiles.length <= 1} onClick={() => setDeleting(profile)} aria-label={`${profile.name} ${kt('を {消|け}す')}`}>
+                        <KText text="{消|け}す" />
                       </button>
                     </div>
                   )}
@@ -134,23 +141,30 @@ export function ProfilesScreen({ onDone, canGoBack }: Props) {
         {profiles.length < MAX_PROFILES && (
           <li className="profile-card profile-card--new">
             {adding ? (
-              <NameForm label="なまえ" initial="" submitLabel="つくる" onSubmit={create} onCancel={() => setAdding(false)} />
+              <NameForm label="{名前|なまえ}" initial="" submitLabel="{作|つく}る" onSubmit={create} onCancel={() => setAdding(false)} />
             ) : (
               <button type="button" className="profile-card__pick" onClick={() => setAdding(true)}>
                 <span className="profile-card__plus" aria-hidden="true">
                   ＋
                 </span>
-                <span className="profile-card__name">あたらしく つくる</span>
+                <span className="profile-card__name">
+                  <KText text="{新|あたら}しく {作|つく}る" />
+                </span>
               </button>
             )}
           </li>
         )}
       </ul>
       {deleting && (
-        <div className="modal" role="dialog" aria-modal="true" aria-label="けす かくにん">
+        <div className="modal" role="dialog" aria-modal="true" aria-label={kt('{消|け}す {確認|かくにん}')}>
           <div className="modal__panel">
-            <h2>「{deleting.name}」を けしますか？</h2>
-            <p className="modal__lead">おぼえた かんじも コインも、ぜんぶ きえます。もとには もどせません</p>
+            <h2>
+              「{deleting.name}」
+              <KText text="を {消|け}しますか？" />
+            </h2>
+            <p className="modal__lead">
+              <KText text="{覚|おぼ}えた {漢字|かんじ}も コインも、{全部|ぜんぶ} {消|き}えます。{元|もと}には もどせません" />
+            </p>
             <div className="name-form__actions">
               <button type="button" className="btn btn--big" onClick={() => setDeleting(null)}>
                 やめる
@@ -163,7 +177,7 @@ export function ProfilesScreen({ onDone, canGoBack }: Props) {
                   setDeleting(null)
                 }}
               >
-                けす
+                <KText text="{消|け}す" />
               </button>
             </div>
           </div>

@@ -103,7 +103,7 @@ export default function App() {
     const boss = bossAfter(stage, AREAS)
     if (boss && !isCleared(clears, boss.id)) return { label: 'ボスに ちょうせん', onNext: () => setStack(toBoss(boss)) }
     const nextStage = ALL_STAGES[stage.number]
-    if (nextStage && nextStage.areaIndex === stage.areaIndex) return { label: 'つぎの ステージへ', onNext: () => setStack(toStage(nextStage)) }
+    if (nextStage && nextStage.areaIndex === stage.areaIndex) return { label: '{次|つぎ}の ステージへ', onNext: () => setStack(toStage(nextStage)) }
     return { label: 'ぼうけんへ', onNext: () => setStack(toMap(stage.areaIndex)) }
   }
 
@@ -112,7 +112,7 @@ export default function App() {
     if (!current.stageId) return { label: 'もどる', onNext: back }
     const stage = findStage(AREAS, current.stageId)
     const nextChar = stage.kanji.find((c) => c !== current.char && !learned.includes(c))
-    if (nextChar) return { label: `つぎの かんじ「${nextChar}」へ`, onNext: () => replace({ name: 'learn', char: nextChar, stageId: stage.id }) }
+    if (nextChar) return { label: `{次|つぎ}の {漢字|かんじ}「${nextChar}」へ`, onNext: () => replace({ name: 'learn', char: nextChar, stageId: stage.id }) }
     // この字で ステージの5字が そろった(はじめて覚えたときだけ、けっか の画面で おいわい する)
     return { ...nextAfterStage(stage), cleared: `ステージ ${stage.number} クリア！` }
   }
@@ -121,9 +121,9 @@ export default function App() {
   const nextAfterBoss = (boss: AreaBoss): BossNext => {
     const area = AREAS[boss.areaIndex]
     const nextStage = area.stages[boss.afterStage]
-    if (nextStage) return { label: 'つぎの ステージへ', onNext: () => setStack(toStage(nextStage)) }
+    if (nextStage) return { label: '{次|つぎ}の ステージへ', onNext: () => setStack(toStage(nextStage)) }
     const nextArea = AREAS[boss.areaIndex + 1]
-    if (nextArea && nextArea.grade === boss.grade) return { label: 'つぎの エリアへ', onNext: () => setStack(toMap(nextArea.index)) }
+    if (nextArea && nextArea.grade === boss.grade) return { label: '{次|つぎ}の エリアへ', onNext: () => setStack(toMap(nextArea.index)) }
     return { label: 'ぼうけんへ', onNext: () => setStack(toMap(boss.areaIndex)) }
   }
 

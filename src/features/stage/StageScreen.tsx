@@ -11,6 +11,7 @@ import { bossName, SPOT_LABEL } from '../../lib/boss'
 import { bossAfter, findStage, isCleared } from '../../lib/stages'
 import { useProgress } from '../../store/progress'
 import { BossMonster } from '../boss/BossMonster'
+import { useKanjiText } from '../../lib/useKanjiText'
 
 type Props = {
   readonly stageId: string
@@ -25,6 +26,7 @@ export function StageScreen({ stageId, onBack, onLearn, next }: Props) {
   const stage = findStage(AREAS, stageId)
   const learned = useProgress((s) => s.learned)
   const stamps = useProgress((s) => s.stamps)
+  const kt = useKanjiText()
   const boss = bossAfter(stage, AREAS)
   const bossCleared = useProgress((s) => boss !== undefined && isCleared(s.clears, boss.id))
   const rest = stage.kanji.filter((c) => !learned.includes(c)).length
@@ -47,7 +49,7 @@ export function StageScreen({ stageId, onBack, onLearn, next }: Props) {
                 type="button"
                 className={`stage-card ${isLearned ? 'is-learned' : ''} ${char === nextChar ? 'is-next' : ''}`}
                 onClick={() => onLearn(char)}
-                aria-label={`${char} ${kanji.yomi}${isLearned ? ' おぼえた' : ''}`}
+                aria-label={`${char} ${kanji.yomi}${isLearned ? ` ${kt('{覚|おぼ}えた')}` : ''}`}
               >
                 <PartIcon id={kanji.icon} className="stage-card__icon" />
                 <span className="stage-card__glyph">
@@ -65,23 +67,25 @@ export function StageScreen({ stageId, onBack, onLearn, next }: Props) {
         <div className="stage__boss-text">
           {waiting && (
             <p className="stage__boss-name">
-              {SPOT_LABEL[waiting.spot]}「{bossName(waiting.number)}」
+              <KText text={SPOT_LABEL[waiting.spot]} />「{bossName(waiting.number)}」
             </p>
           )}
           {rest > 0 ? (
             <p className="stage__rest">
-              あと <strong>{rest}</strong> <KText text={waiting ? '{字|じ} {学|まな}ぶと、たたかえるよ' : '{字|じ} {学|まな}ぶと、つぎへ すすめるよ'} />
+              あと <strong>{rest}</strong> <KText text={waiting ? '{字|じ} {学|まな}ぶと、{戦|たたか}えるよ' : '{字|じ} {学|まな}ぶと、{次|つぎ}へ {進|すす}めるよ'} />
             </p>
           ) : waiting ? (
             <p className="stage__rest">
-              ここまでの かんじ <strong>{waiting.kanji.length}</strong> <KText text="{字|じ}から でるよ。100てんで たおせる" />
+              <KText text="ここまでの {漢字|かんじ}" /> <strong>{waiting.kanji.length}</strong> <KText text="{字|じ}から {出|で}るよ。100{点|てん}で たおせる" />
             </p>
           ) : (
-            <p className="stage__rest">5つ ぜんぶ おぼえた！</p>
+            <p className="stage__rest">
+              <KText text="5つ {全部|ぜんぶ} {覚|おぼ}えた！" />
+            </p>
           )}
         </div>
         <button type="button" className="btn btn--primary btn--big" disabled={rest > 0} onClick={next.onNext}>
-          {next.label}
+          <KText text={next.label} />
         </button>
       </div>
     </div>

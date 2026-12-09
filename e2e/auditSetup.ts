@@ -15,7 +15,7 @@ export type Preset = 'fresh' | 'rich' | 'mid'
 
 /**
  * 点検の はじまり。記録を入れて、ログインボーナス・レベルアップが 出ない状態でホームを開く。
- * rich = 中身が いちばん長くなる記録(なまえ8もじ、コイン 99999、レベル 80、れんぞく 365、835字ぜんぶ)。
+ * rich = 中身が いちばん長くなる記録(なまえ8もじ、コイン 99999、レベル 80、れんぞく 365、1026字ぜんぶ)。
  * mid = 1年生の はじめの エリアを あそんでいる途中。fresh = はじめて(あんないは とばす)。
  */
 export type OpenOptions = { readonly hint?: boolean; /** ログインボーナス・レベルアップの窓を出す */ readonly modals?: boolean; /** はじめての あんないを とばさない */ readonly intro?: boolean }

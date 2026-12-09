@@ -12,6 +12,7 @@ import { StrokeGuide } from './StrokeGuide'
 import { useKakuWriting, type OnWriteDone } from './useKakuWriting'
 import { useStrokeInput } from './useStrokeInput'
 import { WritingPanel } from './WritingPanel'
+import { useKanjiText } from '../../lib/useKanjiText'
 
 export { LEARN_DONE_MS, WRITE_DONE_MS } from './useKakuWriting'
 
@@ -50,6 +51,7 @@ export function Kaku({ kanji, strokes: strokeNumbers, given = [], model = true, 
   const targets = numbers.map((n) => allStrokes[n - 1])
   const tones = strokeTones(kanji)
   const { say } = useFeedback()
+  const kt = useKanjiText()
   const handed = useHanded()
   const svgRef = useRef<SVGSVGElement>(null)
   const writing = useKakuWriting({ targets, strict, onDone })
@@ -75,7 +77,7 @@ export function Kaku({ kanji, strokes: strokeNumbers, given = [], model = true, 
   return (
     <div className="kaku" data-handed={handed} data-strict={strict} data-model={model} data-finished={finished} data-hint={strict ? state.hint : Math.max(state.hint, 1)} data-compare={replay !== null || undefined}>
       <div className="kaku__board">
-        <svg ref={svgRef} className="kaku__svg" viewBox={`0 0 ${GLYPH_SIZE} ${GLYPH_SIZE}`} role="img" aria-label={`${kanji.yomi} を かく ところ`} data-strokes={numbers.join(',')} {...input.handlers}>
+        <svg ref={svgRef} className="kaku__svg" viewBox={`0 0 ${GLYPH_SIZE} ${GLYPH_SIZE}`} role="img" aria-label={`${kanji.yomi} ${kt('を {書|か}く ところ')}`} data-strokes={numbers.join(',')} {...input.handlers}>
           <path className="kaku__grid" d={GRID} />
           {replay !== null ? (
             <CompareLayer strokes={allStrokes} numbers={numbers} traces={state.traces} round={replay} />

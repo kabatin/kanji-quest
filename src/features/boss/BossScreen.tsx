@@ -14,6 +14,7 @@ import { useProgress, type BossGain } from '../../store/progress'
 import { BossMonster } from './BossMonster'
 import { BossRun, type BossOutcome } from './BossRun'
 import { RevivePractice } from './RevivePractice'
+import { useKanjiText } from '../../lib/useKanjiText'
 
 export type BossNext = { readonly label: string; readonly onNext: () => void }
 
@@ -38,8 +39,9 @@ type Props = {
 
 /** のこりの回数を 丸で見せる。 */
 function TryPips({ left, limit }: { readonly left: number; readonly limit: number }) {
+  const kt = useKanjiText()
   return (
-    <span className="try-pips" role="img" aria-label={`きょうは あと ${left}かい`}>
+    <span className="try-pips" role="img" aria-label={kt(`{今日|きょう}は あと ${left}{回|かい}`)}>
       {Array.from({ length: limit }, (_, i) => (
         <span key={i} className={i < left ? 'is-on' : ''} />
       ))}
@@ -55,6 +57,7 @@ export function BossScreen({ boss, onBack, next, onReview, onWeak }: Props) {
   const startBoss = useProgress((s) => s.startBoss)
   const finishBoss = useProgress((s) => s.finishBoss)
   const { play } = useFeedback()
+  const kt = useKanjiText()
   const limit = boss.triesPerDay
   const left = triesLeft(tries, boss.id, limit, dayKey())
   const king = boss.kind === 'exam'
@@ -113,20 +116,24 @@ export function BossScreen({ boss, onBack, next, onReview, onWeak }: Props) {
           <BossMonster seed={boss.seed} king={king} mood={won ? 'down' : 'phew'} className="boss-result__monster" label={boss.name} />
           {/* ふっかつ戦の てんすう は、のこりの問題だけの ものなので 出さない */}
           {revived ? (
-            <p className="boss-result__revived">{won ? 'ふっかつ せいこう！' : 'ふっかつ ならず…'}</p>
+            <p className="boss-result__revived">
+              <KText text={won ? '{復活|ふっかつ} {成功|せいこう}！' : '{復活|ふっかつ} ならず…'} />
+            </p>
           ) : (
             <p className="boss-result__score">
-              <strong>{gain.score}</strong> てん
+              <strong>{gain.score}</strong> <KText text="{点|てん}" />
             </p>
           )}
           <h1 className="boss-result__title">
-            {gain.cleared ? `${boss.name}を たおした！` : won ? 'れんしゅう ばっちり！' : practice ? 'れんしゅう おつかれさま' : `${boss.name}に にげられた…`}
+            <KText text={gain.cleared ? `${boss.name}を たおした！` : won ? '{練習|れんしゅう} ばっちり！' : practice ? '{練習|れんしゅう} おつかれさま' : `${boss.name}に にげられた…`} />
           </h1>
           <MascotSays text={cheerLine({ cleared: gain.cleared, won, practice, missed: outcome.missed.length, canRevive: revivable })} happy={won} className="boss-result__cheer" />
         </div>
         <div className="boss-result__side">
           <ul className="gains">
-            <li className="gains__xp">けいけんち ＋{gain.xp}</li>
+            <li className="gains__xp">
+              <KText text="{経験値|けいけんち}" /> ＋{gain.xp}
+            </li>
             {gain.coins > 0 && (
               <li className="gains__coin">
                 <span className="coin" aria-hidden="true" /> ＋{gain.coins}
@@ -135,11 +142,13 @@ export function BossScreen({ boss, onBack, next, onReview, onWeak }: Props) {
             {gain.levelAfter > gain.levelBefore && <li className="gains__level">レベル {gain.levelAfter} に アップ！</li>}
           </ul>
           {outcome.missed.length > 0 && (
-            <section className="boss-result__missed" aria-label="ふくしゅう">
-              <h2>ふくしゅう</h2>
+            <section className="boss-result__missed" aria-label={kt('{復習|ふくしゅう}')}>
+              <h2>
+                <KText text="{復習|ふくしゅう}" />
+              </h2>
               <div>
                 {outcome.missed.map((char) => (
-                  <button key={char} type="button" className="btn boss-result__char" onClick={() => onReview(char)} aria-label={`${getKanji(char).yomi} を ふくしゅう`}>
+                  <button key={char} type="button" className="btn boss-result__char" onClick={() => onReview(char)} aria-label={`${getKanji(char).yomi} ${kt('を {復習|ふくしゅう}')}`}>
                     {char}
                   </button>
                 ))}
@@ -149,7 +158,7 @@ export function BossScreen({ boss, onBack, next, onReview, onWeak }: Props) {
           <div className="boss-result__actions">
             {gain.cleared && next && (
               <button type="button" className="btn btn--primary btn--big" onClick={next.onNext}>
-                {next.label}
+                <KText text={next.label} />
               </button>
             )}
             {revivable && (
@@ -161,24 +170,26 @@ export function BossScreen({ boss, onBack, next, onReview, onWeak }: Props) {
                   setPhase({ name: 'revive-practice', outcome })
                 }}
               >
-                ふっかつ チャンス！
-                <small>れんしゅう して、まちがえた {outcome.missedQuestions.length}もん だけ もういちど</small>
+                <KText text="{復活|ふっかつ} チャンス！" />
+                <small>
+                  <KText text={`{練習|れんしゅう} して、まちがえた ${outcome.missedQuestions.length}{問|もん} だけ もう{一度|いちど}`} />
+                </small>
               </button>
             )}
             {!gain.cleared && !practice && left > 0 && (
               <button type="button" className={revivable ? 'btn' : 'btn btn--primary btn--big'} onClick={() => start(false)}>
-                もういちど たたかう
+                <KText text="もう{一度|いちど} {戦|たたか}う" />
                 <TryPips left={left} limit={limit} />
               </button>
             )}
-            {!gain.cleared && !practice && left === 0 && <p className="boss-result__tomorrow">きょうは ここまで。あした また ちょうせん しよう！</p>}
+            {!gain.cleared && !practice && left === 0 && <p className="boss-result__tomorrow"><KText text="{今日|きょう}は ここまで。あした また ちょうせん しよう！" /></p>}
             {outcome.missed.length > 0 && onWeak && (
               <button type="button" className="btn" onClick={onWeak}>
-                にがてな かんじを れんしゅう
+                <KText text="{苦手|にがて}な {漢字|かんじ}を {練習|れんしゅう}" />
               </button>
             )}
             <button type="button" className="btn" onClick={() => start(true)}>
-              れんしゅう する
+              <KText text="{練習|れんしゅう} する" />
             </button>
             <button type="button" className="btn" onClick={onBack}>
               もどる
@@ -203,48 +214,56 @@ export function BossScreen({ boss, onBack, next, onReview, onWeak }: Props) {
             <li>
               <span aria-hidden="true">⚔️</span>
               <span>
-                もんだいは <strong>{total}</strong> もん。まちがえずに とくと、ボスの HPが へるよ
+                <KText text="{問題|もんだい}は" /> <strong>{total}</strong> <KText text="{問|もん}。まちがえずに {解|と}くと、ボスの HPが {減|へ}るよ" />
               </span>
             </li>
             <li>
               <span aria-hidden="true">💯</span>
               <span>
-                ぜんぶ できて <strong>100てん</strong>に なると、たおせる！
+                <KText text="{全部|ぜんぶ} できて" />{' '}
+                <strong>
+                  <KText text="100{点|てん}" />
+                </strong>
+                に なると、たおせる！
               </span>
             </li>
             <li>
               <span aria-hidden="true">🔥</span>
               <span>
-                まちがえても <strong>{REVIVE_MAX_MISSES}もん</strong> までは だいじょうぶ！ れんしゅう して、1かいだけ ふっかつ できるよ
+                まちがえても{' '}
+                <strong>
+                  <KText text={`${REVIVE_MAX_MISSES}{問|もん}`} />
+                </strong>{' '}
+                <KText text="までは だいじょうぶ！ {練習|れんしゅう} して、{1回|1かい}だけ {復活|ふっかつ} できるよ" />
               </span>
             </li>
             <li>
               <span aria-hidden="true">✍️</span>
               <span>
-                <KText text="{書|か}く もんだいは、{書|か}きじゅんも だいじ" />
+                <KText text="{書|か}く {問題|もんだい}は、{書|か}き{順|じゅん}も {大事|だいじ}" />
               </span>
             </li>
           </ul>
           {!cleared && (
             <p className="boss-intro__tries">
-              きょうは あと <strong>{left}</strong> かい
+              <KText text="{今日|きょう}は あと" /> <strong>{left}</strong> <KText text="{回|かい}" />
               <TryPips left={left} limit={limit} />
             </p>
           )}
           <p className="boss-intro__reward">
-            たおすと　けいけんち ＋{BOSS_REWARD[boss.kind].xp}　<span className="coin" aria-hidden="true" /> ＋{BOSS_REWARD[boss.kind].coins}
+            たおすと　<KText text="{経験値|けいけんち}" /> ＋{BOSS_REWARD[boss.kind].xp}　<span className="coin" aria-hidden="true" /> ＋{BOSS_REWARD[boss.kind].coins}
           </p>
           <div className="boss-intro__actions">
             {!cleared && (
               <button type="button" className="btn btn--primary btn--big" disabled={left === 0} onClick={() => start(false)}>
-                {left === 0 ? 'あした また ちょうせん' : 'たたかう！'}
+                <KText text={left === 0 ? 'あした また ちょうせん' : '{戦|たたか}う！'} />
               </button>
             )}
             <button type="button" className={cleared ? 'btn btn--primary btn--big' : 'btn'} onClick={() => start(true)}>
-              れんしゅう する
+              <KText text="{練習|れんしゅう} する" />
             </button>
           </div>
-          {!cleared && <p className="boss-intro__note">「たたかう」は、とちゅうで やめても 1かい つかうよ</p>}
+          {!cleared && <p className="boss-intro__note"><KText text="「{戦|たたか}う」は、とちゅうで やめても {1回|1かい} {使|つか}うよ" /></p>}
         </div>
       </div>
     </div>

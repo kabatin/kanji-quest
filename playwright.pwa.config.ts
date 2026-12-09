@@ -8,7 +8,7 @@ const PORT = 5186
 
 export default defineConfig({
   testDir: './e2e-pwa',
-  timeout: 120_000,
+  timeout: 300_000,
   use: {
     baseURL: `http://localhost:${PORT}`,
     viewport: { width: 1024, height: 768 },

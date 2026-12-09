@@ -78,7 +78,7 @@ describe('ふくしゅう の間隔', () => {
 
   it('次に出る日を ことばで見せる', () => {
     expect(nextReviewLabel({ due: '2026-11-13', step: 0 }, DAY)).toBe('あした')
-    expect(nextReviewLabel({ due: '2026-11-19', step: 2 }, DAY)).toBe('7にち ご')
+    expect(nextReviewLabel({ due: '2026-11-19', step: 2 }, DAY)).toBe('7{日|にち} {後|ご}')
   })
 })
 
@@ -159,6 +159,7 @@ describe('保護者向けの集計', () => {
       { grade: 3, learned: 0, total: 200 },
       { grade: 4, learned: 0, total: 202 },
       { grade: 5, learned: 0, total: 193 },
+      { grade: 6, learned: 0, total: 191 },
     ])
     expect(reviewStats({ 木: { due: DAY, step: 5 }, 山: { due: '2026-12-01', step: 1 } }, DAY)).toEqual({ due: 1, mastered: 1, scheduled: 2 })
   })

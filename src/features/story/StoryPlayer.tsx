@@ -14,6 +14,7 @@ import { useSceneClock } from './sceneClock'
 import type { SceneModule } from './sceneKit'
 import { hasScene, useScene } from './sceneRegistry'
 import { SceneStage } from './SceneStage'
+import { useKanjiText } from '../../lib/useKanjiText'
 
 /** 0 = 絵の場面 / 1 = 絵が筆画に変わっていく / 2 = 漢字のできあがり */
 type Phase = 0 | 1 | 2
@@ -27,7 +28,7 @@ const AFTER_DRAW_MS = 900
 
 const MIN_PICTURE = 36
 const MAX_PICTURE = 104
-const KIND_LABEL = { naritachi: 'なりたち', oboekata: 'おぼえかた' } as const
+const KIND_LABEL = { naritachi: '{成|な}り{立|た}ち', oboekata: '{覚|おぼ}え{方|かた}' } as const
 
 type Cast = { readonly actor: Actor; readonly glyph: GlyphRef; readonly tone: Tone }
 
@@ -78,17 +79,19 @@ function StoryText({ kanji, showYomi, onReplay, onDone }: { readonly kanji: Kanj
   const narration = getNarration(kanji.char)
   return (
     <div className="story__text">
-      <span className={`story__kind story__kind--${narration.kind}`}>{KIND_LABEL[narration.kind]}</span>
+      <span className={`story__kind story__kind--${narration.kind}`}>
+        <KText text={KIND_LABEL[narration.kind]} />
+      </span>
       <p className="story__caption">
         <KText text={narration.caption} />
       </p>
       {showYomi && <p className="story__yomi">{kanji.yomi}</p>}
       <div className="story__actions">
         <button type="button" className="btn" onClick={onReplay}>
-          ↻ <KText text="もう{一|いち}ど" />
+          ↻ <KText text="もう{一度|いちど}" />
         </button>
         <button type="button" className="btn btn--primary btn--big" onClick={onDone}>
-          つぎへ
+          <KText text="{次|つぎ}へ" />
         </button>
       </div>
     </div>
@@ -118,6 +121,7 @@ function useBeatSounds(scene: SceneModule | undefined, t: number, round: number)
  */
 function ScenePlayer({ kanji, onDone, scene }: Props & { readonly scene: SceneModule | undefined }) {
   const { say } = useFeedback()
+  const kt = useKanjiText()
   const handed = useHanded()
   const [round, setRound] = useState(0)
   const duration = scene?.duration ?? 0
@@ -132,7 +136,7 @@ function ScenePlayer({ kanji, onDone, scene }: Props & { readonly scene: SceneMo
 
   // 字が できあがる ころ(さいごの くぎり)から、よみ を出す
   const lastBeat = scene?.beats[scene.beats.length - 1]?.at ?? duration
-  const label = `${kanji.char} の ものがたり`
+  const label = `${kanji.char} ${kt('の {物語|ものがたり}')}`
   return (
     <div className="story" data-handed={handed}>
       <div className="story__stage story__stage--scene">
@@ -162,6 +166,7 @@ export function StoryPlayer({ kanji, onDone }: Props) {
  */
 function SimpleStory({ kanji, onDone }: Props) {
   const handed = useHanded()
+  const kt = useKanjiText()
   const narration = getNarration(kanji.char)
   const cast = castOf(kanji, narration.actors)
   const { say } = useFeedback()
@@ -200,7 +205,7 @@ function SimpleStory({ kanji, onDone }: Props) {
   return (
     <div className="story" data-handed={handed}>
       <div className="story__stage" data-phase={phase}>
-        <svg key={round} className="story__svg" viewBox={`0 0 ${GLYPH_SIZE} ${GLYPH_SIZE}`} role="img" aria-label={`${kanji.char} の ものがたり`}>
+        <svg key={round} className="story__svg" viewBox={`0 0 ${GLYPH_SIZE} ${GLYPH_SIZE}`} role="img" aria-label={`${kanji.char} ${kt('の {物語|ものがたり}')}`}>
           {drawOrder.map(({ member, i }) => {
             const anim = MOTION_ANIM[member.actor.motion]
             return (

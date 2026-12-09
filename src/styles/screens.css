@@ -1,14 +1,54 @@
 /* ずかん */
-.zukan__tabs {
+/* 学年の タブ: 数字だけの ボタンを 1本に つなげ、「ねんせい」は うしろに 1回だけ(6学年でも 上の帯に 収まる) */
+.grade-tabs {
   display: flex;
+  align-items: center;
   gap: 8px;
-  margin-left: 8px;
+  margin-left: 4px;
+  flex-shrink: 0;
+}
+
+.grade-tabs__list {
+  display: flex;
+  background: var(--paper);
+  border: 3px solid var(--line-dark);
+  border-radius: 18px;
+  box-shadow: 0 5px 0 var(--line-dark);
+  overflow: hidden;
+}
+
+.grade-tabs__tab {
+  min-width: 52px;
+  min-height: 48px;
+  padding: 0 6px;
+  font-size: 1.3rem;
+  font-family: inherit;
+  font-variant-numeric: tabular-nums;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+}
+
+.grade-tabs__tab + .grade-tabs__tab {
+  border-left: 2px solid var(--line);
+}
+
+.grade-tabs__tab.is-selected {
+  background: var(--ai);
+  color: #ffffff;
+}
+
+.grade-tabs__unit {
+  font-size: 1.1rem;
+  white-space: nowrap;
 }
 
 .zukan__count {
   font-size: 1.2rem;
   color: var(--muted);
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 
 /* 指で上下に動かして見る所(ずかん・パーツ)。画面そのものは動かさず、この中だけが動く */

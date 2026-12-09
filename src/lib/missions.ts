@@ -33,14 +33,14 @@ export type Mission = {
 }
 
 export const MISSION_POOL: readonly Mission[] = [
-  { id: 'learn3', label: 'かんじを 3つ {学|まな}ぶ', counter: 'learn', target: 3, reward: 10 },
+  { id: 'learn3', label: '{漢字|かんじ}を 3つ {学|まな}ぶ', counter: 'learn', target: 3, reward: 10 },
   { id: 'challenge1', label: '{今日|きょう}の チャレンジを やる', counter: 'challenge', target: 1, reward: 10 },
-  { id: 'new2', label: '{新|あたら}しい かんじを 2つ おぼえる', counter: 'learnNew', target: 2, reward: 15 },
-  { id: 'firstTry5', label: '{1回|1かい}で せいかいを 5もん', counter: 'firstTry', target: 5, reward: 10 },
-  { id: 'write3', label: 'かんじを 3つ {書|か}く', counter: 'write', target: 3, reward: 10 },
-  { id: 'combo3', label: '3れんぞくで せいかい', counter: 'maxCombo', target: 3, reward: 10 },
-  { id: 'stage1', label: 'ボスと {1回|1かい} たたかう', counter: 'stage', target: 1, reward: 25 },
-  { id: 'review1', label: 'ふくしゅうを {1回|1かい} する', counter: 'review', target: 1, reward: 15 },
+  { id: 'new2', label: '{新|あたら}しい {漢字|かんじ}を 2つ {覚|おぼ}える', counter: 'learnNew', target: 2, reward: 15 },
+  { id: 'firstTry5', label: '{1回|1かい}で {正解|せいかい}を 5{問|もん}', counter: 'firstTry', target: 5, reward: 10 },
+  { id: 'write3', label: '{漢字|かんじ}を 3つ {書|か}く', counter: 'write', target: 3, reward: 10 },
+  { id: 'combo3', label: '3{連続|れんぞく}で {正解|せいかい}', counter: 'maxCombo', target: 3, reward: 10 },
+  { id: 'stage1', label: 'ボスと {1回|1かい} {戦|たたか}う', counter: 'stage', target: 1, reward: 25 },
+  { id: 'review1', label: '{復習|ふくしゅう}を {1回|1かい} する', counter: 'review', target: 1, reward: 15 },
 ]
 
 export const DAILY_MISSION_COUNT = 3

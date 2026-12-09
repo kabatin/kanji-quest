@@ -7,6 +7,8 @@ import { useFeedback } from '../../lib/useFeedback'
 import { BossMonster, type BossMood } from './BossMonster'
 import { hitLabel, missNotice, REVIVE_MAX_MISSES, reviveLeft, roundOf } from '../../lib/boss'
 import { QuestionView } from './QuestionView'
+import { KText } from '../../components/KText'
+import { useKanjiText } from '../../lib/useKanjiText'
 
 /** こうげきが当たった・よけられた の顔を見せておく時間 */
 const MOOD_MS = 1000
@@ -38,7 +40,7 @@ type Tally = {
 
 const START: Tally = { index: 0, perfect: 0, missed: [], missedAt: [], streak: 0, answers: [] }
 
-const ROUND_LABEL: Record<string, string> = { select: 'えらぶ', model: 'みて かく', blind: 'みないで かく' }
+const ROUND_LABEL: Record<string, string> = { select: '{選|えら}ぶ', model: '{見|み}て {書|か}く', blind: '{見|み}ないで {書|か}く' }
 
 type Props = {
   readonly boss: BossDef
@@ -60,14 +62,17 @@ type Notice = { readonly key: number; readonly text: string }
 function MissLives({ missed }: { readonly missed: number }) {
   const over = missed > REVIVE_MAX_MISSES
   const left = reviveLeft(missed)
+  const kt = useKanjiText()
   return (
     <span
       className="boss-lives"
       data-over={over || undefined}
       role="img"
-      aria-label={over ? 'ふっかつは できません' : `まちがい ${missed}もん。あと ${left}もん まで ふっかつ できます`}
+      aria-label={kt(over ? '{復活|ふっかつ}は できません' : `まちがい ${missed}{問|もん}。あと ${left}{問|もん} まで {復活|ふっかつ} できます`)}
     >
-      <span className="boss-lives__label">{over ? 'ふっかつ なし' : 'ふっかつ'}</span>
+      <span className="boss-lives__label">
+        <KText text={over ? '{復活|ふっかつ} なし' : '{復活|ふっかつ}'} />
+      </span>
       {Array.from({ length: REVIVE_MAX_MISSES }, (_, i) => (
         <span key={i} className={i < missed ? 'boss-lives__box is-x' : 'boss-lives__box'} aria-hidden="true">
           {i < missed ? '×' : ''}
@@ -140,7 +145,7 @@ export function BossRun({ boss, questions, onQuit, onFinish, revive = false, sho
           {mood === 'hit' && <span key={tally.index} className="boss-splash" aria-hidden="true" />}
           {mood === 'phew' && (
             <span key={tally.index} className="boss-run__phew" aria-hidden="true">
-              あぶなかった〜
+              <KText text="{危|あぶ}なかった〜" />
             </span>
           )}
         </span>
@@ -154,19 +159,21 @@ export function BossRun({ boss, questions, onQuit, onFinish, revive = false, sho
           </span>
         </div>
         {showLives && <MissLives missed={tally.missedAt.length} />}
-        <span className="boss-run__round">{revive ? `ふっかつ: ${ROUND_LABEL[roundOf(question)]}` : ROUND_LABEL[roundOf(question)]}</span>
+        <span className="boss-run__round">
+          <KText text={revive ? `{復活|ふっかつ}: ${ROUND_LABEL[roundOf(question)]}` : ROUND_LABEL[roundOf(question)]} />
+        </span>
         <span className="bar__step">
           {tally.index + 1} / {total}
         </span>
       </header>
       {mood !== 'idle' && (
         <p key={`banner-${tally.index}`} className={`boss-banner boss-banner--${mood}`} aria-hidden="true">
-          {mood === 'hit' ? hitLabel(tally.streak) : 'おしい！ よけられた'}
+          <KText text={mood === 'hit' ? hitLabel(tally.streak) : 'おしい！ よけられた'} />
         </p>
       )}
       {notice && (
         <p key={`notice-${notice.key}`} className="boss-notice" role="status" data-lives-notice>
-          {notice.text}
+          <KText text={notice.text} />
         </p>
       )}
       <QuestionView key={tally.index} question={question} onSolved={handleSolved} />

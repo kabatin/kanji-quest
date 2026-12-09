@@ -26,6 +26,27 @@
     font-size: 1.2rem;
   }
 
+  .grade-tabs {
+    gap: 6px;
+    margin-left: 0;
+  }
+
+  .grade-tabs__list {
+    border-width: 2px;
+    border-radius: 14px;
+    box-shadow: 0 3px 0 var(--line-dark);
+  }
+
+  .grade-tabs__tab {
+    min-width: 46px;
+    min-height: 40px;
+    font-size: 1.15rem;
+  }
+
+  .grade-tabs__unit {
+    font-size: 1rem;
+  }
+
   .bar__step,
   .bar__score,
   .bar__time {

@@ -52,7 +52,7 @@ export function todayDone(learnedOn: Readonly<Record<string, string>>, answerDay
 
 /** ねぎらいの文({漢字|よみ} 印つき)。やったことが 何もなくても やさしく */
 export function restLine({ newKanji, answers }: TodayDone): string {
-  if (newKanji > 0) return `きょうは {漢字|かんじ}を ${newKanji}{字|じ} おぼえたね。たくさん がんばったよ！`
-  if (answers > 0) return `きょうは ${answers}もん ときました。よく がんばったね！`
-  return 'きょうは たくさん あそんだね。おつかれさま！'
+  if (newKanji > 0) return `{今日|きょう}は {漢字|かんじ}を ${newKanji}{字|じ} {覚|おぼ}えたね。たくさん がんばったよ！`
+  if (answers > 0) return `{今日|きょう}は ${answers}{問|もん} {解|と}きました。よく がんばったね！`
+  return '{今日|きょう}は たくさん {遊|あそ}んだね。おつかれさま！'
 }

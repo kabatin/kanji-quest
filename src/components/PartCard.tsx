@@ -5,6 +5,7 @@ import { refsViewBox } from '../data/strokes'
 import { useLearnedSet } from '../lib/useKanjiText'
 import { KanjiGlyph } from './KanjiGlyph'
 import { PartIcon } from './PartIcon'
+import { KText } from './KText'
 
 export type CardState = 'idle' | 'wrong' | 'right'
 
@@ -23,7 +24,7 @@ type Props = {
   readonly children?: ReactNode
 }
 
-const KIND_LABEL = { imi: 'いみ', oto: 'おと' } as const
+const KIND_LABEL = { imi: '{意味|いみ}', oto: '{音|おと}' } as const
 
 /** 部位1つを表すカード。絵(いみ)+ 形 + 名前。onSelect があれば押せる。 */
 export function PartCard({ part, glyph = part.glyph, showHint, plain = false, state = 'idle', onSelect, children }: Props) {
@@ -52,7 +53,9 @@ export function PartCard({ part, glyph = part.glyph, showHint, plain = false, st
       </span>
       {showHint && (
         <span className="part-card__label">
-          <small>{KIND_LABEL[part.kind]}</small>
+          <small>
+            <KText text={KIND_LABEL[part.kind]} />
+          </small>
           <span className={name === part.id ? 'ktext__kanji' : undefined}>{name}</span>
         </span>
       )}
