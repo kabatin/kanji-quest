@@ -34,6 +34,7 @@ export type AreaTheme = 'mori' | 'oka' | 'mizube' | 'kumo' | 'hoshi' | 'shiro'
 export type Area = {
   readonly index: number
   readonly grade: number
+  /** エリアの名前({漢字|よみ} の印つき。画面には KText / kt() を通して出す) */
   readonly name: string
   readonly theme: AreaTheme
   readonly stages: readonly Stage[]
@@ -42,36 +43,36 @@ export type Area = {
 }
 
 const AREA_DEFS: readonly { name: string; theme: AreaTheme }[] = [
-  { name: 'はじまりの もり', theme: 'mori' },
+  { name: '{始|はじ}まりの {森|もり}', theme: 'mori' },
   { name: 'ひだまりの おか', theme: 'oka' },
-  { name: 'みずべの さと', theme: 'mizube' },
-  { name: 'くもの うえ', theme: 'kumo' },
-  { name: 'ほしぞらの やま', theme: 'hoshi' },
-  { name: 'かんじの しろ', theme: 'shiro' },
+  { name: '{水辺|みずべ}の {里|さと}', theme: 'mizube' },
+  { name: '{雲|くも}の {上|うえ}', theme: 'kumo' },
+  { name: '{星空|ほしぞら}の {山|やま}', theme: 'hoshi' },
+  { name: '{漢字|かんじ}の {城|しろ}', theme: 'shiro' },
   // 3年生(5エリア)。絵は 1・2年生の エリアの ものを つかいまわす
-  { name: 'かぜの そうげん', theme: 'oka' },
-  { name: 'みなとの まち', theme: 'mizube' },
-  { name: 'ふかい もり', theme: 'mori' },
-  { name: 'そらの かいだん', theme: 'kumo' },
-  { name: 'つきの しろ', theme: 'shiro' },
+  { name: '{風|かぜ}の {草原|そうげん}', theme: 'oka' },
+  { name: '{港|みなと}の {町|まち}', theme: 'mizube' },
+  { name: '{深|ふか}い {森|もり}', theme: 'mori' },
+  { name: '{空|そら}の {階段|かいだん}', theme: 'kumo' },
+  { name: '{月|つき}の {城|しろ}', theme: 'shiro' },
   // 4年生(5エリア)
   { name: 'にじの おか', theme: 'oka' },
-  { name: 'たきの たに', theme: 'mizube' },
-  { name: 'ほたるの もり', theme: 'mori' },
-  { name: 'オーロラの やま', theme: 'hoshi' },
-  { name: 'たいようの しろ', theme: 'shiro' },
+  { name: 'たきの {谷|たに}', theme: 'mizube' },
+  { name: 'ほたるの {森|もり}', theme: 'mori' },
+  { name: 'オーロラの {山|やま}', theme: 'hoshi' },
+  { name: '{太陽|たいよう}の {城|しろ}', theme: 'shiro' },
   // 5年生(5エリア)
-  { name: 'さくらの みち', theme: 'oka' },
-  { name: 'うみの そこ', theme: 'mizube' },
-  { name: 'きりの もり', theme: 'mori' },
-  { name: 'かみなりの くも', theme: 'kumo' },
-  { name: 'ぎんがの しろ', theme: 'shiro' },
+  { name: '{桜|さくら}の {道|みち}', theme: 'oka' },
+  { name: '{海|うみ}の {底|そこ}', theme: 'mizube' },
+  { name: 'きりの {森|もり}', theme: 'mori' },
+  { name: 'かみなりの {雲|くも}', theme: 'kumo' },
+  { name: '{銀河|ぎんが}の {城|しろ}', theme: 'shiro' },
   // 6年生(5エリア)
-  { name: 'こはるの おか', theme: 'oka' },
-  { name: 'さんごの うみ', theme: 'mizube' },
-  { name: 'せんねんの もり', theme: 'mori' },
-  { name: 'りゅうせいの やま', theme: 'hoshi' },
-  { name: 'でんせつの しろ', theme: 'shiro' },
+  { name: '{小春|こはる}の おか', theme: 'oka' },
+  { name: 'さんごの {海|うみ}', theme: 'mizube' },
+  { name: '{千年|せんねん}の {森|もり}', theme: 'mori' },
+  { name: '{流星|りゅうせい}の {山|やま}', theme: 'hoshi' },
+  { name: '{伝説|でんせつ}の {城|しろ}', theme: 'shiro' },
 ]
 
 const chunk = <T>(items: readonly T[], size: number): T[][] =>

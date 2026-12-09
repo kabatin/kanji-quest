@@ -1,5 +1,6 @@
 import { hasStamp, STAMP_KINDS, STAMP_LABEL, stampCount, type StampKind } from '../lib/rewards'
 import { KText } from './KText'
+import { useKanjiText } from '../lib/useKanjiText'
 
 const STAMP_CHAR = { learn: '学', write: '書', quiz: '解' } as const
 
@@ -18,8 +19,9 @@ export const STAMP_GAP_MS = 380
 
 /** 漢字ごとの はんこ 3つ(まなぶ・かく・とく)。押してあるものは朱色になる。 */
 export function Stamps({ mask, withLabel = false, className, fresh = [] }: Props) {
+  const kt = useKanjiText()
   return (
-    <span className={['stamps', className].filter(Boolean).join(' ')} role="img" aria-label={`はんこ ${stampCount(mask)}こ`}>
+    <span className={['stamps', className].filter(Boolean).join(' ')} role="img" aria-label={kt(`はんこ ${stampCount(mask)}{個|こ}`)}>
       {STAMP_KINDS.map((kind) => (
         <span
           key={kind}

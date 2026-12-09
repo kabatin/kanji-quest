@@ -314,7 +314,7 @@ describe('えんしゅつ', () => {
 
   it('ボスに つづけて当てると、れんぞくの数が出る', () => {
     expect(hitLabel(1)).toBe('ヒット！')
-    expect(hitLabel(3)).toBe('3 れんぞく ヒット！')
+    expect(hitLabel(3)).toBe('3 {連続|れんぞく} ヒット！')
   })
 
   it('せってい で、おんがく を切れる', async () => {
@@ -593,12 +593,13 @@ describe('ぼうけん: ボス', () => {
     const user = userEvent.setup()
     render(<App />)
     await user.click(screen.getByRole('button', { name: /^ぼうけん/ }))
-    expect(screen.getByRole('heading', { name: /1ねんせい/ })).toBeInTheDocument()
-    expect(screen.getByRole('button', { name: '1ねんせいの そつぎょうしけん まだ あかない' })).toBeDisabled()
+    // 1年生の字を ぜんぶ 覚えているので、「年生」は 漢字で出る
+    expect(screen.getByRole('heading', { name: /1年生/ })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: '1年生の そつぎょうしけん まだ あかない' })).toBeDisabled()
 
     useProgress.setState({ clears: Object.fromEntries(bosses.map((b) => [b.id, 'd'])) })
-    await user.click(await screen.findByRole('button', { name: '1ねんせいの そつぎょうしけん' }))
-    expect(screen.getByRole('heading', { name: '1ねんせいの そつぎょうしけん' })).toBeInTheDocument()
+    await user.click(await screen.findByRole('button', { name: '1年生の そつぎょうしけん' }))
+    expect(screen.getByRole('heading', { name: '1年生の そつぎょうしけん' })).toBeInTheDocument()
     expect(screen.getByRole('img', { name: 'きょうは あと 2かい' })).toBeInTheDocument()
     await user.click(screen.getByRole('button', { name: 'たたかう！' }))
     expect(screen.getByText('1 / 20')).toBeInTheDocument()

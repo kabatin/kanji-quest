@@ -41,7 +41,7 @@ export const COINS_PART_COMPLETE = 20
 export const STAMPS = { learn: 1, write: 2, quiz: 4 } as const
 export type StampKind = keyof typeof STAMPS
 export const STAMP_KINDS: readonly StampKind[] = ['learn', 'write', 'quiz']
-export const STAMP_LABEL: Record<StampKind, string> = { learn: '{学|まな}ぶ', write: '{書|か}く', quiz: 'とく' }
+export const STAMP_LABEL: Record<StampKind, string> = { learn: '{学|まな}ぶ', write: '{書|か}く', quiz: '{解|と}く' }
 
 export function hasStamp(mask: number | undefined, kind: StampKind): boolean {
   return ((mask ?? 0) & STAMPS[kind]) !== 0

@@ -1,26 +1,33 @@
 import { useState } from 'react'
 import { bigScreenWay, enterFullscreen, hintSeen, markHintSeen, readScreenEnv, shouldHint, type BigScreenWay } from '../../lib/fullscreen'
 import './bigscreen.css'
+import { KText } from '../../components/KText'
+import { useKanjiText } from '../../lib/useKanjiText'
 
 type GuideProps = { readonly way: BigScreenWay; readonly onClose: () => void }
 
 /** がめんを 大きく する あんない。Android などは ボタンで 全画面、iPhone・iPad は「ホーム画面に追加」の手順。 */
 export function BigScreenGuide({ way, onClose }: GuideProps) {
   const [failed, setFailed] = useState(false)
+  const kt = useKanjiText()
   const goBig = async () => {
     if (await enterFullscreen()) onClose()
     else setFailed(true)
   }
   return (
-    <div className="modal" role="dialog" aria-modal="true" aria-label="がめんを 大きく">
+    <div className="modal" role="dialog" aria-modal="true" aria-label={kt('{画面|がめん}を 大きく')}>
       <div className="modal__panel bigscreen">
-        <h2>がめんを 大きく しよう</h2>
+        <h2>
+          <KText text="{画面|がめん}を 大きく しよう" />
+        </h2>
         {way === 'button' ? (
           <>
-            <p className="modal__lead">うえの バーが きえて、ひろく あそべるよ</p>
+            <p className="modal__lead">
+              <KText text="{上|うえ}の バーが {消|き}えて、{広|ひろ}く {遊|あそ}べるよ" />
+            </p>
             {failed && (
               <p className="bigscreen__note" role="status">
-                この がめんでは 大きく できなかったよ
+                <KText text="この {画面|がめん}では 大きく できなかったよ" />
               </p>
             )}
             <div className="bigscreen__actions">
@@ -28,13 +35,15 @@ export function BigScreenGuide({ way, onClose }: GuideProps) {
                 大きく する
               </button>
               <button type="button" className="btn" onClick={onClose}>
-                あとで
+                <KText text="{後|あと}で" />
               </button>
             </div>
           </>
         ) : (
           <>
-            <p className="modal__lead">おうちの ひとに やってもらおう</p>
+            <p className="modal__lead">
+              <KText text="おうちの {人|ひと}に やってもらおう" />
+            </p>
             <ol className="bigscreen__steps">
               <li>
                 ブラウザの「共有」ボタン <span aria-hidden="true">(□に↑)</span> をおす
@@ -45,7 +54,7 @@ export function BigScreenGuide({ way, onClose }: GuideProps) {
             <p className="bigscreen__note">ホーム画面からひらくと、記録は新しく始まります。今の記録は「おうちの かたへ」の「記録を残す・戻す」で移せます。</p>
             <div className="bigscreen__actions">
               <button type="button" className="btn btn--primary btn--big" onClick={onClose}>
-                わかった
+                <KText text="{分|わ}かった" />
               </button>
             </div>
           </>
@@ -79,7 +88,7 @@ export function BigScreenButton() {
   return (
     <>
       <button type="button" className="btn settings__bigscreen" onClick={() => setOpen(true)}>
-        <span aria-hidden="true">⛶</span> がめんを 大きく
+        <span aria-hidden="true">⛶</span> <KText text="{画面|がめん}を 大きく" />
       </button>
       {open && <BigScreenGuide way={way} onClose={() => setOpen(false)} />}
     </>

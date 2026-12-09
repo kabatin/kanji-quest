@@ -7,6 +7,8 @@ import type { PartsQuestion } from '../../lib/boss'
 import { promptLabel } from '../../lib/readings'
 import { useFeedback } from '../../lib/useFeedback'
 import { promptVoice } from '../../lib/voice'
+import { KText } from '../../components/KText'
+import { useKanjiText } from '../../lib/useKanjiText'
 
 /** 全部えらびおわってから次へ進むまでの時間 */
 export const PARTS_DONE_MS = 900
@@ -21,6 +23,7 @@ type Props = {
 export function PartsPick({ question, onSolved }: Props) {
   const { kanji, answers } = question
   const { play, say } = useFeedback()
+  const kt = useKanjiText()
   const [picked, setPicked] = useState<readonly string[]>([])
   const [wrong, setWrong] = useState<readonly string[]>([])
   const { clip, text } = promptVoice(kanji)
@@ -51,10 +54,12 @@ export function PartsPick({ question, onSolved }: Props) {
 
   return (
     <div className="parts-pick">
-      <button type="button" className="kumi__goal" onClick={() => say(clip, text)} aria-label={`${promptLabel(kanji)} の パーツを ぜんぶ えらぼう`}>
+      <button type="button" className="kumi__goal" onClick={() => say(clip, text)} aria-label={`${promptLabel(kanji)} ${kt('の パーツを {全部|ぜんぶ} {選|えら}ぼう')}`}>
         <PartIcon id={kanji.icon} className="kumi__goal-icon" />
         <YomiClue kanji={kanji} />
-        <span className="kumi__goal-text">の パーツを ぜんぶ えらぼう 🔊</span>
+        <span className="kumi__goal-text">
+          <KText text="の パーツを {全部|ぜんぶ} {選|えら}ぼう" /> 🔊
+        </span>
       </button>
       <p className="parts-pick__count" aria-live="polite">
         {picked.length} / {answers.length}

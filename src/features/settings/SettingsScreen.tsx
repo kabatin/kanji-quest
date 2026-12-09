@@ -12,6 +12,8 @@ import { choiceOf, volumePatch, type Channel } from '../../lib/volume'
 import { HandedRow, VolumeRow } from './SettingChoices'
 import { useProfiles } from '../../store/profiles'
 import { useProgress, type Settings } from '../../store/progress'
+import { KText } from '../../components/KText'
+import { useKanjiText } from '../../lib/useKanjiText'
 
 type BoolKey = { [K in keyof Settings]: Settings[K] extends boolean ? K : never }[keyof Settings]
 
@@ -20,34 +22,39 @@ type Toggle = { readonly key: BoolKey; readonly label: string; readonly note: st
 type VolumeSetting = { readonly channel: Channel; readonly volKey: 'soundVol' | 'musicVol' | 'speechVol'; readonly label: string; readonly note: string; readonly icon: string }
 
 const VOLUMES: readonly VolumeSetting[] = [
-  { channel: 'sound', volKey: 'soundVol', label: 'おと', note: 'せいかい や タップの おと', icon: '🔔' },
-  { channel: 'music', volKey: 'musicVol', label: 'おんがく', note: 'うしろで ながれる きょく', icon: '🎵' },
-  { channel: 'speech', volKey: 'speechVol', label: 'よみあげ', note: 'よみ や ものがたり を こえで きく', icon: '🗣️' },
+  { channel: 'sound', volKey: 'soundVol', label: '{音|おと}', note: '{正解|せいかい} や タップの {音|おと}', icon: '🔔' },
+  { channel: 'music', volKey: 'musicVol', label: '{音楽|おんがく}', note: '{後|うし}ろで {流|なが}れる {曲|きょく}', icon: '🎵' },
+  { channel: 'speech', volKey: 'speechVol', label: '{読|よ}み{上|あ}げ', note: '{読|よ}み や {物語|ものがたり} を {声|こえ}で {聞|き}く', icon: '🗣️' },
 ]
 
 const PLAY_TOGGLES: readonly Toggle[] = [
-  { key: 'icons', label: 'ヒント', note: 'パーツに え と なまえ を だす', icon: '💡' },
-  { key: 'timer', label: 'タイマー', note: 'チャレンジで じかんを はかる', icon: '⏱️' },
+  { key: 'icons', label: 'ヒント', note: 'パーツに {絵|え} と {名前|なまえ} を {出|だ}す', icon: '💡' },
+  { key: 'timer', label: 'タイマー', note: 'チャレンジで {時間|じかん}を {計|はか}る', icon: '⏱️' },
 ]
 
-const EASE_TOGGLES: readonly Toggle[] = [{ key: 'reduceMotion', label: 'うごきを へらす', note: 'えが ゆれたり とんだり しなくなる', icon: '🐢' }]
+const EASE_TOGGLES: readonly Toggle[] = [{ key: 'reduceMotion', label: '{動|うご}きを {減|へ}らす', note: '{絵|え}が ゆれたり とんだり しなくなる', icon: '🐢' }]
 
 type RowProps = { readonly toggle: Toggle; readonly checked: boolean; readonly onChange: (checked: boolean) => void }
 
 /** 設定1つ: 絵 + 名前 + 説明 + スイッチ。 */
 function ToggleRow({ toggle, checked, onChange }: RowProps) {
   const noteId = useId()
+  const kt = useKanjiText()
   return (
     <li className={`setting ${checked ? 'is-on' : ''}`}>
       <span className="setting__icon" aria-hidden="true">
         {toggle.icon}
       </span>
       <span className="setting__text">
-        <span className="setting__label">{toggle.label}</span>
-        <small id={noteId}>{toggle.note}</small>
+        <span className="setting__label">
+          <KText text={toggle.label} />
+        </span>
+        <small id={noteId}>
+          <KText text={toggle.note} />
+        </small>
       </span>
       <label className="switch">
-        <input type="checkbox" aria-label={toggle.label} aria-describedby={noteId} checked={checked} onChange={(event) => onChange(event.target.checked)} />
+        <input type="checkbox" aria-label={kt(toggle.label)} aria-describedby={noteId} checked={checked} onChange={(event) => onChange(event.target.checked)} />
         <span className="switch__track" aria-hidden="true">
           <span className="switch__knob" />
         </span>
@@ -57,9 +64,12 @@ function ToggleRow({ toggle, checked, onChange }: RowProps) {
 }
 
 function Group({ title, children }: { readonly title: string; readonly children: ReactNode }) {
+  const kt = useKanjiText()
   return (
-    <section className="settings__group" aria-label={title}>
-      <h2 className="settings__group-title">{title}</h2>
+    <section className="settings__group" aria-label={kt(title)}>
+      <h2 className="settings__group-title">
+        <KText text={title} />
+      </h2>
       {children}
     </section>
   )
@@ -80,6 +90,7 @@ export function SettingsScreen({ onHome, onProfiles, onParent }: Props) {
   const hat = useProgress((s) => s.equipped.hat)
   const playerName = useProfiles((s) => s.profiles.find((p) => p.id === s.activeId)?.name ?? '')
   const [confirming, setConfirming] = useState(false)
+  const kt = useKanjiText()
 
   const { level } = levelInfo(xp)
   const stage = mascotStage(level)
@@ -95,18 +106,18 @@ export function SettingsScreen({ onHome, onProfiles, onParent }: Props) {
 
   return (
     <div className="screen settings">
-      <TopBar onBack={onHome} backLabel="ホーム" title="せってい" />
+      <TopBar onBack={onHome} backLabel="ホーム" title="{設定|せってい}" />
       <div className="settings__body">
-        <aside className="settings__me" aria-label="あそんでいる ひと">
+        <aside className="settings__me" aria-label={kt('{遊|あそ}んでいる {人|ひと}')}>
           <Mascot stage={stage} hat={itemName(hat)} happy className="settings__mascot" />
           <p className="settings__name">{playerName}</p>
           <p className="settings__form">
-            レベル {level}　{MASCOT_FORMS[stage].name}
+            レベル {level}　<KText text={MASCOT_FORMS[stage].name} />
           </p>
           <dl className="settings__stats">
             <div>
               <dt>
-                <MiniIcon name="me" /> かんじ
+                <MiniIcon name="me" /> <KText text="{漢字|かんじ}" />
               </dt>
               <dd>
                 {learnedCount}
@@ -127,21 +138,24 @@ export function SettingsScreen({ onHome, onProfiles, onParent }: Props) {
             </div>
             <div>
               <dt>
-                <MiniIcon name="honoo" /> れんぞく
+                <MiniIcon name="honoo" /> <KText text="{連続|れんぞく}" />
               </dt>
               <dd>
                 {streak}
-                <small> にち</small>
+                <small>
+                  {' '}
+                  <KText text="{日|にち}" />
+                </small>
               </dd>
             </div>
           </dl>
           <button type="button" className="btn" onClick={onProfiles}>
-            あそぶ ひとを かえる ⇄
+            <KText text="{遊|あそ}ぶ {人|ひと}を かえる" /> ⇄
           </button>
         </aside>
 
         <div className="settings__main">
-          <Group title="おと">
+          <Group title="{音|おと}">
             <ul className="settings__list settings__list--volume">
               {VOLUMES.map(({ channel, volKey, label, note, icon }) => (
                 <VolumeRow
@@ -156,7 +170,7 @@ export function SettingsScreen({ onHome, onProfiles, onParent }: Props) {
               ))}
             </ul>
           </Group>
-          <Group title="あそびかた">
+          <Group title="{遊|あそ}び{方|かた}">
             <ul className="settings__list">
               <HandedRow value={settings.handed} onChange={(handed) => updateSettings({ handed })} />
               {rows(EASE_TOGGLES)}
@@ -167,9 +181,12 @@ export function SettingsScreen({ onHome, onProfiles, onParent }: Props) {
             <div className="settings__reset">
               {confirming ? (
                 <>
-                  <span>「{playerName}」の きろくを ぜんぶ けして さいしょから？</span>
+                  <span>
+                    「{playerName}」
+                    <KText text="の {記録|きろく}を {全部|ぜんぶ} {消|け}して {最初|さいしょ}から？" />
+                  </span>
                   <button type="button" className="btn btn--danger" onClick={handleReset}>
-                    けす
+                    <KText text="{消|け}す" />
                   </button>
                   <button type="button" className="btn" onClick={() => setConfirming(false)}>
                     やめる
@@ -177,7 +194,9 @@ export function SettingsScreen({ onHome, onProfiles, onParent }: Props) {
                 </>
               ) : (
                 <>
-                  <span>きろくは この たんまつの なかに ほぞん されます</span>
+                  <span>
+                    <KText text="{記録|きろく}は この たんまつの {中|なか}に {保存|ほぞん} されます" />
+                  </span>
                   <button type="button" className="btn" onClick={() => setConfirming(true)}>
                     データを リセット
                   </button>
@@ -192,7 +211,7 @@ export function SettingsScreen({ onHome, onProfiles, onParent }: Props) {
         <span className="settings__version">バージョン {__APP_VERSION__}</span>
         <BigScreenButton />
         <button type="button" className="btn settings__parent" onClick={onParent}>
-          <MiniIcon name="kagi" /> おうちの かたへ
+          <MiniIcon name="kagi" /> <KText text="おうちの {方|かた}へ" />
         </button>
         <span className="settings__credit">
           漢字の画データ:{' '}

@@ -3,6 +3,8 @@ import { KANJI } from '../../data/kanji'
 import { PARTS } from '../../data/parts'
 import type { Kanji } from '../../data/schema'
 import { findRelated } from '../../lib/related'
+import { KText } from '../../components/KText'
+import { useKanjiText } from '../../lib/useKanjiText'
 
 /** 画面からはみ出さないよう、見せる数をしぼる */
 const MAX_GROUPS = 3
@@ -13,10 +15,13 @@ type Props = { readonly kanji: Kanji; readonly onOpen: (char: string) => void }
 /** 同じ部位を持つ「なかま」の漢字を、部位ごとに並べて見せる。 */
 export function Nakama({ kanji, onOpen }: Props) {
   const groups = findRelated(kanji, KANJI, PARTS).slice(0, MAX_GROUPS)
+  const kt = useKanjiText()
   if (groups.length === 0) return null
   return (
-    <section className="nakama" aria-label="なかま">
-      <h2 className="nakama__title">なかま</h2>
+    <section className="nakama" aria-label={kt('{仲間|なかま}')}>
+      <h2 className="nakama__title">
+        <KText text="{仲間|なかま}" />
+      </h2>
       {groups.map((group) => (
         <div key={group.part.id} className="nakama__group" data-nakama={group.part.id}>
           <span className={`nakama__part nakama__part--${group.part.kind}`}>

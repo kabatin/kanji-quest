@@ -3,10 +3,12 @@ import { TopBar } from '../../components/Hud'
 import { KanjiGlyph } from '../../components/KanjiGlyph'
 import { PartIcon } from '../../components/PartIcon'
 import { Stamps } from '../../components/Stamps'
+import { GradeTabs } from '../../components/GradeTabs'
 import { getKanji, GRADES, kanjiOfGrade } from '../../data/kanji'
 import type { Grade } from '../../data/schema'
 import { fullGlyph } from '../../data/strokes'
 import { useProgress } from '../../store/progress'
+import { useKanjiText } from '../../lib/useKanjiText'
 
 /** 見ていた学年と、どこまで スクロール していたか */
 export type ZukanView = { readonly grade: Grade; readonly scroll: number }
@@ -32,6 +34,7 @@ export function Zukan({ view, onView, onOpen, onBack }: Props) {
     markZukanSeen()
   }, [markZukanSeen])
   const gridRef = useRef<HTMLUListElement>(null)
+  const kt = useKanjiText()
 
   const all = kanjiOfGrade(view.grade)
   const learnedCount = all.filter((k) => learned.includes(k.char)).length
@@ -64,20 +67,7 @@ export function Zukan({ view, onView, onOpen, onBack }: Props) {
   return (
     <div className="screen zukan">
       <TopBar onBack={onBack} backLabel="ホーム" title="ずかん">
-        <div className="zukan__tabs" role="tablist" aria-label="がくねん">
-          {GRADES.map((grade) => (
-            <button
-              key={grade}
-              type="button"
-              role="tab"
-              aria-selected={grade === view.grade}
-              className={`btn chip ${grade === view.grade ? 'is-selected' : ''}`}
-              onClick={() => onView({ grade, scroll: 0 })}
-            >
-              {grade}ねんせい
-            </button>
-          ))}
-        </div>
+        <GradeTabs grades={GRADES} selected={view.grade} onSelect={(grade) => onView({ grade, scroll: 0 })} />
         <span className="zukan__count">
           {learnedCount} / {all.length}
         </span>
@@ -94,7 +84,7 @@ export function Zukan({ view, onView, onOpen, onBack }: Props) {
                 className={`zukan-card ${isLearned ? 'is-learned' : ''} ${isNew ? 'is-new' : ''}`}
                 style={isNew ? { ['--new-delay' as string]: `${Math.min(freshIndex, 8) * 90}ms` } : undefined}
                 onClick={() => open(kanji.char)}
-                aria-label={`${kanji.char} ${kanji.yomi}${isLearned ? ' おぼえた' : ''}${isNew ? ' あたらしい' : ''}`}
+                aria-label={`${kanji.char} ${kanji.yomi}${isLearned ? ` ${kt('{覚|おぼ}えた')}` : ''}${isNew ? ` ${kt('{新|あたら}しい')}` : ''}`}
               >
                 {isNew && (
                   <span className="zukan-card__new" aria-hidden="true">

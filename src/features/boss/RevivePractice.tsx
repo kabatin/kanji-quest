@@ -7,8 +7,9 @@ import type { WriteReport } from '../../lib/strokeHint'
 import { useFeedback } from '../../lib/useFeedback'
 import { buildWeakQuestions } from '../../lib/weak'
 import { QuestionView } from './QuestionView'
+import { KText } from '../../components/KText'
 
-const ROUND_LABEL = { select: 'えらぶ', model: 'みて かく', blind: 'みないで かく' } as const
+const ROUND_LABEL = { select: '{選|えら}ぶ', model: '{見|み}て {書|か}く', blind: '{見|み}ないで {書|か}く' } as const
 
 type Props = {
   /** ボスで まちがえた漢字 */
@@ -46,14 +47,18 @@ export function RevivePractice({ chars, onQuit, onDone }: Props) {
         <button type="button" className="btn btn--back" onClick={onQuit}>
           ← やめる
         </button>
-        <h1 className="bar__title">ふっかつ れんしゅう</h1>
+        <h1 className="bar__title">
+          <KText text="{復活|ふっかつ} {練習|れんしゅう}" />
+        </h1>
         <span className="quiz__pips" role="img" aria-label={`${index + 1} / ${questions.length}`}>
           {questions.map((_, i) => (
             <span key={i} className={i < index ? 'is-done' : i === index ? 'is-now' : ''} />
           ))}
         </span>
         <span className="bar__spacer" />
-        <span className="boss-run__round">{ROUND_LABEL[round]}</span>
+        <span className="boss-run__round">
+          <KText text={ROUND_LABEL[round]} />
+        </span>
         <span className="bar__step">
           {index + 1} / {questions.length}
         </span>

@@ -8,6 +8,7 @@ import { homeTip, type IntroTip } from '../../lib/intro'
 import { prefersReducedMotion } from '../../lib/motion'
 import { itemName } from '../../lib/shop'
 import { useProgress } from '../../store/progress'
+import { useKanjiText } from '../../lib/useKanjiText'
 
 type Rect = { readonly top: number; readonly left: number; readonly width: number; readonly height: number }
 
@@ -57,9 +58,9 @@ function cardStyle(rect: Rect | null): CSSProperties {
 }
 
 function tipText(tip: IntroTip, sample: string): string {
-  if (tip === 'forest') return 'かんじを おぼえると、ここの もりが そだつよ！'
-  if (tip === 'kanji') return `おぼえた かんじは、ぶんの なかでも かんじに かわるよ。ほら、${sample}！`
-  return 'つづきは、この おおきな ボタン！'
+  if (tip === 'forest') return '{漢字|かんじ}を {覚|おぼ}えると、ここの {森|もり}が {育|そだ}つよ！'
+  if (tip === 'kanji') return `{覚|おぼ}えた {漢字|かんじ}は、{文|ぶん}の {中|なか}でも {漢字|かんじ}に {変|か}わるよ。ほら、${sample}！`
+  return '{続|つづ}きは、この {大|おお}きな ボタン！'
 }
 
 /** ホームで、学びおえた子に 3つだけ。指す場所に わっかを つけ、すみまるが ひとこと。 */
@@ -72,6 +73,7 @@ export function IntroCoach() {
   const skipIntro = useProgress((s) => s.skipIntro)
   const tip = homeTip(learned.length, intro)
   const rect = useTargetRect(tip ?? 'forest')
+  const kt = useKanjiText()
   if (!tip) return null
   // 覚えた1字を、ぶんの中で かんじに なる ようすとして 見せる
   const first = learned[0]
@@ -80,18 +82,18 @@ export function IntroCoach() {
   return (
     <div className={`intro-coach ${prefersReducedMotion() ? 'is-still' : ''}`} data-intro-coach={tip}>
       {rect && <span className="intro-coach__ring" style={{ top: rect.top - 6, left: rect.left - 6, width: rect.width + 12, height: rect.height + 12 }} aria-hidden="true" />}
-      <section className="intro-coach__card" style={cardStyle(rect)} aria-label="すみまるの あんない">
+      <section className="intro-coach__card" style={cardStyle(rect)} aria-label={kt('すみまるの {案内|あんない}')}>
         <Mascot stage={mascotStage(levelInfo(xp).level)} hat={itemName(hat)} happy className="intro-coach__mascot" />
         <p className="intro-coach__text">
           <KText text={tipText(tip, sample)} />
         </p>
         <div className="intro-coach__actions">
           <button type="button" className="btn btn--primary" onClick={() => markIntroSeen(tip)}>
-            {last ? 'わかった！' : 'つぎへ'}
+            <KText text={last ? '{分|わ}かった！' : '{次|つぎ}へ'} />
           </button>
           {!last && (
             <button type="button" className="btn intro-skip intro-skip--small" onClick={skipIntro}>
-              あんないを とばす
+              <KText text="{案内|あんない}を {飛|と}ばす" />
             </button>
           )}
         </div>

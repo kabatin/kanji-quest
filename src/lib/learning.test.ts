@@ -78,7 +78,7 @@ describe('ふくしゅう の間隔', () => {
 
   it('次に出る日を ことばで見せる', () => {
     expect(nextReviewLabel({ due: '2026-11-13', step: 0 }, DAY)).toBe('あした')
-    expect(nextReviewLabel({ due: '2026-11-19', step: 2 }, DAY)).toBe('7にち ご')
+    expect(nextReviewLabel({ due: '2026-11-19', step: 2 }, DAY)).toBe('7{日|にち} {後|ご}')
   })
 })
 

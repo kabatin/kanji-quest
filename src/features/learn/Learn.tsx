@@ -12,12 +12,13 @@ import { Kaku } from '../kaku/Kaku'
 import { Kumiawase } from '../kumiawase/Kumiawase'
 import { StoryPlayer } from '../story/StoryPlayer'
 import { KanjiResult } from './KanjiResult'
+import { useKanjiText } from '../../lib/useKanjiText'
 
 /** 学習の流れ: ものがたり(見る)→ くみあわせ(えらぶ)→ かく(書く)→ けっか */
 type Step = { readonly name: 'story' } | { readonly name: 'kumi'; readonly index: number } | { readonly name: 'kaku' } | { readonly name: 'result' }
 
 const STEP_LABELS = [
-  { name: 'story', label: 'ものがたり' },
+  { name: 'story', label: '{物語|ものがたり}' },
   { name: 'kumi', label: '{組|く}み{合|あ}わせ' },
   { name: 'kaku', label: '{書|か}く' },
 ] as const
@@ -48,6 +49,7 @@ export function Learn({ kanji, onBack, backLabel, onOpen, next }: Props) {
   const completeKanji = useProgress((s) => s.completeKanji)
   const completeWriting = useProgress((s) => s.completeWriting)
   const { play } = useFeedback()
+  const kt = useKanjiText()
 
   // くみあわせで まちがえて えらんだ回数(ぜんぶの問題の合計)
   const kumiMistakes = useRef(0)
@@ -95,7 +97,7 @@ export function Learn({ kanji, onBack, backLabel, onOpen, next }: Props) {
     <div className="screen learn">
       <TopBar onBack={onBack} backLabel={backLabel}>
         {step.name !== 'result' && (
-          <ol className="steps" aria-label="すすみぐあい">
+          <ol className="steps" aria-label={kt('{進|すす}み{具合|ぐあい}')}>
             {labels.map((s) => (
               <li key={s.name} className={s.name === step.name ? 'is-now' : ''} aria-current={s.name === step.name ? 'step' : undefined}>
                 <KText text={s.label} />

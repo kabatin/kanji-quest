@@ -78,29 +78,29 @@ export function ComparePanel({ missed, onReplay, onNext }: PanelProps) {
   return (
     <>
       <p className="kaku__lead">
-        <KText text="お{手本|てほん}と くらべよう" />
+        <KText text="お{手本|てほん}と {比|くら}べよう" />
       </p>
       <ul className="kaku__legend">
         <li>
           <span className="kaku__swatch" aria-hidden="true" />
-          じぶんの せん
+          <KText text="{自分|じぶん}の {線|せん}" />
         </li>
         {missed > 0 && (
           <li>
             <span className="kaku__swatch kaku__swatch--miss" aria-hidden="true" />
-            まちがえた せん
+            <KText text="まちがえた {線|せん}" />
           </li>
         )}
       </ul>
       <p className="kaku__compare-note">
-        <KText text={missed > 0 ? 'あかい せんを お{手本|てほん}と よく {見|み}くらべてね' : 'ぜんぶ 1かいで {書|か}けたね！'} />
+        <KText text={missed > 0 ? '{赤|あか}い {線|せん}を お{手本|てほん}と よく {見比|みくら}べてね' : '{全部|ぜんぶ} {1回|1かい}で {書|か}けたね！'} />
       </p>
       <div className="kaku__actions">
         <button type="button" className="btn" onClick={onReplay}>
-          もういちど みる
+          <KText text="もう{一度|いちど} {見|み}る" />
         </button>
         <button type="button" className="btn btn--primary" onClick={onNext}>
-          つぎへ
+          <KText text="{次|つぎ}へ" />
         </button>
       </div>
     </>

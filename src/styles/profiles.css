@@ -55,7 +55,8 @@
   color: var(--muted);
   font-size: 0.7rem;
   font-variant-numeric: tabular-nums;
-  line-height: 1;
+  /* 「経験値」が 漢字に 変わっても 行から はみ出さない 高さ */
+  line-height: 1.35;
 }
 
 .profiles__list {

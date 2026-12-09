@@ -19,6 +19,8 @@ import {
 } from '../../lib/stages'
 import { useProgress } from '../../store/progress'
 import { BossMonster } from '../boss/BossMonster'
+import { KText } from '../../components/KText'
+import { useKanjiText } from '../../lib/useKanjiText'
 
 /** 道の はしから はしまで(%)。そつぎょうしけん が あるエリアは、右に その場所を あけておく。 */
 const PATH_FROM = 6
@@ -73,6 +75,7 @@ export function MapScreen({ area, onArea, onStage, onBoss, onExam, onBack }: Pro
   const learned = useProgress((s) => s.learned)
   const xp = useProgress((s) => s.xp)
   const hat = useProgress((s) => s.equipped.hat)
+  const kt = useKanjiText()
   const current = AREAS[Math.min(Math.max(area, 0), AREAS.length - 1)]
   const gradeAreas = AREAS.filter((a) => a.grade === current.grade)
   const isLastOfGrade = gradeAreas[gradeAreas.length - 1].index === current.index
@@ -92,21 +95,21 @@ export function MapScreen({ area, onArea, onStage, onBoss, onExam, onBack }: Pro
     <div className="screen map" data-theme={current.theme}>
       <TopBar onBack={onBack} backLabel="ホーム" title="ぼうけん" />
       <div className="map__area">
-        <button type="button" className="btn btn--round" disabled={current.index === 0} onClick={() => onArea(current.index - 1)} aria-label="まえの エリア">
+        <button type="button" className="btn btn--round" disabled={current.index === 0} onClick={() => onArea(current.index - 1)} aria-label={kt('{前|まえ}の エリア')}>
           ◀
         </button>
         <h2 className="map__name">
           <small>
-            {current.grade}ねんせい　エリア {gradeAreas.findIndex((a) => a.index === current.index) + 1} / {gradeAreas.length}
+            <KText text={`${current.grade}{年生|ねんせい}`} />　エリア {gradeAreas.findIndex((a) => a.index === current.index) + 1} / {gradeAreas.length}
           </small>
-          {current.name}
+          <KText text={current.name} />
         </h2>
         <button
           type="button"
           className="btn btn--round"
           disabled={current.index === AREAS.length - 1}
           onClick={() => onArea(current.index + 1)}
-          aria-label="つぎの エリア"
+          aria-label={kt('{次|つぎ}の エリア')}
         >
           ▶
         </button>
@@ -133,17 +136,17 @@ export function MapScreen({ area, onArea, onStage, onBoss, onExam, onBack }: Pro
                 style={style}
                 disabled={!unlocked}
                 onClick={() => onBoss(boss.id)}
-                aria-label={`${SPOT_LABEL[boss.spot]} ${name}${state === 'locked' ? ' まだ あかない' : cleared ? ' たおした' : ''}`}
+                aria-label={kt(`${SPOT_LABEL[boss.spot]} ${name}${state === 'locked' ? ' まだ {開|あ}かない' : cleared ? ' たおした' : ''}`)}
               >
                 {boss.id === hereId && mascot}
                 <span className="map-node__disc">
                   <BossMonster seed={boss.number} mood={cleared ? 'down' : 'idle'} label={name} />
                 </span>
                 <span className="map-node__kanji" aria-hidden="true">
-                  {SPOT_LABEL[boss.spot]}
+                  <KText text={SPOT_LABEL[boss.spot]} />
                 </span>
                 <span className="map-node__stars" aria-hidden="true">
-                  {cleared ? 'たおした' : unlocked ? 'ちょうせん！' : `${boss.kanji.length}じ おぼえて あく`}
+                  <KText text={cleared ? 'たおした' : unlocked ? 'ちょうせん！' : `${boss.kanji.length}{字|じ} {覚|おぼ}えて {開|あ}く`} />
                 </span>
               </button>
             )
@@ -161,7 +164,7 @@ export function MapScreen({ area, onArea, onStage, onBoss, onExam, onBack }: Pro
               style={style}
               disabled={!unlocked && !done}
               onClick={() => onStage(stage.id)}
-              aria-label={`ステージ ${stage.number}${state === 'locked' ? ' まだ あかない' : done ? ' クリア' : ''}`}
+              aria-label={kt(`ステージ ${stage.number}${state === 'locked' ? ' まだ {開|あ}かない' : done ? ' クリア' : ''}`)}
             >
               {stage.id === hereId && mascot}
               <span className="map-node__disc">{state === 'locked' ? '🔒' : stage.number}</span>
@@ -183,14 +186,16 @@ export function MapScreen({ area, onArea, onStage, onBoss, onExam, onBack }: Pro
             style={{ left: `${EXAM_SPOT.x}%`, top: `${EXAM_SPOT.y}%`, '--top-compact': `${COMPACT_LOW}%` } as CSSProperties}
             disabled={!examOpen}
             onClick={() => onExam(current.grade)}
-            aria-label={`${current.grade}ねんせいの そつぎょうしけん${examOpen ? '' : ' まだ あかない'}`}
+            aria-label={kt(`${current.grade}{年生|ねんせい}の {卒業試験|そつぎょうしけん}${examOpen ? '' : ' まだ {開|あ}かない'}`)}
           >
             <span className="map-node__disc">
               <BossMonster seed={current.grade} king mood={examCleared ? 'down' : 'idle'} label="だいまおう" />
             </span>
-            <span className="map-node__kanji">そつぎょう しけん</span>
+            <span className="map-node__kanji">
+              <KText text="{卒業|そつぎょう} {試験|しけん}" />
+            </span>
             <span className="map-node__stars" aria-hidden="true">
-              {examCleared ? 'ごうかく' : examOpen ? 'ちょうせん！' : 'ぜんぶ クリアで あく'}
+              <KText text={examCleared ? '{合格|ごうかく}' : examOpen ? 'ちょうせん！' : '{全部|ぜんぶ} クリアで {開|あ}く'} />
             </span>
           </button>
         )}

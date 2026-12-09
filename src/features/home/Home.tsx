@@ -25,7 +25,7 @@ import { useProgress } from '../../store/progress'
 import { ReviewCall } from './ReviewCall'
 import { WeakCall } from './WeakCall'
 import { claimableParts } from '../../lib/partQuest'
-import { useLearnedSet } from '../../lib/useKanjiText'
+import { useKanjiText, useLearnedSet } from '../../lib/useKanjiText'
 import { GrowPanel } from './GrowPanel'
 import { IslandCanvas } from './IslandCanvas'
 import { LevelUpModal } from './LevelUpModal'
@@ -39,12 +39,12 @@ type Props = { readonly onGo: (screen: Screen) => void }
 
 /** すみまるの ひとこと。次にやることを、やさしく知らせる。 */
 function mascotLine(learnedCount: number, level: number, next: NextStep): string {
-  if (learnedCount === 0) return 'いっしょに かんじの {森|もり}を そだてよう！'
-  if (next.kind === 'boss') return 'ボスが まってるよ。100てんで たおそう！'
-  if (next.kind === 'exam') return 'いよいよ そつぎょうしけん だね！'
+  if (learnedCount === 0) return 'いっしょに {漢字|かんじ}の {森|もり}を {育|そだ}てよう！'
+  if (next.kind === 'boss') return 'ボスが {待|ま}ってるよ。100{点|てん}で たおそう！'
+  if (next.kind === 'exam') return 'いよいよ {卒業試験|そつぎょうしけん} だね！'
   const nextForm = nextMascotLevel(level)
-  if (nextForm !== null && nextForm - level === 1) return 'もうすぐ ぼく、すがたが かわるよ！'
-  return `かんじを ${learnedCount}{字|じ} おぼえたね！`
+  if (nextForm !== null && nextForm - level === 1) return 'もうすぐ ぼく、{姿|すがた}が {変|か}わるよ！'
+  return `{漢字|かんじ}を ${learnedCount}{字|じ} {覚|おぼ}えたね！`
 }
 
 /** つついた回数と、ひとこと を出しているか。少したつと、もとの ひとこと にもどる。 */
@@ -90,10 +90,13 @@ type DockButtonProps = {
 }
 
 function DockButton({ icon, label, count, tone, badge = 0, badgeLabel = 'ごほうび', mark, onClick }: DockButtonProps) {
+  const kt = useKanjiText()
   return (
     <button type="button" className={`dock-btn dock-btn--${tone} ${mark ? `dock-btn--${mark}` : ''}`} onClick={onClick}>
       <img className="dock-btn__icon" src={icon} alt="" draggable={false} />
-      <span className="dock-btn__label">{label}</span>
+      <span className="dock-btn__label">
+        <KText text={label} />
+      </span>
       {count && <small className="dock-btn__count">{count}</small>}
       {mark === 'todo' && (
         <span className="dock-btn__badge" aria-label="まだ やっていないよ">
@@ -106,7 +109,7 @@ function DockButton({ icon, label, count, tone, badge = 0, badgeLabel = 'ごほ�
         </span>
       )}
       {badge > 0 && (
-        <span className="dock-btn__badge" aria-label={`${badgeLabel} ${badge}こ`}>
+        <span className="dock-btn__badge" aria-label={kt(`${badgeLabel} ${badge}{個|こ}`)}>
           {badge}
         </span>
       )}
@@ -115,9 +118,12 @@ function DockButton({ icon, label, count, tone, badge = 0, badgeLabel = 'ごほ�
 }
 
 function DockGroup({ title, tone, children }: { readonly title: string; readonly tone: 'play' | 'collect'; readonly children: ReactNode }) {
+  const kt = useKanjiText()
   return (
-    <section className={`dock__group dock__group--${tone}`} aria-label={title}>
-      <h2 className="dock__title">{title}</h2>
+    <section className={`dock__group dock__group--${tone}`} aria-label={kt(title)}>
+      <h2 className="dock__title">
+        <KText text={title} />
+      </h2>
       <div className="dock__buttons">{children}</div>
     </section>
   )
@@ -140,7 +146,7 @@ function EditGuide({ kind, onClose, onShop }: EditGuideProps) {
         {kind === 'buy' ? (
           <>
             <p className="modal__lead">
-              <KText text="しまの かざりを、ゆびで ひっぱって すきな ところに おけるよ" />
+              <KText text="{島|しま}の かざりを、{指|ゆび}で {引|ひ}っぱって {好|す}きな ところに {置|お}けるよ" />
             </p>
             <p className="edit-guide__how">
               <KText text="まずは「きせかえ」の「かざり」で、かざりを {買|か}おう" />
@@ -150,10 +156,12 @@ function EditGuide({ kind, onClose, onShop }: EditGuideProps) {
             </button>
           </>
         ) : (
-          <p className="modal__lead">ごめんね。この たんまつでは、かざりを うごかせないよ</p>
+          <p className="modal__lead">
+            <KText text="ごめんね。この たんまつでは、かざりを {動|うご}かせないよ" />
+          </p>
         )}
         <button type="button" className="btn" onClick={onClose}>
-          とじる
+          <KText text="{閉|と}じる" />
         </button>
       </div>
     </div>
@@ -189,6 +197,7 @@ export function Home({ onGo }: Props) {
   const handleReady = useCallback((ready: boolean) => setIslandReady(ready), [])
   const { play } = useFeedback()
   const pokeLine = usePokeLine()
+  const kt = useKanjiText()
   const learnedSet = useLearnedSet()
   const partClaims = useProgress((s) => s.partClaims)
   const partRewards = claimableParts(PARTS, KANJI, learnedSet, partClaims).length
@@ -249,13 +258,13 @@ export function Home({ onGo }: Props) {
       {editing && (
         <div className="edit-bar" role="region" aria-label="もようがえ">
           {fixedShown.length > 0 && (
-            <ul className="edit-bar__tray edit-bar__tray--fixed" aria-label="うごかせない かざり">
+            <ul className="edit-bar__tray edit-bar__tray--fixed" aria-label={kt('{動|うご}かせない かざり')}>
               {fixedShown.map((name) => (
                 <li key={name}>
                   <button
                     type="button"
                     className="btn edit-bar__stored"
-                    aria-label={`${findItem(`deco:${name}`)?.label ?? name} を しまう`}
+                    aria-label={kt(`${findItem(`deco:${name}`)?.label ?? name} を しまう`)}
                     onClick={() => {
                       storeDeco(name, true)
                       play('tap')
@@ -275,7 +284,7 @@ export function Home({ onGo }: Props) {
                   <button
                     type="button"
                     className="btn edit-bar__stored"
-                    aria-label={`${findItem(`deco:${name}`)?.label ?? name} を だす`}
+                    aria-label={kt(`${findItem(`deco:${name}`)?.label ?? name} を {出|だ}す`)}
                     onClick={() => {
                       storeDeco(name, false)
                       setPicked(isMovableDeco(name) ? name : null)
@@ -283,7 +292,9 @@ export function Home({ onGo }: Props) {
                     }}
                   >
                     <DecoIcon name={name} />
-                    <small>だす</small>
+                    <small>
+                      <KText text="{出|だ}す" />
+                    </small>
                   </button>
                 </li>
               ))}
@@ -293,7 +304,7 @@ export function Home({ onGo }: Props) {
             {picked && pickedItem && decos.includes(picked) ? (
               <>
                 <p className="edit-bar__picked">
-                  <DecoIcon name={picked} /> {pickedItem.label}
+                  <DecoIcon name={picked} /> <KText text={pickedItem.label} />
                 </p>
                 <button
                   type="button"
@@ -303,7 +314,7 @@ export function Home({ onGo }: Props) {
                     play('tap')
                   }}
                 >
-                  ↻ まわす
+                  ↻ <KText text="{回|まわ}す" />
                 </button>
                 <button
                   type="button"
@@ -319,7 +330,7 @@ export function Home({ onGo }: Props) {
               </>
             ) : (
               <p className="edit-bar__lead">
-                <KText text="かざりを ひっぱって うごかそう" />
+                <KText text="かざりを {引|ひ}っぱって {動|うご}かそう" />
               </p>
             )}
             <button
@@ -340,7 +351,7 @@ export function Home({ onGo }: Props) {
         <PlayerCard name={playerName} onSwitch={() => onGo({ name: 'profiles' })} />
         <span className="bar__spacer" />
         <StreakCount />
-        <span className="hud-chip hud-chip--stamp" aria-label={`はんこ ${stampTotal}こ`}>
+        <span className="hud-chip hud-chip--stamp" aria-label={kt(`はんこ ${stampTotal}{個|こ}`)}>
           <img className="hud-chip__art" src={iconHanko} alt="" draggable={false} />
           {stampTotal}
         </span>
@@ -348,7 +359,7 @@ export function Home({ onGo }: Props) {
         <button type="button" className="btn btn--round hud-edit" onClick={startEditing} aria-label="もようがえ">
           <span aria-hidden="true">🪴</span>
         </button>
-        <button type="button" className="btn btn--round" onClick={() => onGo({ name: 'settings' })} aria-label="せってい">
+        <button type="button" className="btn btn--round" onClick={() => onGo({ name: 'settings' })} aria-label={kt('{設定|せってい}')}>
           ⚙
         </button>
       </header>
@@ -369,9 +380,9 @@ export function Home({ onGo }: Props) {
       </div>
 
       <nav className="dock" aria-label="メニュー">
-        <DockGroup title="あそぶ" tone="play">
+        <DockGroup title="{遊|あそ}ぶ" tone="play">
           <DockButton icon={iconBouken} label="ぼうけん" tone="play" onClick={() => onGo({ name: 'map', area: areaOf(next) })} />
-          <DockButton icon={iconChallenge} label={'きょうの\nチャレンジ'} tone="play" mark={challengeMark} onClick={() => onGo({ name: 'challenge' })} />
+          <DockButton icon={iconChallenge} label={'{今日|きょう}の\nチャレンジ'} tone="play" mark={challengeMark} onClick={() => onGo({ name: 'challenge' })} />
         </DockGroup>
 
         <button type="button" className="cta" data-intro="next" onClick={() => onGo(continueTo(next))}>
@@ -380,37 +391,39 @@ export function Home({ onGo }: Props) {
               <span className="cta__kanji">{next.char}</span>
               <span className="cta__text">
                 <small>ステージ {next.stage.number}</small>
-                <KText text="つづきから {学|まな}ぶ" />
+                <KText text="{続|つづ}きから {学|まな}ぶ" />
               </span>
             </>
           )}
           {next.kind === 'boss' && (
             <span className="cta__text">
               <small>
-                {AREAS[next.boss.areaIndex].name}の {SPOT_LABEL[next.boss.spot]}
+                <KText text={`${AREAS[next.boss.areaIndex].name}の ${SPOT_LABEL[next.boss.spot]}`} />
               </small>
               ボスに ちょうせん
             </span>
           )}
           {next.kind === 'exam' && (
             <span className="cta__text">
-              <small>{next.grade}ねんせい</small>
-              そつぎょうしけんへ
+              <small>
+                <KText text={`${next.grade}{年生|ねんせい}`} />
+              </small>
+              <KText text="{卒業試験|そつぎょうしけん}へ" />
             </span>
           )}
-          {next.kind === 'done' && <span className="cta__text">ぼうけんを みる</span>}
+          {next.kind === 'done' && <span className="cta__text"><KText text="ぼうけんを {見|み}る" /></span>}
           <span className="cta__go" aria-hidden="true">
             ▶
           </span>
         </button>
 
-        <DockGroup title="あつめる" tone="collect">
+        <DockGroup title="{集|あつ}める" tone="collect">
           <DockButton
             icon={iconZukan}
             label="ずかん"
             count={`${learned.length} / ${KANJI.length}`}
             badge={Math.max(learned.length - zukanSeen, 0)}
-            badgeLabel="あたらしい かんじ"
+            badgeLabel="{新|あたら}しい {漢字|かんじ}"
             tone="collect"
             onClick={() => onGo({ name: 'zukan' })} />
           <DockButton icon={iconParts} label="パーツ" count={`${foundParts} / ${PARTS.length}`} badge={partRewards} tone="collect" onClick={() => onGo({ name: 'parts' })} />

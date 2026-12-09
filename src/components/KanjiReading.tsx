@@ -1,5 +1,6 @@
 import './ktext.css'
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent } from 'react'
+import { useKanjiText } from '../lib/useKanjiText'
 
 /** 読みを出しておく時間。もう一度おすか、Esc でも消える。 */
 export const READING_MS = 3500
@@ -24,6 +25,7 @@ export function KanjiReading({ text, reading }: Props) {
   const ref = useRef<HTMLSpanElement>(null)
   const [plain, setPlain] = useState(false)
   const [open, setOpen] = useState(false)
+  const kt = useKanjiText()
 
   useLayoutEffect(() => {
     setPlain(ref.current?.parentElement?.closest(ACTION_ANCESTOR) != null)
@@ -56,7 +58,7 @@ export function KanjiReading({ text, reading }: Props) {
       className={`ktext__kanji ktext__kanji--tap ${open ? 'is-reading' : ''}`}
       role="button"
       tabIndex={0}
-      aria-label={`${text}、よみは ${reading}`}
+      aria-label={`${text}、${kt('{読|よ}みは')} ${reading}`}
       aria-expanded={open}
       onClick={toggle}
       onKeyDown={onKeyDown}

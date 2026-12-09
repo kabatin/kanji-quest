@@ -29,18 +29,18 @@ export function levelInfo(xp: number): LevelInfo {
 }
 
 /**
- * すみまるの すがた。レベルが上がると変わる。
+ * すみまるの すがた。レベルが上がると変わる。name は {漢字|よみ} の印つき(画面には KText / kt() を通して出す)。
  * 1年生をおえるころに 4つ目、2年生で 6つ目、最後の すがた は高学年までとっておく。
  */
 export const MASCOT_FORMS = [
   { level: 1, name: 'すみの しずく' },
-  { level: 4, name: 'ふでの こ' },
-  { level: 9, name: 'ふで つかい' },
+  { level: 4, name: '{筆|ふで}の {子|こ}' },
+  { level: 9, name: '{筆|ふで} {使|つか}い' },
   { level: 16, name: 'すみの けんし' },
-  { level: 26, name: 'すみの ゆうしゃ' },
-  { level: 40, name: 'すみの めいじん' },
+  { level: 26, name: 'すみの {勇者|ゆうしゃ}' },
+  { level: 40, name: 'すみの {名人|めいじん}' },
   { level: 58, name: 'すみの せんにん' },
-  { level: 80, name: 'かんじの おう' },
+  { level: 80, name: '{漢字|かんじ}の {王|おう}' },
 ] as const
 
 export const MASCOT_FORM_COUNT = MASCOT_FORMS.length

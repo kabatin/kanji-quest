@@ -5,6 +5,7 @@ import { levelInfo, MASCOT_FORMS, mascotStage } from '../../lib/level'
 import { itemName, SHOP_ITEMS } from '../../lib/shop'
 import { useFeedback } from '../../lib/useFeedback'
 import { useProgress } from '../../store/progress'
+import { KText } from '../../components/KText'
 
 /**
  * ホームにもどってきたときに出る「レベルアップ」。すがたが変わったときは、前と後を並べて見せる。
@@ -37,7 +38,9 @@ export function LevelUpModal() {
         <h2>レベル {level} に アップ！</h2>
         {evolved ? (
           <>
-            <p className="modal__lead">すみまるの すがたが かわった！</p>
+            <p className="modal__lead">
+              <KText text="すみまるの {姿|すがた}が {変|か}わった！" />
+            </p>
             <div className="levelup__forms">
               <Mascot stage={before} hat={itemName(hat)} className="levelup__before" />
               <span className="levelup__arrow" aria-hidden="true">
@@ -45,12 +48,14 @@ export function LevelUpModal() {
               </span>
               <Mascot stage={after} hat={itemName(hat)} happy className="levelup__after" />
             </div>
-            <p className="levelup__name">{MASCOT_FORMS[after].name}</p>
+            <p className="levelup__name">
+              <KText text={MASCOT_FORMS[after].name} />
+            </p>
           </>
         ) : (
           <Mascot stage={after} hat={itemName(hat)} happy className="levelup__after" />
         )}
-        {unlocked.length > 0 && <p className="levelup__unlocked">あたらしい きせかえが {unlocked.length}こ かえるように なったよ</p>}
+        {unlocked.length > 0 && <p className="levelup__unlocked"><KText text={`{新|あたら}しい きせかえが ${unlocked.length}{個|こ} {買|か}えるように なったよ`} /></p>}
         <button
           type="button"
           className="btn btn--primary btn--big"

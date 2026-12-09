@@ -1,3 +1,4 @@
+import { useKanjiText } from '../../lib/useKanjiText'
 /** 覚えた漢字 何字ごとに、森の木が1本ふえるか */
 export const KANJI_PER_TREE = 6
 const MAX_TREES = 36
@@ -37,8 +38,9 @@ type Props = {
 export function ForestScene({ learnedCount, sky }: Props) {
   const treeCount = Math.min(Math.floor(learnedCount / KANJI_PER_TREE), MAX_TREES)
   const trees = treeSpots(treeCount)
+  const kt = useKanjiText()
   return (
-    <svg className="forest" data-sky={sky} viewBox="0 0 1000 520" preserveAspectRatio="xMidYMax slice" role="img" aria-label={`そだった き ${treeCount}ほん`}>
+    <svg className="forest" data-sky={sky} viewBox="0 0 1000 520" preserveAspectRatio="xMidYMax slice" role="img" aria-label={kt(`{育|そだ}った {木|き} ${treeCount}{本|ほん}`)}>
       <rect className="forest__sky" width="1000" height="520" />
       {sky === 'yoru' ? (
         <g fill="#fff8d6">

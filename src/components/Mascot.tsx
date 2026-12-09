@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react'
 import { MASCOT_FORMS } from '../lib/level'
+import { useKanjiText } from '../lib/useKanjiText'
 
 const INK = '#27336b'
 const INK_LIGHT = '#4a5aa8'
@@ -88,8 +89,9 @@ export function Mascot({ stage, hat = 'none', className, happy = false }: Props)
   const safeStage = Math.min(Math.max(stage, 0), MASCOT_FORMS.length - 1)
   // はじめは小さく、すがたが変わるたびに少しずつ大きくなる
   const size = 0.72 + Math.min(safeStage, 4) * 0.07
+  const kt = useKanjiText()
   return (
-    <svg className={className} viewBox="0 0 120 120" role="img" aria-label={`すみまる(${MASCOT_FORMS[safeStage].name})`} data-stage={safeStage}>
+    <svg className={className} viewBox="0 0 120 120" role="img" aria-label={kt(`すみまる(${MASCOT_FORMS[safeStage].name})`)} data-stage={safeStage}>
       <ellipse cx="60" cy="110" rx={30 * size} ry="6" fill="rgba(0,0,0,0.15)" />
       {safeStage >= 6 && (
         <g fill="none" stroke={GOLD} strokeLinecap="round">

@@ -16,7 +16,7 @@ import { PARTS } from '../../data/parts'
 import { newlyCompleted } from '../../lib/partQuest'
 import { hasCue } from '../../lib/readings'
 import type { StampKind } from '../../lib/rewards'
-import { useLearnedSet } from '../../lib/useKanjiText'
+import { useKanjiText, useLearnedSet } from '../../lib/useKanjiText'
 import { useProgress, type LearnGain, type WriteGain } from '../../store/progress'
 import { Nakama } from '../nakama/Nakama'
 import type { NextAction } from './Learn'
@@ -60,26 +60,27 @@ export function KanjiResult({ kanji, learnGain, writeGain, onOpen, onWrite, onSt
   const levelAfter = writeGain?.levelAfter ?? learnGain.levelAfter
   const leveledUp = levelAfter > learnGain.levelBefore
   const learnedSet = useLearnedSet()
+  const kt = useKanjiText()
   // この字を覚えたことで、ぜんぶ そろった パーツ
   const completed = learnGain.isNew ? newlyCompleted(kanji.char, PARTS, KANJI, learnedSet) : []
   // この字で ステージの5字が そろったとき(はじめて覚えたときだけ)
   const stageCleared = learnGain.isNew ? next.cleared : undefined
   const cheer = stageCleared
-    ? '5つ ぜんぶ おぼえたね！ すごい！'
+    ? '5つ {全部|ぜんぶ} {覚|おぼ}えたね！ すごい！'
     : learnGain.isNew
-      ? '{新|あたら}しい かんじを おぼえたね！'
+      ? '{新|あたら}しい {漢字|かんじ}を {覚|おぼ}えたね！'
       : writeGain
-        ? 'じょうずに {書|か}けたね！'
-        : 'もういちど {学|まな}べて えらい！'
+        ? '{上手|じょうず}に {書|か}けたね！'
+        : 'もう{一度|いちど} {学|まな}べて えらい！'
 
   return (
     <div className="result" data-new={learnGain.isNew}>
       {(learnGain.isNew || leveledUp) && <Burst />}
       <div className="result__main">
-        <button type="button" className="result__kanji" onClick={() => say(voiceId.word(kanji.char), kanji.yomi)} aria-label={`${kanji.yomi} を きく`}>
+        <button type="button" className="result__kanji" onClick={() => say(voiceId.word(kanji.char), kanji.yomi)} aria-label={`${kanji.yomi} ${kt('を {聞|き}く')}`}>
           {learnGain.isNew && (
             <span className="result__new">
-              <KText text="{新|あたら}しく おぼえた！" />
+              <KText text="{新|あたら}しく {覚|おぼ}えた！" />
             </span>
           )}
           <KanjiGlyph layers={resultLayers(kanji)} label={kanji.char} />
@@ -88,7 +89,7 @@ export function KanjiResult({ kanji, learnGain, writeGain, onOpen, onWrite, onSt
         {/* 音読み・訓読み(読みの データが ある字だけ。ない字は 上の よみ と 同じに なるので 出さない) */}
         {hasCue(kanji) && <YomiClue kanji={kanji} withCue={false} className="result__readings" />}
         <Stamps mask={mask} withLabel className="result__stamps" fresh={fresh} />
-        <button type="button" className="result__explain" onClick={onStory} aria-label="ものがたり を もういちど みる">
+        <button type="button" className="result__explain" onClick={onStory} aria-label={kt('{物語|ものがたり} を もう{一度|いちど} {見|み}る')}>
           <span aria-hidden="true">▶</span>
           <span>
             <KText text={getNarration(kanji.char).caption} />
@@ -98,7 +99,9 @@ export function KanjiResult({ kanji, learnGain, writeGain, onOpen, onWrite, onSt
       <div className="result__side">
         <MascotSays text={cheer} className="result__cheer" />
         <ul className="gains">
-          <li className="gains__xp">けいけんち ＋{xp}</li>
+          <li className="gains__xp">
+            <KText text="{経験値|けいけんち}" /> ＋{xp}
+          </li>
           {coins > 0 && (
             <li className="gains__coin">
               <span className="coin" aria-hidden="true" /> ＋{coins}
@@ -120,7 +123,7 @@ export function KanjiResult({ kanji, learnGain, writeGain, onOpen, onWrite, onSt
             </button>
           )}
           <button type="button" className="btn btn--primary btn--big" onClick={next.onNext}>
-            {next.label}
+            <KText text={next.label} />
           </button>
         </div>
       </div>

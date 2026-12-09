@@ -164,7 +164,18 @@ function runAudit({ tight, root }: { tight: boolean; root: string | null }): Iss
   const root0 = document.documentElement
   if (root0.scrollWidth > vw + TOL || root0.scrollHeight > vh + TOL) issues.push({ kind: 'page-scroll', what: 'ページ全体', detail: `scroll=${root0.scrollWidth}x${root0.scrollHeight} 画面=${vw}x${vh}` })
   const interactiveSel = 'button, a[href], input, select, textarea, [role="button"], [role="tab"], [role="switch"], [role="radio"]'
-  const pressables = [...scope.querySelectorAll<HTMLElement>(interactiveSel)].filter((el) => !skipped(el) && visible(el))
+  // スクロールする箱の 外へ 流れて 見えなくなっている物(下の帯の うしろに かくれた 行など)は、押せないので 数えない
+  const clippedAway = (el: HTMLElement): boolean => {
+    const r = el.getBoundingClientRect()
+    for (let cur = el.parentElement; cur && cur !== document.body; cur = cur.parentElement) {
+      const cs = getComputedStyle(cur)
+      if (!scrolls(cs, 'x') && !scrolls(cs, 'y')) continue
+      const box = cur.getBoundingClientRect()
+      if (r.bottom <= box.top + TOL || r.top >= box.bottom - TOL || r.right <= box.left + TOL || r.left >= box.right - TOL) return true
+    }
+    return false
+  }
+  const pressables = [...scope.querySelectorAll<HTMLElement>(interactiveSel)].filter((el) => !skipped(el) && visible(el) && !clippedAway(el))
   const scrollAncestor = (el: HTMLElement): boolean => {
     for (let cur = el.parentElement; cur && cur !== document.body; cur = cur.parentElement) {
       const cs = getComputedStyle(cur)
@@ -192,7 +203,9 @@ function runAudit({ tight, root }: { tight: boolean; root: string | null }): Iss
     return (el.textContent ?? '').trim().length > 0
   }
   // 小さな ますを ぎっしり ならべた物(習熟マップ)と、つながった切りかえボタンは、すきまが せまいのが 作り
-  const DENSE = '.mcell, .pseg__btn'
+  const DENSE = '.mcell, .pseg__btn, .grade-tabs__tab'
+  // 漢字に 変わった語(おすと よみが 出るだけ)は 文の中に ならぶ物。となりと 近くても、おしまちがいで こまらないので「キツキツ」には しない(かさなりは 見る)
+  const READING = '.ktext__kanji--tap'
   const isBox = (el: HTMLElement) => el.matches(interactiveSel) || isFrame(el, getComputedStyle(el))
   const reported = new Set<string>()
   const compare = (a: Rect, b: Rect, limit: number, label: string) => {
@@ -203,7 +216,7 @@ function runAudit({ tight, root }: { tight: boolean; root: string | null }): Iss
     if (g.overlap) {
       reported.add(key)
       issues.push({ kind: 'overlap', what: `${name(a.el)} × ${name(b.el)}`, detail: `${px(a.r)} / ${px(b.r)} (${label})` })
-    } else if (tight && !(a.el.matches(DENSE) && b.el.matches(DENSE)) && g.gap < limit && g.dx < limit && g.dy < limit && isBox(a.el) && isBox(b.el)) {
+    } else if (tight && !(a.el.matches(DENSE) && b.el.matches(DENSE)) && !a.el.matches(READING) && !b.el.matches(READING) && g.gap < limit && g.dx < limit && g.dy < limit && isBox(a.el) && isBox(b.el)) {
       reported.add(key)
       issues.push({ kind: 'tight', what: `${name(a.el)} と ${name(b.el)}`, detail: `すきま ${g.gap.toFixed(1)}px ${px(a.r)} / ${px(b.r)} (${label})` })
     }
@@ -212,7 +225,7 @@ function runAudit({ tight, root }: { tight: boolean; root: string | null }): Iss
   for (let i = 0; i < pressRects.length; i += 1) for (let j = i + 1; j < pressRects.length; j += 1) compare(pressRects[i], pressRects[j], 8, '押す物')
   for (const parent of [scope, ...scope.querySelectorAll<HTMLElement>('*')]) {
     if (skipped(parent) || !visible(parent)) continue
-    const kids = [...parent.children].filter((c): c is HTMLElement => c instanceof HTMLElement && !skipped(c) && visible(c) && hasPaint(c) && !(getComputedStyle(c).position === 'absolute' && !c.matches(interactiveSel) && getComputedStyle(c).zIndex !== 'auto' && false))
+    const kids = [...parent.children].filter((c): c is HTMLElement => c instanceof HTMLElement && !c.matches('.ktext') && !skipped(c) && visible(c) && hasPaint(c) && !(getComputedStyle(c).position === 'absolute' && !c.matches(interactiveSel) && getComputedStyle(c).zIndex !== 'auto' && false))
     for (let i = 0; i < kids.length; i += 1) for (let j = i + 1; j < kids.length; j += 1) compare({ el: kids[i], r: kids[i].getBoundingClientRect() }, { el: kids[j], r: kids[j].getBoundingClientRect() }, 6, '部品')
   }
   return issues

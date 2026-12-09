@@ -6,6 +6,7 @@ import { useProgress } from '../../store/progress'
 import { ElapsedTime } from '../challenge/ElapsedTime'
 import { Kumiawase } from '../kumiawase/Kumiawase'
 import { Erabi } from './Erabi'
+import { KText } from '../../components/KText'
 
 type Tally = {
   readonly index: number
@@ -89,10 +90,12 @@ export function QuizRun({ questions, level, onQuit, onFinish }: Props) {
         <span className="bar__spacer" />
         {tally.combo >= 2 && (
           <span key={tally.combo} className="quiz__combo">
-            {tally.combo} れんぞく！
+            {tally.combo} <KText text="{連続|れんぞく}！" />
           </span>
         )}
-        <span className="bar__score">{tally.score} てん</span>
+        <span className="bar__score">
+          {tally.score} <KText text="{点|てん}" />
+        </span>
         {showTimer && <ElapsedTime startedAt={startedAt} />}
       </header>
       {question.type === 'kumi' ? (

@@ -62,8 +62,16 @@
     padding: 4px 2px;
   }
 
+  /* 「1026 / 1026」(4けた どうし)が ますに 収まる 大きさ */
   .settings__stats dd {
     white-space: nowrap;
+    font-size: 0.9rem;
+    letter-spacing: -0.01em;
+  }
+
+  .settings__stats dd small {
+    font-size: 0.6rem;
+    letter-spacing: 0;
   }
 
   .settings__me .btn {

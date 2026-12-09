@@ -11,11 +11,13 @@ type Props = { readonly text: string }
  */
 export function KText({ text }: Props) {
   const learned = useLearnedSet()
+  const pieces = resolveReadablePieces(text, learned)
+  // 漢字に 変わった語が なければ、ただの文字の まま(まわりの文字と 1つの文に つながる)
+  if (!pieces.some((piece) => piece.isKanji)) return <>{pieces.map((piece) => piece.text).join('')}</>
+  // 変わった語が あるときは 1つの span に まとめる: 親が flex / grid でも、語ごとに ばらばらの 部品に ならない(語の あいだに gap が 入らない)
   return (
-    <>
-      {resolveReadablePieces(text, learned).map((piece, i) =>
-        piece.isKanji && piece.reading ? <KanjiReading key={i} text={piece.text} reading={piece.reading} /> : piece.text,
-      )}
-    </>
+    <span className="ktext">
+      {pieces.map((piece, i) => (piece.isKanji && piece.reading ? <KanjiReading key={i} text={piece.text} reading={piece.reading} /> : piece.text))}
+    </span>
   )
 }

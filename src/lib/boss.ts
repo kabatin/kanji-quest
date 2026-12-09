@@ -130,7 +130,7 @@ export function bossName(number: number): string {
   return BOSS_NAMES[(Math.max(number, 1) - 1) % BOSS_NAMES.length]
 }
 
-export const SPOT_LABEL = { mid: 'ちゅうボス', last: 'ラスボス' } as const
+export const SPOT_LABEL = { mid: '{中|ちゅう}ボス', last: 'ラスボス' } as const
 
 /** ボス1体ぶんの きまり(エリアの 中ボス・ラスボス と、学年の そつぎょうしけん) */
 export type BossDef = {
@@ -171,7 +171,7 @@ export function examBoss(grade: number, kanjiList: readonly Kanji[]): BossDef {
   return {
     id: examId(grade),
     kind: 'exam',
-    title: `${grade}ねんせいの そつぎょうしけん`,
+    title: `${grade}{年生|ねんせい}の {卒業試験|そつぎょうしけん}`,
     name: EXAM_BOSS_NAME,
     seed: grade,
     kanji: kanjiList.filter((k) => k.grade === grade).map((k) => k.char),
@@ -182,16 +182,16 @@ export function examBoss(grade: number, kanjiList: readonly Kanji[]): BossDef {
 
 /** こうげきが当たったときに出す ことば。つづけて当てると、数が出る。 */
 export function hitLabel(streak: number): string {
-  return streak >= 2 ? `${streak} れんぞく ヒット！` : 'ヒット！'
+  return streak >= 2 ? `${streak} {連続|れんぞく} ヒット！` : 'ヒット！'
 }
 
 /** たたかい の あとの、すみまるの ひとこと。まけたときは、はげまして 次に やることを 言う。 */
 export function cheerLine(result: { readonly cleared: boolean; readonly won: boolean; readonly practice: boolean; readonly missed: number; readonly canRevive?: boolean }): string {
   if (result.cleared) return 'やったー！ たおしたね！ すごい！'
-  if (result.canRevive) return 'おしい！ まだ おわりじゃ ないよ。れんしゅう して、ふっかつ しよう！'
-  if (result.won) return 'ばっちり！ ほんばんも きっと だいじょうぶ'
-  if (result.missed <= 2) return `おしい！ あと ${result.missed}{字|じ}。れんしゅう すれば たおせるよ`
-  return result.practice ? 'がんばったね！ にがてを れんしゅう してみよう' : 'だいじょうぶ！ にがてを れんしゅう して、また ちょうせん しよう'
+  if (result.canRevive) return 'おしい！ まだ {終|お}わりじゃ ないよ。{練習|れんしゅう} して、{復活|ふっかつ} しよう！'
+  if (result.won) return 'ばっちり！ {本番|ほんばん}も きっと だいじょうぶ'
+  if (result.missed <= 2) return `おしい！ あと ${result.missed}{字|じ}。{練習|れんしゅう} すれば たおせるよ`
+  return result.practice ? 'がんばったね！ {苦手|にがて}を {練習|れんしゅう} してみよう' : 'だいじょうぶ！ {苦手|にがて}を {練習|れんしゅう} して、また ちょうせん しよう'
 }
 
 /** ふっかつ できるのは、まちがえた問題が この数まで のとき */
@@ -216,10 +216,10 @@ export function reviveLeft(missed: number): number {
  */
 export function missNotice(missed: number): string | null {
   if (missed <= 0) return null
-  if (missed === 1) return `だいじょうぶ！ ${REVIVE_MAX_MISSES}もん までは ふっかつ できるよ`
-  if (missed < REVIVE_MAX_MISSES) return `まだ だいじょうぶ！ あと ${reviveLeft(missed)}もん まで ふっかつ できるよ`
-  if (missed === REVIVE_MAX_MISSES) return 'ふっかつ できるよ！ ここから ぜんぶ せいかい で いこう'
-  return 'ふっかつ は できないけど、さいごまで やれば にがて れんしゅう に つながるよ'
+  if (missed === 1) return `だいじょうぶ！ ${REVIVE_MAX_MISSES}{問|もん} までは {復活|ふっかつ} できるよ`
+  if (missed < REVIVE_MAX_MISSES) return `まだ だいじょうぶ！ あと ${reviveLeft(missed)}{問|もん} まで {復活|ふっかつ} できるよ`
+  if (missed === REVIVE_MAX_MISSES) return '{復活|ふっかつ} できるよ！ ここから {全部|ぜんぶ} {正解|せいかい} で {行|い}こう'
+  return '{復活|ふっかつ} は できないけど、{最後|さいご}まで やれば {苦手|にがて} {練習|れんしゅう} に つながるよ'
 }
 
 /** ボスの画面の上に出す、問題の くぎり(えらぶ・みて かく・みないで かく) */

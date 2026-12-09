@@ -9,6 +9,7 @@ import { refsViewBox } from '../../data/strokes'
 import type { KumiQuestion } from '../../lib/quiz'
 import { useFeedback } from '../../lib/useFeedback'
 import { voiceId } from '../../lib/voice'
+import { useKanjiText } from '../../lib/useKanjiText'
 
 /** 合体のアニメーションを見せてから次へ進むまでの時間 */
 export const MERGE_MS = 1100
@@ -38,6 +39,7 @@ export function Kumiawase({ question, showHint, plain = false, onSolved }: Props
   const { play, say } = useFeedback()
   const [wrong, setWrong] = useState<readonly string[]>([])
   const [solved, setSolved] = useState(false)
+  const kt = useKanjiText()
 
   // 部位の 名前・種類・絵は、この字の中での もの(育 の 月 は「からだ」)
   const fixedPart = partIn(kanji, step.fixed)
@@ -83,14 +85,14 @@ export function Kumiawase({ question, showHint, plain = false, onSolved }: Props
         {/* 部位が くっついた しゅんかんに ひろがる 光の わ と、きらきら */}
         <span className="kumi__flash" aria-hidden="true" />
         <span className="kumi__sparks" aria-hidden="true" />
-        <KanjiGlyph className="kumi__merged-glyph" layers={layers} viewBox={frame} label="がったい" />
+        <KanjiGlyph className="kumi__merged-glyph" layers={layers} viewBox={frame} label={kt('{合体|がったい}')} />
       </div>
     )
   }
 
   return (
     <div className={`kumi kumi--${step.layout}`}>
-      <button type="button" className="kumi__goal" onClick={() => say(goalClip, goalLabel)} aria-label={`${goal.label} を つくろう`}>
+      <button type="button" className="kumi__goal" onClick={() => say(goalClip, goalLabel)} aria-label={`${goal.label} ${kt('を {作|つく}ろう')}`}>
         <PartIcon id={goal.icon} className="kumi__goal-icon" />
         <span className="kumi__goal-label">{goal.label}</span>
         <span className="kumi__goal-text">
@@ -125,7 +127,7 @@ export function Kumiawase({ question, showHint, plain = false, onSolved }: Props
         ))}
       </div>
       <p className="kumi__retry" aria-live="polite">
-        {mistakes > 0 ? 'もういちど' : ''}
+        <KText text={mistakes > 0 ? 'もう{一度|いちど}' : ''} />
       </p>
     </div>
   )

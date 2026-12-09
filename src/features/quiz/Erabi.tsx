@@ -9,6 +9,8 @@ import type { ErabiQuestion } from '../../lib/quiz'
 import { promptLabel } from '../../lib/readings'
 import { useFeedback } from '../../lib/useFeedback'
 import { promptVoice, voiceId } from '../../lib/voice'
+import { KText } from '../../components/KText'
+import { useKanjiText } from '../../lib/useKanjiText'
 
 /** 正解を見せてから次へ進むまでの時間 */
 export const ERABI_DONE_MS = 800
@@ -26,6 +28,7 @@ type Props = {
 export function Erabi({ question, onSolved }: Props) {
   const { kanji } = question
   const { play, say } = useFeedback()
+  const kt = useKanjiText()
   const [wrong, setWrong] = useState<readonly string[]>([])
   const [solved, setSolved] = useState(false)
   const mistakes = wrong.length
@@ -59,9 +62,11 @@ export function Erabi({ question, onSolved }: Props) {
   return (
     <div className="erabi" data-clue={question.clue}>
       {isStory ? (
-        <button type="button" className="kumi__goal kumi__goal--story" onClick={() => say(clip, spoken)} aria-label="おはなしを きく">
+        <button type="button" className="kumi__goal kumi__goal--story" onClick={() => say(clip, spoken)} aria-label={kt('お{話|はなし}を {聞|き}く')}>
           <span className="kumi__goal-story">{story}</span>
-          <span className="kumi__goal-text">この かんじは どれ？ 🔊</span>
+          <span className="kumi__goal-text">
+            <KText text="この {漢字|かんじ}は どれ？" /> 🔊
+          </span>
         </button>
       ) : (
         <button type="button" className="kumi__goal" onClick={() => say(clip, spoken)} aria-label={`${promptLabel(kanji)} は どれ`}>
@@ -89,7 +94,7 @@ export function Erabi({ question, onSolved }: Props) {
         })}
       </div>
       <p className="kumi__retry" aria-live="polite">
-        {mistakes > 0 && !solved ? 'もういちど' : ''}
+        <KText text={mistakes > 0 && !solved ? 'もう{一度|いちど}' : ''} />
       </p>
     </div>
   )
