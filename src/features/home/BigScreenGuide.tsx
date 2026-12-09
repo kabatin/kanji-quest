@@ -15,10 +15,10 @@ export function BigScreenGuide({ way, onClose }: GuideProps) {
     else setFailed(true)
   }
   return (
-    <div className="modal" role="dialog" aria-modal="true" aria-label={kt('{画面|がめん}を 大きく')}>
+    <div className="modal" role="dialog" aria-modal="true" aria-label={kt('{画面|がめん}を {大|おお}きく')}>
       <div className="modal__panel bigscreen">
         <h2>
-          <KText text="{画面|がめん}を 大きく しよう" />
+          <KText text="{画面|がめん}を {大|おお}きく しよう" />
         </h2>
         {way === 'button' ? (
           <>
@@ -27,12 +27,12 @@ export function BigScreenGuide({ way, onClose }: GuideProps) {
             </p>
             {failed && (
               <p className="bigscreen__note" role="status">
-                <KText text="この {画面|がめん}では 大きく できなかったよ" />
+                <KText text="この {画面|がめん}では {大|おお}きく できなかったよ" />
               </p>
             )}
             <div className="bigscreen__actions">
               <button type="button" className="btn btn--primary btn--big" onClick={() => void goBig()}>
-                大きく する
+                <KText text="{大|おお}きく する" />
               </button>
               <button type="button" className="btn" onClick={onClose}>
                 <KText text="{後|あと}で" />
@@ -88,7 +88,7 @@ export function BigScreenButton() {
   return (
     <>
       <button type="button" className="btn settings__bigscreen" onClick={() => setOpen(true)}>
-        <span aria-hidden="true">⛶</span> <KText text="{画面|がめん}を 大きく" />
+        <span aria-hidden="true">⛶</span> <KText text="{画面|がめん}を {大|おお}きく" />
       </button>
       {open && <BigScreenGuide way={way} onClose={() => setOpen(false)} />}
     </>

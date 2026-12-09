@@ -17,7 +17,7 @@ test('高さが 足りない画面では ページぜんたいを ちぢめ、�
   // 高さ 430 ぶんの 広さに なるまで ちぢむ
   await expect.poll(() => page.evaluate(() => window.innerHeight)).toBeGreaterThanOrEqual(430)
   await page.getByRole('dialog', { name: 'ログインボーナス' }).getByRole('button').click()
-  const big = page.getByRole('dialog', { name: 'がめんを 大きく' })
+  const big = page.getByRole('dialog', { name: /(がめん|画面)を (おおきく|大きく)/ })
   if (await big.count()) await big.getByRole('button').last().click()
   await expect(page.getByRole('dialog')).toHaveCount(0)
 
