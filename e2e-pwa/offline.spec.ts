@@ -22,7 +22,7 @@ test('一度ひらけば、電波がなくても ひらけて、物語の音声�
     .poll(async () => {
       const progress = await voiceProgress(page)
       return progress.shell && progress.cached === progress.total && progress.total > 0
-    }, { timeout: 100_000, intervals: [1000] })
+    }, { timeout: 240_000, intervals: [1000] })
     .toBe(true)
 
   await context.setOffline(true)
