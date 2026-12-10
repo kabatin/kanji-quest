@@ -40,6 +40,12 @@ export type IslandScene = {
   readonly drop: () => DecoDrop | null
   /** えらんでいる かざり(わっか の色が変わる)。えらんでいなければ null */
   readonly select: (name: string | null) => void
+  /** ホームを はなれるとき: 動きを止め、画面の大きさの 絵の場所(メモリ)を かえして、しま を とっておく */
+  readonly pause: () => void
+  /** ホームに もどったとき: とっておいた しま を、カメラが 遠くから 近づく ところから また動かす */
+  readonly resume: () => void
+  /** 端末が 3D を止めた(メモリが足りない など)か。止められた しま は 作りなおす */
+  readonly isLost: () => boolean
   readonly dispose: () => void
 }
 
@@ -236,6 +242,8 @@ export function createIslandScene(canvas: HTMLCanvasElement, initial: IslandStat
   const pointer = { x: 0, y: 0, smoothX: 0, smoothY: 0 }
   const startedAt = performance.now()
   const seconds = () => (performance.now() - startedAt) / 1000
+  /** カメラが 遠くから 近づきはじめた時(秒)。ホームに もどるたびに やりなおす */
+  let introAt = 0
 
   const replace = (old: THREE.Object3D | undefined, parent: THREE.Object3D, next: THREE.Object3D) => {
     if (old) {
@@ -385,7 +393,7 @@ export function createIslandScene(canvas: HTMLCanvasElement, initial: IslandStat
     const free = 1 - editMix
     const angle = (Math.sin(t * 0.12) * 0.16 + pointer.smoothX * 0.22) * free
     // ひらいたときは、遠くから すっと近づく
-    const intro = reducedMotion ? 0 : (1 - Math.min(t / INTRO_SECONDS, 1)) ** 3
+    const intro = reducedMotion ? 0 : (1 - Math.min((t - introAt) / INTRO_SECONDS, 1)) ** 3
     const distance = (CAMERA_DISTANCE + intro * INTRO_EXTRA_DISTANCE) * free + EDIT_CAMERA_DISTANCE * editMix
     const height = (CAMERA_HEIGHT + intro * 4 - pointer.smoothY * 1.4) * free + EDIT_CAMERA_HEIGHT * editMix
     camera.position.set(Math.sin(angle) * distance, height, Math.cos(angle) * distance)
@@ -442,12 +450,15 @@ export function createIslandScene(canvas: HTMLCanvasElement, initial: IslandStat
   }
 
   let frame = 0
+  /** ホームに 出ている間だけ true(とっておく間は 描かない) */
+  let running = true
   const loop = () => {
     render()
     frame = requestAnimationFrame(loop)
   }
   const start = () => {
     cancelAnimationFrame(frame)
+    if (!running) return
     // 動きを減らす設定の人には、止まった絵を見せる
     if (reducedMotion) render()
     else if (!document.hidden) loop()
@@ -472,6 +483,17 @@ export function createIslandScene(canvas: HTMLCanvasElement, initial: IslandStat
 
   update(initial)
   start()
+
+  const setEditing = (on: boolean) => {
+    editing = on
+    held = undefined
+    if (!on) selected = null
+    for (const deco of decoByName.values()) {
+      const ring = deco.getObjectByName('edit-ring')
+      if (ring) ring.visible = on
+    }
+    if (reducedMotion) render()
+  }
 
   /** 画面の場所(-1〜1)を、しまの地面の場所に直す。 */
   const groundAt = (x: number, y: number): Spot | null => {
@@ -500,16 +522,7 @@ export function createIslandScene(canvas: HTMLCanvasElement, initial: IslandStat
       selected = name
       if (reducedMotion) render()
     },
-    setEditing: (on) => {
-      editing = on
-      held = undefined
-      if (!on) selected = null
-      for (const deco of decoByName.values()) {
-        const ring = deco.getObjectByName('edit-ring')
-        if (ring) ring.visible = on
-      }
-      if (reducedMotion) render()
-    },
+    setEditing,
     grab: (x, y) => {
       if (!editing) return null
       camera.updateMatrixWorld()
@@ -547,7 +560,22 @@ export function createIslandScene(canvas: HTMLCanvasElement, initial: IslandStat
       if (reducedMotion) render()
       return { name, spot }
     },
+    pause: () => {
+      running = false
+      cancelAnimationFrame(frame)
+      setEditing(false)
+      // とっておく間は、画面の大きさの 絵の場所(大きい画面では 何十MB にもなる)を かえす。もどったら resize で もとに もどる
+      renderer.setSize(1, 1, false)
+    },
+    resume: () => {
+      if (running) return
+      running = true
+      introAt = seconds()
+      start()
+    },
+    isLost: () => renderer.getContext().isContextLost(),
     dispose: () => {
+      running = false
       cancelAnimationFrame(frame)
       document.removeEventListener('visibilitychange', handleVisibility)
       disposeObject(scene)

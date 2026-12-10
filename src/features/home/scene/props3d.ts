@@ -1,5 +1,6 @@
 import * as THREE from 'three'
 import { groundHeight, ISLAND_RADIUS, POND, type TreePlan } from './layout'
+import { mergeMeshes } from './merge'
 
 type Vec3 = readonly [number, number, number]
 
@@ -62,13 +63,15 @@ export function buildIsland(): THREE.Group {
   rock.rotation.x = Math.PI
   island.add(grass, rim, soil, rock)
   const random = seeded(7)
+  // 小さな部品(岩・草むら・花・とび石)は 100こ以上あるので、さいごに 1つに まとめて描く
+  const props: THREE.Mesh[] = []
   // 下にぶらさがる小さな岩
   for (let i = 0; i < 7; i += 1) {
     const angle = random() * Math.PI * 2
     const r = 2.5 + random() * 4
     const stone = mesh(new THREE.ConeGeometry(0.7 + random() * 0.8, 2 + random() * 2.2, 6), flat('#6f5142'), [Math.cos(angle) * r, -3 - random() * 1.2, Math.sin(angle) * r], false)
     stone.rotation.x = Math.PI
-    island.add(stone)
+    props.push(stone)
   }
   // 草むら・小さな花・石
   const tuft = new THREE.ConeGeometry(0.13, 0.34, 5)
@@ -81,8 +84,8 @@ export function buildIsland(): THREE.Group {
     const z = Math.sin(angle) * r
     if (Math.hypot(x - POND.x, z - POND.z) < POND.radius + 0.2) continue
     const y = groundHeight(x, z)
-    if (i % 3 === 0) island.add(mesh(flower, flat(flowerColors[i % flowerColors.length]), [x, y + 0.1, z], false))
-    else island.add(mesh(tuft, flat(i % 2 === 0 ? '#4fa85a' : '#8fd67f'), [x, y + 0.15, z], false))
+    if (i % 3 === 0) props.push(mesh(flower, flat(flowerColors[i % flowerColors.length]), [x, y + 0.1, z], false))
+    else props.push(mesh(tuft, flat(i % 2 === 0 ? '#4fa85a' : '#8fd67f'), [x, y + 0.15, z], false))
   }
   // すみまるの所へつづく とび石
   for (let i = 0; i < 5; i += 1) {
@@ -90,9 +93,9 @@ export function buildIsland(): THREE.Group {
     const x = Math.sin(i * 1.3) * 0.5
     const stone = mesh(new THREE.CylinderGeometry(0.42, 0.48, 0.12, 7), flat('#d9d2c2'), [x, groundHeight(x, z) + 0.03, z], false)
     stone.rotation.y = i
-    island.add(stone)
+    props.push(stone)
   }
-  island.add(buildPond(), buildWaterfall())
+  island.add(...mergeMeshes(props), buildPond(), buildWaterfall())
   return island
 }
 
@@ -178,10 +181,10 @@ const CROWN_COLORS = [
 ] as const
 const BLOSSOM_COLORS = ['#ff6b5a', '#ffd95a', '#ffb3d1'] as const
 
-function roundTree(kind: number, stage: number, random: () => number): THREE.Object3D[] {
+function roundTree(kind: number, stage: number, random: () => number): THREE.Mesh[] {
   const colors = CROWN_COLORS[kind % CROWN_COLORS.length]
   const height = [0.45, 0.9, 1.4, 1.5][stage - 1]
-  const parts: THREE.Object3D[] = [mesh(new THREE.CylinderGeometry(0.07 + stage * 0.03, 0.1 + stage * 0.045, height, 6), flat('#8a5a3b'), [0, height / 2, 0])]
+  const parts: THREE.Mesh[] = [mesh(new THREE.CylinderGeometry(0.07 + stage * 0.03, 0.1 + stage * 0.045, height, 6), flat('#8a5a3b'), [0, height / 2, 0])]
   if (stage === 1) {
     return [...parts, mesh(new THREE.SphereGeometry(0.17, 6, 5), flat(colors[2]), [0.12, height, 0]), mesh(new THREE.SphereGeometry(0.15, 6, 5), flat(colors[1]), [-0.1, height + 0.08, 0.04])]
   }
@@ -201,9 +204,9 @@ function roundTree(kind: number, stage: number, random: () => number): THREE.Obj
   return parts
 }
 
-function pineTree(stage: number): THREE.Object3D[] {
+function pineTree(stage: number): THREE.Mesh[] {
   const height = [0.4, 0.7, 1.0, 1.1][stage - 1]
-  const parts: THREE.Object3D[] = [mesh(new THREE.CylinderGeometry(0.07 + stage * 0.02, 0.1 + stage * 0.035, height, 6), flat('#7a4f35'), [0, height / 2, 0])]
+  const parts: THREE.Mesh[] = [mesh(new THREE.CylinderGeometry(0.07 + stage * 0.02, 0.1 + stage * 0.035, height, 6), flat('#7a4f35'), [0, height / 2, 0])]
   const layers = stage === 1 ? 1 : stage + 1
   let top = height
   for (let i = 0; i < layers; i += 1) {
@@ -244,7 +247,7 @@ function fruitSpot(kind: number, i: number): [number, number, number] {
  * 育ちきった木の かざり(bloom)。森が 育ちきった あとも、字を おぼえるたびに 目に見えて ふえる。
  * 1字 おぼえるたびに、実か 花が 1こ ふえる(実は 枝に、花は 根もとに)。上限まで ついたら、実が 金色に ひかる
  */
-function bloomParts(kind: number, bloom: number): THREE.Object3D[] {
+function bloomParts(kind: number, bloom: number): THREE.Mesh[] {
   if (bloom <= 0) return []
   const { fruits: fruitCount, flowers: flowerCount, golden } = bloomCounts(bloom)
   const fruitMaterial = golden ? new THREE.MeshStandardMaterial({ color: '#ffc233', emissive: '#ffc233', emissiveIntensity: 0.55 }) : flat(FRUIT_COLOR)
@@ -259,12 +262,17 @@ function bloomParts(kind: number, bloom: number): THREE.Object3D[] {
   return [...fruits, ...flowers]
 }
 
-/** 木1本。育ちぐあい(stage)で、なえ から 花や実のついた たいぼく まで変わる。育ちきった あとは、実・花が ふえる(bloom)。 */
+/** 木1本の部品(まとめる前)。育ちぐあい(stage)で、なえ から 花や実のついた たいぼく まで変わる。育ちきった あとは、実・花が ふえる(bloom)。 */
+export function treeParts(plan: TreePlan, random: () => number): THREE.Mesh[] {
+  const parts = plan.kind === 1 ? pineTree(plan.stage) : roundTree(plan.kind, plan.stage, random)
+  return [...parts, ...bloomParts(plan.kind, plan.bloom)]
+}
+
+/** 木1本。部品は 見た目の種類ごとに まとめて描く(森が 育つと 木1本で 20こ以上の 部品になる)。 */
 export function buildTree(plan: TreePlan, index: number): THREE.Group {
   const tree = new THREE.Group()
   const random = seeded(index * 31 + 5)
-  const parts = plan.kind === 1 ? pineTree(plan.stage) : roundTree(plan.kind, plan.stage, random)
-  tree.add(...parts, ...bloomParts(plan.kind, plan.bloom))
+  tree.add(...mergeMeshes(treeParts(plan, random)))
   tree.position.set(plan.x, groundHeight(plan.x, plan.z) - 0.04, plan.z)
   tree.rotation.y = random() * Math.PI * 2
   tree.scale.setScalar(0.8 + random() * 0.25)

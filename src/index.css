@@ -94,11 +94,20 @@ ol {
   list-style: none;
 }
 
+/*
+ * iPad で すばやく 2回 さわると、画面が 大きくなる(ダブルタップで ズーム)のを ふせぐ。
+ * ボタンが すぐに 反応しないと 子どもは れんだ するので、画面が かわったあと 次の画面の 文字や すきまを
+ * 2回 さわった ことになり、ズームしてしまう。ボタンだけでなく ぜんぶの ところに つける。
+ * (* は いちばん よわい指定なので、書く所(none)や たてに うごかす所(pan-y)の 指定は そのまま きく)
+ */
+* {
+  touch-action: manipulation;
+}
+
 button {
   font: inherit;
   color: inherit;
   cursor: pointer;
-  touch-action: manipulation;
   -webkit-tap-highlight-color: transparent;
 }
 

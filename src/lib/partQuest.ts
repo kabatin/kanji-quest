@@ -13,11 +13,40 @@ export type PartProgress = {
   readonly complete: boolean
 }
 
+/**
+ * 字の一覧ごとの「パーツ → その パーツを持つ字(一覧の順)」の表。
+ * パーツは 500 こ以上、字は 1000 字以上あるので、パーツごとに 字の一覧を はじめから さがすと
+ * ホームを 出すたびに 何十万回も しらべることになる。表は 一覧ごとに 1回だけ作る。
+ */
+const partIndexes = new WeakMap<readonly Kanji[], ReadonlyMap<string, readonly Kanji[]>>()
+
+function buildPartIndex(kanjiList: readonly Kanji[]): ReadonlyMap<string, readonly Kanji[]> {
+  const index = new Map<string, Kanji[]>()
+  for (const kanji of kanjiList) {
+    for (const id of new Set(kanji.parts)) index.set(id, [...(index.get(id) ?? []), kanji])
+  }
+  return index
+}
+
+/** その パーツを持つ字(パーツ そのものの字も ふくむ)。 */
+function kanjiWithPart(kanjiList: readonly Kanji[], partId: string): readonly Kanji[] {
+  const cached = partIndexes.get(kanjiList)
+  const index = cached ?? buildPartIndex(kanjiList)
+  if (!cached) partIndexes.set(kanjiList, index)
+  return index.get(partId) ?? []
+}
+
 export function partProgress(part: Part, kanjiList: readonly Kanji[], learned: ReadonlySet<string>): PartProgress {
-  const users = kanjiList.filter((k) => k.parts.includes(part.id) && k.char !== part.id)
+  const withPart = kanjiWithPart(kanjiList, part.id)
+  const users = withPart.filter((k) => k.char !== part.id)
   const known = users.filter((k) => learned.has(k.char)).length
-  const found = kanjiList.some((k) => learned.has(k.char) && k.parts.includes(part.id))
+  const found = withPart.some((k) => learned.has(k.char))
   return { part, users, known, found, complete: users.length > 0 && known === users.length }
+}
+
+/** 見つけた パーツ(覚えた字の どれかに 入っている パーツ)の数。 */
+export function countFoundParts(parts: readonly Part[], kanjiList: readonly Kanji[], learned: ReadonlySet<string>): number {
+  return parts.filter((part) => kanjiWithPart(kanjiList, part.id).some((k) => learned.has(k.char))).length
 }
 
 /** コンプリートしたのに、まだ ごほうびを受け取っていない パーツ。 */

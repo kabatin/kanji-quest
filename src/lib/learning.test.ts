@@ -5,7 +5,7 @@ import { EMPTY_CHILD, readChildRecords } from '../store/childRecords'
 import { addPlayMinutes, applyReview, updateMisses } from '../store/records'
 import { addDays, daysBetween } from './date'
 import { checkGate, gradeStats, makeGateQuestion, reviewStats, weakKanji, weekStats } from './parentStats'
-import { claimableParts, currentQuest, newlyCompleted, partProgress } from './partQuest'
+import { claimableParts, countFoundParts, currentQuest, newlyCompleted, partProgress } from './partQuest'
 import { storageKeyFor } from './profiles'
 import { afterReview, backfillReviews, buildReviewQuestion, creditReviews, dueChars, todaysReview, isMastered, MASTERED_INTERVAL, nextReviewLabel, REVIEW_INTERVALS, scheduleNew } from './review'
 
@@ -131,6 +131,26 @@ describe('パーツ クエスト', () => {
     expect(newlyCompleted('布', PARTS, KANJI, learned('右左有布')).map((p) => p.id)).toContain('ナ')
     expect(newlyCompleted('布', PARTS, KANJI, learned('布'))).toEqual([])
     expect(newlyCompleted('鬱', PARTS, KANJI, learned('布'))).toEqual([])
+  })
+
+  it('見つけた パーツの数は、覚えた字の どれかに 入っている パーツの数', () => {
+    expect(countFoundParts(PARTS, KANJI, learned(''))).toBe(0)
+    // 1字ずつ しらべる やりかた(前の書き方)と 同じ数になる
+    for (const chars of ['右', '右左有布', KANJI.slice(0, 300).map((k) => k.char).join('')]) {
+      const known = learned(chars)
+      const expected = PARTS.filter((part) => KANJI.some((k) => known.has(k.char) && k.parts.includes(part.id))).length
+      expect(countFoundParts(PARTS, KANJI, known), chars.slice(0, 4)).toBe(expected)
+    }
+  })
+
+  it('パーツを持つ字は、字の一覧から さがした結果と 同じ(ぜんぶの パーツ)', () => {
+    const known = new Set(KANJI.slice(0, 500).map((k) => k.char))
+    for (const part of PARTS) {
+      const users = KANJI.filter((k) => k.parts.includes(part.id) && k.char !== part.id)
+      const progress = partProgress(part, KANJI, known)
+      expect(progress.users, part.id).toEqual(users)
+      expect(progress.found, part.id).toBe(KANJI.some((k) => known.has(k.char) && k.parts.includes(part.id)))
+    }
   })
 })
 

@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type PointerEvent } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, type PointerEvent } from 'react'
 import { prefersReducedMotion } from '../../lib/motion'
 import { canUseWebGL } from '../../lib/webgl'
 import { ForestScene } from './ForestScene'
@@ -19,8 +19,37 @@ type Props = IslandState & {
   readonly selected?: string | null
 }
 
+/** 3D の しま と、それを描く canvas。canvas は React の外で作り、ホームを はなれても とっておく */
+type Island = { readonly canvas: HTMLCanvasElement; readonly scene: IslandScene; readonly reducedMotion: boolean }
+
+/**
+ * ホームを はなれている間 とっておく しま。
+ * ホームに もどるたびに 3D を作りなおすと(3D の場所・色のつけかた・木や かざり を 1から 用意する)、
+ * iPad では 何秒も かかり、その間 ボタンが きかない。とっておけば、もどったとき すぐ見せられる。
+ */
+let parked: Island | undefined
+
+/** とっておいた しま が、いまも そのまま 使えるか(端末に 3D を止められた・「うごきを へらす」が かわった ときは 作りなおす)。 */
+const usable = (island: Island | undefined): boolean => island !== undefined && !island.scene.isLost() && island.reducedMotion === prefersReducedMotion()
+
+function takeParked(): Island | undefined {
+  const island = parked
+  parked = undefined
+  if (!island || usable(island)) return island
+  island.scene.dispose()
+  return undefined
+}
+
+function park(island: Island): void {
+  island.scene.pause()
+  island.canvas.remove()
+  // ホームは 1つだけなので、ふつうは 空。のこっていたら すてる
+  parked?.scene.dispose()
+  parked = island
+}
+
 /** 指の場所を、画面の まんなか が 0、はしが ±1 の数に直す(上が +1)。 */
-function pointerSpot(event: PointerEvent<HTMLCanvasElement>): { readonly x: number; readonly y: number } | null {
+function pointerSpot(event: PointerEvent<HTMLElement>): { readonly x: number; readonly y: number } | null {
   const rect = event.currentTarget.getBoundingClientRect()
   if (rect.width === 0 || rect.height === 0) return null
   return { x: ((event.clientX - rect.left) / rect.width) * 2 - 1, y: -(((event.clientY - rect.top) / rect.height) * 2 - 1) }
@@ -31,49 +60,66 @@ function pointerSpot(event: PointerEvent<HTMLCanvasElement>): { readonly x: numb
  * 3D が使えない端末・読みこみ中は、絵(SVG)の森を代わりに見せる。
  */
 export function IslandCanvas({ onPoke, editing = false, onReady, onGrab, onPlace, selected = null, ...state }: Props) {
-  const canvasRef = useRef<HTMLCanvasElement>(null)
+  const stageRef = useRef<HTMLDivElement>(null)
   const sceneRef = useRef<IslandScene | null>(null)
   const stateRef = useRef<IslandState>(state)
-  const [ready, setReady] = useState(false)
+  // とっておいた しま が あれば、はじめから 出せる(絵の森を 出さない)
+  const [ready, setReady] = useState(() => usable(parked))
   const decoKey = `${state.decos.join()}|${JSON.stringify(state.decoSpots)}|${JSON.stringify(state.decoTurns)}`
 
   useEffect(() => {
     stateRef.current = state
   })
 
-  useEffect(() => {
-    const canvas = canvasRef.current
-    if (!canvas || !canUseWebGL()) return
+  // canvas を置くので、画面に出す前(layout)に やる
+  useLayoutEffect(() => {
+    const stage = stageRef.current
+    if (!stage || !canUseWebGL()) return
     let disposed = false
+    let shown: Island | undefined
     let observer: ResizeObserver | undefined
     // 端末が 3D を止めたとき(メモリが足りない など)は、絵の森に もどす。もどってきたら、また しま を見せる
     const handleLost = () => setReady(false)
-    const handleRestored = () => setReady(sceneRef.current !== null)
-    canvas.addEventListener('webglcontextlost', handleLost)
-    canvas.addEventListener('webglcontextrestored', handleRestored)
-    // three.js は大きいので、アプリ本体とは 分けて読みこむ(はじめの「よみこみちゅう」の間に 読んである)
-    import('./scene/islandScene')
-      .then(({ createIslandScene }) => {
-        if (disposed) return
-        const reducedMotion = prefersReducedMotion()
-        const scene = createIslandScene(canvas, stateRef.current, reducedMotion)
-        sceneRef.current = scene
-        observer = new ResizeObserver(() => scene.resize(canvas.clientWidth, canvas.clientHeight))
-        observer.observe(canvas)
-        scene.resize(canvas.clientWidth, canvas.clientHeight)
-        setReady(true)
-      })
-      .catch(() => {
-        // 3D を用意できなかったときは、絵の森のままにする
-        setReady(false)
-      })
+    const handleRestored = () => setReady(true)
+    const show = (island: Island) => {
+      shown = island
+      const { canvas, scene } = island
+      stage.appendChild(canvas)
+      canvas.addEventListener('webglcontextlost', handleLost)
+      canvas.addEventListener('webglcontextrestored', handleRestored)
+      sceneRef.current = scene
+      observer = new ResizeObserver(() => scene.resize(canvas.clientWidth, canvas.clientHeight))
+      observer.observe(canvas)
+      scene.resize(canvas.clientWidth, canvas.clientHeight)
+      scene.update(stateRef.current)
+      scene.resume()
+      setReady(true)
+    }
+    const kept = takeParked()
+    if (kept) show(kept)
+    else
+      // three.js は大きいので、アプリ本体とは 分けて読みこむ(はじめの「よみこみちゅう」の間に 読んである)
+      import('./scene/islandScene')
+        .then(({ createIslandScene }) => {
+          if (disposed) return
+          const canvas = document.createElement('canvas')
+          canvas.className = 'island__canvas'
+          canvas.setAttribute('aria-hidden', 'true')
+          const reducedMotion = prefersReducedMotion()
+          show({ canvas, scene: createIslandScene(canvas, stateRef.current, reducedMotion), reducedMotion })
+        })
+        .catch(() => {
+          // 3D を用意できなかったときは、絵の森のままにする
+          setReady(false)
+        })
     return () => {
       disposed = true
-      canvas.removeEventListener('webglcontextlost', handleLost)
-      canvas.removeEventListener('webglcontextrestored', handleRestored)
       observer?.disconnect()
-      sceneRef.current?.dispose()
       sceneRef.current = null
+      if (!shown) return
+      shown.canvas.removeEventListener('webglcontextlost', handleLost)
+      shown.canvas.removeEventListener('webglcontextrestored', handleRestored)
+      park(shown)
     }
   }, [])
 
@@ -93,7 +139,7 @@ export function IslandCanvas({ onPoke, editing = false, onReady, onGrab, onPlace
     sceneRef.current?.select(editing ? selected : null)
   }, [ready, editing, selected])
 
-  const handleDown = (event: PointerEvent<HTMLCanvasElement>) => {
+  const handleDown = (event: PointerEvent<HTMLDivElement>) => {
     if (!editing) {
       sceneRef.current?.poke()
       onPoke?.()
@@ -107,7 +153,7 @@ export function IslandCanvas({ onPoke, editing = false, onReady, onGrab, onPlace
     onGrab?.(name)
   }
 
-  const handleMove = (event: PointerEvent<HTMLCanvasElement>) => {
+  const handleMove = (event: PointerEvent<HTMLDivElement>) => {
     const spot = pointerSpot(event)
     if (!spot) return
     if (editing) sceneRef.current?.drag(spot.x, spot.y)
@@ -123,15 +169,8 @@ export function IslandCanvas({ onPoke, editing = false, onReady, onGrab, onPlace
   return (
     <div className="island" data-ready={ready} data-sky={state.sky} data-editing={editing}>
       {!ready && <ForestScene learnedCount={state.learnedCount} sky={state.sky} />}
-      <canvas
-        ref={canvasRef}
-        className="island__canvas"
-        aria-hidden="true"
-        onPointerMove={handleMove}
-        onPointerDown={handleDown}
-        onPointerUp={handleUp}
-        onPointerCancel={handleUp}
-      />
+      {/* 3D の canvas は ここに入る(React の外で作り、ホームを はなれても とっておく) */}
+      <div ref={stageRef} className="island__stage" aria-hidden="true" onPointerMove={handleMove} onPointerDown={handleDown} onPointerUp={handleUp} onPointerCancel={handleUp} />
     </div>
   )
 }

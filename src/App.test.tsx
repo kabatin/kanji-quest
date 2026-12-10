@@ -195,12 +195,12 @@ describe('えんしゅつ', () => {
     alreadyCheckedIn()
     const { container } = render(<App />)
     const bubble = () => container.querySelector('.home__bubble')
-    const canvas = container.querySelector('.island__canvas') as HTMLCanvasElement
+    const island = container.querySelector('.island__stage') as HTMLElement
     expect(bubble()).toHaveTextContent('いっしょに かんじの もりを そだてよう！')
-    fireEvent.pointerDown(canvas)
+    fireEvent.pointerDown(island)
     expect(bubble()).toHaveTextContent(POKE_LINES[0])
     expect(bubble()).toHaveClass('is-poked')
-    fireEvent.pointerDown(canvas)
+    fireEvent.pointerDown(island)
     expect(bubble()).toHaveTextContent(POKE_LINES[1])
     await waitFor(() => expect(bubble()).toHaveTextContent('いっしょに かんじの もりを そだてよう！'), { timeout: POKE_LINE_MS + 2000 })
     expect(bubble()).not.toHaveClass('is-poked')

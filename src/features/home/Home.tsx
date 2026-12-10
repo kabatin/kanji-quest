@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState, type ReactNode } from 'react'
+import { useCallback, useEffect, useMemo, useState, type ReactNode } from 'react'
 import iconBouken from '../../assets/art/icon-bouken.webp'
 import iconChallenge from '../../assets/art/icon-challenge.webp'
 import iconHanko from '../../assets/art/icon-hanko.webp'
@@ -24,7 +24,7 @@ import { useProfiles } from '../../store/profiles'
 import { useProgress } from '../../store/progress'
 import { ReviewCall } from './ReviewCall'
 import { WeakCall } from './WeakCall'
-import { claimableParts } from '../../lib/partQuest'
+import { claimableParts, countFoundParts } from '../../lib/partQuest'
 import { useKanjiText, useLearnedSet } from '../../lib/useKanjiText'
 import { GrowPanel } from './GrowPanel'
 import { IslandCanvas } from './IslandCanvas'
@@ -200,7 +200,9 @@ export function Home({ onGo }: Props) {
   const kt = useKanjiText()
   const learnedSet = useLearnedSet()
   const partClaims = useProgress((s) => s.partClaims)
-  const partRewards = claimableParts(PARTS, KANJI, learnedSet, partClaims).length
+  // パーツは 500こ以上 あるので、覚えた字・受け取った ごほうび が かわったときだけ 数えなおす
+  const partRewards = useMemo(() => claimableParts(PARTS, KANJI, learnedSet, partClaims).length, [learnedSet, partClaims])
+  const foundParts = useMemo(() => countFoundParts(PARTS, KANJI, learnedSet), [learnedSet])
   const playerName = useProfiles((s) => s.profiles.find((p) => p.id === s.activeId)?.name ?? '')
 
   useEffect(() => {
@@ -210,8 +212,7 @@ export function Home({ onGo }: Props) {
   const challengeMark = learned.length < MIN_LEARNED_FOR_CHALLENGE ? undefined : isChallengeDone(challengeDay, dayKey()) ? 'done' : 'todo'
   const { level } = levelInfo(xp)
   const stage = mascotStage(level)
-  const next = nextStep(AREAS, learned, clears)
-  const foundParts = PARTS.filter((part) => KANJI.some((k) => learned.includes(k.char) && k.parts.includes(part.id))).length
+  const next = useMemo(() => nextStep(AREAS, learned, clears), [learned, clears])
   const stampTotal = Object.values(stamps).reduce((sum, mask) => sum + stampCount(mask), 0)
   const ownedDecoNames = ownedDecos(owned)
   // しまってある かざり は、しまには出さない

@@ -4,7 +4,7 @@ import { MASCOT_FORM_COUNT } from '../../../lib/level'
 import { itemName, SHOP_ITEMS } from '../../../lib/shop'
 import { forestPlan, groundHeight, TREE_KINDS, TREE_STAGES } from './layout'
 import { buildMascot } from './mascot3d'
-import { buildCloud, buildDeco, buildFarIsland, buildInkstone, buildIsland, bloomCounts, buildTree, seeded } from './props3d'
+import { buildCloud, buildDeco, buildFarIsland, buildInkstone, buildIsland, bloomCounts, buildTree, seeded, treeParts } from './props3d'
 
 function meshCount(object: THREE.Object3D): number {
   let count = 0
@@ -83,7 +83,7 @@ describe('3D の しま', () => {
 
   it('育ちきった木は、かざり の段が 上がるほど 実・花が ふえる(木の種類が ちがっても)', () => {
     for (let kind = 0; kind < TREE_KINDS; kind += 1) {
-      const count = (bloom: number) => meshCount(buildTree({ x: 5, z: 0, stage: TREE_STAGES, kind, bloom }, kind))
+      const count = (bloom: number) => treeParts({ x: 5, z: 0, stage: TREE_STAGES, kind, bloom }, seeded(kind)).length
       // 段が 1つ 上がると、実か 花が ちょうど 1こ ふえる(画面に出す数と 合う)
       for (const bloom of [1, 2, 3, 7, 16]) expect(count(bloom) - count(0)).toBe(bloom)
       // 上限より上は 数は そのままで、実が 金色に なる
@@ -97,8 +97,42 @@ describe('3D の しま', () => {
       { fruits: 8, flowers: 8, golden: false },
       { fruits: 8, flowers: 8, golden: true },
     ])
-    {
+  })
+
+  it('木の部品は、見た目の種類ごとに まとめて描く(形と色は まとめる前と 同じ)', () => {
+    for (let kind = 0; kind < TREE_KINDS; kind += 1) {
+      const plan = { x: 2, z: -3, stage: TREE_STAGES, kind, bloom: 16 }
+      const tree = buildTree(plan, 4)
+      // 部品は 20こ以上 あるが、描くのは 幹と葉 / 実と花 / 光る星 の 3回まで
+      expect(treeParts(plan, seeded(1)).length).toBeGreaterThan(20)
+      expect(meshCount(tree)).toBeLessThanOrEqual(3)
+      // まとめる前の部品を 同じ場所に置いたものと、大きさが 同じ
+      const loose = new THREE.Group()
+      loose.add(...treeParts(plan, seeded(4 * 31 + 5)))
+      loose.position.copy(tree.position)
+      loose.rotation.copy(tree.rotation)
+      loose.scale.copy(tree.scale)
+      const box = (object: THREE.Object3D) => {
+        object.updateMatrixWorld(true)
+        return new THREE.Box3().setFromObject(object, true)
+      }
+      const [a, b] = [box(tree), box(loose)]
+      for (const axis of ['x', 'y', 'z'] as const) {
+        expect(a.min[axis]).toBeCloseTo(b.min[axis], 5)
+        expect(a.max[axis]).toBeCloseTo(b.max[axis], 5)
+      }
+      // 色は 頂点に うつしてある(白 × 頂点の色 = もとの色)
+      tree.traverse((child) => {
+        if (!(child instanceof THREE.Mesh) || child.geometry.getAttribute('color') === undefined) return
+        expect((child.material as THREE.MeshStandardMaterial).color.getHex()).toBe(0xffffff)
+      })
     }
+  })
+
+  it('全部の字を覚えた森でも、描く回数は 木1本あたり 3回まで', () => {
+    const plans = forestPlan(1026)
+    const meshes = plans.reduce((sum, plan, i) => sum + meshCount(buildTree(plan, i)), 0)
+    expect(meshes).toBeLessThanOrEqual(plans.length * 3)
   })
 
   it('きせかえ の かざり は、ぜんぶ 3D の形がある', () => {
@@ -113,8 +147,10 @@ describe('3D の しま', () => {
 
   it('しま・すずり・雲・遠くの しま を作れる', () => {
     const island = buildIsland()
-    expect(meshCount(island)).toBeGreaterThan(50)
+    // 草むら・花・石(100こ以上)は 1つに まとめて描く。たき の 水の つぶ は 1つずつ うごかすので まとめない
+    expect(meshCount(island)).toBeLessThan(40)
     expect(island.getObjectByName('water')).toBeDefined()
+    expect(island.getObjectByName('drops')?.children.length).toBeGreaterThan(5)
     expect(meshCount(buildInkstone())).toBe(2)
     expect(meshCount(buildCloud('#ffffff', seeded(1)))).toBeGreaterThanOrEqual(4)
     expect(buildFarIsland(0.5).scale.x).toBe(0.5)
