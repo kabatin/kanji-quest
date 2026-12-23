@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
+import { passParentGate } from '../e2e/parentGate.js'
 
 /** 保存できた音声の数と、保存するはずの数。 */
 async function voiceProgress(page: Page): Promise<{ cached: number; total: number; shell: boolean }> {
@@ -37,10 +38,7 @@ test('一度ひらけば、電波がなくても ひらけて、物語の音声�
   // 保護者向けの画面にも「保存済み」と出る
   await page.getByRole('button', { name: 'せってい' }).click()
   await page.getByRole('button', { name: /おうちの かたへ/ }).click()
-  const question = (await page.getByText('＝').textContent()) ?? ''
-  const [a, b] = (question.match(/\d+/g) ?? ['0', '0']).map(Number)
-  await page.getByRole('textbox', { name: '答え' }).fill(String(a * b))
-  await page.getByRole('button', { name: 'ひらく' }).click()
+  await passParentGate(page)
   await page.getByRole('tab', { name: '設定' }).click()
   await expect(page.getByRole('status')).toContainText('端末に保存済み')
   await expect(page.getByRole('status')).toContainText('音声 3883 / 3883')

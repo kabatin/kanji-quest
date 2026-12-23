@@ -10,7 +10,7 @@ type Props = {
   readonly onDone: () => void
 }
 
-/** おうちの かた向け: 「かけ算」を とおったあと、きょうだけ 時間を 足す。 */
+/** おうちの かた向け: 暗証番号を とおったあと、きょうだけ 時間を 足す。 */
 export function ExtendPlay({ onBack, onDone }: Props) {
   const profileId = useProfiles((s) => s.activeId)
   const name = useProfiles((s) => s.profiles.find((p) => p.id === s.activeId)?.name ?? '')

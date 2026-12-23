@@ -4,10 +4,12 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import App, { PLAY_TICK_MS } from './App'
 import { dayKey } from './lib/date'
 import { DEFAULT_PARENT, useParent } from './store/parent'
+import { useParentLock } from './store/parentLock'
 import { useProfiles } from './store/profiles'
 import { useProgress } from './store/progress'
 
 const TODAY = dayKey()
+const PIN = '4821'
 const ID = () => useProfiles.getState().activeId
 
 /** 1日の時間を決めて、きょう あそんだ分を 入れる */
@@ -26,6 +28,7 @@ beforeEach(() => {
   useProgress.getState().reset()
   useProgress.getState().skipIntro()
   useParent.setState(DEFAULT_PARENT)
+  useParentLock.getState().setPin(PIN)
   alreadyCheckedIn()
 })
 
@@ -53,13 +56,12 @@ describe('1日の時間の上限', () => {
     expect(screen.getByRole('heading', { name: 'きょうは ここまで' })).toBeInTheDocument()
   })
 
-  it('おうちの かたが かけ算を とおって 足すと、すぐ あそべる(その子の 延長だけが ふえる)', async () => {
+  it('おうちの かたが 暗証番号を 入れて 足すと、すぐ あそべる(その子の 延長だけが ふえる)', async () => {
     setPlay(15, 15)
     const user = userEvent.setup()
-    const { container } = render(<App />)
+    render(<App />)
     await user.click(screen.getByRole('button', { name: 'おうちの かたへ' }))
-    const [a, b] = (container.querySelector('.parent-gate__question span')?.textContent ?? '').match(/\d+/g)?.map(Number) ?? [0, 0]
-    await user.type(screen.getByLabelText('答え'), String(a * b))
+    await user.type(screen.getByLabelText('暗証番号'), PIN)
     await user.click(screen.getByRole('button', { name: 'ひらく' }))
     await user.click(screen.getByRole('button', { name: '15分 足す' }))
     expect(screen.queryByRole('heading', { name: 'きょうは ここまで' })).not.toBeInTheDocument()
@@ -67,12 +69,12 @@ describe('1日の時間の上限', () => {
     expect(useParent.getState().playExtra[ID()]).toEqual({ day: TODAY, minutes: 15 })
   })
 
-  it('かけ算を まちがえると 足せない', async () => {
+  it('暗証番号を まちがえると 足せない', async () => {
     setPlay(15, 15)
     const user = userEvent.setup()
     render(<App />)
     await user.click(screen.getByRole('button', { name: 'おうちの かたへ' }))
-    await user.type(screen.getByLabelText('答え'), '1')
+    await user.type(screen.getByLabelText('暗証番号'), '0000')
     await user.click(screen.getByRole('button', { name: 'ひらく' }))
     expect(screen.queryByRole('button', { name: '10分 足す' })).not.toBeInTheDocument()
     expect(useParent.getState().playExtra).toEqual({})

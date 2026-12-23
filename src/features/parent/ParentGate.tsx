@@ -1,44 +1,52 @@
-import { useState, type FormEvent } from 'react'
+import { useEffect, useState } from 'react'
 import { TopBar } from '../../components/Hud'
-import { checkGate, makeGateQuestion } from '../../lib/parentStats'
+import { gateMode } from '../../lib/parentLock'
+import { useParentLock } from '../../store/parentLock'
+import { GateMath } from './GateMath'
+import { PinEnter } from './PinEnter'
+import { PinSetup } from './PinSetup'
 
 type Props = { readonly onBack: () => void; readonly onPass: () => void }
 
-/** おうちの かた向けの画面の入り口。子どもが まちがえて入らないよう、かけ算を1問だけ聞く。 */
-export function ParentGate({ onBack, onPass }: Props) {
-  const [question, setQuestion] = useState(() => makeGateQuestion())
-  const [answer, setAnswer] = useState('')
-  const [failed, setFailed] = useState(false)
+const TICK_MS = 1000
 
-  const handleSubmit = (event: FormEvent) => {
-    event.preventDefault()
-    if (checkGate(question, answer)) {
-      onPass()
-      return
-    }
-    setFailed(true)
-    setAnswer('')
-    setQuestion(makeGateQuestion())
-  }
+/** いまの時刻。running の間だけ 1秒ごとに 進む(待ち時間の表示用)。 */
+function useNow(running: boolean): number {
+  const [now, setNow] = useState(() => Date.now())
+  useEffect(() => {
+    if (!running) return undefined
+    const tick = () => setNow(Date.now())
+    tick()
+    const timer = setInterval(tick, TICK_MS)
+    return () => clearInterval(timer)
+  }, [running])
+  return now
+}
+
+/** おうちの かた向けの画面の入り口。4けたの 暗証番号で ひらく(はじめてなら、ここで 決める)。 */
+export function ParentGate({ onBack, onPass }: Props) {
+  const lock = useParentLock()
+  const now = useNow(lock.lockedUntil !== null || lock.resetAt !== null)
+  const [confirmed, setConfirmed] = useState(false)
+  const setup = gateMode(lock, now) === 'setup'
 
   return (
     <div className="screen parent-gate">
       <TopBar onBack={onBack} title="保護者の方へ" />
-      <form className="parent-gate__card" onSubmit={handleSubmit}>
-        <p className="parent-gate__lead">この先は保護者の方向けの画面です。次の計算の答えを入力してください。</p>
-        <label className="parent-gate__question">
-          <span>
-            {question.a} × {question.b} ＝
-          </span>
-          <input type="text" inputMode="numeric" pattern="[0-9]*" autoComplete="off" aria-label="答え" value={answer} onChange={(event) => setAnswer(event.target.value)} />
-        </label>
-        <p className="parent-gate__error" role="status">
-          {failed ? '答えが違います。別の問題を表示しました。' : ''}
-        </p>
-        <button type="submit" className="btn btn--primary">
-          ひらく
-        </button>
-      </form>
+      {!setup && <PinEnter now={now} onPass={onPass} />}
+      {setup && !confirmed && <GateMath onPass={() => setConfirmed(true)} />}
+      {setup && confirmed && (
+        <div className="parent-gate__card">
+          <p className="parent-gate__lead">次からは、この番号で開きます。お子さんの誕生日など、当てられやすい番号は避けてください。</p>
+          <PinSetup
+            submitLabel="決めて ひらく"
+            onSet={(pin) => {
+              lock.setPin(pin)
+              onPass()
+            }}
+          />
+        </div>
+      )}
     </div>
   )
 }

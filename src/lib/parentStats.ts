@@ -64,7 +64,7 @@ export function reviewStats(reviews: Reviews, today: string): ReviewStat {
   }
 }
 
-/** おうちの かた だけが とける問題(2けた × 1けた)。 */
+/** 暗証番号を 決める前の 確認の問題(2けた × 1けた)。小さい子が 先に番号を決めるのを ふせぐ。 */
 export type GateQuestion = { readonly a: number; readonly b: number }
 
 export function makeGateQuestion(rng: () => number = Math.random): GateQuestion {

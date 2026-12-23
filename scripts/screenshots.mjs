@@ -137,11 +137,14 @@ try {
   await shot('parts')
   await home()
 
-  // 保護者の方へ(入り口の かけ算を とく)
+  // 保護者の方へ(暗証番号を 決めて 入る)
   await page.getByRole('button', { name: 'せってい' }).click()
   await page.getByRole('button', { name: /おうちの かたへ/ }).click()
   const [a, b] = ((await page.locator('.parent-gate__question span').textContent()) ?? '').match(/\d+/g) ?? []
   await page.getByRole('textbox', { name: '答え' }).fill(String(Number(a) * Number(b)))
+  await page.keyboard.press('Enter')
+  await page.getByLabel('新しい暗証番号').fill('4821')
+  await page.getByLabel('もう一度').fill('4821')
   await page.keyboard.press('Enter')
   await page.locator('.parent-gate').waitFor({ state: 'detached' })
   await page.waitForTimeout(800)

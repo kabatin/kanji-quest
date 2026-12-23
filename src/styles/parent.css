@@ -45,6 +45,98 @@
   -webkit-user-select: text;
 }
 
+.parent-gate__form,
+.pin-setup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.pin-setup__fields {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 20px;
+}
+
+.pin-input {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+}
+
+.pin-input input {
+  width: 160px;
+  min-height: 56px;
+  padding: 0 12px;
+  border: 3px solid var(--ai);
+  border-radius: 14px;
+  color: var(--ai);
+  font: inherit;
+  font-size: 1.8rem;
+  letter-spacing: 0.2em;
+  text-align: center;
+  user-select: text;
+  -webkit-user-select: text;
+  -webkit-text-security: disc;
+}
+
+.pin-input input:disabled {
+  opacity: 0.4;
+}
+
+.parent-gate__forgot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 16px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.parent-gate__forgot.is-waiting {
+  flex-wrap: nowrap;
+  align-items: center;
+  text-align: left;
+  padding: 10px 14px;
+  background: #fff6dc;
+  border-radius: 12px;
+  color: var(--ai);
+}
+
+.parent-gate__link {
+  min-height: 40px;
+  flex-shrink: 0;
+  padding: 0 8px;
+  background: none;
+  border: 0;
+  color: var(--ai);
+  font: inherit;
+  font-size: 0.85rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* スマホの よこ向き: 入力を止めている・申しこみ中 の いちばん長いときも 1画面に おさめる */
+@media (max-height: 500px) {
+  .parent-gate__card {
+    gap: 6px;
+    padding: 14px 20px;
+  }
+
+  .parent-gate__form,
+  .pin-setup {
+    gap: 8px;
+  }
+
+  .pin-input input {
+    min-height: 48px;
+  }
+}
+
 .parent-gate__error {
   min-height: 1.4em;
   color: var(--danger);

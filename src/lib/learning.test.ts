@@ -184,7 +184,7 @@ describe('保護者向けの集計', () => {
     expect(reviewStats({ 木: { due: DAY, step: 5 }, 山: { due: '2026-12-01', step: 1 } }, DAY)).toEqual({ due: 1, mastered: 1, scheduled: 2 })
   })
 
-  it('入り口の かけ算は、答えが合ったときだけ ひらく', () => {
+  it('暗証番号を決める前の かけ算は、答えが合ったときだけ とおる', () => {
     const question = makeGateQuestion(fixed(0))
     expect(question).toEqual({ a: 12, b: 3 })
     expect(checkGate(question, '36')).toBe(true)

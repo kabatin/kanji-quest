@@ -1,6 +1,7 @@
 import { expect, test, type Page } from '@playwright/test'
 import { auditLayout, formatIssues } from './layoutAudit.js'
 import { openApp, SIZES } from './auditSetup.js'
+import { passParentGate } from './parentGate.js'
 import { writeStrokes } from './learnFlow.js'
 
 // 主要な画面で「文字の はみ出し」「部品の かさなり」「画面の外」「キツキツ」が 0件であること。
@@ -57,9 +58,8 @@ for (const [name, size] of [['スマホ 844x390', SIZES.phone], ['iPad 1024x768'
       await page.waitForTimeout(600)
       await clean(page, 'せってい')
       await page.getByRole('button', { name: /おうちの 方へ/ }).click()
-      const question = (await page.locator('.parent-gate__question span').first().innerText()).match(/(\d+)\s*×\s*(\d+)/)
-      await page.getByLabel('答え').fill(String(Number(question?.[1]) * Number(question?.[2])))
-      await page.getByRole('button', { name: 'ひらく' }).click()
+      await clean(page, '保護者 入り口')
+      await passParentGate(page)
       await page.waitForTimeout(1200)
       await clean(page, '保護者 学習のようす')
       for (const tab of ['宿題の字', '設定']) {
@@ -67,6 +67,21 @@ for (const [name, size] of [['スマホ 844x390', SIZES.phone], ['iPad 1024x768'
         await page.waitForTimeout(800)
         await clean(page, `保護者 ${tab}`)
       }
+      await page.getByRole('button', { name: '番号を変える' }).click()
+      await clean(page, '保護者 番号を変える')
+      // 入り口に もどって、いちばん 文が長い ところ(まちがえた あと・忘れた の申しこみ中)
+      await page.getByRole('button', { name: '← もどる' }).click()
+      await page.getByRole('button', { name: /おうちの 方へ/ }).click()
+      for (let i = 0; i < 5; i += 1) {
+        await page.getByLabel('暗証番号').fill('0000')
+        await page.getByRole('button', { name: 'ひらく' }).click()
+      }
+      await expect(page.getByLabel('暗証番号')).toBeDisabled()
+      await page.getByRole('button', { name: '暗証番号を忘れた' }).click()
+      await clean(page, '保護者 忘れたとき')
+      await page.getByRole('button', { name: '24時間後に決めなおす' }).click()
+      await clean(page, '保護者 申しこみ中')
+      await expect(page.getByRole('button', { name: '取り消す' })).toBeInViewport({ ratio: 1 })
     })
 
     test('書き取り・結果', async ({ page }) => {

@@ -6,7 +6,7 @@ import './limit.css'
 import { KText } from '../../components/KText'
 
 type Props = {
-  /** おうちの かた向けの入り口(かけ算)へ */
+  /** おうちの かた向けの入り口(暗証番号)へ */
   readonly onParent: () => void
   /** あそぶ人を かえる(2人以上いるときだけ) */
   readonly onSwitch?: () => void

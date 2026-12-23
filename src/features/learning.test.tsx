@@ -7,6 +7,7 @@ import { fullGlyph, getStrokes } from '../data/strokes'
 import { leafParts } from '../lib/boss'
 import { dayKey } from '../lib/date'
 import { useParent } from '../store/parent'
+import { useParentLock } from '../store/parentLock'
 import { useProfiles } from '../store/profiles'
 import { useProgress } from '../store/progress'
 import { ReviewScreen } from './review/ReviewScreen'
@@ -179,28 +180,29 @@ describe('にがて れんしゅう', () => {
 })
 
 describe('保護者の方へ', () => {
+  const PIN = '4821'
+
   async function openParent(user: User) {
     await user.click(screen.getByRole('button', { name: 'せってい' }))
     await user.click(screen.getByRole('button', { name: /おうちの かたへ/ }))
-    const question = screen.getByText('＝', { exact: false }).textContent ?? ''
-    const [a, b] = question.match(/\d+/g)?.map(Number) ?? [0, 0]
-    return a * b
   }
 
-  it('かけ算に まちがえると入れず、正しいと 学習のようすが見られる', async () => {
+  async function enterPin(user: User, pin = PIN) {
+    await user.type(screen.getByLabelText('暗証番号'), pin)
+    await user.click(screen.getByRole('button', { name: 'ひらく' }))
+  }
+
+  beforeEach(() => useParentLock.getState().setPin(PIN))
+
+  it('暗証番号を まちがえると入れず、正しいと 学習のようすが見られる', async () => {
     const today = dayKey()
     useProgress.setState({ learned: ['木', '山'], learnedOn: { 木: today }, misses: { 山: 2 }, playMinutes: { [today]: 12 }, reviews: { 木: { due: today, step: 0 } } })
     const user = userEvent.setup()
     render(<App />)
-    const answer = await openParent(user)
-    await user.type(screen.getByRole('textbox', { name: '答え' }), String(answer + 1))
-    await user.click(screen.getByRole('button', { name: 'ひらく' }))
-    expect(screen.getByRole('status')).toHaveTextContent('答えが違います')
-
-    const next = screen.getByText('＝', { exact: false }).textContent ?? ''
-    const [a, b] = next.match(/\d+/g)?.map(Number) ?? [0, 0]
-    await user.type(screen.getByRole('textbox', { name: '答え' }), String(a * b))
-    await user.click(screen.getByRole('button', { name: 'ひらく' }))
+    await openParent(user)
+    await enterPin(user, '0000')
+    expect(screen.getByRole('status')).toHaveTextContent('暗証番号が違います')
+    await enterPin(user)
 
     const summary = screen.getByRole('region', { name: 'プレイヤー1さんの まとめ' })
     expect(within(summary).getByText('覚えた字').nextElementSibling).toHaveTextContent('2 / 1026字')
@@ -211,9 +213,8 @@ describe('保護者の方へ', () => {
     useProgress.setState({ learned: ['一', '二', '三', '四', '五'].filter(Boolean) })
     const user = userEvent.setup()
     render(<App />)
-    const answer = await openParent(user)
-    await user.type(screen.getByRole('textbox', { name: '答え' }), String(answer))
-    await user.click(screen.getByRole('button', { name: 'ひらく' }))
+    await openParent(user)
+    await enterPin(user)
     await user.click(screen.getByRole('tab', { name: '設定' }))
     await user.click(screen.getByRole('button', { name: '短め(10問)' }))
     await user.click(screen.getByRole('button', { name: '5回' }))
@@ -229,9 +230,8 @@ describe('保護者の方へ', () => {
     const user = userEvent.setup()
     render(<App />)
     await user.click(screen.getByRole('button', { name: 'プレイヤー1 で あそぶ' }))
-    const answer = await openParent(user)
-    await user.type(screen.getByRole('textbox', { name: '答え' }), String(answer))
-    await user.click(screen.getByRole('button', { name: 'ひらく' }))
+    await openParent(user)
+    await enterPin(user)
     expect(screen.getByRole('region', { name: 'プレイヤー1さんの まとめ' })).toHaveTextContent('1 / 1026')
     await user.click(screen.getByRole('tab', { name: 'はな' }))
     expect(screen.getByRole('region', { name: 'はなさんの まとめ' })).toHaveTextContent('0 / 1026')

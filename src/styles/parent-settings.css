@@ -22,6 +22,14 @@
   gap: 10px;
 }
 
+/* ---- 暗証番号 ---- */
+.ppin__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
 /* ---- 1日の時間 ---- */
 .ptime__today {
   display: flex;
