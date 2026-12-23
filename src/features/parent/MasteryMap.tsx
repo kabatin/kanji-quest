@@ -55,7 +55,7 @@ function Cell({ cell, selected, marked, onSelect }: { readonly cell: MasteryCell
   )
 }
 
-/** 習熟マップ: 全240字を 学年・ステージの順に、いまの段階で ぬり分ける。字を押すと くわしい記録。 */
+/** 習熟マップ: 収録した字 ぜんぶを 学年・ステージの順に、いまの段階で ぬり分ける。字を押すと くわしい記録。 */
 export function MasteryMap({ cells, selected, onSelect, marked, heading }: Props) {
   const groups = useMemo(() => mapGroups(cells), [cells])
   const anyLearned = cells.some((cell) => cell.state !== 'none')
@@ -64,7 +64,7 @@ export function MasteryMap({ cells, selected, onSelect, marked, heading }: Props
       <header className="parent-card__head parent-card__head--row">
         <h2 id="mmap-title">{heading?.title ?? '習熟マップ'}</h2>
         <p className="parent-card__sub">
-          {heading?.sub ?? (anyLearned ? '240字を学年・ステージ順に。字を押すと、くわしい記録が出ます。' : 'まだ学んだ字がありません。学ぶと、字ごとに段階の色がつきます。')}
+          {heading?.sub ?? (anyLearned ? `${cells.length}字を学年・ステージ順に。字を押すと、くわしい記録が出ます。` : 'まだ学んだ字がありません。学ぶと、字ごとに段階の色がつきます。')}
         </p>
       </header>
       <MapLegend cells={cells} />

@@ -39,7 +39,7 @@ describe('字ごとの 習熟度', () => {
 })
 
 describe('習熟マップ', () => {
-  it('全240字を 学年・ステージの順に、状態と 苦手 つきで 並べる', () => {
+  it('収録した字 ぜんぶを 学年・ステージの順に、状態と 苦手 つきで 並べる', () => {
     const first = ALL_STAGES[0].kanji
     const input = { ...EMPTY, learned: [first[0]], stamps: { [first[1]]: STAMPS.learn | STAMPS.write }, misses: { [first[0]]: 2 } }
     const cells = masteryMap(ALL_STAGES, input)

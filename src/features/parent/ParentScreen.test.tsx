@@ -54,6 +54,7 @@ describe('保護者の画面: 学習のようす', () => {
 
     const map = screen.getByRole('region', { name: '習熟マップ' })
     expect(within(map).getAllByRole('button')).toHaveLength(1026)
+    expect(map).toHaveTextContent('1026字を学年・ステージ順に')
     const legend = within(map).getByRole('list', { name: '凡例' })
     expect(legend).toHaveTextContent('まだ1023')
     expect(legend).toHaveTextContent('見ないで書ける1')

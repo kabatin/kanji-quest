@@ -21,7 +21,7 @@ type Filter = 'all' | 'todo' | 'flag' | 'missing'
 
 const FILTER_LABEL: Record<Filter, string> = { all: 'ぜんぶ', todo: 'まだ見ていない', flag: 'なおしたい', missing: '場面が ない' }
 
-/** 画面に 見えている間だけ true(見えていない場面は 動かさない。240こ いっぺんに 動かすと 重いので)。 */
+/** 画面に 見えている間だけ true(見えていない場面は 動かさない。1026こ いっぺんに 動かすと 重いので)。 */
 function useOnScreen<T extends Element>(): readonly [React.RefObject<T | null>, boolean] {
   const ref = useRef<T>(null)
   const [visible, setVisible] = useState(false)
